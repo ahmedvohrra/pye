@@ -1,0 +1,241 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine
+,,,Sacred Heart Coffee,,sacredheartcoffee.com,https://www.sacredheartcoffee.com/,,,Fresno,1,,+1-559-914-1051,coffee_shop
+,,,Mediterranean Grill & Cafe,,medgrillfresno.com,https://www.medgrillfresno.com,,,Fresno,1,,+1-559-441-7050,mediterranean
+,,,Los Panchos,,lospanchos-fresno.com,https://lospanchos-fresno.com/,,,Fresno,1,,+1-559-497-9999,
+,,,Toledito's Mexican Restaurant,,toleditosmexicanrestaurant.com,https://www.toleditosmexicanrestaurant.com/,,,Fresno,1,,+1-559-498-6507,
+,,,Señor Ají Peruvian Bistro,,senoraji.com,https://www.senoraji.com/,,,Fresno,1,senorajifresno@hotmail.com,+1-559-375-1285,peruvian
+,,,Campagnia Bistro,,campagnia.net,https://campagnia.net/,,,Fresno,1,,+1-559-433-3300,american
+,,,Noodle Q Home Style Fresh Noodles and Sushi,,noodleqhomestylefreshnoodles.com,http://noodleqhomestylefreshnoodles.com,,,Fresno,1,,+1-559-558-8973,
+,,,Butterfish,,butterfishpoke.com,https://butterfishpoke.com/,,,Fresno,1,,+1-559-478-5471,poke
+,,,Figaro's Mexican Grill,,figarosmexicangrill.com,http://www.figarosmexicangrill.com/,,,Fresno,1,,+1-559-385-7763,mexican
+,,,Veni Vidi Vivi,,venividivicifresno.com,http://venividivicifresno.com/,,,Fresno,1,,+1-559-266-5510,american
+,,,2 For 1 Pizza House,,2for1pizzahouse.us,https://2for1pizzahouse.us/,,,Fresno,1,,+1-559-775-3200,pizza
+,,,Fig & Honey,,figandhoneygrazing.com,https://figandhoneygrazing.com,,,Fresno,1,,,
+,,,King Indian Restaurant,,kingindianfresno.com,https://kingindianfresno.com/,,,Fresno,1,,+1-559-513-9489,indian
+,,,Yolo Sushi,,yolosushi.com,https://yolosushi.com/,,,Fresno,1,,+1-559-374-5190,sushi
+,,,The Lime Lite,,thelimelite.com,https://thelimelite.com/,,,Fresno,1,,,american
+,,,Patio Cafe,,patio-cafe.com,https://www.patio-cafe.com/,,,Fresno,1,,+1-559-243-1074,
+,,,Wassabi Off The Hook,,wassabifresno.com,https://www.wassabifresno.com/,,,Fresno,1,,+1-559-226-2233,japanese
+,,,Pico De Gallo Mexican Food,,picodegallomexicanfood.com,https://www.picodegallomexicanfood.com/,,,Fresno,1,,+1-559-412-4327,mexican
+,,,Flower City Restaurant,,flowercityfresno.net,https://www.flowercityfresno.net/,,,Fresno,1,,+1-559-432-2030,chinese
+,,,Kuppa Joy,,kuppajoy.com,https://kuppajoy.com/,,,Fresno,1,,+1-559-538-3938,coffee_shop
+,,,Pepper House,,pepperhouseca.com,https://www.pepperhouseca.com/menu,,,Fresno,1,,+1-559-448-9393,burger;sandwich;chicken
+,,,Mama Mia Pizzeria,,mamamiapizzafresno.com,https://www.mamamiapizzafresno.com/,,,Fresno,1,,+1-559-439-5303,pizza
+,,,Ontz Cafe 1920,,ontzcafe1920fresno.com,https://www.ontzcafe1920fresno.com/,,,Fresno,1,,+1-559-412-4727,bubble_tea;steak_house;chicken;american
+,,,Fresno Breakfast House,,fresnobreakfasthouse.com,https://www.fresnobreakfasthouse.com/,,,Fresno,1,,+1-559-431-1385,breakfast;coffee_shop
+,,,Me-n-Ed's On Tap,,meneds.com,https://www.meneds.com/,,,Fresno,1,,+1-559-431-7331,pizza
+,,,More Than Pizza,,morethanpizzafresno.com,http://morethanpizzafresno.com/,,,Fresno,1,,+1-559-840-1564,pizza
+,,,TeaZona,,limenbasilca.com,https://www.limenbasilca.com/,,,Fresno,1,,+1-559-272-4294,bubble_tea;coffee_shop;tea
+,,,Rosa Linda's Fine Mexican Cuisine,,rosalindascuisine.com,https://www.rosalindascuisine.com/,,,Fresno,1,,+1-559-448-9912,mexican
+,,,E.M.W. China Bistro,,qmenu.us,https://qmenu.us/#/e-m-w-china-bistro-fresno,,,Fresno,1,,+1-559-447-8399,chinese
+,,,Amir's Shish Kabob,,amirsshishkabob.business.site,https://amirsshishkabob.business.site/?m=true#menu,,,Fresno,1,,+1-559-800-1094,mediterranean
+,,,Manhattan Steakhouse & Bar,,themanhattansteakhouse.com,https://www.themanhattansteakhouse.com/,,,Fresno,1,,+1-559-449-1731,steak_house
+,,,Max's Bistro & Bar,,maxsbistro.com,https://www.maxsbistro.com/,,,Fresno,1,,+1-559-439-6900,american
+,,,Baklava House,,fresnobaklavahouse.com,http://fresnobaklavahouse.com/,,,Fresno,1,,+1-559-840-1238,breakfast
+,,,Lily's Kitchen,,lilyskitchenfresno.com,https://lilyskitchenfresno.com/,,,Fresno,1,,+1-559-777-9703,
+,,,The Berrock Shop,,berrockshop.com,https://berrockshop.com/,,,Fresno,1,,+1-559-439-0402,american
+,,,Angry Chickz,,angrychickz.com,https://www.angrychickz.com/,,,Fresno,1,,+1-800-498-9836,chicken
+,,,West Coast Sourdough,,wcsourdough.com,https://www.wcsourdough.com/,,,Fresno,1,,+1-559-943-4000,sandwich
+,,,Spicy J's,,spicyjs.com,https://www.spicyjs.com/,,,Fresno,1,,+1-559-448-8894,chinese
+,,,Tshui-Ta,,tshuita.com,https://www.tshuita.com/,,,Fresno,1,,+1-559-549-6939,bubble_tea
+,,,J Pot,,jpotcali.com,https://www.jpotcali.com/,,,Fresno,1,,+1-559-549-6939,hotpot
+,,,O-iza,,oizaca.com,https://oizaca.com/,,,Fresno,1,,+1-559-890-3889,japanese
+,,,Betty's Original Sandwiches,,uncleharrysbagels.com,https://uncleharrysbagels.com/,,,Fresno,1,,+1-559-431-5404,sandwich
+,,,The Chicken Shack,,chickenshackca.com,https://www.chickenshackca.com/,,,Fresno,1,,+1-559-878-3134,chicken
+,,,China Restaurant,,chinarestaurant-fresno.com,http://www.chinarestaurant-fresno.com/,,,Fresno,1,,+1-559-431-4319,chinese
+,,,Mr. Pickle's Sandwich Shop,,mrpickles.com,https://www.mrpickles.com/location/mr-pickles-fresno-ca-n-blackstone-ave/,,,Fresno,1,,+1-559-492-3354,sandwich
+,,,Antonio's Méxican Restaurant,,antoniosfresno.com,https://www.antoniosfresno.com/,,,Fresno,1,,+1-559-446-1802,mexican
+,,,Curry House,,curryhousefresno.us,https://curryhousefresno.us/,,,Fresno,1,,+1-559-432-2700,indian
+,,,Oahu Hawaiian BBQ,,oahuhawaiianbbqca.com,https://www.oahuhawaiianbbqca.com/menus,,,Fresno,1,,+1-559-432-6248,barbecue;hawaiian
+,,,Ming Ho Kitchen,,minghokitchen.aiyaorder.us,https://minghokitchen.aiyaorder.us/#/,,,Fresno,1,,+1-559-431-6281,chinese
+,,,George's Bar & Grill,,georgesbarandgrill.com,https://georgesbarandgrill.com/,,,Fresno,1,,+1-559-436-1654,
+,,,Kenji's Teriyaki Grill,,kenjisteriyaki.com,https://kenjisteriyaki.com/,,,Fresno,1,,+1-559-374-6800,japanese
+,,,Raw Earth Juicery & Cafe,,rawearthjuicery.com,https://rawearthjuicery.com/,,,Fresno,1,,+1-559-797-4656,juice
+,,,Sweet Lyfe Boba Bar,,sweetlyfebobabar.square.site,https://sweetlyfebobabar.square.site/s/order,,,Fresno,1,,+1-559-353-2440,bubble_tea
+,,,Wayside Noodles,,waysidenoodles101.com,https://www.waysidenoodles101.com/,,,Fresno,1,,+1-559-321-8062,noodle;ramen
+,,,Collect Coffee Bar,,collectcoffee.com,http://www.collectcoffee.com/,,,Fresno,1,,+1-559-797-4267,coffee_shop
+,,,Que Pasa Mexican Cafe,,quepasarestaurants.com,https://quepasarestaurants.com/,,,Fresno,1,,+1-559-207-3994,mexican
+,,,Mad Duck Craft Brewing Co,,madduckcraft.com,https://madduckcraft.com/,,,Fresno,1,,+1-559-325-3825,american
+,,,Hino Oishi,,hinooishica.com,https://www.hinooishica.com/,,,Fresno,1,,+1-559-765-4657,japanese;teppanyaki
+,,,Bulldoc Korean Fusion Cuisine,,bulldockoreanfusioncuisine.com,https://bulldockoreanfusioncuisine.com/,,,Fresno,1,,+1-559-207-3717,korean;asian
+,,,Dervo’s Deli and Grill,,dervosdeli.com,https://dervosdeli.com/,,,Fresno,1,,+1-559-291-1454,sandwich;burger;deli
+,,,Pearl Tea House,,facebook.com,https://www.facebook.com/PearlTeaHouse,,,Fresno,1,,+1-559-291-1899,bubble_tea;tea;coffee_shop
+,,,Kam's Pizza,,clover.com,https://www.clover.com/online-ordering/kams-pizza-fresno,,,Fresno,1,,+1-559-724-9176,pizza
+,,,Don Pepe Taqueria,,taqueriadonpepes.com,https://www.taqueriadonpepes.com/,,,Fresno,1,,+1-559-292-3188,mexican
+,,,Dolls Kitchen,,dollskitchenfresno.com,https://dollskitchenfresno.com/,,,Fresno,1,,,soul_food;chicken;meat;regional;burger
+,,,Bingo Donuts,,places.singleplatform.com,http://places.singleplatform.com/bingo-donuts/menu,,,Fresno,1,,+1-559-478-5092,donut
+,,,Fresno Kabob,,fresnokabob.com,https://fresnokabob.com/,,,Fresno,1,,+1-559-907-8957,mediterranean
+,,,Phở Paradise Restaurant,,phoparadise2.com,https://www.phoparadise2.com/,,,Fresno,1,,+1-559-345-4789,vietnamese
+,,,Boston House of Pizza,,bostonpizzaus.com,https://www.bostonpizzaus.com/,,,Fresno,1,,+1-559-449-3880,pizza
+,,,Teriyaki Don,,teriyakidon.com,https://www.teriyakidon.com/,,,Fresno,1,,+1 559 439 6759,japanese
+,,,L'Apéritif Bistro,,laperitifbistro.com,http://laperitifbistro.com/home,,,Fresno,1,,+1-559-472-3824,steak_house;seafood;salad
+,,,Sher-E-Punjab Restaurant & Grocery,,sherepunjabca.com,https://sherepunjabca.com/,,,Fresno,1,,+1-559-299-6400,indian
+,,,Casa Corona,,casacorona.com,https://www.casacorona.com/,,,Fresno,1,,+1-559-323-7409,mexican
+,,,Viva! Be Bowl'd,,vivabebowld.com,https://www.vivabebowld.com/,,,Fresno,1,,+1-559-712-6062,
+,,,homi-ya Ramen Noodle House,,homiyaramennoodle.com,https://www.homiyaramennoodle.com/,,,Fresno,1,,+1-559-297-8899,ramen
+,,,blufin,,blufinsushifresno.com,http://www.blufinsushifresno.com/,,,Fresno,1,,+1-559-412-4919,sushi
+,,,Bollywood Indian Street Food,,bollywood-fresno.com,https://www.bollywood-fresno.com/,,,Fresno,1,,+1-559-493-5975,indian
+,,,Jimy Wen's,,jimywens.com,https://www.jimywens.com/,,,Fresno,1,,+1-559-297-0384,chinese
+,,,RareTea,,rareteafresno.square.site,https://rareteafresno.square.site/,,,Fresno,1,,+1-559-728-3100,bubble_tea
+,,,Ramen Hayashi,,ramenhayashi.com,https://ramenhayashi.com/,,,Fresno,1,,+1-559-835-8888,ramen
+,,,My Tea Corner,,myteacorner.com,https://myteacorner.com/,,,Fresno,1,,+1-559-375-1041,bubble_tea
+,,,Bag O' Crab,,bagocrabusa.com,https://www.bagocrabusa.com/,,,Fresno,1,,+1-559-449-3003,seafood
+,,,Main Street Burgers,,order.toasttab.com,https://order.toasttab.com/online/main-street-burgers-fresno-6493-n-riverside-dr,,,Fresno,1,,+1-559-388-8097,burger
+,,,Robertito's Taco Shop,,robertitostacoshops.com,https://www.robertitostacoshops.com/locations/,,,Fresno,1,,+1-559-275-3203,mexican
+,,,Qamaria Yemeni Coffee Co.,,qamariacoffee.com,https://www.qamariacoffee.com/,,,Fresno,1,,+1 559-721-2979,
+,,,Tiger Boba,,instagram.com,https://www.instagram.com/tigerbobafresno/,,,Fresno,1,,+1-559-412-4989,bubble_tea
+,,,Surf City Squeeze,,surfcitysqueeze.com,https://www.surfcitysqueeze.com/stores/1808,,,Fresno,1,,+1-559-226-2802,juice
+,,,Green Crush,,greencrush.com,https://www.greencrush.com/,,,Fresno,1,,+1-559-229-2585,
+,,,Hot Rod Willy’s Pizza,,hotrodwillyspizza.com,https://hotrodwillyspizza.com/,,,Fresno,1,,+1-559-492-3959,pizza
+,,,You Me Sushi,,youmefresnosushi.com,https://youmefresnosushi.com/,,,Fresno,1,,+1-559-228-8228,japanese
+,,,Seventea,,seventeausa.com,https://www.seventeausa.com/,,,Fresno,1,,+1-559-389-0888,bubble_tea
+,,,Quesadilla Gorilla,,quesadillagorilla.com,https://www.quesadillagorilla.com/,,,Fresno,1,,+1-559-412-7468,mexican
+,,,Douggy Fresh Pizza,,douggyfreshpizza.com,http://douggyfreshpizza.com/,,,Fresno,1,,+1-559-237-3800,pizza
+,,,CDT Cocina,,cdtcocina.com,https://cdtcocina.com/,,,Fresno,1,,+1-559-541-4656,mexican
+,,,Tower Blendz,,towerblendz.square.site,https://towerblendz.square.site/s/order,,,Fresno,1,,+1-559-633-9895,juice;salad;smoothie
+,,,Tower Tea,,towerteaca.com,https://towerteaca.com,,,Fresno,1,,+1 559-269-8668,american
+,,,Component Coffee,,componentcoffeelab.com,https://www.componentcoffeelab.com/,,,Fresno,1,,+1-559-981-2021,coffee_shop
+,,,Irene's Café,,irenescafe.com,http://www.irenescafe.com/,,,Fresno,1,,+1-559-237-9919,american
+,,,Bobby Salazar's Taqueria,,bobbystower.com,https://bobbystower.com/,,,Fresno,1,,+1-559-497-9920,mexican
+,,,India's Oven,,order.online,https://order.online/store/india's-oven-(tower)-fresno-564068/?activationPreview=true&hideModal=true&pickup=true,,,Fresno,1,,+1-559-840-2667,indian
+,,,Golden Restaurant,,goldenrestaurantfresno.com,http://www.goldenrestaurantfresno.com/#contactform,,,Fresno,1,,+1-559-264-2019,chinese
+,,,Deli Delicious,,deli-delicious.com,https://deli-delicious.com/,,,Fresno,1,,+1-559-389-0708,sandwich
+,,,Tipzys Tacos & Beer,,tipzystacosandbeer.com,https://tipzystacosandbeer.com/,,,Fresno,1,,+1-559-721-2871,mexican
+,,,Banzai Japanese Bar & Kitchen,,banzaifresno.com,https://www.banzaifresno.com/,,,Fresno,1,,+1-559-412-2008,japanese
+,,,The Lincoln Pub & Grub,,thelincolnpubandgrub.com,http://www.thelincolnpubandgrub.com/,,,Fresno,1,,+1-559-355-3533,american
+,,,Hummus Republic,,thehummusrepublic.com,https://www.thehummusrepublic.com/,,,Fresno,1,,+1-559-369-7075,mediterranean
+,,,Popolo's Pizza,,popolospizza.com,https://www.popolospizza.com/,,,Fresno,1,,+1-559-435-6775,pizza
+,,,Sabor Cocina Latina & Bar,,saborcocina.com,https://www.saborcocina.com/,,,Fresno,1,,+1-559-375-1644,latin_american
+,,,Planet Vegan,,planetveganburger.com,https://www.planetveganburger.com/,,,Fresno,1,,+1-559-691-7534,
+,,,Eureka!,,eurekarestaurantgroup.com,http://eurekarestaurantgroup.com/blog/locations/fresno/,,,Fresno,1,,+1-559-320-1300,
+,,,Kikku Kitchen,,kikkukitchen.com,https://www.kikkukitchen.com/,,,Fresno,1,,+1-559-431-9888,japanese
+,,,The Broilers,,broilersfresno.com,https://broilersfresno.com/menu/,,,Fresno,1,,+1-559-438-4135,mediterranean
+,,,Mayd Modern Mediterranean,,maydmodern.com,https://maydmodern.com/,,,Fresno,1,,+1-559-721-2197,mediterranean
+,,,Sun Wah Kitchen,,sunwahkitchen.com,https://www.sunwahkitchen.com/,,,Fresno,1,,+1-559-432-6560,chinese
+,,,bubbleBee,,bubblebeeusa.com,https://www.bubblebeeusa.com/,,,Fresno,1,,+1-562-833-4396,bubble_tea
+,,,DiCicco's,,diciccos.com,https://www.diciccos.com/,,,Fresno,1,,+1-559-436-1650,italian
+,,,Toledo's Mexican Restaurant,,toledosmexicanrestaurant.com,https://www.toledosmexicanrestaurant.com/milburn/,,,Fresno,1,,+1-559-437-3959,mexican
+,,,HAHA Sushi,,hahasushifresno.com,https://www.hahasushifresno.com/,,,Fresno,1,,+1-559-436-4796,sushi
+,,,New Star Indian Cuisine,,starindiancuisineca.com,https://starindiancuisineca.com/,,,Fresno,1,,+1-559-274-9600,indian
+,,,KuniSama,,kunisama.com,https://kunisama.com/,,,Fresno,1,,+1-559-322-5864,japanese
+,,,Taqueria Yarelis,,taqueriayarelis.net,https://taqueriayarelis.net/,,,Fresno,1,,+1-559-547-8382,mexican
+,,,Da Vinci's Pizza,,davincisfresno.com,https://davincisfresno.com/,,,Fresno,1,,+1-559-298-9400,pizza
+,,,Boba Addict,,bobaaddict.com,https://www.bobaaddict.com/,,,Fresno,1,,+1-559-575-8505,bubble_tea
+,,,The Curry Pizza Company,,currypizza.com,https://currypizza.com/,,,Fresno,1,,+1-559-206-7000,pizza
+,,,The Point,,thepointpatiobarbistro.com,https://www.thepointpatiobarbistro.com/,,,Fresno,1,,+1-559-765-4397,american
+,,,Pacific Poki,,g2foodcorp.wixsite.com,https://g2foodcorp.wixsite.com/pacificpoki,,,Fresno,1,,+1-559-375-1969,poki
+,,,Kabob Land,,kaboblandinc.com,https://kaboblandinc.com/,,,Fresno,1,,+1-559-900-4772,persian
+,,,Batter Up Pancakes,,batteruppancakes.com,https://www.batteruppancakes.com/,,,Fresno,1,,+1-559-440-1221,breakfast
+,,,Little Peking,,littlepekingchinesefood.com,https://www.littlepekingchinesefood.com/,,,Fresno,1,,+1-559-438-4202,chinese
+,,,Fluckers,,fluckerschicken.com,https://fluckerschicken.com/,,,Fresno,1,,+1-559-767-6057,chicken
+,,,Chong's Chinese Bar'b'que & Salads,,chongschinesebbq.wordpress.com,https://chongschinesebbq.wordpress.com/,,,Fresno,1,,+1-559-451-0708,chinese
+,,,Ark Mediterranean Grill,,emenu101.com,https://www.emenu101.com/ark-fresno,,,Fresno,1,,+1-559-840-0018,mediterranean
+,,,Maya Sushi Lounge,,mayasushilounge.com,https://mayasushilounge.com/,,,Fresno,1,,+1-559-434-1464,sushi
+,,,Indian Kebab Palace,,indiankebabpalace.us,https://indiankebabpalace.us/,,,Fresno,1,,+1-559-374-6070,indian
+,,,PressBox Sports Grill,,pressboxfresno.com,https://www.pressboxfresno.com/,,,Fresno,1,,+1-559-434-3040,grill
+,,,Papi's Mex Grill,,papismexgrill.com,https://www.papismexgrill.com/,,,Fresno,1,,+1-559-434-1609,mexican;grill
+,,,Zaatar Bistro,,zaatarfresno.com,https://www.zaatarfresno.com/,,,Fresno,1,,+1-559-388-8553,american
+,,,Huckleberry's,,huckleberrys.com,https://www.huckleberrys.com/,,,Fresno,1,,+1-559-433-4840,american
+,,,EMW China Bistro Express,,emwchinabistroca.com,https://emwchinabistroca.com/,,,Fresno,1,,+1-559-434-8399,chinese
+,,,Namikaze,,namikazerestaurant.com,https://namikazerestaurant.com/,,,Fresno,1,,+1-559-478-5917,japanese
+,,,Kabab City,,kababcityca.com,https://www.kababcityca.com/,,,Fresno,1,,+1-559-435-5044,mediterranean
+,,,Com Pho Bamboo,,comphobamboo.com,https://comphobamboo.com/,,,Fresno,1,,+1-559-319-8167,vietnamese
+,,,The Pickled Deli,,thepickleddeli.com,https://thepickleddeli.com/,,,Fresno,1,,+1-559-840-1152,sandwich
+,,,Sushi Day,,sushidaymenu.com,http://sushidaymenu.com/,,,Fresno,1,,+1-559-432-1133,japanese
+,,,Golden Donuts,,goldendonuts.wordpress.com,https://goldendonuts.wordpress.com/,,,Fresno,1,,+1-559-435-9711,donut
+,,,Good Eats,,goodeatsfresno.com,https://www.goodeatsfresno.com/,,,Fresno,1,,+1-559-261-0238,chinese
+,,,Paik's Noodle,,paiksnoodleus.com,https://www.paiksnoodleus.com/,,,Fresno,1,,+1-559-493-5770,korean;chinese
+,,,Nami Japanese Cuisine,,namijapanesecuisine.com,https://www.namijapanesecuisine.com/,,,Fresno,1,,+1-559-878-2829,japanese
+,,,Heirloom,,heirloom-eats.com,https://heirloom-eats.com/,,,Fresno,1,,+1-559-228-9735,
+,,,Little Fat Dumpling,,littlefatdumpling.com,https://www.littlefatdumpling.com/,,,Fresno,1,,+1-559-478-5929,chinese;dumpling;dumplings
+,,,Houston TX Hot Chicken,,hhc.ooo,https://www.hhc.ooo/location/8482-n-friant-rd-107-fresno-california-93720,,,Fresno,1,,+1-559-201-7132,chicken
+,,,Supri,,supri.us,https://supri.us/,,,Fresno,1,,+1-559-940-1434,coffee_shop;bubble_tea
+,,,Tamari Robatayaki & Whisky Bar,,tamari.co,https://www.tamari.co/,,,Fresno,1,,+1-559-721-7300,japanese
+,,,The Woodward American Grill,,thewoodwardfresno.com,https://thewoodwardfresno.com/,,,Fresno,1,,+1 5594122972,
+,,,Los Gallos Taqueria,,losgallostqueriaca.com,losgallostqueriaca.com,,,Fresno,1,,+1-559-271-3492,mexican
+,,,Indian Bazzar,,indianbazaarfresno.com,https://indianbazaarfresno.com/,,,Fresno,1,,,indian
+,,,Takumi Japanese Restaurant,,takumifresno.com,http://www.takumifresno.com/,,,Fresno,1,,+1-559-272-5044,japanese
+,,,Hammy’s Smash Burgers,,hammyssmashburgers.com,https://hammyssmashburgers.com/,,,Fresno,1,,,burger
+,,,Bay Leaf Indian Kitchen,,bayleafindiankitchen.net,https://bayleafindiankitchen.net/,,,Fresno,1,,+1-559-515-6464,indian
+,,,Sandy's Chili,,sandychili.com,https://www.sandychili.com/,,,Fresno,1,,+1-559-400-6676,asian
+,,,Tandoori Pizza,,tandooripizza.com,https://www.tandooripizza.com/,,,Fresno,1,,+1-559-551-0001,pizza
+,,,Ramen vs Pho,,ramenvspho.com,https://ramenvspho.com/,,,Fresno,1,,+15598402840,ramen
+,,,Boba Garden,,boba-garden.square.site,https://boba-garden.square.site/,,,Fresno,1,,+15593946971,bubble_tea
+,,,Rocket Dog Brats and Brew - Fresno,,rocketdogbrats559.com,rocketdogbrats559.com,,,Fresno,1,,+1-559-724-9004,american
+,,,Ichiban Ramen & Poki,,ichibanramenandpoki.com,https://www.ichibanramenandpoki.com/,,,Fresno,1,,+1-559-222-1096,ramen
+,,,Mirchi Massala,,mirchimassala.com,https://mirchimassala.com/,,,Fresno,1,,+1-559-421-3642,indian
+,,,Tandoori Night,,tandoorinight.shop,https://tandoorinight.shop/,,,Fresno,1,,+1-559-438-7200,indian
+,,,Asiana Korean Food & Restaurant,,fresnoasianafood.com,http://www.fresnoasianafood.com/,,,Fresno,1,,+1-559-432-2614,korean
+,,,Shobu Japanese Cuisine,,shobujapanesecuisine.com,https://shobujapanesecuisine.com/,,,Fresno,1,,+1-559-261-9745,japanese
+,,,Best Donut House,,best-donut-house.edan.io,https://best-donut-house.edan.io/,,,Fresno,1,,+1-559-449-1719,donut
+,,,Chubby's Diner,,chubbysdinerblackstone.com,https://chubbysdinerblackstone.com/,,,Fresno,1,,+1-559-448-9999,
+,,,Yoshino Japanese Restaurant,,yoshinosrestaurant.com,https://yoshinosrestaurant.com/,,,Fresno,1,,+1-559-431-2205,japanese
+,,,Yafa Grill Restaurant,,yafa-grill.com,https://yafa-grill.com/,,,Fresno,1,,+1-559-375-1988,mediterranean
+,,,Ole Frijole Restaurant Buffet,,olefrijolebuffet.com,http://olefrijolebuffet.com/,,,Fresno,1,,+1-559-435-6570,mexican
+,,,Angela's Italian Restaurant,,angelasitalianrestaurant.com,https://www.angelasitalianrestaurant.com/,,,Fresno,1,,+1-559-374-5390,italian
+,,,Lin's Fusion,,linsfusion.com,https://www.linsfusion.com/,,,Fresno,1,,+1-559-222-8478,asian
+,,,Yosemite Falls Cafe - Blackstone,,yosemitefallscafe.com,https://yosemitefallscafe.com,,,Fresno,1,,+1-559-225-6800,
+,,,Los Amigos Mexican Restaurant,,losamigosfresno.com,https://losamigosfresno.com/,,,Fresno,1,,+1-559-439-0477,mexican
+,,,FOB Seafood Fusion,,fobseafoods.com,https://fobseafoods.com/,,,Fresno,1,,+1-559-785-8195,seafood
+,,,Food to Share,,foodtoshare.org,http://www.foodtoshare.org/contact,,,Fresno,1,,+1-559-485-1416,
+,,,Cafe Leon Mexican Restaurant,,cafeleonfresno.com,http://cafeleonfresno.com/,,,Fresno,1,,+1-559-222-3099,mexican
+,,,The Burger Shack,,theburgershackca.com,https://www.theburgershackca.com/,,,Fresno,1,,+1-559-228-9264,burger
+,,,Mariscos El Centenario,,elcentenariomariscos.com,https://elcentenariomariscos.com,,,Fresno,1,,+1-559-705-6127,
+,,,La Enchilada Mexican Food,,laenchiladamexicanfoodca.com,https://laenchiladamexicanfoodca.com/,,,Fresno,1,,+1-559-227-0244,mexican
+,,,Isla Tea Lounge,,islatealounge.com,https://www.islatealounge.com/,,,Fresno,1,,+15598248383,tea
+,,,Frida Cafe,,myfridacafe.com,http://myfridacafe.com/,,,Fresno,1,,,coffee_shop
+,,,Alchemist Coffee Lab,,alchemistcoffeelab.com,https://alchemistcoffeelab.com/,,,Fresno,1,,+15598999964,coffee_shop
+,,,Sequoia Brewing,,sequoiabrewing.com,https://www.sequoiabrewing.com/,,,Fresno,1,,+15592645521,american
+,,,Branch Breakfast Company,,branchrestaurants.com,https://branchrestaurants.com/,,,Fresno,1,,+15592145464,breakfast
+,,,El taco Chingon,,eltacochingonllc.com,https://eltacochingonllc.com/,,,Fresno,1,,+1-559-417-7907,
+,,,Garlishious Deli,,garlishiousdeli.com,https://www.garlishiousdeli.com/,,,Fresno,1,,+15596683455,sandwich
+,,,Don Salsa's Taqueria,,donsalsas.com,http://donsalsas.com/,,,Fresno,1,,+15594784184,mexican
+,,,Chicomostok Mexican Food,,orderchicomostokmexicanfood.com,https://www.orderchicomostokmexicanfood.com/#/,,,Fresno,1,,+15592855119,mexican
+,,,El Cochinito Contento,,el-cochinito-contento.com,https://el-cochinito-contento.com/,,,Fresno,1,,+15594862833,mexican
+,,,Pacifica Pizza,,pacificapizzatower.com,http://pacificapizzatower.com/,,,Fresno,1,,+15592683494,pizza
+,,,China Place Express,,chinaplaceexpressca.com,https://chinaplaceexpressca.com/,,,Fresno,1,,+1 559 268 0820,chinese
+,,,Umi Sushi,,umisushifresno.com,https://www.umisushifresno.com/,,,Fresno,1,,+1-559-515-6636,sushi
+,,,Nevera Juice Bar,,neverajuicebar.com,https://neverajuicebar.com/,,,Fresno,1,,+1-559-369-7682,juice
+,,,Gus Kabob,,guskabob.com,https://www.guskabob.com/,,,Fresno,1,,+1-559-353-2119,mediterranean
+,,,Dab Tacos,,dabtacos.top,https://dabtacos.top/,,,Fresno,1,,+1-559-981-2785,mexican
+,,,On A Roll Sushi,,onarollsushifresno.com,https://www.onarollsushifresno.com/,,,Fresno,1,,+1-559-264-1500,sushi;mexican
+,,,Rocco's Eats,,roccoseats.com,https://roccoseats.com/,,,Fresno,1,,+1559-375-1730,american;breakfast;brunch;lunch
+,,,Mezcal Lounge,,mezcalloungefresno.com,https://www.mezcalloungefresno.com/,,,Fresno,1,,+1-559-264-6015,mexican
+,,,Toshiko Ramen & Sushi Bar,,toshikojc.com,https://www.toshikojc.com/,,,Fresno,1,,+1-559-705-6513,japanese;ramen;sushi
+,,,Lanna Coffee Co - Coffee Roaster,,lannacoffeeco.com,https://www.lannacoffeeco.com/,,,Fresno,1,,+15594935144,coffee_shop
+,,,Desi Pizza Bites,,desipizzabites.com,https://desipizzabites.com/,,,Fresno,1,,+15596316000,pizza
+,,,Ovidio Italian Restaurant,,ovidiofresno.com,https://ovidiofresno.com/,,,Fresno,1,,+15594351396,italian
+,,,Rappit Up!,,rappitupfoods.com,http://rappitupfoods.com/,,,Fresno,1,,+15596285280,
+,,,LOCKED IN,,lockedinsportsbar.com,https://lockedinsportsbar.com/,,,Fresno,1,,+15593697684,
+,,,Cali Bros Pizza,,calibrospizza.com,https://calibrospizza.com/,,,Fresno,1,,+15593190500,pizza
+,,,Ding Ho Kitchen,,dinghokitchen.com,https://dinghokitchen.com/,,,Fresno,1,,+15594319685,chinese
+,,,Livingstone's Restaurant & Pub,,livingstonestower.com,http://www.livingstonestower.com/,,,Fresno,1,,+15595549662,
+,,,Mariscos El Barba Negra,,mariscoselbarbanegraca.com,https://mariscoselbarbanegraca.com/,,,Fresno,1,,+1-559-792-6572,mexican
+,,,Pismo's Coastal Grill,,pismos.com,https://www.pismos.com/,,,Fresno,1,,+1-559-439-9463,seafood
+,,,FOB (Fried Or Boiled) Seafood Fusion,,fobseafood.com,http://www.fobseafood.com,,,Fresno,1,,+1-559-724-9980,seafood
+,,,Elbow Room Bar & Grill,,elbowroomfresno.com,https://elbowroomfresno.com/,,,Fresno,1,,+1-559-227-1234,american
+,,,Westwoods BBQ & Spice Co,,westwoodsbbq.com,https://www.westwoodsbbq.com/,,,Fresno,1,,+1-559-449-9227,barbecue
+,,,Peach Pit,,peachpit.top,https://peachpit.top/,,,Fresno,1,,+1-559-268-2400,burger
+,,,Yosemite Ranch,,yosemiteranch.com,https://yosemiteranch.com/,,,Fresno,1,,+1-559-434-4403,steak_house;seafood
+,,,Piazza Del Pane,,piazzadelpane.com,https://piazzadelpane.com/,,,Fresno,1,,+1-559-436-1076,italian
+,,,Annesso Pizzeria,,annessopizzeria.com,https://annessopizzeria.com/,,,Fresno,1,,+1-559-981-8995,pizza
+,,,Smokin Woods BBQ,,smokinwoodsbbq.com,https://smokinwoodsbbq.com/,,,Fresno,1,,+15594210020,barbecue
+,,,Saizon,,saizon.com,https://www.saizon.com/,,,Fresno,1,,+1-559-552-9688,american
+,,,Colorado Grill,,coloradogrillrestaurants.com,https://www.coloradogrillrestaurants.com/,,,Fresno,1,,+1-559-439-2747,burger
+,,,Houng Lan,,huonglanfresno.com,https://huonglanfresno.com/,,,Fresno,1,,+1-559-271-9998,vietnamese
+,,,Arsenio's Mexican Food,,eatarsenios.com,https://eatarsenios.com/,,,Fresno,1,,+1-559-447-9032,mexican
+,,,Dog House Grill,,firestonegrill.com,https://www.firestonegrill.com/locations/dog-house-grill-fresno/,,,Fresno,1,,+1-559-294-9920,burger;sandwich
+,,,A C Deli,,acdeli.biz,https://www.acdeli.biz/,,,Fresno,1,,+1-559-441-7518,asian;sandwich
+,,,New City Chinese Cuisine,,newcitychineseca.com,https://www.newcitychineseca.com/,,,Fresno,1,,+1-559-227-0896,chinese
+,,,Mariscos El Pescador,,mariscospescador.com,https://mariscospescador.com/,,,Fresno,1,,+1-559-230-1299,seafood
+,,,Mike's Grill,,mikesgrill.squarespace.com,https://mikesgrill.squarespace.com/menu,,,Fresno,1,,+1-559-299-3177,barbecue
+,,,Tahoe Joe's,,tahoejoes.com,https://www.tahoejoes.com/,,,Fresno,1,,+1-559-299-9740,steak_house
+,,,Sakura Chaya,,sakurachayarestaurant.com,https://www.sakurachayarestaurant.com/,,,Fresno,1,,+1-559-438-9378,japanese
+,,,Noodle Express,,noodleexpressfresno.com,https://www.noodleexpressfresno.com/,,,Fresno,1,,+1-559-375-1418,noodle
+,,,Aromas,,aromasfresno.com,https://aromasfresno.com/,,,Fresno,1,,+1-559-449-3022,brunch;breakfast;lunch;american
+,,,El Patio,,fresnoelpatio.com,https://fresnoelpatio.com/,,,Fresno,1,,+1-559-721-7757,mexican
+,,,Red Apple Cafe,,redapplecafe.com,https://redapplecafe.com/,,,Fresno,1,,+1-559-261-1505,burger;sandwich;breakfast
+,,,Fancy Burger,,fancyburgerfresno.com,https://fancyburgerfresno.com/,,,Fresno,1,,+1-559-451-0705,burger
+,,,The Frappe House at CrossCity,,frappehouse.org,https://frappehouse.org/,,,Fresno,1,,+1-559-384-1100,coffee_shop
+,,,Five Restaurant,,5restaurant.com,https://www.5restaurant.com/,,,Fresno,1,,+1-559-434-5553,italian
+,,,Pink Pantherz Espresso,,pinkpantherz1.weebly.com,https://pinkpantherz1.weebly.com/,,,Fresno,1,,+1-559-271-1527,coffee_shop

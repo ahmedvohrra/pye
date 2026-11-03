@@ -1,0 +1,12 @@
+campaign,sent,reached,human_replies,robot_replies,bounced,finished,reply_rate
+H-multi-location no-name,585,242,0,12,2,46,0.0
+E-pos no-name,532,202,2,3,3,34,0.99
+D-opening no-name,433,160,4,1,4,29,2.5
+G-own-ordering no-name,289,154,0,6,2,34,0.0
+H-multi-location named,239,81,0,1,2,28,0.0
+E-pos named,197,62,0,0,0,27,0.0
+G-own-ordering named,176,62,0,2,4,31,0.0
+D-opening named,141,36,0,0,0,35,0.0
+SO-spoton-skytab no-name,141,70,0,1,0,0,0.0
+CS-cold-stone no-name,134,76,1,0,0,1,1.32
+SO-spoton-skytab named,1,1,0,0,0,0,0.0

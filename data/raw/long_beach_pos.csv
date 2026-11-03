@@ -1,0 +1,114 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine,rest_email,rest_email_grade,pos_vendor,pos_confidence,pos_evidence,pos_all
+,,,Tequila Jack's,,tequilajacks.com,https://tequilajacks.com/,,,Long Beach,1,,+1 562-628-0454,mexican,,none,,,,
+,,,Pickled Fish,,longbeachlightship.com,http://www.longbeachlightship.com/,,,Long Beach,1,,+1-360-642-3252,,,none,,,,
+,,,Tokyo Wako Long Beach,,tokyo-wako.com,https://www.tokyo-wako.com/,,,Long Beach,1,,+1-562-435-7600,,,none,Toast,high,"ss=""site-nav-link "" href=""https://www.toasttab.com/tokyo-wako-arcadia/",Toast|BentoBox
+,,,Wolf's Brew,,wolfsbrew.com,https://wolfsbrew.com/,,,Long Beach,1,wolfsbrewlb@gmail.com,+1-562-982-4023,coffee_shop,wolfsbrewlb@gmail.com,osm,Square,high,"href=""http://wolfsbrew.square.site""",Square
+,,,Long Beach Coffee Roasters,,longbeachcoffee.com,https://www.longbeachcoffee.com/,,,Long Beach,1,,+1-360-642-2334,,,none,,,,
+,,,Little Giant Pizza,,littlegiantpizzalongbeach.com,http://www.littlegiantpizzalongbeach.com,,,Long Beach,1,,,pizza,,none,,,,
+,,,Roe's Seafood and fish market,,roeseafood.com,https://roeseafood.com/,,,Long Beach,1,,+1-562-546-7110,seafood,info@roeseafood.com,business,Toast,high,"<li> <a href=""https://www.toasttab.com/roe-seafood-5374-e-",Toast
+,,,Local Grind Coffee+ Cafe,,localgrindcoffee.com,https://www.localgrindcoffee.com/,,,Long Beach,1,Hello@LocalGrindCoffee.com,,coffee_shop;pastry;sandwich,Hello@LocalGrindCoffee.com,osm,,,,
+,,,Aroma di Roma,,aromadiroma.com,https://www.aromadiroma.com/,,,Long Beach,1,,+1 562-439-7662,coffee_shop;italian,,none,,,,
+,,,Poke Pola,,pokepola.com,http://www.pokepola.com/,,,Long Beach,1,,+1-562-343-7799,,pokepola5040@gmail.com,freemail,,,,
+,,,Sushi Nikkei,,sushinikkei-la.com,http://www.sushinikkei-la.com,,,Long Beach,1,,+1-562-343-2532,sushi,,none,Toast,high,"rrer"" target=""_blank"" href=""https://www.toasttab.com/sushi-nikkei-bixby-",Toast|DoorDash
+,,,George's Greek Cafe,,georgesgreekcafe.com,https://www.georgesgreekcafe.com/,,,Long Beach,1,,+1-562-433-1755,greek,specialevents@georgesgreekcafe.com,owner_direct,Toast,high,"t w-dropdown-list""><a href=""https://www.toasttab.com/invoice/lead?rx=073",Toast
+,,,Taco Shore,,tacoshore.com,https://tacoshore.com/,,,Long Beach,1,,+1-562-434-8646,mexican,jenny@tacoshore.com,owner_direct,Toast,high,""" ><a target=""_blank"" href=""https://www.toasttab.com/taco-surf-long-beac",Toast
+,,,Long Beach Thai Restaurant,,longbeachthai.com,https://www.longbeachthai.com,,,Long Beach,1,,+1 562-433-6300,thai,,none,,,,
+,,,Fantastic Cafe,,fantasticcafelongbeach.com,https://fantasticcafelongbeach.com/,,,Long Beach,1,,+1-562-598-4463,breakfast;american;mexican,info@fantasticcafelongbeach.com,business,,,,
+,,,Confidential Coffee,,confidentialcoffee.com,https://www.confidentialcoffee.com/,,,Long Beach,1,,+1-562-846-3137,coffee_shop;tea,,none,,,,
+,,,The Caffeine Lab,,csulb.edu,https://www.csulb.edu/beach-shops/the-caffeine-lab,,,Long Beach,1,,,coffee_shop,staffhr-accommodations@csulb.edu,owner_direct,,,,
+,,,King's Fish House,,kingsfishhouse.com,https://www.kingsfishhouse.com/longbeach,,,Long Beach,1,,+1-562-432-7463,seafood,,none,,,,
+,,,L'Opera Ristorante,,lopera.com,https://lopera.com,,,Long Beach,1,,+1-562-491-0066,italian,,none,,,,
+,,,Cocorenos,,cocorenos.com,https://www.cocorenos.com/,,,Long Beach,1,,+1-562-438-9381,mexican,,none,,,,
+,,,The Library,,thelibrarycoffee.com,https://thelibrarycoffee.com/,,,Long Beach,1,,+1-562-433-2393,coffee_shop;cafe,info@thelibrarycoffee.com,business,Square,high,"custom menu-item-3174""><a href=""https://squareup.com/gift/5G5CAFC11WNCB/",Square
+,,,RAKKAN Ramen-Long Beach,,rakkanramen.com,https://rakkanramen.com/locations/long-beach/,,,Long Beach,1,,+1-562-588-9318,,,none,DoorDash,low,"er""> <a href=""https://www.doordash.com/store/rakkan-ramen-long-b",DoorDash|Grubhub
+,,,Chronic Tacos,,chronictacos.com,https://www.chronictacos.com/restaurant/long-beach-pch/6602-pacific-coast-hwy,,,Long Beach,1,analy59@yahoo.com,+1-562-430-8200,mexican;fast_food,analy59@yahoo.com,osm,,,,
+,,,Bellyflop,,bellyfloplife.com,https://www.bellyfloplife.com/,,,Long Beach,1,,,,,none,,,,
+,,,Mariscus Los Buchones,,losbuchonesrestaurant.com,https://losbuchonesrestaurant.com/,,,Long Beach,1,,,mexican,,none,,,,
+,,,Bar Becky,,barbecky.com,https://www.barbecky.com/,,,Long Beach,1,info@barbecky.com,+1-562-421-0200,italian;american,info@barbecky.com,osm,,,,
+,,,Naree Thai,,nareethailongbeach.com,https://nareethailongbeach.com,,,Long Beach,1,,+1-562-495-5988,,,none,Grubhub,low,"it-interactive=""true"" href=""https://www.grubhub.com/restaurant/naree-thai-555-e-oc",Grubhub
+,,,Steelhead Coffee,,steelheadcoffee.com,http://steelheadcoffee.com/,,,Long Beach,1,,+1-562-588-7200,coffee_shop,,none,Square,high,"domain"":"""",""subdomain"":""steelheadcoffee.square.site"",""site_id"":50642469",Square
+,,,Rose Park Roasters,,roseparkroasters.com,https://roseparkroasters.com/,,,Long Beach,1,,,coffee_shop,,none,,,,
+,,,Doly‘s Delectables,,dolysdelectables.com,https://www.dolysdelectables.com/,,,Long Beach,1,,+1-562-435-9400,breakfast,,none,Toast,high,"wp-element-button"" href=""https://order.toasttab.com/egiftcards/dolys-de",Toast
+,,,Manaow,,manaowthai.com,http://www.manaowthai.com/,,,Long Beach,1,,,thai,,none,,,,
+,,,Wide Eyes Open Palms,,wideeyesopenpalms.com,https://www.wideeyesopenpalms.com/,,,Long Beach,1,,,brunch;breakfast;coffee_shop,,none,,,,
+,,,Wine District,,districtwine.com,https://www.districtwine.com/,,,Long Beach,1,,,wine,,none,,,,
+,,,Panini Kabob Grill,,paninikabobgrill.com,https://paninikabobgrill.com/,,,Long Beach,1,,+1-562-436-1021,mediterranean,info@paninikabobgrill.com,business,Olo,low,"m-58""><a href=""https://paninikabobgrill.olo.com/"">Order Now</a> <ul",Olo
+,,,Seoulicious Korean BBQ,,seouliciouskbbq.com,https://seouliciouskbbq.com/,,,Long Beach,1,,+1-562-445-4645,korean,,none,,,,
+,,,Lola's,,lolasmexicancuisine.com,https://lolasmexicancuisine.com/,,,Long Beach,1,,+1-562-343-5506,mexican,,none,Toast,high,"te "" href=""https://www.toasttab.com/lolas-long-beach/v3",Toast
+,,,Thai Silk,,thaisilkrestaurantlb.com,https://www.thaisilkrestaurantlb.com/,,,Long Beach,1,,,thai,,none,,,,
+,,,Thunderbolt Pizza,,thunderboltpizza.com,https://thunderboltpizza.com/,,,Long Beach,1,,+1-562-426-1900,pizza,,none,,,,
+,,,La Parolaccia Osteria Italiana,,laparolacciausa.com,https://laparolacciausa.com/,,,Long Beach,1,,+1-562-438-1235,italian;pizza,,none,,,,
+,,,Good Time,,goodtime.cafe,https://goodtime.cafe/,,,Long Beach,1,,+1-562-587-8451,american;breakfast;mexican,,none,,,,
+,,,Pepe and Chepito's Tacos,,pchetacos.com,https://pchetacos.com/,,,Long Beach,1,,+1-562-774-0007,mexican,chepito@pchetacos.com,owner_direct,Toast,high,"nk elementor-size-md"" href=""https://www.toasttab.com/pepe-and-chepitos-t",Toast
+,,,The Italian Homemade Company,,italianhomemade.com,https://italianhomemade.com/,,,Long Beach,1,,+1-562-431-1700,italian,press@theitalianhomemade.com,owner_direct,Toast,high,"<a href=""https://order.toasttab.com/online/the-italian-",Toast
+,,,China Star Express,,chinastarchinesefood.com,http://chinastarchinesefood.com,,,Long Beach,1,,+1-562-493-5962,chinese,,none,,,,
+,,,Blk Dot Coffee,,blkdotcoffee.com,https://www.blkdotcoffee.com/,,,Long Beach,1,,,coffee_shop,info@blkdotcoffee.com,business,Square,high,"tcoffee.com"",""subdomain"":""blkdot-coffee.square.site"",""site_id"":48556545",Square
+,,,Zenmaru Teriyaki & Roll,,zenmarusushi.com,https://zenmarusushi.com,,,Long Beach,1,,+1-562-628-9828,sushi,zenmaru65@gmail.com,freemail,,,,
+,,,Taishi Kitchen,,taishi.co,https://www.taishi.co/,,,Long Beach,1,,+1-562-434-8882,chicken;chinese,contact@taishi.co,business,,,,
+,,,Marinate Korean BBQ,,thelongbeachexchange.com,https://thelongbeachexchange.com/marinate-korean-bbq,,,Long Beach,1,,,korean,,none,,,,
+,,,Cassudy's Corner Cafe LBX,,cassidyscornerlbx.com,https://cassidyscornerlbx.com/,,,Long Beach,1,cassidyscornercafeLBX@gmail.com,+1-562-294-3008,,cassidyscornercafeLBX@gmail.com,osm,Square,high,"11; <a href=""http://Cassidys-corner-lbx.square.site"" target=""_blank"" re",Square
+,,,Nice Burger,,niceburgervegan.com,https://www.niceburgervegan.com/,,,Long Beach,1,,,burger,,none,,,,
+,,,CoffeeDrunk,,getcoffeedrunk.com,https://getcoffeedrunk.com,,,Long Beach,1,,+1-562-343-1305,coffee_shop,breezy@getcoffeedrunk.com,owner_direct,Square,high,"nk.com"",""subdomain"":""176283974443145916.square.site"",""site_id"":13644068",Square
+,,,Urban Plates,,urbanplates.com,https://urbanplates.com/,,,Long Beach,1,,+1-562-512-1608,,,none,,,,
+,,,Active Culture,,activeculturecafe.com,https://activeculturecafe.com/long-beach/,,,Long Beach,1,,+1 562-247-9320,,info@activeculturecafe.com,business,Toast,high,"em menu-item-7684""><a href=""https://www.toasttab.com/catering/active-cul",Toast
+,,,4th Horseman,,the4thhorsemanlbc.com,https://the4thhorsemanlbc.com,,,Long Beach,1,,+1-562-662-3754,pizza,info@the4thhorsemanlbc.com,business,Toast,high,&quot;href&quot;: &quot;https://order.toasttab.com/online/the4thhorsem,Toast
+,,,Ammatoli,,ammatoli.com,https://www.ammatoli.com/,,,Long Beach,1,info@ammatoli.com,+1-562-435-0808,,info@ammatoli.com,osm,Toast,high,"al""> <a href=""https://www.toasttab.com/ammatoli-long-beach",Toast
+,,,El Viejón Mariscos & Sushi,,elviejonms.com,https://elviejonms.com,,,Long Beach,1,,+1-909-682-8845,mexican,contact@elviejonms.com,business,,,,
+,,,Dog Haus,,doghaus.com,https://doghaus.com/,,,Long Beach,1,,,hot_dog,,none,,,,
+,,,Broadway Pizza & Grill,,broadwaypizzalb.com,https://www.broadwaypizzalb.com,,,Long Beach,1,,+1-562-901-9690,pizza,,none,,,,
+,,,Homareya,,longbeachhomareya.com,https://www.longbeachhomareya.com,,,Long Beach,1,,+1-562-754-3302,japanese,info@longbeachhomareya.com,business,,,,
+,,,Cha For Tea,,chafortea.com,https://chafortea.com/,,,Long Beach,1,,+1-562-668-5100,bubble_tea,customerrelation.chafortea@gmail.com,freemail,DoorDash,low,"data-testid=""linkElement"" href=""https://order.online/business/ChaforTea-",DoorDash
+,,,Stereoscope Coffee,,stereoscopecoffee.com,https://stereoscopecoffee.com,,,Long Beach,1,,,coffee_shop,,none,,,,
+,,,Pickle Banh Mi Co.,,picklebanhmi.co,https://picklebanhmi.co,,,Long Beach,1,,+1 562-612-0356,sandwich;vietnamese,,none,,,,
+,,,Watch Me! Sports Bar,,watchmesportsbar.com,https://www.watchmesportsbar.com/,,,Long Beach,1,,+1-562-342-9515,,owner@watchmesportsbar.com\,owner_direct,,,,
+,,,Blue Bird Haus,,bluebirdhaussushi.com,https://www.bluebirdhaussushi.com/,,,Long Beach,1,,+1-562-533-2460,sushi;japanese;ramen,,none,,,,
+,,,Flamincurry,,flamincurrylb.com,https://www.flamincurrylb.com/,,,Long Beach,1,,+1-562-343-7319,indian,,none,,,,
+,,,Portofino Pizzeria & Deli,,portofinolb.com,https://portofinolb.com,,,Long Beach,1,,,italian;pizza,,none,,,,
+,,,Cassidy's Corner Cafe,,ccclongbeach.com,https://www.ccclongbeach.com,,,Long Beach,1,,,,,none,,,,
+,,,Wood Coffee Co.,,woodcoffeeco.com,https://woodcoffeeco.com/,,,Long Beach,1,nolan@woodcoffeeco.com,+1-562-434-9663,coffee_shop,nolan@woodcoffeeco.com,osm,Square,high,"nkElement"" href=""https://wood-coffee-co.square.site/?location=11ec94ce5",Square|Wix ordering
+,,,The Sunrise Shack,,sunriseshackhawaii.com,https://www.sunriseshackhawaii.com/,,,Long Beach,1,sunriseshackhawaii@gmail.com,,,sunriseshackhawaii@gmail.com,osm,Square,high,ize(href); else if (href.indexOf('square.site') !== -1) label = ',Square
+,,,Sonoratown,,sonoratown.com,https://www.sonoratown.com,,,Long Beach,1,,+1-213-222-5071,mexican,cateringsv@sonoratown.com,owner_direct,DoorDash,low,"-4339""><a target=""_blank"" href=""https://order.online/store/~34535129/?hi",DoorDash
+,,,123 Pho,,123-pho.com,https://www.123-pho.com/,,,Long Beach,1,,+1-562-552-6677,asian,,none,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Rise Juice & Coffee,,instagram.com,https://www.instagram.com/risejuicecoffee/,,,Long Beach,1,,+1-562-912-4281,coffee_shop,,none,,,,
+,,,Cinco de Mayo Restaurant,,cincodemayorestaurant.twupro.com,https://cincodemayorestaurant.twupro.com,,,Long Beach,1,,+1-562 432-1604,mexican,,none,,,,
+,,,La Traviata,,latraviata301.com,https://latraviata301.com,,,Long Beach,1,,+1-562-432-8022,italian,latraviata301@gmail.com,freemail,Toast,high,"tton=""false"" data-link-url=""https://www.toasttab.com/la-traviata-301-301",Toast
+,,,Fuego,,hotelmayalongbeach.com,https://www.hotelmayalongbeach.com/fuego-restaurant/,,,Long Beach,1,,,mexican,,none,DoorDash,low,"<a href=""https://www.doordash.com/store/fuego-restaurant-lo",DoorDash|Grubhub
+,,,Baby Bros,,babybrospizza.com,https://www.babybrospizza.com/,,,Long Beach,1,,+1-562-912-4014,pizza;wings,,none,,,,
+,,,Laurie's Pie Bar,,lauriespiebar.com,https://www.lauriespiebar.com,,,Long Beach,1,,+1-562-435-6910,dessert,info@lauriespiebar.com,business,Heartland,high,"=""_blank"" href=""https://thepiebar.hrpos.heartland.us/menu""><span class=""",Heartland|DoorDash
+,,,Everytable,,everytable.com,https://everytable.com,,,Long Beach,1,,+1-562-277-1705,salad;sandwich;breakfast,press@everytable.com,owner_direct,,,,
+,,,Massimo's,,massimosnaples.com,https://massimosnaples.com/,,,Long Beach,1,,+1 562-306-5121,italian,,none,Toast,high,"oopener noreferrer"" href=""https://order.toasttab.com/online/massimos-piz",Toast
+,,,Gaucho Beach,,gauchobeach.com,https://www.gauchobeach.com/,,,Long Beach,1,hello@gauchobeach.com,+1 562-580-1007,argentinian,hello@gauchobeach.com,osm,Toast,high,"i> <a href=""https://order.toasttab.com/egiftcards/gaucho-b",Toast
+,,,Hiccups Asian Kitchen & Coffee,,hiccupsteahouse.com,https://hiccupsteahouse.com/menu/hiccupsep,,,Long Beach,1,,+1-562-509-9477,coffee_shop,,none,,,,
+,,,Ike's Love & Sandwiches,,locations.ikessandwich.com,https://locations.ikessandwich.com/ca/long-beach/210/,,,Long Beach,1,,+1-562-498-0304,sandwich,,none,,,,
+,,,LUNA,,lunabistrocafe.com,https://www.lunabistrocafe.com/,,,Long Beach,1,,+1-661-827-7895,american,longbeach@lunabistrocafe.com,owner_direct,Toast,high,: { &quot;href&quot;: &quot;https://www.toasttab.com/luna-bistro-cafe-12,Toast
+,,,Dedo Coffee,,dedocoffee.com,https://dedocoffee.com/,,,Long Beach,1,hello@dedocoffee.com,,coffee_shop,hello@dedocoffee.com,osm,,,,
+,,,Wrigley Coffee,,wrigleycoffee.org,https://www.wrigleycoffee.org/,,,Long Beach,1,,,coffee_shop,,none,Square,high,"-testid=""linkElement"" href=""https://app.squareup.com/gift/MLHMRF7NCD4WK/",Square
+,,,Wood & Salt Tavern,,woodsalt.com,woodsalt.com,,,Long Beach,1,,+1-562-439-0111,american;fine_dining,,none,,,,
+,,,The Wild Chive,,thewildchive.com,https://thewildchive.com/,,,Long Beach,1,,+1-562-588-9421,,,none,,,,
+,,,Knolls Restaurant,,knollsrestaurant.com,https://knollsrestaurant.com/,,,Long Beach,1,,+1-562-595-5700,american,,none,Toast,high,"elementor-size-sm"" href=""https://order.toasttab.com/online/knolls-lagun",Toast|ChowNow
+,,,The Reef,,reefrestaurant.com,https://www.reefrestaurant.com,,,Long Beach,1,reef@srcmail.com,+1-562-435-8013,,reef@srcmail.com,osm,,,,
+,,,Salud,,saludjuice.com,https://www.saludjuice.com/,,,Long Beach,1,,,juice,info@saludjuice.com,business,Square,high,"saludjuice.com"",""subdomain"":""saludjuice.square.site"",""site_id"":93689853",Square
+,,,Kin Long Beach,,kinlongbeachkitchen.com,https://kinlongbeachkitchen.com/,,,Long Beach,1,,+1-562-317-5142,thai,kinlongbeachkitchen@gmail.com,freemail,,,,
+,,,Super Mex,,supermex.com,https://www.supermex.com/,,,Long Beach,1,,+1-562-436-0707,mexican,franchising@supermex.com,owner_direct,,,,
+,,,Spicy Sugar,,spicysugarthai.com,https://www.spicysugarthai.com/,,,Long Beach,1,,,thai,david@spicysugarthai.com,owner_direct,Toast,high,"--external""> <a href=""https://www.toasttab.com/spicy-sugar-longbea",Toast
+,,,EA Seafood,,easeafoodrestaurant.com,https://www.easeafoodrestaurant.com/,,,Long Beach,1,,+1-562-269-0515,chinese,,none,,,,
+,,,Phnom Penh Noodle Shack,,thenoodleshack.com,https://www.thenoodleshack.com,,,Long Beach,1,,+1 562-433-0032,cambodian,,none,,,,
+,,,Viento y Agua,,vientoyaguacoffeehouse.com,https://www.vientoyaguacoffeehouse.com/,,,Long Beach,1,,+1-562-434-1182,,,none,,,,
+,,,Tierra Mia Coffee,,tierramiacoffee.com,http://www.tierramiacoffee.com/,,,Long Beach,1,,,coffee_shop,,none,Square,high,"SE AT ALL STORES BY <u><a href=""https://squareup.com/gift/ML4127ZAV9YR9/",Square
+,,,Pho America,,phoamerica.com,https://www.phoamerica.com/,,,Long Beach,1,,+1-562-218-0204,asian;vietnamese,,none,SpotOn,high,"<a href=""https://order.spoton.com/so-pho-america-1439",SpotOn
+,,,Jounetsu Ramen,,jounetsuramen.com,https://jounetsuramen.com/,,,Long Beach,1,,,ramen,,none,,,,
+,,,Tacos La Revancha Kitchen & Beer,,tacoslarevancha.com,https://tacoslarevancha.com,,,Long Beach,1,,+1-562-439-7702,mexican,,none,DoorDash,low,"a-edit-interactive=""true"" href=""https://order.online/store/tacos-la-reva",DoorDash
+,,,Kimu Sushi,,kimusushilongbeach.com,https://kimusushilongbeach.com/,,,Long Beach,1,contact@kimusushilongbeach.com,+1-562-612-1108,japanese,contact@kimusushilongbeach.com,osm,,,,
+,,,The Grain Cafe,,thegraincafeca.com,https://www.thegraincafeca.com/,,,Long Beach,1,,,pizza;salad;pancake;dessert,oscarsantiago594@yahoo.com,freemail,Slice,low,"=""slice-widget-holder""><a href=""https://slicelife.com/restaurants/ca/long",Slice
+,,,The Attic,,theatticonbroadway.com,https://www.theatticonbroadway.com/,,,Long Beach,1,,+1 562-433-0153,american,,none,,,,
+,,,The Win-Dow,,thewin-dow.la,https://www.thewin-dow.la/,,,Long Beach,1,,+15624503699,burger;salad,,none,,,,
+,,,The Bamboo Club,,bambooclublb.com,https://www.bambooclublb.com,,,Long Beach,1,,+1-562-343-2534,,accounts@bambooclublb.com,owner_direct,Toast,high,"> <a href=""https://tables.toasttab.com/restaurants/8d47261",Toast|UberEats
+,,,Potholder Cafe Too,,thepotholdercafe.com,https://thepotholdercafe.com,,,Long Beach,1,,,breakfast,,none,,,,
+,,,Gladstone's Long beach,,gladstoneslongbeach.com,https://www.gladstoneslongbeach.com/,,,Long Beach,1,,+1-562-432-8588,seafood,,none,,,,
+,,,Cap n Bob's Chowder,,captainbobschowder.com,www.captainbobschowder.com,,,Long Beach,1,,+1-360-642-2082,,,none,,,,
+,,,Chen's Chinese Restaurant,,chenslongbeach.com,https://chenslongbeach.com/,,,Long Beach,1,,+1-360-642-8299,,anapbm@gmail.com,freemail,,,,
+,,,Drop Anchor Seafood & Grill,,facebook.com,https://www.facebook.com/DoogersSeafoodGrillLongBeach?sk=deals,,,Long Beach,1,,+1-360-642-4224,seafood;salad;burger,,none,,,,
+,,,Lost Roo,,lostroo.com,https://www.lostroo.com/,,,Long Beach,1,,+1-360-642-4329,,thelostroo@gmail.com,freemail,Toast,high,n() { window.open('https://www.toasttab.com/lost-roo/v3');,Toast
+,,,Tony's Kitchen,,tonyskitchenrestaurant.com,https://tonyskitchenrestaurant.com/,,,Long Beach,1,,+1-562-513-3028,italian;mexican;american,,none,,,,
+,,,MeeMa's,,meemas.net,https://meemas.net/,,,Long Beach,1,,+1-562-426-2626,mexican;american,,none,Clover,high,"1""><a target=""_blank"" href=""https://www.clover.com/online-ordering/mee",Clover
+,,,Minnewaska House Brewing Co + Grill,,minnewaskahouse.com,https://www.minnewaskahouse.com/,,,Long Beach,1,,,american,minnewaskahouse@gmail.com,freemail,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/fe73c286bf85c788fb4",SkyTab|Wix ordering

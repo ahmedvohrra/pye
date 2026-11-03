@@ -1,0 +1,10 @@
+domain,name,why
+bangkokstreetsf.com,Bangkok Street,harvested as BANGKOK STREET Thai Street Food; the second half is the tagline
+greatjonesdistillingco.com,The Grid,harvested as The GRID; the restaurant inside Great Jones Distilling
+cassavasf.com,Cassava,"Row was labelled Iggy's Place, but its website, email and POS are all Cassava's; cassavasf.com never mentions Iggy's (checked 2026-09-15)"
+isoisoramen.com,Iso Iso Ramen & Boba,harvested ALL CAPS as ISO ISO Ramen & Boba; the repeat is part of the real name (isoisoramen.com)
+elkostarhotel.com,The Star Hotel,"harvested with the street address appended: ""The Star Hotel 246 SILVER ST, ELKO, NV 89801"". The row is a real restaurant with a real SkyTab link, only the name was dirty (checked 2026-11-01)"
+commonsgvl.com,The Commons,"harvested as ""GREENVILLE LOCATION THE COMMONS"" and the LOCATION rule cut it down to ""THE"", which rendered ""running SkyTab at The."" commonsgvl.com titles itself ""Food Hall in Downtown Greenville, SC | The Commons"" (checked 2026-11-03). Note it is a food hall, not a single restaurant."
+fancyburger.com,Fancy Burger,"harvested as ""FANCY"", which rendered ""running SkyTab at Fancy."" fancyburger.com titles itself ""... in Orem, UT | Fancy Burger"" (checked 2026-11-03)"
+veneziapizza.com,Venezia Pizza,"harvested lower case as ""venezia pizza""; display_name only title-cases an all-caps name, so it shipped lower case. Site title confirms ""Venezia Pizza"" (checked 2026-11-03)"
+rocknsushigateway.com,Rock'n Sushi,"harvested as ""Rock' N Sushi"" with the apostrophe spaced off. The site writes it ""Rock'n Sushi"" (checked 2026-11-03)"

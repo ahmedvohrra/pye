@@ -1,0 +1,21 @@
+email,restaurant,source,sequence,state,first_name
+jesse.luis@luisgroup.net,Dunkin',our_scrape,D - opening a location,DC,Jesse
+sam@frenchtruckcoffee.com,French Truck Coffee,referral,G - they pay for their own ordering,LA,Sam
+carl.leefe@kerbeylanecafe.com,Kerbey Lane Cafe - Southwest,littrell,G - they pay for their own ordering,TX,Carl
+ethan@mymokacoffee.com,Moka,littrell,G - they pay for their own ordering,WI,Ethan
+joe.spencer@myburgerusa.com,My Burger,littrell,G - they pay for their own ordering,MN,Joe
+jonathan.rodriguez@mechanoodlebar.com,Mecha Noodle Bar,littrell,G - they pay for their own ordering,CT,Jonathan
+korey@tacolicious.com,Tacolicious,littrell,G - they pay for their own ordering,CA,Korey
+lejla@senorsisig.com,Senor Sisig,littrell,G - they pay for their own ordering,CA,Lejla
+louis.farkas@mitchellsfishmarket.com,Mitchell's Fish Market,littrell,G - they pay for their own ordering,MI,Louis
+martin.valadez@burritopm.com,Burrito Parrilla Mexicana,littrell,G - they pay for their own ordering,IL,Martin
+nicko@brothers-bbq.com,Brothers BBQ,littrell,G - they pay for their own ordering,CO,Nick
+rachel@miopostopizza.com,Mioposto,littrell,G - they pay for their own ordering,WA,Rachel
+ugo@cafeugo.com,Ugo Cafe,littrell,G - they pay for their own ordering,CA,Ugo
+zachary.redlin@savoypizza.com,Red's Savoy Pizza,littrell,G - they pay for their own ordering,MN,Zachary
+burleson@fishcitygrill.com,Fish City Grill,osm_discovery,G - they pay for their own ordering,TX,
+info@presscoffee.com,Press Coffee,osm_discovery,G - they pay for their own ordering,AZ,
+info@thenorthstarcafe.com,Northstar Cafe,osm_discovery,G - they pay for their own ordering,OH,
+rolandpark@missshirleys.com,Miss Shirley's Cafe,referral,H - they run several locations,MD,
+travis.marmora@thegreydog.com,The Grey Dog,our_scrape,G - they pay for their own ordering,NY,
+dcram@eatpuesto.com,Puesto,littrell,G - they pay for their own ordering,CA,

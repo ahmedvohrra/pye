@@ -1,0 +1,33 @@
+﻿problem,email,campaign,reason,restaurant
+must not be mailed,alan@eatpuesto.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Puesto
+must not be mailed,alex@presscoffee.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Press Coffee - The Roastery
+must not be mailed,amit@dishdash.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Dish n Dash
+must not be mailed,catrina@boomerjacks.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",BoomerJack's Grill & Bar
+must not be mailed,chris.bowe@savoypizza.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Red's Savoy Pizza
+must not be mailed,dan.lansing@mitchellsfishmarket.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Mitchell's Fish Market
+must not be mailed,geoffrey@frenchtruckcoffee.com,Pye G-own-ordering named,"asked us to contact someone else (bobby@frenchtruckcoffee.com, 2026-10-13) and sam@frenchtruckcoffee.com; one contact per business",French Truck Coffee
+must not be mailed,julio@solmexicangrilldc.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Sol Mexican Grill
+must not be mailed,laura@fishcitygrill.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Fish City Grill
+must not be mailed,manny.favela@burritopm.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Burrito Parrilla Mexicana
+must not be mailed,maria@finneyscrafthouse.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Finney's Crafthouse & Kitchen
+must not be mailed,marina.graham@thegreydog.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",The Grey Dog - Union Square
+must not be mailed,monica@miciitalian.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Mici Handcrafted Italian
+must not be mailed,naitza@mechanoodlebar.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Mecha Noodle Bar
+must not be mailed,nancy.maddock@crazybowlsandwraps.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Crazy Bowls & Wraps
+must not be mailed,patrick.thayer@eatbirdcall.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Birdcall
+must not be mailed,stephen@brownbagseafood.com,Pye G-own-ordering named,"held pending reputation: catch-all, to be sent later in source-split batches",Brown Bag Seafood
+must not be mailed,andy.cabral@vigariomgmt.com,Pye D-opening named,"held pending reputation: catch-all, to be sent later in source-split batches",Dunkin'
+must not be mailed,boris.lander@luisgroup.net,Pye D-opening named,"held pending reputation: catch-all, to be sent later in source-split batches",Dunkin'
+must not be mailed,jayppatel@jsnnetwork.com,Pye D-opening named,"held pending reputation: catch-all, to be sent later in source-split batches",Dunkin'
+must not be mailed,kiren@goigv.com,Pye D-opening named,"held pending reputation: catch-all, to be sent later in source-split batches",Dunkin'
+must not be mailed,lokeshpatel@cheharjax.com,Pye D-opening named,"held pending reputation: catch-all, to be sent later in source-split batches",Dunkin'
+must not be mailed,naima@aakashinc.com,Pye D-opening named,"held pending reputation: catch-all, to be sent later in source-split batches",Dunkin'
+must not be mailed,trishna@nnpmanagement.com,Pye D-opening named,"held pending reputation: catch-all, to be sent later in source-split batches",Dunkin'
+must not be mailed,umesh5700@sbcglobal.net,Pye D-opening named,"held pending reputation: catch-all, to be sent later in source-split batches",Dunkin'
+must not be mailed,joel@missshirleys.com,Pye H-multi-location named,"marketplace only; sequence F retired 2026-10-13; asked us to contact someone else (RolandPark@MissShirleys.com, 2026-10-14)",Miss Shirley's Cafe
+must not be mailed,admissions@eiu.edu,Pye H-multi-location no-name,suppressed: not an operator,Java Beanery & Bakery
+must not be mailed,cary@eatkairos.com,Pye H-multi-location no-name,suppressed: opted out,Kairos
+must not be mailed,catering@taimkitchen.com,Pye H-multi-location no-name,"asked us to contact someone else (catering@craveworthybrands.com, 2026-10-14)",Taim Mediterranean Kitchen
+must not be mailed,franchiseinfo@thelostcajun.com,Pye H-multi-location no-name,marketplace only; sequence F retired 2026-10-13; suppressed: not an operator,The Lost Cajun Restaurant
+must not be mailed,ucfdining@ucf.edu,Pye H-multi-location no-name,suppressed: not an operator,Knightro's
+not in master,ahmedarkham@gmail.com,ZZ end-to-end test,no row in the master,

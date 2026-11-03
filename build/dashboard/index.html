@@ -1,0 +1,484 @@
+<meta name="dash-one-writer">
+<style>
+  .pye { font-family: var(--font-anthropic-sans); }
+  .pye-take {
+    font-size: var(--cds-font-size-body);
+    color: var(--color-fg-muted);
+    margin: var(--cds-gap-xs) 0 var(--cds-gap-lg);
+    max-width: 62ch;
+  }
+  .pye-note {
+    font-size: var(--cds-font-size-caption);
+    color: var(--color-fg-muted);
+    margin: 0 0 var(--cds-gap-md);
+  }
+  .pye-tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    gap: var(--cds-gap-md);
+    margin-bottom: var(--cds-gap-lg);
+  }
+  .pye-tile {
+    background: var(--color-panel);
+    border: 1px solid var(--color-border-line);
+    border-radius: var(--cds-radius);
+    padding: var(--cds-pad-lg);
+    min-width: 0;
+  }
+  .pye-tile-label {
+    font-size: var(--cds-font-size-caption);
+    color: var(--color-fg-muted);
+    display: block;
+  }
+  .pye-tile-num {
+    font-family: var(--font-anthropic-serif);
+    font-weight: 400;
+    font-size: var(--cds-font-size-title);
+    font-variant-numeric: tabular-nums;
+    display: block;
+    margin-top: var(--cds-gap-xs);
+    line-height: 1.1;
+  }
+  .pye-tile-sub {
+    font-size: var(--cds-font-size-caption);
+    color: var(--color-fg-muted);
+    display: block;
+    margin-top: var(--cds-gap-xs);
+  }
+  .pye-bad { color: var(--color-bad); }
+  .pye-ok { color: var(--color-ok); }
+
+  .pye-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: var(--cds-gap-md);
+    margin-bottom: var(--cds-gap-lg);
+  }
+  .pye-card {
+    background: var(--color-panel);
+    border: 1px solid var(--color-border-line);
+    border-radius: var(--cds-radius);
+    padding: var(--cds-pad-lg);
+    min-width: 0;
+    position: relative;
+  }
+  .pye-card h2 {
+    font-size: var(--cds-font-size-heading);
+    font-weight: var(--cds-font-weight-medium);
+    margin: 0;
+  }
+  .pye-card p {
+    font-size: var(--cds-font-size-caption);
+    color: var(--color-fg-muted);
+    margin: var(--cds-gap-xs) 0 var(--cds-gap-md);
+  }
+  .pye-wide { grid-column: 1 / -1; }
+  .pye-chart { min-height: 11rem; }
+  .pye-chart svg { display: block; overflow: visible; }
+
+  .pye-scroll { max-height: 22rem; overflow: auto; }
+  .pye table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--cds-font-size-caption);
+    font-variant-numeric: tabular-nums;
+  }
+  .pye th, .pye td {
+    text-align: right;
+    padding: var(--cds-pad-xs) var(--cds-pad-sm);
+    border-bottom: 1px solid var(--color-border-line);
+    white-space: nowrap;
+  }
+  .pye th:first-child, .pye td:first-child {
+    text-align: left;
+    white-space: normal;
+  }
+  .pye thead th {
+    position: sticky;
+    top: 0;
+    background: var(--color-panel);
+    color: var(--color-fg-muted);
+    font-weight: var(--cds-font-weight-medium);
+  }
+  .pye-tip {
+    position: absolute;
+    background: var(--cds-surface-popover);
+    border: 1px solid var(--cds-border);
+    border-radius: var(--cds-radius);
+    box-shadow: var(--cds-shadow-popover);
+    padding: var(--cds-pad-xs) var(--cds-pad-sm);
+    font-size: var(--cds-font-size-caption);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity var(--cds-dur-fast, .12s);
+    z-index: 5;
+    white-space: nowrap;
+  }
+  [data-dash-source-state="empty"] { color: transparent; }
+  [data-dash-source-state="refreshing"] {
+    opacity: .5;
+    transition: opacity var(--cds-dur-slow);
+  }
+</style>
+
+<div class="pye">
+  <p class="pye-take" data-draw="takeaway">&mdash;</p>
+
+  <div class="pye-tiles">
+    <div class="pye-tile">
+      <span class="pye-tile-label">Emails sent</span>
+      <span class="pye-tile-num" data-draw="t_sent" data-source="funnel"
+            data-field="people" data-where="stage=Emails sent">&mdash;</span>
+      <span class="pye-tile-sub">Since 13 September</span>
+    </div>
+    <div class="pye-tile">
+      <span class="pye-tile-label">People reached</span>
+      <span class="pye-tile-num" data-draw="t_reached" data-source="funnel"
+            data-field="people" data-where="stage=People reached">&mdash;</span>
+      <span class="pye-tile-sub">At least one email delivered</span>
+    </div>
+    <div class="pye-tile">
+      <span class="pye-tile-label">A person replied</span>
+      <span class="pye-tile-num" data-draw="t_human" data-source="funnel"
+            data-field="people"
+            data-where="stage=Replied, a person">&mdash;</span>
+      <span class="pye-tile-sub" data-draw="t_rate" data-source="funnel"
+            data-field="share_of_reached"
+            data-where="stage=Replied, a person">&mdash;</span>
+    </div>
+    <div class="pye-tile">
+      <span class="pye-tile-label">Bounced</span>
+      <span class="pye-tile-num pye-ok" data-draw="t_bounce"
+            data-source="funnel" data-field="share_of_reached"
+            data-where="stage=Bounced">&mdash;</span>
+      <span class="pye-tile-sub">Under 1% keeps the domains healthy</span>
+    </div>
+    <div class="pye-tile">
+      <span class="pye-tile-label">Meetings booked</span>
+      <span class="pye-tile-num">0</span>
+      <span class="pye-tile-sub">Checked against HubSpot twice</span>
+    </div>
+    <div class="pye-tile">
+      <span class="pye-tile-label">Sending days left</span>
+      <span class="pye-tile-num" data-draw="t_days" data-source="runway"
+            data-field="value"
+            data-where="measure=Sending days left">&mdash;</span>
+      <span class="pye-tile-sub" data-draw="t_dry" data-source="runway"
+            data-field="value" data-where="measure=Runs dry on">&mdash;</span>
+    </div>
+  </div>
+
+  <p class="pye-note">
+    There are no open or click rates on this page. Tracking is switched off in
+    every campaign and the mail goes out as plain text, which is a large part
+    of why the bounce rate is under 1% and nothing has landed in spam. An open
+    pixel would buy a soft number and charge the thing the number measures.
+  </p>
+
+  <div class="pye-grid">
+    <div class="pye-card pye-wide">
+      <h2>Who actually writes back</h2>
+      <p>
+        This is the finding that explains the zero. A shared inbox is
+        info@, catering@ or orders@; a named person is an owner or operator we
+        could put a name to. Nobody behind a shared inbox can sign for a
+        kiosk.
+      </p>
+      <div class="pye-chart" data-draw="inbox" data-source="inbox_type"></div>
+    </div>
+
+    <div class="pye-card">
+      <h2>From send to reply</h2>
+      <p>Each stage as a share of the people reached.</p>
+      <div class="pye-chart" data-draw="funnel" data-source="funnel"></div>
+    </div>
+
+    <div class="pye-card">
+      <h2>What came back</h2>
+      <p>
+        The 37 replies, read one by one. Instantly files most of these as
+        automatic, including a signed refusal from a vice president, so they
+        are labelled by hand here.
+      </p>
+      <div class="pye-chart" data-draw="replies" data-source="replies"></div>
+    </div>
+
+    <div class="pye-card pye-wide">
+      <h2>By campaign</h2>
+      <p>
+        Eleven campaigns, one per sequence and greeting. A sequence picks the
+        opening line: D is a new location, H is several locations, E names the
+        POS, G names the online ordering, CS is Cold Stone, SO is SpotOn.
+      </p>
+      <div class="pye-scroll">
+        <table data-draw="camps" data-source="campaigns"
+               data-row-key="campaign">
+          <thead>
+            <tr>
+              <th data-field="campaign">Campaign</th>
+              <th data-field="sent">Sent</th>
+              <th data-field="reached">Reached</th>
+              <th data-field="human_replies">People</th>
+              <th data-field="robot_replies">Robots</th>
+              <th data-field="bounced">Bounced</th>
+              <th data-field="finished">Finished</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pye-card">
+      <h2>How long the list lasts</h2>
+      <p>
+        Nine mailboxes at thirty emails a day, Monday to Thursday. Every
+        send-ready lead owes four touches, less what has already gone out.
+      </p>
+      <div class="pye-scroll">
+        <table data-draw="runway" data-source="runway" data-row-key="measure">
+          <thead>
+            <tr>
+              <th data-field="measure">Measure</th>
+              <th data-field="value">Value</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pye-card">
+      <h2>Why the rest is not going out</h2>
+      <p>
+        The first reason on each held row. Addresses that were never verified
+        are not held for that alone.
+      </p>
+      <div class="pye-chart" data-draw="blocked" data-source="blocked"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.pye = (function () {
+    const num = d3.format(',');
+    const pct = (v) => (v === '' || v == null || isNaN(+v)
+      ? '' : (+v).toFixed(2).replace(/\.00$/, '') + '%');
+
+    const rows = (id) => {
+      const d = dash.data(id);
+      return d.status === 'ok' && Array.isArray(d.data) ? d.data : [];
+    };
+    const find = (id, col, val) =>
+      rows(id).find((r) => String(r[col]) === val) || null;
+
+    // One tooltip per card, created on the card the chart sits in.
+    const tipFor = (el) => {
+      const card = el.closest('.pye-card') || el.parentNode;
+      let t = card.querySelector('.pye-tip');
+      if (!t) {
+        t = document.createElement('div');
+        t.className = 'pye-tip';
+        card.appendChild(t);
+      }
+      return t;
+    };
+    const showTip = (el, html, ev) => {
+      const t = tipFor(el);
+      const box = (el.closest('.pye-card') || el.parentNode)
+        .getBoundingClientRect();
+      t.innerHTML = '';
+      t.appendChild(html);
+      t.style.opacity = 1;
+      const w = t.offsetWidth;
+      let x = ev.clientX - box.left + 12;
+      if (x + w > box.width - 8) x = ev.clientX - box.left - w - 12;
+      t.style.left = Math.max(8, x) + 'px';
+      t.style.top = (ev.clientY - box.top - t.offsetHeight - 10) + 'px';
+    };
+    const hideTip = (el) => { tipFor(el).style.opacity = 0; };
+    const tipLines = (title, lines) => {
+      const f = document.createDocumentFragment();
+      const h = document.createElement('div');
+      h.style.color = 'var(--cds-text-secondary)';
+      h.textContent = title;
+      f.appendChild(h);
+      lines.forEach((s) => {
+        const p = document.createElement('div');
+        p.textContent = s;
+        f.appendChild(p);
+      });
+      return f;
+    };
+
+    // Horizontal bars with the label inside the row above the bar, so long
+    // restaurant-industry labels never collide with the value.
+    const barsH = (el, data, opts) => {
+      el.replaceChildren();
+      if (!data.length) return;
+      const o = Object.assign({fmt: num, color: null, note: null}, opts || {});
+      const w = Math.max(240, el.clientWidth);
+      const rowH = 42, pad = 6;
+      const h = data.length * rowH + pad;
+      const max = d3.max(data, (d) => d.value) || 1;
+      const svg = d3.select(el).append('svg')
+        .attr('width', '100%')
+        .attr('viewBox', '0 0 ' + w + ' ' + h)
+        .attr('role', 'img');
+      const x = d3.scaleLinear([0, max], [0, w]);
+      const g = svg.selectAll('g').data(data).join('g')
+        .attr('transform', (d, i) => 'translate(0,' + (i * rowH) + ')');
+      g.append('text')
+        .attr('x', 0).attr('y', 11)
+        .attr('fill', 'var(--color-fg)')
+        .attr('font-size', 'var(--cds-font-size-caption)')
+        .text((d) => d.label);
+      g.append('text')
+        .attr('x', w).attr('y', 11)
+        .attr('text-anchor', 'end')
+        .attr('fill', 'var(--color-fg-muted)')
+        .attr('font-size', 'var(--cds-font-size-caption)')
+        .style('font-variant-numeric', 'tabular-nums')
+        .text((d) => o.fmt(d.value) + (d.suffix || ''));
+      g.append('rect')
+        .attr('x', 0).attr('y', 18)
+        .attr('height', 14)
+        .attr('rx', 4)
+        .attr('fill', 'var(--cds-chart-grid)')
+        .attr('width', w);
+      g.append('rect')
+        .attr('x', 0).attr('y', 18)
+        .attr('height', 14)
+        .attr('rx', 4)
+        .attr('fill', (d, i) => d.color || o.color || dash.colors[i % 8])
+        .attr('width', (d) => Math.max(1, x(d.value)));
+      g.append('rect')
+        .attr('x', 0).attr('y', 0)
+        .attr('width', w).attr('height', rowH)
+        .attr('fill', 'transparent')
+        .on('pointermove', function (ev, d) {
+          showTip(el, tipLines(d.label, (d.lines || [])
+            .concat(o.fmt(d.value) + (d.suffix || ''))), ev);
+        })
+        .on('pointerleave', () => hideTip(el));
+    };
+
+    return {num: num, pct: pct, rows: rows, find: find, barsH: barsH};
+  }());
+</script>
+
+<script>
+  const P = window.pye;
+
+  dash.draw('takeaway', (el) => {
+    const reached = P.find('funnel', 'stage', 'People reached');
+    const human = P.find('funnel', 'stage', 'Replied, a person');
+    const dry = P.find('runway', 'measure', 'Runs dry on');
+    const inbox = P.rows('inbox_type');
+    if (!reached || !human || !dry || !inbox.length) {
+      el.textContent = '—';
+      return;
+    }
+    const shared = inbox.find((r) => /shared/i.test(r.who_we_wrote_to));
+    const named = inbox.find((r) => /named/i.test(r.who_we_wrote_to));
+    const ratio = (shared && named && +named.reply_rate)
+      ? (+shared.reply_rate / +named.reply_rate).toFixed(1) : null;
+    el.textContent = P.num(+reached.people) + ' people have been reached and '
+      + P.num(+human.people) + ' of them wrote back, with no meeting booked '
+      + 'yet. Shared inboxes answer at '
+      + (ratio ? ratio + ' times' : 'several times')
+      + ' the rate of named owners, so most of the replies come from people '
+      + 'who cannot buy. The list runs dry on ' + dry.value + '.';
+  });
+
+  const tile = (name, src, col, key, fmt) => dash.draw(name, (el) => {
+    const r = P.find(src, src === 'runway' ? 'measure' : 'stage', key);
+    el.textContent = r ? fmt(r[col]) : '—';
+  });
+  tile('t_sent', 'funnel', 'people', 'Emails sent', P.num);
+  tile('t_reached', 'funnel', 'people', 'People reached', P.num);
+  tile('t_human', 'funnel', 'people', 'Replied, a person', P.num);
+  tile('t_rate', 'funnel', 'share_of_reached', 'Replied, a person',
+       (v) => P.pct(v) + ' of those reached');
+  tile('t_bounce', 'funnel', 'share_of_reached', 'Bounced', P.pct);
+  tile('t_days', 'runway', 'value', 'Sending days left', P.num);
+  tile('t_dry', 'runway', 'value', 'Runs dry on', (v) => 'Runs dry ' + v);
+
+  dash.draw('inbox', (el) => {
+    const r = P.rows('inbox_type');
+    P.barsH(el, r.map((d, i) => ({
+      label: d.who_we_wrote_to,
+      value: +d.reply_rate,
+      suffix: '%',
+      color: i === 0 ? dash.colors[0] : 'var(--cds-chart-muted)',
+      lines: [P.num(+d.replied) + ' of ' + P.num(+d.contacted) + ' replied']
+    })), {fmt: (v) => (+v).toFixed(2)});
+  });
+
+  dash.draw('funnel', (el) => {
+    const r = P.rows('funnel').filter((d) => d.stage !== 'Emails sent');
+    P.barsH(el, r.map((d) => ({
+      label: d.stage,
+      value: +d.people,
+      color: /Bounced/.test(d.stage) ? 'var(--color-bad)'
+        : (/a person/.test(d.stage) ? dash.colors[0]
+          : 'var(--cds-chart-muted)'),
+      lines: d.share_of_reached === '' ? []
+        : [P.pct(d.share_of_reached) + ' of those reached']
+    })), {});
+  });
+
+  dash.draw('replies', (el) => {
+    const r = P.rows('replies').filter((d) => +d.replies > 0);
+    P.barsH(el, r.map((d) => ({
+      label: d.kind,
+      value: +d.replies,
+      color: /interested/i.test(d.kind) ? 'var(--color-ok)'
+        : (/said no/i.test(d.kind) ? 'var(--color-bad)'
+          : 'var(--cds-chart-muted)')
+    })), {});
+  });
+
+  dash.draw('blocked', (el) => {
+    const r = P.rows('blocked').slice(0, 7);
+    P.barsH(el, r.map((d) => ({
+      label: d.reason,
+      value: +d.leads,
+      color: 'var(--cds-chart-muted)'
+    })), {});
+  });
+
+  dash.draw('camps', (el) => {
+    const body = el.querySelector('tbody');
+    if (!body) return;
+    body.replaceChildren();
+    P.rows('campaigns').forEach((d) => {
+      const tr = document.createElement('tr');
+      [d.campaign, P.num(+d.sent), P.num(+d.reached),
+        P.num(+d.human_replies), P.num(+d.robot_replies),
+        P.num(+d.bounced), P.num(+d.finished)].forEach((v, i) => {
+        const td = document.createElement('td');
+        td.textContent = v;
+        if (i === 0) td.style.fontVariantNumeric = 'normal';
+        tr.appendChild(td);
+      });
+      body.appendChild(tr);
+    });
+  });
+
+  dash.draw('runway', (el) => {
+    const body = el.querySelector('tbody');
+    if (!body) return;
+    body.replaceChildren();
+    P.rows('runway').forEach((d) => {
+      const tr = document.createElement('tr');
+      const a = document.createElement('td');
+      a.textContent = d.measure;
+      const b = document.createElement('td');
+      b.textContent = isNaN(+d.value) ? d.value : P.num(+d.value);
+      tr.appendChild(a);
+      tr.appendChild(b);
+      body.appendChild(tr);
+    });
+  });
+</script>

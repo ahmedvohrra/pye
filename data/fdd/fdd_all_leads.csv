@@ -1,0 +1,593 @@
+brand,kind,sequence,state,first_name,last_name,contact_name,email,phone,new_stores_opening,opening_cities,source_line
+DUNKIN',signed_not_open,D - opening a location,AL,Jagadish,Patel,Jagadish Patel,sjd2602@gmail.com,,1,"Dora, AL",AL Dora 365472 5960 Flat Top Rd Jagadish Patel sjd2602@gmail.com
+DUNKIN',signed_not_open,D - opening a location,AR,Jennifer,Deluca,Jennifer Deluca,chris@everydaycoffee.net,,2,"Rogers, AR; Borger, TX",AR Rogers 366698 TBD Jennifer Deluca chris@everydaycoffee.net
+DUNKIN',signed_not_open,D - opening a location,AZ,Jamal,Awale,Jamal Awale,jawale03@yahoo.com,,1,"Avondale, AZ",AZ Avondale 364929 TBD Jamal Awale jawale03@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,AZ,Jeetendra,Yadav,Jeetendra Yadav,jeeten@engineer.com,,1,"Oro Valley, AZ",AZ Oro Valley 365736 TBD Jeetendra Yadav jeeten@engineer.com
+DUNKIN',signed_not_open,D - opening a location,AZ,Eugene,Kang,Eugene Kang,kang.eugene89@gmail.com,,1,"Page, AZ",AZ Page 366231 1501 Coppermine Rd Eugene Kang kang.eugene89@gmail.com
+DUNKIN',signed_not_open,D - opening a location,AZ,Ofir,Ventura,Ofir Ventura,ofirventura@yahoo.com,,1,"Willow Beach, AZ",AZ Willow Beach 366076 TBD Ofir Ventura ofirventura@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,CA,Ravinder,Grewal,Ravinder Grewal,ravigrewal192@gmail.com,,1,"Calexico, CA",CA Calexico 363955 21550 OXNARD STREET Ravinder Grewal ravigrewal192@gmail.com
+DUNKIN',signed_not_open,D - opening a location,CA,Parag,Patel,Parag Patel,paragbhalani@gmail.com,,1,"Eastvale, CA",CA Eastvale 359569 27 Native Trails Parag Patel paragbhalani@gmail.com
+DUNKIN',signed_not_open,D - opening a location,CA,Sandeep,Dhanda,Sandeep Dhanda,sandeepdhanda@yahoo.com,,1,"El Dorado Hills, CA",CA El Dorado Hills 362887 5453 COSUMNES DR Sandeep Dhanda sandeepdhanda@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,CA,Nashwan,Obad,Nashwan Obad,nashwanobad@gmail.com,,1,"Lindsay, CA",CA Lindsay 365645 1647 W Tulare Rd Nashwan Obad nashwanobad@gmail.com
+DUNKIN',signed_not_open,D - opening a location,CA,Jacob,Sonenshine,Jacob Sonenshine,bwisaac@gmail.com,,1,"Los Angeles, CA",CA Los Angeles 366025 1675 Scenic Ave Ste 150 Jacob Sonenshine bwisaac@gmail.com
+DUNKIN',signed_not_open,D - opening a location,CA,Manvir,Singh,Manvir Singh,balwindergill5@yahoo.com,,1,"Redding, CA","CA Redding 365921 2400 Washington Ave, 410 Manvir Singh balwindergill5@yahoo.com"
+DUNKIN',signed_not_open,D - opening a location,CA,Ashutosh,Kadakia,Ashutosh Kadakia,ashutosh.kadakia@greens.com,,1,"San Bernardino, CA",CA San Bernardino 364215 8815 Research Drive Ashutosh Kadakia ashutosh.kadakia@greens.com
+DUNKIN',signed_not_open,D - opening a location,CO,Amit,Patel,Amit Patel,kalpesh@theomgroup.net,,2,"Aurora, CO; Shelbyville, IN",CO Aurora 365309 200 S Frontage Rd Amit Patel kalpesh@theomgroup.net
+DUNKIN',signed_not_open,D - opening a location,CO,Douglas,Redman,Douglas Redman,kredman12@gmail.com,,1,"Aurora, CO",CO Aurora 365440 5043 Raintree Cir Douglas Redman kredman12@gmail.com
+DUNKIN',signed_not_open,D - opening a location,CO,Carlos,Gonzalez,Carlos Gonzalez,jachandres@hotmail.com,,1,"Denver, CO",CO Denver 366022 2544 Sheridan Boulevard Carlos Gonzalez jachandres@hotmail.com
+DUNKIN',signed_not_open,D - opening a location,CO,Lissette,Amiel,Lissette Amiel,liz@lvpetroleum.net,,1,"Grand Junction, CO",CO Grand Junction 366351 4495 W HACIENDA AVE Lissette Amiel liz@lvpetroleum.net
+DUNKIN',signed_not_open,D - opening a location,CO,Bob,Gierhart,Bob Gierhart,patgilligan@gilliganoil.com,,1,"Thornton, CO",CO Thornton 365137 3805 Edwards Road Bob Gierhart patgilligan@gilliganoil.com
+DUNKIN',signed_not_open,D - opening a location,CT,Michael,Batista,Michael Batista,michael.batista@batistaco.com,,1,"Cheshire, CT",CT Cheshire 366522 57 S Broad St Michael Batista michael.batista@batistaco.com
+DUNKIN',signed_not_open,D - opening a location,CT,Hiren,Patel,Hiren Patel,patelhiren22591@gmail.com,,1,"Seymour, CT",CT Seymour 366271 317 Budd Road Hiren Patel patelhiren22591@gmail.com
+DUNKIN',signed_not_open,D - opening a location,DC,Sachin,Shah,Sachin Shah,sksmgmt@gmail.com,,1,"Washington, DC",DC Washington 363915 301 Route 17 Suite 802 Sachin Shah sksmgmt@gmail.com
+DUNKIN',signed_not_open,D - opening a location,DE,Chandresh,Patel,Chandresh Patel,raj@cbpmgroup.com,,1,"Wilmington, DE",DE Wilmington 364134 905 E Basin Rd Chandresh Patel raj@cbpmgroup.com
+DUNKIN',signed_not_open,D - opening a location,FL,Amin,Dhanani,Amin Dhanani,amindhanani@gulshaninc.com,,1,"Apopka, FL",FL Apopka 364965 4415 State Highway 6 Amin Dhanani amindhanani@gulshaninc.com
+DUNKIN',signed_not_open,D - opening a location,FL,Hitesh,Patel,Hitesh Patel,hpatel@delraydonuts.com,,1,"Boca Raton, FL",FL Boca Raton 364938 601 N Congress Ave Ste 433 Hitesh Patel hpatel@delraydonuts.com
+DUNKIN',signed_not_open,D - opening a location,FL,Vikalp,Patel,Vikalp Patel,vikp@psqmc.com,,1,"Bradenton, FL",FL Bradenton 366181 262 Vikalp Patel vikp@psqmc.com
+DUNKIN',signed_not_open,D - opening a location,FL,Shawn,Bolarinho,Shawn Bolarinho,shawnbolarinho@gmail.com,,1,"Brooksville, FL",FL Brooksville 363504 13179 Cortez Boulevard Shawn Bolarinho shawnbolarinho@gmail.com
+DUNKIN',signed_not_open,D - opening a location,FL,Gira,Patel,Gira Patel,born4moksha@gmail.com,,1,"Callahan, FL",FL Callahan 366030 5324 Bowers Hill Drive Gira Patel Born4moksha@gmail.com
+DUNKIN',signed_not_open,D - opening a location,FL,Stuart,Cohen,Stuart Cohen,scohen@metrofranchising.com,,1,"Jacksonville, FL",FL Jacksonville 366246 98 Cuttermill Rd Ste 364 Stuart Cohen scohen@metrofranchising.com
+DUNKIN',signed_not_open,D - opening a location,FL,Ashishkumar,Padaliya,Ashishkumar Padaliya,rburness17@gmail.com,,1,"Pembroke Pines, FL",FL Pembroke Pines 366394 702 hughes drive Ashishkumar Padaliya rburness17@gmail.com
+DUNKIN',signed_not_open,D - opening a location,FL,Robert,Burness,Robert Burness,rburness17@gmail.com,,1,"Pembroke Pines, FL",FL Pembroke Pines 366393 702 hughes drive Robert Burness rburness17@gmail.com
+DUNKIN',signed_not_open,D - opening a location,FL,Joe,Cotton,Joe Cotton,gillian.goodman@loves.com,,1,"Quincy, FL",FL Quincy 364767 10601 N Pennsylvania Ave Joe Cotton gillian.goodman@loves.com
+DUNKIN',signed_not_open,D - opening a location,FL,Ava,Lawrence,Ava Lawrence,avalawrence@gmail.com,,1,"San Antonio, FL",FL San Antonio 365664 3626 Arbor Chase Dr Ava Lawrence avalawrence@gmail.com
+DUNKIN',signed_not_open,D - opening a location,FL,Mark,Cafua,Mark Cafua,info@cafuamanagement.com,,1,"Tamarac, FL",FL Tamarac 359691 280 Merrimack St Mark Cafua info@cafuamanagement.com
+DUNKIN',signed_not_open,D - opening a location,FL,Lokesh,Patel,Lokesh Patel,lokeshpatel@cheharjax.com,,1,"Yulee, FL",FL Yulee 366214 1231 Lakewood Circle Lokesh Patel lokeshpatel@cheharjax.com
+DUNKIN',signed_not_open,D - opening a location,GA,Meharunnisa,Veerani,Meharunnisa Veerani,jay@chunaragroup.com,,1,"Atlanta, GA",GA Atlanta 364781 2199 Glenmore Lane Meharunnisa Veerani jay@chunaragroup.com
+DUNKIN',signed_not_open,D - opening a location,GA,Samir,Patel,Samir Patel,vipscoffee@gmail.com,,1,"Atlanta, GA",GA Atlanta 365142 233 Ashleigh Walk Pkwy Samir Patel vipscoffee@gmail.com
+DUNKIN',signed_not_open,D - opening a location,GA,Piyush,Patel,Piyush Patel,ppatel@accordmanagement.us,,1,"Brunswick, GA",GA Brunswick 366176 498 Furys Ferry Road Piyush Patel ppatel@accordmanagement.us
+DUNKIN',signed_not_open,D - opening a location,GA,David,Baumgartner,David Baumgartner,dave@bluemontgroup.net,,1,"Chatsworth, GA",GA Chatsworth 365841 5509 River Point Cove Rd David Baumgartner dave@bluemontgroup.net
+DUNKIN',signed_not_open,D - opening a location,GA,Alay,Patel,Alay Patel,nilaygpatel77@gmail.com,,1,"Hartwell, GA",GA Hartwell 365677 1071 Ruby Way Alay Patel nilaygpatel77@gmail.com
+DUNKIN',signed_not_open,D - opening a location,GA,A,LASKARIS,A JAMES LASKARIS,laskaris9@aol.com,,1,"Locust Grove, GA",GA Locust Grove 365634 1050 Cambridge Sq Ste A JAMES LASKARIS laskaris9@aol.com
+DUNKIN',signed_not_open,D - opening a location,GA,Jignesh,Suthar,Jignesh Suthar,jig.suthar@gmail.com,,1,"Palmetto, GA",GA Palmetto 364028 233 Ashleigh Walk Pkwy Jignesh Suthar jig.suthar@gmail.com
+DUNKIN',signed_not_open,D - opening a location,GA,Charles,Cutler,Charles Cutler,charles@udonuts.com,,1,"Savannah, GA",GA Savannah 365925 4581 Weston Rd Charles Cutler charles@udonuts.com
+DUNKIN',signed_not_open,D - opening a location,HI,Thomas,Grimes,Thomas Grimes,bgaldeira@alohagas.com,,1,"Captain Cook, HI",HI Captain Cook 357414 1132 Bishop St Ste 1700 Thomas Grimes bgaldeira@alohagas.com
+DUNKIN',signed_not_open,D - opening a location,IL,Vipul,Patel,Vipul Patel,vipul721@me.com,,1,"Burbank, IL",IL Burbank 354812 7949 W 79th St Vipul Patel vipul721@me.com
+DUNKIN',signed_not_open,D - opening a location,IL,William,Colaianni,William Colaianni,jluxem@clcdd.com,,1,"Cicero, IL",IL Cicero 365699 1519 W Madison St William Colaianni jluxem@clcdd.com
+DUNKIN',signed_not_open,D - opening a location,IL,Jayantilal,Patel,Jayantilal Patel,jayppatel@jsnnetwork.com,,1,"Deer Park, IL",IL Deer Park 362788 1180 Heather Dr Jayantilal Patel jayppatel@jsnnetwork.com
+DUNKIN',signed_not_open,D - opening a location,IL,Akbar,Mithani,Akbar Mithani,mithani2@gmail.com,,1,"Dwight, IL",IL Dwight 364480 51 WILMETTE AVE Akbar Mithani mithani2@gmail.com
+DUNKIN',signed_not_open,D - opening a location,IL,Umesh,Patel,Umesh Patel,umesh5700@sbcglobal.net,,1,"Joliet, IL",IL Joliet 365705 600 COLLINS ST Umesh Patel umesh5700@sbcglobal.net
+DUNKIN',signed_not_open,D - opening a location,IL,Bharat,Patel,Bharat Patel,budpatel60@aol.com,,2,"Oswego, IL; Elmhurst, NY",IL Oswego 363936 1208 Samuel Court Bharat Patel budpatel60@aol.com
+DUNKIN',signed_not_open,D - opening a location,IL,Jay,Patel,Jay Patel,jay197676@gmail.com,,1,"Pontoon Beach, IL",IL Pontoon Beach 364903 6201 Illinois 111 Jay Patel jay197676@gmail.com
+DUNKIN',signed_not_open,D - opening a location,IN,Jayashankar,Punukollu,Jayashankar Punukollu,jay@theharigroup.com,,1,"Fort Wayne, IN","IN Fort Wayne 363984 550 E Devon Ave, Suite 180 Jayashankar Punukollu jay@theharigroup.com"
+DUNKIN',signed_not_open,D - opening a location,IN,Sanjeev,Khatau,Sanjeev Khatau,sanjeevkhatau@gmail.com,,1,"Martinsville, IN",IN Martinsville 364686 516 Gene Darfler Ct Sanjeev Khatau sanjeevkhatau@gmail.com
+DUNKIN',signed_not_open,D - opening a location,IN,Kalpeshbhai,Patel,Kalpeshbhai Patel,patel_kalpesh_g@yahoo.com,,1,"Plymouth, IN",IN Plymouth 364585 4192 S 150W Kalpeshbhai Patel patel_kalpesh_g@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,IN,Amit,Patel,Amit Patel,amit60540@gmail.com,,2,"Aurora, CO; Shelbyville, IN",IN Shelbyville 366049 200 S Frontage Rd Amit Patel amit60540@gmail.com
+DUNKIN',signed_not_open,D - opening a location,KS,Sandip,Patel,Sandip Patel,sonnydlala@hotmail.com,,1,"Basehor, KS",KS Basehor 363187 1714 Lake Alvamar Drive Sandip Patel sonnydlala@hotmail.com
+DUNKIN',signed_not_open,D - opening a location,KY,Carter,Rouleau,Carter Rouleau,zach.rouleau10@gmail.com,,1,"Central City, KY",KY Central City 365654 317 Old Holmes Rd Carter Rouleau zach.rouleau10@gmail.com
+DUNKIN',signed_not_open,D - opening a location,KY,Kajal,Patel,Kajal Patel,kajal@thehenagroup.com,,1,"Jeffersontown, KY",KY Jeffersontown 365236 9201 Taylorsville Rd Kajal Patel kajal@thehenagroup.com
+DUNKIN',signed_not_open,D - opening a location,KY,Jason,Wittekind,Jason Wittekind,jwittekind@triumphenergy.com,,1,"Louisville, KY",KY Louisville 365158 715 SPRING HILL LN Jason Wittekind jwittekind@triumphenergy.com
+DUNKIN',signed_not_open,D - opening a location,KY,Nita,Patel,Nita Patel,mail@nitapatel.biz,,1,"Owensboro, KY",KY Owensboro 365335 2651 Avenue Of The Park Nita Patel mail@nitapatel.biz
+DUNKIN',signed_not_open,D - opening a location,LA,Naina,Panjwani,Naina Panjwani,aakash@aakashinc.com,,1,"Carencro, LA",LA Carencro 366426 110 Hector Connoly Rd Naina Panjwani aakash@aakashinc.com
+DUNKIN',signed_not_open,D - opening a location,LA,Naima,Jinnah,Naima Jinnah,naima@aakashinc.com,,1,"Lafayette, LA",LA Lafayette 366517 3546 Ambassador Caffery Pkwy Naima Jinnah naima@aakashinc.com
+DUNKIN',signed_not_open,D - opening a location,LA,Shahbaz,Raza,Shahbaz Raza,stuckeys.tx@gmail.com,,1,"Woodworth, LA",LA Woodworth 366379 36040 I-10 EAST Shahbaz Raza stuckeys.tx@gmail.com
+DUNKIN',signed_not_open,D - opening a location,MD,Kiren,Patel,Kiren Patel,jagatshobha@yahoo.com,,2,"Ground, MD; Bel Air, MD",MD Ground 366332 18A Belair South Pkwy Kiren Patel jagatshobha@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,MD,Kiren,Patel,Kiren Patel,kiren@goigv.com,,2,"Ground, MD; Bel Air, MD",MD Bel Air 365442 18A Belair South Pkwy Kiren Patel kiren@goigv.com
+DUNKIN',signed_not_open,D - opening a location,MD,Boris,Luis,Boris Lander Luis,boris.lander@luisgroup.net,,1,"Gaithersburg, MD",MD Gaithersburg 366887 3640 Martins Dairy Circle Boris Lander Luis boris.lander@luisgroup.net
+DUNKIN',signed_not_open,D - opening a location,MD,Trishna,Patel,Trishna Patel,trishna@nnpmanagement.com,,2,"Hagerstown, MD",MD Hagerstown 365428 1200 Dual Highway Trishna Patel trishna@nnpmanagement.com
+DUNKIN',signed_not_open,D - opening a location,MD,Trishna,Patel,Trishna Patel,divya@nnpmanagement.com,,2,"Hagerstown, MD",MD Hagerstown 366267 1200 Dual Highway Trishna Patel divya@nnpmanagement.com
+DUNKIN',signed_not_open,D - opening a location,MD,Jesse,Luis,Jesse Luis,jesse.luis@luisgroup.net,,1,"Linthicum Heights, MD",MD Linthicum Heights 365266 3640 Martins Dairy Circle Jesse Luis jesse.luis@luisgroup.net
+DUNKIN',signed_not_open,D - opening a location,MD,Raymond,Burkhead,Raymond Burkhead,mburkhead1@yahoo.com,,1,"Parkville, MD",MD Parkville 365956 9609 Harford RD Raymond Burkhead mburkhead1@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,MD,Sukhwinder,Sidhu,Sukhwinder Sidhu,kksidhu65@yahoo.com,,1,"Timonium, MD",MD Timonium 366075 12322 High Stakes Dr Sukhwinder Sidhu kksidhu65@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,MD,Nitinkumar,Patel,Nitinkumar Patel,nitinnishil@yahoo.com,,1,"Waldorf, MD",MD Waldorf 365386 2040 Crain Hwy Nitinkumar Patel nitinnishil@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,MI,Sharon,Berry,Sharon Berry,mini4969@aol.com,,1,"Cadillac, MI",MI Cadillac 365531 22242 Garrison St Sharon Berry mini4969@aol.com
+DUNKIN',signed_not_open,D - opening a location,MI,Daniel,McGue,Daniel McGue,dmcgue@shamrocktbc.com,,1,"Grand Rapids, MI",MI Grand Rapids 366634 801 Adlai Stevenson Dr. Daniel McGue dmcgue@shamrocktbc.com
+DUNKIN',signed_not_open,D - opening a location,MI,Sathyamani,Yalamuri,Sathyamani Yalamuri,chintan198@gmail.com,,1,"Traverse City, MI",MI Traverse City 366568 30240 Macintosh Lane Sathyamani Yalamuri chintan198@gmail.com
+DUNKIN',signed_not_open,D - opening a location,MI,Jeffrey,Haddad,Jeffrey Haddad,jeff@mytailgaters.com,,1,"Williamston, MI",MI Williamston 365904 3450 OKEMOS RD Jeffrey Haddad jeff@mytailgaters.com
+DUNKIN',signed_not_open,D - opening a location,MO,Kalpesh,Patel,Kalpesh Patel,kalpesh@theomgroup.net,,1,"Fenton, MO",MO Fenton 366099 200 S Frontage Rd Kalpesh Patel kalpesh@theomgroup.net
+DUNKIN',signed_not_open,D - opening a location,MO,Jagdish,Patel,Jagdish Patel,sjd2602@gmail.com,,1,"Mound City, MO",MO Mound City 365471 315 Frazier St Jagdish Patel sjd2602@gmail.com
+DUNKIN',signed_not_open,D - opening a location,MO,,,,amit60540@gmail.com,,1,"Saint Louis, MO","MO Saint Louis 365593 200 S FRONTAGE RD, STE 310Amit Patel amit60540@gmail.com"
+DUNKIN',signed_not_open,D - opening a location,MO,Malik,Yousif,Malik Yousif,mysdeerfieldtc@gmail.com,,1,"Steele, MO",MO Steele 364041 1027 N. Walnut St Malik Yousif mysdeerfieldtc@gmail.com
+DUNKIN',signed_not_open,D - opening a location,MO,Tinashe,Dzvurumi,Tinashe Dzvurumi,don.wood@sodexo.com,,1,"Warrensburg, MO",MO Warrensburg 366326 9801 Washingtonian Blvd Fl 4 Tinashe Dzvurumi don.wood@sodexo.com
+DUNKIN',signed_not_open,D - opening a location,MS,Mohamed,Hamoud,Mohamed Hamoud,moha_ama@yahoo.com,,1,"Hernando, MS",MS Hernando 365041 126 Highland Ridge Drive Mohamed Hamoud moha_ama@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,NC,George,Ross,George Ross,georgeross@ddcoastal.com,,1,"Clayton, NC",NC Clayton 365199 100 Clearbrook Rd George Ross georgeross@ddcoastal.com
+DUNKIN',signed_not_open,D - opening a location,NC,Krunal,Thakar,Krunal Thakar,thakarkrunal@gmail.com,,1,"Newport, NC",NC Newport 364898 113 East Main St Krunal Thakar thakarkrunal@gmail.com
+DUNKIN',signed_not_open,D - opening a location,NJ,Rajiv,Dharia,Rajiv Dharia,byramdd@gmail.com,,1,"Blairstown, NJ",NJ Blairstown 359987 1 Dickinson Court Rajiv Dharia byramdd@gmail.com
+DUNKIN',signed_not_open,D - opening a location,NJ,Rahul,Shah,Rahul Shah,rahulkshah66@yahoo.com,,1,"Brick, NJ",NJ Brick 364856 Po Box 817 Rahul Shah rahulkshah66@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,NJ,Mirek,Musial,Mirek Musial,mmusial951@aol.com,,1,"Elizabeth, NJ",NJ Elizabeth 352668 960 Park Ave Mirek Musial MMusial951@aol.com
+DUNKIN',signed_not_open,D - opening a location,NJ,Mitenkumar,Patel,Mitenkumar Patel,miten7@msn.com,,1,"Hackettstown, NJ",NJ Hackettstown 363530 407 Tremont Avenue Mitenkumar Patel miten7@msn.com
+DUNKIN',signed_not_open,D - opening a location,NJ,Avni,Desai,Avni Desai,avni@annamgmt.com,,1,"Kearny, NJ",NJ Kearny 363073 206 Ridge Road Avni Desai avni@annamgmt.com
+DUNKIN',signed_not_open,D - opening a location,NJ,William,Mulholland,William Mulholland,bilcotrans@gmail.com,,1,"Township, NJ",NJ Township 365427 7 Bradley Lane William Mulholland bilcotrans@gmail.com
+DUNKIN',signed_not_open,D - opening a location,NJ,Narinderpal,Narula,Narinderpal Narula,narindernj@yahoo.com,,1,"Newark, NJ",NJ Newark 366191 16 Cornwall Road Narinderpal Narula narindernj@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,NJ,Lino,Santos,Lino Santos,njdd@live.com,,1,"Parsippany-Troy Hills, NJ",NJ Parsippany-Troy Hills 363856 7 Kathleen Court Lino Santos njdd@live.com
+DUNKIN',signed_not_open,D - opening a location,NM,Amin,Habib,Amin Habib,ahabib@zjgroup.net,,1,"Albuquerque, NM",NM Albuquerque 364838 2301 Juan Tabo Blvd NE Amin Habib ahabib@zjgroup.net
+DUNKIN',signed_not_open,D - opening a location,NV,Eva,Vieira,Eva Vieira,ms.evavieira@gmail.com,,1,"Las Vegas, NV",NV Las Vegas 362832 9140 DOVE RIVER RD Eva Vieira ms.evavieira@gmail.com
+DUNKIN',signed_not_open,D - opening a location,NY,Bradford,Honigfeld,Bradford Honigfeld,bhonigfeld@briad.com,,1,"Binghamton, NY",NY Binghamton 366811 78 Okner Parkway Bradford Honigfeld bhonigfeld@briad.com
+DUNKIN',signed_not_open,D - opening a location,NY,Bharat,Patel,Bharat Patel,btudelta@gmail.com,,2,"Oswego, IL; Elmhurst, NY",NY Elmhurst 366459 95-09 57th Ave Bharat Patel btudelta@gmail.com
+DUNKIN',signed_not_open,D - opening a location,NY,,,,chandansen2003@yahoo.com,,1,"New York, NY",NY New York 366232 39-46 65th place Sengupta chandansen2003@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,NY,Milton,Kazi,Milton Kazi,mkazi@verizon.net,,1,"New York, NY",NY New York 366468 8 Park Avenue Viaduct Milton Kazi mkazi@verizon.net
+DUNKIN',signed_not_open,D - opening a location,NY,Sunandan,Mitra,Sunandan Mitra,jamocacream@hotmail.com,,1,"Queens, NY",NY Queens 366275 3530 36th St Sunandan Mitra jamocacream@hotmail.com
+DUNKIN',signed_not_open,D - opening a location,NY,Thomas,Burke,Thomas Burke,nicki@theburkecompanies.com,,1,"Saratoga Springs, NY",NY Saratoga Springs 358491 509 State Route 67 Thomas Burke nicki@theburkecompanies.com
+DUNKIN',signed_not_open,D - opening a location,NY,Suhail,Sitaf,Suhail Sitaf,ssitaf@yahoo.com,,1,"Staten Island, NY",NY Staten Island 365919 1 Bay Street Suhail Sitaf ssitaf@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,OH,Jessica,Crews,Jessica Crews,jcrews@inspirebrands.com,,1,"Akron, OH",OH Akron 364524 Three Glendale Parkway NE Jessica Crews jcrews@inspirebrands.com
+DUNKIN',signed_not_open,D - opening a location,OH,Hiren,Pandhi,Hiren Pandhi,hpandhi@gmail.com,,1,"Cincinnati, OH",OH Cincinnati 365511 2057 Beechmont Avenue Hiren Pandhi hpandhi@gmail.com
+DUNKIN',signed_not_open,D - opening a location,OH,Bhavesh,Patel,Bhavesh Patel,bhav7563@gmail.com,,1,"Madison, OH",OH Madison 362445 7825 Mentor Avenue Bhavesh Patel bhav7563@gmail.com
+DUNKIN',signed_not_open,D - opening a location,OH,Bipin,Patel,Bipin Patel,bipin3333@yahoo.com,,1,"Northwood, OH",OH Northwood 365917 26555 Dixie Hwy Bipin Patel bipin3333@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,OH,Dhrumil,Patel,Dhrumil Patel,dhrumil14@yahoo.com,,1,"Toledo, OH",OH Toledo 366061 14817 Ali Ave Dhrumil Patel dhrumil14@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,OK,Geoffrey,Beasley,Geoffrey Beasley,geoff@dunkintheatre.com,,1,"Perkins, OK",OK Perkins 365025 1030 E. 13th St. Geoffrey Beasley geoff@dunkintheatre.com
+DUNKIN',signed_not_open,D - opening a location,PA,George,Gorman,George Gorman,ggorman04@verizon.net,,1,"Bensalem, PA",PA Bensalem 365973 306 Rosie Lane George Gorman ggorman04@verizon.net
+DUNKIN',signed_not_open,D - opening a location,PA,Rahulkumar,Prajapati,Rahulkumar Prajapati,rprajapati1112@yahoo.com,,1,"Coudersport, PA",PA Coudersport 364318 199 Route 6 W Rahulkumar Prajapati rprajapati1112@yahoo.com
+DUNKIN',signed_not_open,D - opening a location,PA,Mark,Zlocki,Mark Zlocki,zlocki99@msn.com,,1,"Morgantown, PA",PA Morgantown 363482 4985 Thornbury Cir Mark Zlocki zlocki99@msn.com
+DUNKIN',signed_not_open,D - opening a location,PA,Manish,Patel,Manish Patel,manish@bapanetwork.com,,1,"Towanda, PA",PA Towanda 365561 5101 PENNELL RD Manish Patel manish@bapanetwork.com
+DUNKIN',signed_not_open,D - opening a location,SC,Denise,Mears,Denise Mears,mears-denise@aramark.com,,1,"Columbia, SC",SC Columbia 364142 1101 Market Street Denise Mears mears-denise@aramark.com
+DUNKIN',signed_not_open,D - opening a location,SC,,,,george.hart@aesirgroup.com,,1,"Goose Creek, SC",SC Goose Creek 365969 1155 Kelly Johnson Blvd Ste 111George Hart George.Hart@AesirGroup.com
+DUNKIN',signed_not_open,D - opening a location,TN,Kamlesh,Patel,Kamlesh Patel,kamleshpt@gmail.com,,1,"Memphis, TN",TN Memphis 365358 Suite 300 Kamlesh Patel kamleshpt@gmail.com
+DUNKIN',signed_not_open,D - opening a location,TX,Jennifer,Deluca,Jennifer Deluca,chris@everydaycoffee.com,,2,"Rogers, AR; Borger, TX",TX Borger 366680 67 Mount Vernon St. Jennifer Deluca chris@everydaycoffee.com
+DUNKIN',signed_not_open,D - opening a location,TX,Arrow,Makhani,Arrow Makhani,amakhani1991@gmail.com,,1,"Hillsboro, TX",TX Hillsboro 363002 24607 Long Arrow Makhani amakhani1991@gmail.com
+DUNKIN',signed_not_open,D - opening a location,TX,Hetal,Patel,Hetal Patel,phetal09@gmail.com,,1,"Longview, TX",TX Longview 365330 184 Clayton Ter Hetal Patel phetal09@gmail.com
+DUNKIN',signed_not_open,D - opening a location,TX,Peter,Trovato,Peter Trovato,chris@everydaycoffee.net,,1,"McKinney, TX",TX McKinney 365013 67 Mount Vernon St Unit 1 Peter Trovato chris@everydaycoffee.net
+DUNKIN',signed_not_open,D - opening a location,VA,Andy,Cabral,Andy Cabral,andy.cabral@vigariomgmt.com,,1,"Manassas, VA",VA Manassas 363655 9161 Liberia Ave Andy Cabral andy.cabral@vigariomgmt.com
+DUNKIN',signed_not_open,D - opening a location,VA,John,Motta,John Motta,vattomdd@gmail.com,,1,"Norfolk, VA",VA Norfolk 364901 32 Preserve Dr John Motta VattomDD@gmail.com
+DUNKIN',signed_not_open,D - opening a location,WI,Ravi,Pandya,Ravi Pandya,rpandya1212@gmail.com,,1,"Milwaukee, WI",WI Milwaukee 365977 2672 N River Rd Ravi Pandya rpandya1212@gmail.com
+DUNKIN',signed_not_open,D - opening a location,,,,,patrick.sevy@cafebonappetit.co,,1,,patrick.sevy@cafebonappetit.co
+DUNKIN',signed_not_open,D - opening a location,WV,Prakashchandra,Shah,Prakashchandra Shah,patel.nic@gmail.com,,1,"Berkeley Springs, WV",WV Berkeley Springs 364637 13300 Keener Rd Prakashchandra Shah patel.nic@gmail.com
+DUNKIN',signed_not_open,D - opening a location,WV,Gregory,Darby,Gregory Darby,gdarby@lgstores.com,,1,"Hurricane, WV",WV Hurricane 366249 4245 ROBERT C BYRD DR Gregory Darby gdarby@lgstores.com
+DUNKIN',signed_not_open,D - opening a location,,,,,pliguori@chesapeakegaming.co,,1,,pliguori@chesapeakegaming.co
+DUNKIN',developers,D - opening a location,AL,,,,runizeelinvestment@gmail.com,,,,AL HARI INVESTMENTS INC runizeelinvestment@gmail.com
+DUNKIN',developers,D - opening a location,CA,,,,jgama01@me.com,,,,"CA JM3 Holdings, LLC jgama01@me.com"
+DUNKIN',developers,D - opening a location,CA,CA,Nasim,CA Omar Nasim,onasim@gmail.com,,,,CA Omar Nasim onasim@gmail.com
+DUNKIN',developers,D - opening a location,CA,CA,COFFEE,CA SAC COFFEE,navjot1003@gmail.com,,,,CA SAC COFFEE navjot1003@gmail.com
+DUNKIN',developers,D - opening a location,CA,CA,Coffee,CA Shasta Coffee,ggursavek@gmail.com,,,,CA Shasta Coffee ggursavek@gmail.com
+DUNKIN',developers,D - opening a location,CA,,,,rajdeol73@gmail.com,,,,CA TIGER FOODS & RETAIL LLC rajdeol73@gmail.com
+DUNKIN',developers,D - opening a location,CA,,,,rajsysus@gmail.com,,,,CA Worldwide Treats LLC rajsysus@gmail.com
+DUNKIN',developers,D - opening a location,CA,CA,Ramirez-Leon,CA Yesenia Ramirez-Leon,ylccte@gmail.com,,,,CA Yesenia Ramirez-Leon ylccte@gmail.com
+DUNKIN',developers,D - opening a location,CO,,,,chmuraheather@gmail.com,,,,"CO Spios, LLC chmuraheather@gmail.com"
+DUNKIN',developers,D - opening a location,CO,,,,cgonzalez@premiertaxesllc.com,,,,CO Sugar Donuts Co LLC cgonzalez@premiertaxesllc.com
+DUNKIN',developers,D - opening a location,DC,,,,jesse.luis@luisgroup.net,,,,"DC Chevy Chase Donuts, LLC jesse.luis@luisgroup.net"
+DUNKIN',developers,D - opening a location,FL,,,,ppatel@accordmanagement.us,,,,"FL APSV Investments, LLC ppatel@accordmanagement.us"
+DUNKIN',developers,D - opening a location,FL,Gira,Patel,Gira Patel,4evamoksha@gmail.com,,,"Callahan, FL",FL Gira Patel 4evamoksha@gmail.com
+DUNKIN',developers,D - opening a location,FL,,,,jamesadler@outlook.com,,,,FL Phoenix Florida Management LLC jamesadler@outlook.com
+DUNKIN',developers,D - opening a location,FL,,,,ppaquette999@gmail.com,,,,"FL Windmill Donuts,LLC ppaquette999@gmail.com"
+DUNKIN',developers,D - opening a location,FL,,,,ddbills@saintjohnsdd.com,,,,FL Y'alls Donuts LLC ddbills@saintjohnsdd.com
+DUNKIN',developers,D - opening a location,LA,,,,sirthauli@gmail.com,,,,"FL, LA COFFEE & DONUTS OASIS LLC sirthauli@gmail.com"
+DUNKIN',developers,D - opening a location,GA,,,,chinhaynes@hhmanagementgroup.com,,,,"GA H&H Management Group, LLC chinhaynes@hhmanagementgroup.com"
+DUNKIN',developers,D - opening a location,GA,GA,Patel,GA Navnit Patel,navnit.patel@qsrgroup.net,,,,GA Navnit Patel Navnit.patel@qsrgroup.net
+DUNKIN',developers,D - opening a location,GA,GA,Charania,GA Shams Charania,shams@zscenterprises.com,,,,GA Shams Charania shams@zscenterprises.com
+DUNKIN',developers,D - opening a location,GA,,,,laskaris9@aol.com,,,,GA Southern Brew Holdings LLC laskaris9@aol.com
+DUNKIN',developers,D - opening a location,KY,,,,khirenpatel@hotmail.com,,,,"IA, IL, KY OM SHREE MAHESWARA LLC khirenpatel@hotmail.com"
+DUNKIN',developers,D - opening a location,IL,,,,aziz.nathani@nemnetwork.com,,,,"IL Northshore Brews, LLC aziz.nathani@nemnetwork.com"
+DUNKIN',developers,D - opening a location,IL,,,,patel_kalpesh_g@yahoo.com,,,,IL SHREE NAR NARAYAN DEV INC. patel_kalpesh_g@yahoo.com
+DUNKIN',developers,D - opening a location,IN,,,,kamleshpt@gmail.com,,,,IN Delight Donuts Inc kamleshpt@gmail.com
+DUNKIN',developers,D - opening a location,IN,Haresh,Patel,Haresh A Patel,hareshapatel77@gmail.com,,,,IN Haresh A. Patel hareshapatel77@gmail.com
+DUNKIN',developers,D - opening a location,KY,KY,Wittekind,KY Jason Wittekind,jwittekind@triumphenergy.com,,,,"IN, KY Jason Wittekind jwittekind@triumphenergy.com"
+DUNKIN',developers,D - opening a location,MA,,,,mcafua@cafuamanagement.com,,,,"MA Stoneham Donuts, LLC mcafua@cafuamanagement.com"
+DUNKIN',developers,D - opening a location,MI,,,,jeff@mytailgaters.com,,,,MI Tailgaters Worldwide LLC Jeff@mytailgaters.com
+DUNKIN',developers,D - opening a location,TX,TX,Patel,TX Amit Patel,amit60540@gmail.com,,,,"MI, TX Amit Patel amit60540@gmail.com"
+DUNKIN',developers,D - opening a location,MO,Shashikala,Thakker,Shashikala Thakker,dineshthakker@hotmail.com,,,,MO Dinesh Thakker and Shashikala Thakker dineshthakker@hotmail.com
+DUNKIN',developers,D - opening a location,NC,,,,donna@ncdmanagement.net,,,,"NC NCDManagement, LLC donna@ncdmanagement.net"
+DUNKIN',developers,D - opening a location,NC,,,,thakarkrunal@gmail.com,,,,NC NEWPORT DONUT LLC thakarkrunal@gmail.com
+DUNKIN',developers,D - opening a location,ND,ND,Patel,ND Mukesh Patel,muks_patel@yahoo.com,,,,ND Mukesh Patel muks_patel@yahoo.com
+DUNKIN',developers,D - opening a location,NY,,,,bhonigfeld@briad.com,,,,"NY Briad Coffee, LLC bhonigfeld@briad.com"
+DUNKIN',developers,D - opening a location,OH,,,,tohara@larosas.com,,,,"OH Blood Brother Donuts, LLC tohara@larosas.com"
+DUNKIN',developers,D - opening a location,OH,,,,kanurp@yahoo.com,,,,OH GOVINDA DONUTS LLC kanurp@yahoo.com
+DUNKIN',developers,D - opening a location,OH,,,,bipin3333@yahoo.com,,,,"OH JSN 2, LLC bipin3333@yahoo.com"
+DUNKIN',developers,D - opening a location,OH,,,,nileshkadakia@hotmail.com,,,,OH NKH INVESTMENT LLC nileshkadakia@hotmail.com
+DUNKIN',developers,D - opening a location,OK,Beasley,Incorporated,Beasley Technology Incorporated,geoff@dunkintheatre.com,,,,OK Beasley Technology Incorporated geoff@dunkintheatre.com
+DUNKIN',developers,D - opening a location,TN,,,,cnifong@caplp.com,,,,TN CAPL RETAIL LLC cnifong@caplp.com
+DUNKIN',developers,D - opening a location,TX,,,,paneshpatel@gmail.com,,,,TX PSMMSM Texas Ventures LLC paneshpatel@gmail.com
+DUNKIN',developers,D - opening a location,TX,,,,ahabib@zjgroup.net,,,,"TX Sun City Dev, LLC ahabib@zjgroup.net"
+DUNKIN',developers,D - opening a location,,,,,joe.cotton@loves.com,,,,"US Love's Travel Stops & Country Stores, Inc. joe.cotton@loves.com"
+DUNKIN',developers,D - opening a location,UT,,,,shazadsheikh@gmail.com,,,,"UT Dunk Stg, LLC shazadsheikh@gmail.com"
+DUNKIN',developers,D - opening a location,WV,WV,Mault,WV Darren Mault,d_mault@yahoo.com,,,,WV Darren Mault d_mault@yahoo.com
+DUNKIN',developers,D - opening a location,AZ,,,,kang.eugene89@gmail.com,,,,"AZ PAGE OIL, INC kang.eugene89@gmail.com"
+DUNKIN',developers,D - opening a location,CO,,,,bhavesh356patel@gmail.com,,,,CO NARMADE INC bhavesh356patel@gmail.com
+DUNKIN',developers,D - opening a location,GA,,,,navnit.patel@qsrgroup.net,,,,GA Middle GA Donuts LLC Navnit.patel@qsrgroup.net
+DUNKIN',developers,D - opening a location,LA,,,,nainajinnah@yahoo.com,,,,LA Aakash Management Company LLC. nainajinnah@yahoo.com
+DUNKIN',developers,D - opening a location,MI,,,,schowdari@empirehg.com,,,,MI SAI Empire Group LLC schowdari@empirehg.com
+DUNKIN',developers,D - opening a location,WI,,,,salsakerdd@gmail.com,,,,"MI, WI Tmart Operations I, LLC salsakerdd@gmail.com"
+DUNKIN',developers,D - opening a location,TX,,,,pspfranchising@gmail.com,,,,"TX PSP Franchising, LLC pspfranchising@gmail.com"
+DUNKIN',transfers,D - opening a location,CT,,,,carlos1568@cox.net,,,,"3 Joaquim Freitas, James Freitas Enfield CT Carlos1568@cox.net"
+DUNKIN',transfers,D - opening a location,FL,,,,charles@udonuts.com,,,,20 Mark Cafua Davie FL CHARLES@UDONUTS.COM
+DUNKIN',transfers,D - opening a location,FL,,,,jsousadd@aol.com,,,,2 Michael Koroghlian Deerfield Beach FL jsousadd@aol.com
+DUNKIN',transfers,D - opening a location,FL,,,,armandaamaral@yahoo.com,,,,1 Valter Amaral Jacksonville Beach FL armandaamaral@yahoo.com
+DUNKIN',transfers,D - opening a location,FL,,,,srubiano@rubianoholdings.com,,,,1 Steven Rubiano Tequesta FL srubiano@rubianoholdings.com
+DUNKIN',transfers,D - opening a location,MA,River,MA,River MA,cmello1677@aol.com,,,,10 Robert Mongeon Fall River MA cmello1677@aol.com
+DUNKIN',transfers,D - opening a location,MA,Gaspar,MA,Gaspar Mattapan MA,agaspar@gasparco.com,,,,1 Adrian Gaspar Mattapan MA agaspar@gasparco.com
+DUNKIN',transfers,D - opening a location,MA,Sardinha,MA,Sardinha Newburyport MA,manuelluissardinha@hotmail.com,,,,3 Sardinha Newburyport MA manuelluissardinha@hotmail.com
+DUNKIN',transfers,D - opening a location,MA,Couto,MA,Couto Peabody MA,bobcdonut@aol.com,,,,1 Joao Couto Peabody MA bobcdonut@aol.com
+DUNKIN',transfers,D - opening a location,MA,Carvalho,MA,Carvalho Quincy MA,octare@aol.com,,,,"4 Victor Carvalho, Octavio Carvalho Quincy MA octare@aol.com"
+DUNKIN',transfers,D - opening a location,MA,Marino,MA,Marino Revere MA,donutlou@gmail.com,,,,3 Christopher Marino Revere MA donutlou@gmail.com
+DUNKIN',transfers,D - opening a location,NH,Travassos,NH,Travassos Derry NH,pourman1@aol.com,,,,"5 Jason Travassos, Mark Travassos, Brandon Travassos Derry NH pourman1@aol.com"
+DUNKIN',transfers,D - opening a location,NH,Jr,NH,Jr Littleton NH,helgor1@comcast.net,,,,4 Richard Albert Jr Littleton NH helgor1@comcast.net
+DUNKIN',transfers,D - opening a location,NJ,Biazzo,NJ,Biazzo Bloomfield NJ,biazzo@comcast.net,,,,1 Salvatore Biazzo & Barbara Biazzo Bloomfield NJ biazzo@comcast.net
+DUNKIN',transfers,D - opening a location,NJ,Kioumji,NJ,Kioumji Wallington NJ,wwwedyta@aol.com,,,,1 Wael Kioumji Wallington NJ wwwedyta@aol.com
+DUNKIN',transfers,D - opening a location,NY,Setauket,NY,Setauket NY,jell104563@aol.com,,,,1 John Elliott East Setauket NY jell104563@aol.com
+DUNKIN',transfers,D - opening a location,NY,Patel,NY,Patel Tonawanda NY,andrew.hasson@dunkinbrands.com,,,,11 Nishit Patel & Umesh Patel Tonawanda NY Andrew.Hasson@dunkinbrands.com
+DUNKIN',transfers,D - opening a location,PA,Rao,PA,Rao Bethlehem PA,jnnrz@rcn.com,,,,1 Mital Rao Bethlehem PA jnnrz@rcn.com
+DUNKIN',transfers,D - opening a location,PA,Bower,PA,Bower Lewisburg PA,groveburg@aol.com,,,,8 Michael Bower Lewisburg PA groveburg@aol.com
+DUNKIN',transfers,D - opening a location,RI,Zwiener,RI,Zwiener Cranston RI,shoeandmax@cs.com,,,,1 George N. Zwiener Cranston RI shoeandmax@cs.com
+DUNKIN',transfers,D - opening a location,RI,Andrade,RI,Andrade Middletown RI,shadyandrade@comcast.net,,,,9 Andrade Middletown RI shadyandrade@comcast.net
+DUNKIN',transfers,D - opening a location,RI,Pawtucket,RI,Pawtucket RI,fvieira@cox.net,,,,1 Pawtucket RI Fvieira@cox.net
+DUNKIN',transfers,D - opening a location,TN,Laskaris,TN,Laskaris Shelby TN,ayselm@gmail.com,,,,4 James Laskaris Shelby TN ayselm@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,kahala.training@mtygroup.com,,,,"kahala.training@mtygroup.com. Upon such request, a hard copy of the Operations Manual will"
+COLD STONE CREAMERY,transfers,D - opening a location,KY,Louisville,KY,Louisville KY,k_alee01@yahoo.com,,,,"Kamilia, LLC Eric Tan,Kami Tan Louisville KY k_alee01@yahoo.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,tan_coldstone@mw.twcbc.com,,,,tan_coldstone@mw.twcbc.com
+COLD STONE CREAMERY,signed_not_open,D - opening a location,TX,Ankita,TX,Ankita The TX,anki_5226@hotmail.com,,1,,"Mehta, Ankita et. al. Ankita The TX anki_5226@hotmail.com,sarjo"
+COLD STONE CREAMERY,signed_not_open,D - opening a location,,,,,o1976@hotmail.com,,1,,"Mehta,Dharmesh.Meht Colony o1976@hotmail.com,hkmodi85"
+COLD STONE CREAMERY,signed_not_open,D - opening a location,,Hiralal,il.com,Hiralal il.com,coldstone2108@gmail.co,,1,,"Bhatt,Kamlesh Hiralal il.com,coldstone2108@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,us.leases@mtygroup.com,,,,Email: us.leases@mtygroup.com
+COLD STONE CREAMERY,transfers,D - opening a location,,Card,at,Card Team at,grp.us.az.gifts@mtygroup.com,,,,Contact the Gift Card Team at grp.us.az.gifts@mtygroup.com with any general questions.
+COLD STONE CREAMERY,transfers,D - opening a location,,replenishment,contact,replenishment please contact,grp.us.az.gifts@mtygroup.com,,,,"If you need assistance with replenishment, please contact grp.us.az.gifts@mtygroup.com."
+COLD STONE CREAMERY,transfers,D - opening a location,AL,Pradipkumar.Pat,AL,Pradipkumar.Pat Auburn AL,dip1micro@gmail.com,,,,HPK Pradipkumar.Pat Auburn AL dip1micro@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ntha531@gmail.com,,,,ne ntha531@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,AZ,Palak,AZ,Palak Phoenix AZ,parikhjinal@gmail.com,,,,Rajkrupa LLC Palak Phoenix AZ parikhjinal@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,AZ,Srinivas.Yedida,AZ,Srinivas.Yedida Scottsdale AZ,kalyanys@gmail.com,,,,"Yedida, Srinivas Srinivas.Yedida Scottsdale AZ kalyanys@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,AZ,Nashib.Patel,AZ,Nashib.Patel Verrado AZ,npatel613@yahoo.co,,,,"Patel, Nashib Nashib.Patel Verrado AZ npatel613@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,hatta10@gmail.com,,,,Chatta hatta10@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,CA,,,,arco42519@gmail.co,,,,Happy Foods Brinderjit 2160 Grass Auburn CA 95603 916-616- arco42519@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,CA,Hans,CA,Hans Mountain CA,s_hans@hotmail.com,,,,CSC Mountain Sandeep Hans Mountain CA s_hans@hotmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,CA,,,,ksurmeet@hotmail.co,,,,PB 02 GROUP Surmeet.Sandh 16722 Lathrop CA 95330 (847) ksurmeet@hotmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,CA,Jonah.Love,CA,Jonah.Love Beaumont CA,jonahjlove@gmail.com,,,,"Love, Jonah Jonah.Love Beaumont CA jonahjlove@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,CA,Winchester,CA,Winchester CA,kgravatt123@gmail.co,,,,"Gravatt, Katie Katie.Gravatt,Au Winchester CA kgravatt123@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,CA,,,,samsfo@hotmail.com,,,,"Sadiq Sajjad.Ahmad,A 5055 Main American CA 94503 (510) samsfo@hotmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,asifasfo@hotmail.com,,,,Corporation Inc. sifa.Ahmad St Canyon 691-7133 asifasfo@hotmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,CA,,,,sf.coldstone@gmail.co,,,,RAHIMI ICE Shakaib.Rahimi 2737 San CA 94133 5102741 sf.coldstone@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,CA,Sukhdeep.Dham,CA,Sukhdeep.Dham Concord CA,sk.sarkaria@gmail.co,,,,Sarkaria Group Sukhdeep.Dham Concord CA sk.sarkaria@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,CA,Mohammad.Asi,CA,Mohammad.Asi Placentia CA,anz6875@hotmail.co,,,,"Asim, Mohammad.Asi Placentia CA anz6875@hotmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,CT,,,,sahilsheikh@me.com,,,,"Sheikh, Sahil Sahil.Sheikh,Ta Norwalk CT sahilsheikh@me.com,t"
+COLD STONE CREAMERY,transfers,D - opening a location,DC,Ul,DC,Ul Washington DC,saifshah77@gmail.co,,,,"Shah, S. &amp; Syed Saif Ul Washington DC saifshah77@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,DE,Middletown,DE,Middletown DE,csc23962@gmail.com,,,,"Pooja Ranjit Ranjit.Jangam,P Middletown DE csc23962@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,ehabhosny@msn.com,,,,Large Capital Ehab.Hosny TBD Orlando FL 813-220- ehabhosny@msn.com
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,djpatel_in@yahoo.co,,,,"Lutz Creamery Deepal.Patel,Jit TBD Lutz FL 508-345- djpatel_in@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,deeya04@yahoo.co,,,,"Inc endra.Patel 1117 m,deeya04@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,disciplecf64@gmail.co,,,,"DOLAN Edward.Dolan,J TBD Port Saint FL (561) disciplecf64@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,NE,,,,mramatally@yahoo.co,,,,"Unus Zabelle, Inc Michelle.Ramata 1422 NE Homestead FL 33033 (786) mramatally@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,jdavis@dhcmgmt.com,,,,"DHC Ventures, Joshua Atlantic FL jdavis@dhcmgmt.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,adavis@dhcmgmt.co,,,,"LLC Davis,Amber Beach adavis@dhcmgmt.co"
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,rick.nadal@gmail.com,,,,"Nadal, Ricardo Ricardo.Nadal Miami FL rick.nadal@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,psm19154@gmail.co,,,,"Dewitt Holdings, Ryan.Dewitt Clermont FL PSM19154@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,vijay@dattanicorp.com,,,,Dattani Sarasota Vijay.Dattani Cocoa FL vijay@dattanicorp.com
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,meetkc97@gmail.com,,,,"Patel, S. and Meet Zephyrhills FL meetkc97@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,FL,,,,swhyte254@gmail.co,,,,"DSKNA Shadae.Walker, 13851 Naples FL 34120 (239) swhyte254@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,GA,Tanvirhusain.Mo,GA,Tanvirhusain.Mo Peachtree GA,tanvir110@yahoo.com,,,,"Momin, T. Tanvirhusain.Mo Peachtree GA tanvir110@yahoo.com"
+COLD STONE CREAMERY,transfers,D - opening a location,GA,Ravi..Patel,GA,Ravi..Patel Carrollton GA,rpak_951@yahoo.com,,,,"Patel, Ravi Ravi..Patel. Carrollton GA rpak_951@yahoo.com"
+COLD STONE CREAMERY,transfers,D - opening a location,GA,Pooler,GA,Pooler GA,jessicajaffie@gmail.co,,,,"Zaken, J &amp; L Jessica.Zaken,Li Pooler GA jessicajaffie@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,GA,Shimit.Soumithr,GA,Shimit.Soumithr Athens GA,shimitsm@gmail.com,,,,"3ZIGNS LLC Shimit.Soumithr Athens GA shimitsm@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,anuprn@gmail.com,,,,"an,Anup.Nair,Vi anuprn@gmail.com,VI"
+COLD STONE CREAMERY,transfers,D - opening a location,GA,,,,gt6833b@gmail.com,,,,"Zalam Mun Z, Jimmy.Chowdhu 720 Dacula Dacula GA 30044 gt6833b@gmail.com,c"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ury892@outlook.com,,,,Chowdhury ury892@outlook.com
+COLD STONE CREAMERY,transfers,D - opening a location,GA,,,,amit5985@gmail.com,,,,"TAM DESSERT Amit.K.Patel,Ra 3330 Cobb Acworth GA 30101 (732) amit5985@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,rauhataki@gmail.com,,,,"DELIGHTS LLC uha.Momin,Mitul Pkwy NW 791-6264 rauhataki@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,mitul.tibco@gmail.com,,,,kumar.Patel mitul.tibco@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,IL,,,,az@alaqmarinc.com,,,,"Alaqmar, Inc. Ahmed Schaumburg IL 6303304 az@alaqmarinc.com,y"
+COLD STONE CREAMERY,transfers,D - opening a location,IL,,,,patelg1992@gmail.co,,,,PIHU LLC Gaurav.Patel 1122 Collinsville IL 62234 (731) patelg1992@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,IL,,,,smusuku@gmail.com,,,,"Little Green Suman.Musuku, 2942 US Oswego IL 60543 (813) smusuku@gmail.com,I"
+COLD STONE CREAMERY,transfers,D - opening a location,IL,Brook,IL,Brook IL,smusuku@gmail.com,,,,"Little Green Suman.Musuku, Oak Brook IL smusuku@gmail.com,I"
+COLD STONE CREAMERY,transfers,D - opening a location,IN,,,,asrak2566@gmail.co,,,,"BLOOMINGTON Asra.Khan,Dinu 228 South Bloomington IN 47401 (224) asrak2566@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,KY,,,,larryx183@aol.com,,,,"JEN'S SCOOPS Larry.Hurt,Jennif 120 Turner Lexington KY 40508 larryx183@aol.com,Je"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,nharris83@gmail.com,,,,LLC er.Harris Commons nharris83@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,KY,,,,alok23785@gmail.co,,,,"Patel, A. &amp; Alok.Patel,Mamt 11340 Mount KY 40047 (708) alok23785@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,KY,,,,ahmadjor@gmail.com,,,,"GOLD STONE Ahmad.Almasar 910 N Dixie Elizabethtow KY 42701 ahmadjor@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ghassango@yahoo.co,,,,"AN LLC weh,Ghassan.O Avenue n ghassango@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,KY,,,,hvp2010@yahoo.com,,,,"DEV BROTHERS Hardik.Patel,Priy 5315 Cold KY 41706 hvp2010@yahoo.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,al.Patel,Springs,al.Patel Alexandria Springs,priyal_313@yahoo.co,,,,LLC al.Patel Alexandria Springs priyal_313@yahoo.co
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Vandana,MD,Vandana Bethesda MD,vpatel211@yahoo.co,,,,"Patel, V., Patel, Vandana Bethesda MD vpatel211@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,MD,City,MD,City MD,yrsreddy@gmail.com,,,,"Nutalapati et al Rajasekhar.Yara Ellicott City MD yrsreddy@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,v.vadlapatla@gmail.co,,,,"mala,Veerabhad v.vadlapatla@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ud@yahoo.com,,,,S. ud ud@yahoo.com
+COLD STONE CREAMERY,transfers,D - opening a location,MD,,,,keyur_95@hotmail.co,,,,"Best Creamery Kalpesh..Patel,K 3738 Aberdeen MD 21001 (443) keyur_95@hotmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ala813@gmail.com,,,,pala wn Pike ala813@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Waheed.Chano,MD,Waheed.Chano Hagerstown MD,waheedc@gmail.com,,,,"Akas Foods LLC Waheed.Chano, Hagerstown MD waheedc@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,qasim.sahi@yahoo.co,,,,Muhammad.Bilal qasim.sahi@yahoo.co
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Waheed.Chano,MD,Waheed.Chano Fulton MD,waheedc@gmail.com,,,,"Chano, W., Bilal, Waheed.Chano, Fulton MD waheedc@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,Sherazi,Muhammad.Bilal,Sherazi Muhammad.Bilal,qasim.sahi@yahoo.co,,,,"M and Sherazi, Muhammad.Bilal qasim.sahi@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Waheed.Chano,MD,Waheed.Chano Potomac MD,waheedc@gmail.com,,,,"Chano, W., Bilal, Waheed.Chano, Potomac MD waheedc@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Anuradha.Chigul,MD,Anuradha.Chigul Pasadena MD,c.anu2801@gmail.co,,,,"Gidigi, S. &amp; Anuradha.Chigul Pasadena MD c.anu2801@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Sowjanya,MD,Sowjanya Baltimore MD,savvy.1203@gmail.co,,,,CREAM &amp; Sowjanya Baltimore MD savvy.1203@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Swathi.Kudithipu,MD,Swathi.Kudithipu Dundalk MD,ksgokhale@gmail.com,,,,CREAM &amp; Swathi.Kudithipu Dundalk MD ksgokhale@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,savvy.1203@gmail.co,,,,"CONE di,Sowjanya ,savvy.1203@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Prince.Van-,MD,Prince.Van- Upper MD,vanpgh@gmail.com,,,,"VANP LLC Prince.Van- Upper MD vanpgh@gmail.com,h"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ettyb2003@yahoo.co,,,,"Segbefia,Henriet Marlboro ettyb2003@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,MD,Arivudainambi.P,MD,Arivudainambi.P Greenbelt MD,nambi777@gmail.com,,,,VISHNU Arivudainambi.P Greenbelt MD nambi777@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,821@gmail.com,,,,ajan.Sivasubira 821@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,NC,Padmavathi.Pall,NC,Padmavathi.Pall Raleigh NC,ppallela@gmail.com,,,,"Pallela, P. &amp; Padmavathi.Pall Raleigh NC ppallela@gmail.com,s"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,vpallela@gmail.com,,,,"V. ela,Venkata.Pall vpallela@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NC,,,,jahangeer@gmail.com,,,,"SPIK LLC Javed.Shaik,Pra 1016g Knightdale NC 27545 (732) jahangeer@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NC,Mohammed.Kal,NC,Mohammed.Kal Durham NC,kaleemsha@gmail.co,,,,SPIK LLC Mohammed.Kal Durham NC kaleemsha@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,hi11@gmail.com,,,,Cmns Dr hi11@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,jdsg@suddenlink.net,,,,"Griffin,Johneiqu t,jdsg@suddenlink.net"
+COLD STONE CREAMERY,transfers,D - opening a location,NC,Fayetteville,NC,Fayetteville NC,lparks14@gmail.com,,,,"Latonia &amp; King.Parks,Lato Fayetteville NC lparks14@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,NC,Srinivasa.Bodasi,NC,Srinivasa.Bodasi Matthews NC,sreevas.b@gmail.com,,,,"Bodasingu, S. Srinivasa.Bodasi Matthews NC sreevas.b@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,,al,com,al Brian.Heimbouc com,bjh@nebmail.co,,,,"et al ,Brian.Heimbouc com,bjh@nebmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ley@gmail.com,,,,"Heimbouch,Jan ley@gmail.com,dianth"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,a922@yahoo.com,,,,"e a922@yahoo.com,gra"
+COLD STONE CREAMERY,transfers,D - opening a location,NE,,,,sjd2602@gmail.com,,,,"Patel, Jagadish Jagadish.Patel 15602 Bennington NE 68007 sjd2602@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,kuditi@gmail.com,,,,i kuditi@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,NJ,,,,saxonomy@gmail.com,,,,ZIOAU Adewole.Adefe 2000 Deptford NJ 08096 (973) saxonomy@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,baadefemi@gmail.co,,,,"DELIGHTS LLC mi,Adebusola.A Clements 979-1493 ,baadefemi@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,NM,Hobbs,NM,Hobbs NM,heather@zebaslaw.co,,,,"Zebas, Heather Heather.Zebas,J Hobbs NM heather@zebaslaw.co"
+COLD STONE CREAMERY,transfers,D - opening a location,NV,Vegas,NV,Vegas NV,criselda5254@att.net,,,,"Diaz, Criselda Criselda Diaz Las Vegas NV criselda5254@att.net"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,0ny@aol.com,,,,Mahmud 0ny@aol.com
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Kumar,NY,Kumar Brooklyn NY,bipul_81@yahoo.com,,,,"Saha, Bipul Bipul Kumar Brooklyn NY bipul_81@yahoo.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Kumar,NY,Kumar Plainview NY,bipul_81@yahoo.com,,,,"Saha, Bipul Bipul Kumar Plainview NY bipul_81@yahoo.com"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,sc@gmail.com,,,,"Blaise,Alyssa sc@gmail.com,lyssan"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,moni@gmail.com,,,,Harding moni@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Rizvi,NY,Rizvi Bronx NY,sydrzv@hotmail.com,,,,"Rizvi, Syed Syed Rizvi Bronx NY sydrzv@hotmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Alyssa,NY,Alyssa Brownsville NY,lyssanmoni@gmail.co,,,,"Harding, Blaise Alyssa Brownsville NY lyssanmoni@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,harding@gmail.com,,,,"n harding@gmail.com,ic"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Mirza.Rauf,NY,Mirza.Rauf Melville NY,raffyus@outlook.com,,,,"Rauf, Mirza Mirza.Rauf Melville NY raffyus@outlook.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Brook,NY,Brook NY,aamarpal@hotmail.co,,,,"Grewal, Amarpal Amarpal.Grewal Stony Brook NY aamarpal@hotmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,MD..Rahman,NY,MD..Rahman Manhattan NY,sazdar1@gmail.com,,,,WAYLAND MD..Rahman Manhattan NY sazdar1@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Mirza.Rauf,NY,Mirza.Rauf Bayshore NY,raffyus@outlook.com,,,,"Rauf, Mirza Mirza.Rauf Bayshore NY raffyus@outlook.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Irslan.Ahmad,NY,Irslan.Ahmad Huntington NY,irslan@wirelesshs.net,,,,"Ahmad, Irslan Irslan.Ahmad Huntington NY irslan@wirelesshs.net"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Murry,NY,Murry Hill NY,alirazai@aol.com,,,,"Razai, Mohammed Ali Murry Hill NY alirazai@aol.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,,,,alirazai@aol.com,,,,"Razai, Mohammed Ali New York NY 917-291- alirazai@aol.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,,,,shwets00@gmail.com,,,,"RS DOWNTOWN Sweta New York NY (917) shwets00@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,mi@gmail.com,,,,"Dhami,Sunbal mi@gmail.com,sunbal"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,0923@gmail.com,,,,Qureshi 0923@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,NY,,,,venuchad@gmail.com,,,,FROSTY Venu.Chadalava 309 Clifton Clifton Park NY 12065 (518) venuchad@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Ardsley,NY,Ardsley NY,adntar@gmail.com,,,,"Chaudhary, U. Adnan.Tahir,Us Ardsley NY adntar@gmail.com,us"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Bensonhurst,NY,Bensonhurst NY,usmanghori@gmail.co,,,,"Ghori, U. &amp; Usman.Ghori,U Bensonhurst NY usmanghori@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,mar,m,mar Khan m,csc23771@gmail.co,,,,"Khan, U. mar Khan m,csc23771@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Ridge,NY,Ridge NY,usmanghori@gmail.co,,,,"Ghori, U. &amp; Usman.Ghori,U Bay Ridge NY usmanghori@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Basit,NY,Basit Baldwin NY,nylicsc@gmail.com,,,,"Basit, Rizwan Rizwan Basit Baldwin NY nylicsc@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Basit,NY,Basit South NY,nylicsc@gmail.com,,,,"Basit, Rizwan Rizwan Basit South NY nylicsc@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Park,NY,Park NY,rooftopbenr@gmail.co,,,,BENR Zuley.Rodriguez Ozone Park NY rooftopbenr@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,NY,,,,irslan@wirelesshs.net,,,,"Ahmad, Irslan Irslan.Ahmad 999 Shriley NY 11967 irslan@wirelesshs.net"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ny@aol.com,,,,"Mahmud,Waliul ny@aol.com,beaccou"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ntant09@yahoo.com,,,,Chowdhury ntant09@yahoo.com
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Zahir,NY,Zahir Richmond NY,zam2000ny@aol.com,,,,"Ahmed, D. et al Zahir Richmond NY zam2000ny@aol.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,khwaja@outlook.com,,,,"Ahmed,Arshad khwaja@outlook.com"
+COLD STONE CREAMERY,transfers,D - opening a location,NY,Kofi.Adjei,NY,Kofi.Adjei Poughkeeps NY,adjeibk@gmail.com,,,,ELLIA HEALTH Kofi.Adjei Poughkeeps NY adjeibk@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,OH,,,,rsequityllc@gmail.com,,,,RS EQUITY LLC Sahithya.Chitta 5780 N Columbus OH 43230 rsequityllc@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,rooq.Jan,om,rooq.Jan Chester om,faqjan@gmail.com,,,,"Associates LLC rooq.Jan Chester om,faqjan@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,PA,Udit.Patel,PA,Udit.Patel Allentown PA,uditmpatel@gmail.co,,,,"Patel, Udit Udit.Patel Allentown PA uditmpatel@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,21@gmail.com,,,,LLC 21@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,PA,Hershey,PA,Hershey PA,zalmaypk@yahoo.com,,,,"Zulqarnain Nasir; Zeeshan.Ali,Zul Hershey PA zalmaypk@yahoo.com"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,znaseer@hotmail.co,,,,"Zeeshan Ali qarnain.Nasir ,znaseer@hotmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,do@icloud.com,,,,"&amp; Lopez uillo,Jose.Lopez, do@icloud.com,karina"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ago@gmail.com,,,,ago@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,SC,,,,khyati712@gmail.com,,,,"Monty17 LLC Khyatiben.Patel, 1140 Indian Land SC 29707 (516) khyati712@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,avi@yahoo.com,,,,Ponnekanti Road avi@yahoo.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,2108@gmail.com,,,,Hiralal 2108@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Srinivasula.Satr,TX,Srinivasula.Satr Richardson TX,ssatrasa@gmail.com,,,,"Satrasala, S. Srinivasula.Satr Richardson TX ssatrasa@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Vijayabalan.Bab,TX,Vijayabalan.Bab Denton TX,vbabu4620@gmail.co,,,,DAWNTODUSK Vijayabalan.Bab Denton TX vbabu4620@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Vijayabalan.Bab,TX,Vijayabalan.Bab Garland TX,vbabu4620@gmail.co,,,,DAWNTODUSK Vijayabalan.Bab Garland TX vbabu4620@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Vijayabalan.Bab,TX,Vijayabalan.Bab Temple TX,vbabu4620@gmail.co,,,,DAWNTODUSK Vijayabalan.Bab Temple TX vbabu4620@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ta.katikala@gmail.com,,,,&amp; Vinay.Calyampo ta.katikala@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,rheycsc@gmail.com,,,,"Calyampoodni, V ondi ,rheycsc@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,lc@gmail.com,,,,"al.Vubbara,Tiru. lc@gmail.com,chilkatir"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,path@hotmail.com,,,,Chilka path@hotmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Waxahachie,TX,Waxahachie TX,almcattle@yahoo.com,,,,"Melo, M., Melo, Lanette.Melo,Alv Waxahachie TX almcattle@yahoo.com"
+COLD STONE CREAMERY,transfers,D - opening a location,,C,et,C Melo et,coltcattle@yahoo.co,,,,"C. Melo et,coltcattle@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Antonio,TX,Antonio TX,jsjadour@gmail.com,,,,MJSJS LLC Jasvinder.Singh San Antonio TX jsjadour@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,en@gmail.com,,,,"(""Leo"") Moreno en@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Kyle,TX,Kyle TX,venkattavva@gmail.co,,,,"ARAV CS LLC Chinna.Tavva,Vi Kyle TX venkattavva@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,jay.Mesala,m,jay.Mesala m,vjmesala@gmail.co,,,,"jay.Mesala m,vjmesala@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,,,,venkattavva@gmail.co,,,,"ARAV CS LLC Chinna.Tavva,Vi Hutto TX (713) venkattavva@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,vjmesala@gmail.co,,,,"jay.Mesala 376-4156 m,vjmesala@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,,,,harryr2050@gmail.co,,,,Polar Cold LLC Harsimrandeep. 1200 Fort Worth TX 76123 harryr2050@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,grandprairie@gmail.co,,,,la grandprairie@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Frisco,TX,Frisco TX,rheycsc@gmail.com,,,,"Vubbara, V., Vinay.Calyampo North Frisco TX rheycsc@gmail.com,c"
+COLD STONE CREAMERY,transfers,D - opening a location,,Calyampoodni,bbara,Calyampoodni V bbara,osperllc@gmail.com,,,,"Calyampoodni, V bbara osperllc@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,,,,spaturi81@gmail.com,,,,"S4SAVOR Srinivas.Paturi,S 220 Adams Weatherford TX 76086 (302) spaturi81@gmail.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Anteneh.Abera,TX,Anteneh.Abera Wylie TX,anteneh.aa@gmail.co,,,,"Abera, Anteneh Anteneh.Abera Wylie TX anteneh.aa@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Nagesh.Meesal,TX,Nagesh.Meesal Lewisville TX,nageshmpn@gmail.co,,,,AKSHKAL Nagesh.Meesal Lewisville TX nageshmpn@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Vinay.Calyampo,TX,Vinay.Calyampo Austin TX,rheycsc@gmail.com,,,,Vinay Vinay.Calyampo Austin TX rheycsc@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,Calyampoodni,kala,Calyampoodni V kala,a.katikala@gmail.com,,,,"Calyampoodni, V kala a.katikala@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,TX,Ridham.Bhatt,TX,Ridham.Bhatt Lavon TX,bhattridham@gmail.co,,,,"Bhatt, Ridham Ridham.Bhatt Lavon TX bhattridham@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,VA,Sudha.Gorantla,VA,Sudha.Gorantla Chantilly VA,narra.sudha@gmail.co,,,,"Kennvi LLC Sudha.Gorantla, Chantilly VA narra.sudha@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,VA,Dumries,VA,Dumries VA,pprakash890@aol.co,,,,"Patel, Prakash Prakash.Patel,S Dumries VA pprakash890@aol.co"
+COLD STONE CREAMERY,transfers,D - opening a location,VA,Mohammad,VA,Mohammad Vienna VA,rsubway@yahoo.com,,,,"Mohammad Mohammad Vienna VA rsubway@yahoo.com,"
+COLD STONE CREAMERY,transfers,D - opening a location,VA,Mohammad.Hoq,VA,Mohammad.Hoq Richmond VA,amin1990@gmail.com,,,,"Elite Creamery, Mohammad.Hoq Richmond VA amin1990@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,tutullaizu4@gmail.co,,,,"Inc. ue,Mohammed ,tutullaizu4@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,zia_str@hotmail.co,,,,"Haque,Ziaur m,zia_str@hotmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,VA,Brijeshkumar.Pr,VA,Brijeshkumar.Pr Purcellville VA,heybrij@gmail.com,,,,"Vitalbites LLC Brijeshkumar.Pr Purcellville VA heybrij@gmail.com,hir"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,enkpa@gmail.com,,,,"ajapati,Hirenku enkpa@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,VA,,,,almirza28@gmail.com,,,,"FARISHA LLC Al.Mirza,AKM.M 4917 Nine Richmond VA 23223 almirza28@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,WA,,,,jotytakhar@gmail.com,,,,"KINZ LLC Jarjot.Takhar,Kir 2560 Richland WA 99352 (509) jotytakhar@gmail.com"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,kinztakhar@gmail.co,,,,"andeep.Takhar Queensgat 876-1888 ,Kinztakhar@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,WI,Kongchan.Kit,WI,Kongchan.Kit Madison WI,kongchankit@gmail.co,,,,KONGCHAN KIT Kongchan.Kit Madison WI kongchankit@gmail.co
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,e911@gmail.com,,,,e911@gmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,delta0401g@gmail.co,,,,"Gassama, Sidiki Sidiki Gassama (240) delta0401g@gmail.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,znaseer@hotmail.com,,,,Zulqarnain Nasir; Zulqarnain.Nasir (717) znaseer@hotmail.com
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,zalmaypk@yahoo.co,,,,"Zeeshan Ali ,Zeeshan.Ali 339-7015 ,zalmaypk@yahoo.co"
+COLD STONE CREAMERY,transfers,D - opening a location,,,,,ca_montreal_main_fax@pwc.com,,,,"T.: +1 514 205 5000, F.: +1 514 876 1502, Fax to mail: ca_montreal_main_fax@pwc.com"
+DQ GRILL AND CHILL FRANCHISE,transfers,D - opening a location,,,,,samantha.krogfus@idq.com,,,,Samantha.krogfus@idq.com
+DQ GRILL AND CHILL FRANCHISE,transfers,D - opening a location,,via,at,via email at,contractadmin@partech.com,,,,"such change, they must notify PAR via email at contractadmin@partech.com or via telephone at 1-800-448-6505,"
+DQ GRILL AND CHILL FRANCHISE,transfers,D - opening a location,,,,,dqsupport@restaurantmagic.com,,,,Phone: 800.458.6895 – Email: dqsupport@restaurantmagic.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,AZ,,,,alkeshp77@hotmail.com,,1,,Bhargava and Patel LLC Mesa AZ 4806504624 Alkeshp77@hotmail.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,DE,,,,mark@wilsonbaker.com,,1,,Wilson Baker Inc Harrington DE 3026848569 mark@wilsonbaker.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,ID,,,,annelise.simonson@yahoo.com,,1,,Middleton Phillips LLC Middleton ID 5418087981 annelise.simonson@yahoo.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,IL,,,,cmcclaskey@keppleco.com,,1,,Peoria Ice Cream Company East Peoria IL 3096353870 cmcclaskey@keppleco.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,IL,,,,dhgrammfnc@comcast.net,,1,,FNC Restaurant Group LLC Volo IL 8479519430 DHGRAMMFNC@COMCAST.NET
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,KY,,,,pmanak73@yahoo.com,,1,,Food Solutions Management LLC Lexington KY 8596442558 pmanak73@yahoo.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,MD,,,,deepak@u-email.com,,1,,"Shrestha, Deepak K / Shrestha, Sunil Kumar / Shrestha, Indira Ijamsville MD 7038636115 deepak@u-email.com"
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,MI,,,,saifyousifjab@gmail.com,,1,,Eighty Two Hundred LLC Sterling Heights MI 3134785773 saifyousifjab@gmail.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,MI,,,,uticadq@yahoo.com,,1,,S & J Enterprises of Utica Inc Sterling Heights MI 5867394711 uticadq@yahoo.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,MN,,,,bill.kulesa@comcast.net,,1,,BKJ Operations LLC Lake Elmo MN 6512764787 bill.kulesa@comcast.net
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,MO,,,,smsinvestmentgroup01@gmail.com,,1,,SMS Investment Group LLC Perryville MO 5737680414 smsinvestmentgroup01@gmail.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,NE,,,,mwhitehead@u-stop.com,,1,,Whitehead Oil Company Tecumseh NE 4024353509 mwhitehead@u-stop.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,NV,,,,paulrajiv1@gmail.com,,1,,ARV Investments LLC Reno NV 9494224882 paulrajiv1@gmail.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,OH,,,,alimohammad226@gmail.com,,1,,Murad Food Service LLC Cincinnati OH 5139699379 alimohammad226@gmail.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,OH,,,,bburrow@campbelloil.com,,1,,Campbell Oil Company Massillon OH 3304182892 bburrow@campbelloil.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,OH,,,,toddhaidous@hotmail.com,,1,,Toledo Treats LLC Toledo OH 5176171955 toddhaidous@hotmail.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,OH,,,,keith@chambersmgt.us,,1,,Keep It Kool LLC Xenia OH 9373939571 keith@chambersmgt.us
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,SC,,,,chandler.shaw@dreamcone.com,,1,,Dream Cone LLC James Island SC 8473027832 chandler.shaw@dreamcone.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,SC,,,,henryatkins@atkinsproperties.com,,1,,Carolina G&C LLC Myrtle Beach SC 7046617950 henryatkins@atkinsproperties.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,WA,,,,rjssllc2020@gmail.com,,1,,Rjss LLC Kent WA 5102588590 Rjssllc2020@gmail.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,WI,,,,dghelani@yahoo.com,,1,,Shreeji Ventures LLC Franklin WI 6306243545 dghelani@yahoo.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,WI,,,,ap32309@gmail.com,,1,,Ditya Inc Janesville WI 2174600880 ap32309@gmail.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,TX,,,,everest_hiba@yahoo.com,,1,,Northern Restaurant Development LLC Cypress TX 8326463993 everest_hiba@yahoo.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,TX,,,,usherjt@gmail.com,,1,,"Mayfield, Nathaniel L / Mayfield, Virginia K Burleson TX 8174471033 usherjt@gmail.com"
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,TX,,,,singhasajib@yahoo.com,,1,,Commerce Foods LLC Commerce TX 2149346251 singhasajib@yahoo.com
+DQ GRILL AND CHILL FRANCHISE,signed_not_open,D - opening a location,TX,,,,cheetahjee@sbcglobal.net,,1,,IQRA Malik Inc Edna TX 2816306540 cheetahjee@sbcglobal.net
+PLANET SMOOTHIE,transfers,D - opening a location,AZ,Warren.Walc,AZ,Warren.Walc Lake AZ,vioc.gj@gmail.com,,,,"Walcher, Warren.Walc Lake AZ vioc.gj@gmail.com,dc"
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,walcher551@aol.com,,,,"W., D. her,Dustin.W Havasu walcher551@aol.com,s"
+PLANET SMOOTHIE,transfers,D - opening a location,FL,,,,sattal@gmail.com,,,,"Suresh Attal Suresh.Attal, Trinity FL 917-723- sattal@gmail.com,neh"
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,aattal@yahoo.com,,,,and Neha Neha.Attal 5668 aattal@yahoo.com
+PLANET SMOOTHIE,transfers,D - opening a location,FL,,,,aoson@ximithral.com,,,,XIMITHRAL Alan.Oson 281 West Ocoee FL 34761 40739522 aoson@ximithral.com
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,johnson@msn.com,,,,"VENTURES son,Keisha.T johnson@msn.com,kd"
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,moss99@gmail.com,,,,LLC eague moss99@gmail.com
+PLANET SMOOTHIE,transfers,D - opening a location,LA,,,,gurdipsingh@aol.com,,,,Gurkirpa Gurdip.Singh 1398 Baton LA 70806 281-639- gurdipsingh@aol.com
+PLANET SMOOTHIE,transfers,D - opening a location,MD,Mohammed,MD,Mohammed Columbia MD,mtariq2052@gmail.co,,,,"Tariq, Mohammed. Columbia MD mtariq2052@gmail.co"
+PLANET SMOOTHIE,transfers,D - opening a location,MD,Waheed.Cha,MD,Waheed.Cha Hagerstow MD,waheedc@gmail.com,,,,"Akas Foods Waheed.Cha Hagerstow MD waheedc@gmail.com,q"
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,asim.sahi@yahoo.com,,,,"LLC no,Muhamm n asim.sahi@yahoo.com,"
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,sherazi007@gmail.co,,,,"ad.Bilal,Syed sherazi007@gmail.co"
+PLANET SMOOTHIE,transfers,D - opening a location,MD,Waheed.Cha,MD,Waheed.Cha Fulton MD,waheedc@gmail.com,,,,"Chano, W., Waheed.Cha Fulton MD waheedc@gmail.com,q"
+PLANET SMOOTHIE,transfers,D - opening a location,MD,Waheed.Cha,MD,Waheed.Cha Potomoac MD,waheedc@gmail.com,,,,"Chano, W., Waheed.Cha Potomoac MD waheedc@gmail.com,q"
+PLANET SMOOTHIE,transfers,D - opening a location,NJ,,,,funrockaway@gmail.co,,,,DESSERT Gayan 65 Route Paramus NJ 07652 646-256- funrockaway@gmail.co
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,ondaatjie@gmail.co,,,,"DYNAMICS Ondaatjie,Ap 4 West 1756 m,ondaatjie@gmail.co"
+PLANET SMOOTHIE,transfers,D - opening a location,NY,,,,scottyev@aol.com,,,,Scott Scott.Wolstei TBD Westchest NY 718-496- scottyev@aol.com
+PLANET SMOOTHIE,transfers,D - opening a location,NY,,,,bfenner23@yahoo.com,,,,Richard Richard.Fen TBD Albany NY 518-821- bfenner23@yahoo.com
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,vi@yahoo.com,,,,LLC havi Notch vi@yahoo.com
+PLANET SMOOTHIE,transfers,D - opening a location,TX,,,,vbabu4620@gmail.co,,,,DAWNTOD Vijayabalan. 6561 Irving TX 76244 817-821- vbabu4620@gmail.co
+PLANET SMOOTHIE,transfers,D - opening a location,TX,San,TX,San TX,atahir75@yahoo.com,,,,SPRINGS Abida.Tahir 15698 San TX atahir75@yahoo.com
+PLANET SMOOTHIE,transfers,D - opening a location,TX,Jasvinder.Si,TX,Jasvinder.Si San TX,jsjadour@gmail.com,,,,MJSJS LLC Jasvinder.Si San TX jsjadour@gmail.com
+PLANET SMOOTHIE,transfers,D - opening a location,NE,,,,anushaj757@gmail.co,,,,ACS Anusha 805 NE Burleson TX 76028 anushaj757@gmail.co
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,masud.akm@yahoo.co,,,,LLC M.Masud Mile Road masud.akm@yahoo.co
+PLANET SMOOTHIE,transfers,D - opening a location,,,,,flocharavay@gmail.co,,,,GRC Florence.Ch 81781280 flocharavay@gmail.co
+7 BREW,signed_not_open,D - opening a location,,,,,delight7binquiry@gmail.com,,1,,delight7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,cotticoffee7binquiry@gmail.com,,1,,Cotticoffee7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,flynn7brewinquiry@flynn.com,,1,,Flynn7BrewInquiry@flynn.com
+7 BREW,signed_not_open,D - opening a location,,,,,sussexbrew7binquiry@gmail.com,,1,,sussexbrew7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,jmercaod@jairg.com,,1,,(formerly known jmercaod@jairg.com
+7 BREW,signed_not_open,D - opening a location,,,,,7bhawaii7binquiry@gmail.com,,1,,7bhawaii7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,brwstation7binquiry@gmail.com,,1,,Brwstation7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,highplainsbrew7binquiry@gmail.com,,1,,Territory) Highplainsbrew7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,tacholding7binquiry@gmail.com,,1,,tacholding7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,bostoninbrewins7binquiry@gmail.com,,1,,Bostoninbrewins7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,keubercoffeemn7binquiry@gmail.com,,1,,Keubercoffeemn7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,brew4youmn7binquiry@gmail.com,,1,,Brew4youmn7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,tl7brew@ceiweb.com,,1,,"Brew, LLC TL7Brew@ceiweb.com"
+7 BREW,signed_not_open,D - opening a location,,,,,bpeterson@desmarcorp.com,,1,,bpeterson@desmarcorp.com
+7 BREW,signed_not_open,D - opening a location,,,,,7belpaso7binquiry@gmail.com,,1,,7belpaso7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,7crewenterprises7binquiry@gmail.com,,1,,LLC (TX #3 7crewenterprises7binquiry@gmail.com
+7 BREW,signed_not_open,D - opening a location,,,,,gerrit@ikigairestaurants.com,,1,,gerrit@ikigairestaurants.com
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,,,,,andrew.chereck@bclplaw.com,,,,Email: andrew.chereck@bclplaw.com
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,,,,,jsonpark71@gmail.com,,,,jsonpark71@gmail.com
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,,,,,david.meyers@areas.com,,,,david.meyers@areas.com
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,,,,,tim.meyer@hmshost.com,,,,Tim.Meyer@hmshost.com
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,,,,,cindy.martin@compass-usa.com,,,,Cindy.Martin@compass-usa.com
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,CA,,,,katherine@bambuza.com,,,,"Bambuza OC Ventures, LLC Santa Ana CA 92707 katherine@bambuza.com"
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,CO,,,,alice.cheung@paradies-na.com,,,,"Paradies 9100 Pena Blvd, Concourse C Denver CO 80249 alice.cheung@paradies-na.com"
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,,,,,tran80nguyen@gmail.com,,,,tran80nguyen@gmail.com
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,NV,,,,degen-peter@aramark.com,,,,Aramark 4505 S. Maryland Pkwy. Las Vegas NV 89154 degen-peter@aramark.com
+The Coffee Bean & Tea Leaf,transfers,D - opening a location,CA,,,,kim.maldonado@cafebonappetit.com,,,,"Compass Group USA, Inc. 2900 Olympic Blvd. Santa Monica CA 90023 kim.maldonado@cafebonappetit.com"
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AL,,,,gphilpot64@yahoo.com,(850) 226-1060,1,,AL Orange Beach Greg Philpot (850) 226-1060 gphilpot64@yahoo.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,j.arnold@angrycrabshack.com,(602) 403-0439,1,,AZ Bell East Josh Arnold (602) 403-0439 j.arnold@angrycrabshack.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,w.gardner@angrycrabshack.com,(602) 910-0348,1,,AZ Casa Grande William Gardner (602) 910-0348 w.gardner@angrycrabshack.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,mattchew4@gmail.com,(480) 330-4005,1,,AZ East Tucson Matthew Prentice (480) 330-4005 mattchew4@gmail.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,j.novak@angrycrabshack.com,(520) 661-0823,1,,AZ Laveen Jason Novak (520) 661-0823 j.novak@angrycrabshack.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,h.woodward@angrycrabshack.com,(480) 408-6065,1,,AZ Prescott Heidi Woodward (480) 408-6065 h.woodward@angrycrabshack.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,mjtmailbox@gmail.com,(480) 276-8080,1,,AZ Scottsdale Michael Thiede (480) 276-8080 mjtmailbox@gmail.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,d.keyser@angrycrabshack.com,(602) 885-3323,1,,AZ Tempe Dave Keyser (602) 885-3323 d.keyser@angrycrabshack.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,r.lord@angrycrabshack.com,(602) 653-6979,1,,AZ Yuma Ramsay Lord (602) 653-6979 r.lord@angrycrabshack.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,ron.angrycrab@gmail.com,(480) 250-1692,1,,AZ North Mesa Ron Lou (480) 250-1692 Ron.angrycrab@gmail.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,GA,,,,ggreggbrown@yahoo.com,(678) 428-9896,1,,GA Atlanta Greg Brown (678) 428-9896 ggreggbrown@yahoo.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,NV,,,,angrycrabshack.henderson@gmail.com,(702) 812-0744,1,,NV Henderson Rick Lopez (702) 812-0744 angrycrabshack.henderson@gmail.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,,Harris,and,Harris and,robinharris@usa.com,,1,,Robin Harris and robinharris@usa.com;
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,,Sheral,Lavergne,Sheral Lavergne,cookielavergne@usa.com,,1,,Sheral Lavergne cookielavergne@usa.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,WA,,,,doc_jym@yahoo.com,(202) 207-6917,1,,WA Everett James Masse (202) 207-6917 doc_jym@yahoo.com
+ANGRY CRAB SHACK,signed_not_open,D - opening a location,AZ,,,,c_appiah74@yahoo.com,(480) 729-0938,1,,AZ Maricopa Collins Appiah (480) 729-0938 c_appiah74@yahoo.com
+U-Swirl Frozen Yogurt,transfers,D - opening a location,MN,,,,kknoff@hotmail.com,,,,"Knoff Kory Yogurt & Things, 1010 Central East Grand MN 56721 kknoff@hotmail.com"
+U-Swirl Frozen Yogurt,transfers,D - opening a location,MO,,,,icollins2411@gmail.co,,,,Collins Isaac 4853 Main Street Kansas City MO 64112 Icollins2411@gmail.co
+U-Swirl Frozen Yogurt,transfers,D - opening a location,NJ,,,,markaxe10@aol.com,,,,Axelrad Mark Mark Axe Yogurt 450 Union Hill Marlboro NJ 07751 Markaxe10@aol.com
+U-Swirl Frozen Yogurt,transfers,D - opening a location,NM,,,,allibird07@gmail.com,,,,Davis Shay and Fro Yo Buffalo 5150 E. Main Farmington NM 87402 Allibird07@gmail.com
+KAHALA COFFEE TRADERS,transfers,D - opening a location,NH,,,,nifer75@charter.net,,,,"GOOD QSR Jennifer 86 Merrimack NH 03054 (860) 377- nifer75@charter.net,g"
+KAHALA COFFEE TRADERS,transfers,D - opening a location,,,,,oodqsrllc@gmail.com,,,,"NH, LLC Esposito,Charle Premium 8519 oodqsrllc@gmail.com"
+Supreme Deli,transfers,D - opening a location,,,,,legal@gbcfoodservices.com,,,,Email: legal@gbcfoodservices.com
+Supreme Deli,transfers,D - opening a location,,,,,lisel.ramirez@gbcfoodservices.com,,,,Email: lisel.ramirez@gbcfoodservices.com
+DIRTY DOUGH COOKIES,transfers,D - opening a location,,,,,franchising@craveworthybrands.com,,,,Email: FRANCHISING@CRAVEWORTHYBRANDS.COM Email:_____________________
+DIRTY DOUGH COOKIES,transfers,D - opening a location,,,,,kmartin@fblglaw.com,,,,Email: KMARTIN@FBLGLAW.COM
+DIRTY DOUGH COOKIES,transfers,D - opening a location,,Franchisor,at,Franchisor at,franchising@craveworthybrands.com,,,,Franchise Agreement) inform the Franchisor at franchising@craveworthybrands.com;
+DIRTY DOUGH COOKIES,transfers,D - opening a location,,,,,info@highcountryfinance.com,(801) 696-7618,,,Tel: (801) 696-7618 Email: info@highcountryfinance.com
+DIRTY DOUGH COOKIES,transfers,D - opening a location,,,,,roxanne@highcountryfinance.com,,,,22:09:30 UTC (roxanne@highcountryfinance.com) from
+DIRTY DOUGH COOKIES,transfers,D - opening a location,,,,,ask.dfpi@dfpi.ca,,,,"ask.DFPI@dfpi.ca 1455 Frazee Road,"
+DIRTY DOUGH COOKIES,transfers,D - opening a location,,receipt,to,receipt to,franchise@craveworthybrands.com,,,,receipt to franchise@craveworthybrands.com.
+HARDEE'S (AA),transfers,D - opening a location,,,,,kolson@ckr.com,,,,"Attn: General Counsel, Email: kolson@ckr.com) with a copy to Franchise Legal Team"
+HARDEE'S (AA),transfers,D - opening a location,,,,,legal@ckr.com,,,,(Email:legal@ckr.com). Any party may designate a new address for notices by giving written notice of the
+HARDEE'S (AA),transfers,D - opening a location,,email,to,email directed to,staru@ckr.com,,,,accessible by email directed to StarU@CKR.com or to such other email address that may be designated by
+HARDEE'S (AA),transfers,D - opening a location,,,,,staracademy@ckr.com,,,,E-mail: staracademy@ckr.com
+HARDEE'S (AA),transfers,D - opening a location,,,,,restauranttechnology@ckr.com,,,,(Email: restauranttechnology@ckr.com). Any party may designate a new address for notices by giving written
+BUFFALO WILD WINGS,signed_not_open,D - opening a location,GA,,,,christyw@myfbsonline.org,,1,,"Kennesaw, GA 30144, telephone: 678-797-5160, email: christyw@myfbsonline.org, website:"
+BUFFALO WILD WINGS,signed_not_open,D - opening a location,,Consumer,Affairs,Consumer Affairs,,(866) 275-2677,1,,Toll Free: 1 (866) 275-2677 and Consumer Affairs
+BUFFALO WILD WINGS,developers,D - opening a location,FL,O'Neill,Greg,O'Neill Greg,greg.oneill@purplerockllc.com,,,,"FL O'Neill, Greg GREG.ONEILL@PURPLEROCKLLC.COM"
+BUFFALO WILD WINGS,developers,D - opening a location,,US,SODEXO,US SODEXO,jennifer.schmalz@sodexo.com,,,,US SODEXO JENNIFER.SCHMALZ@SODEXO.COM
+Hurts Donut Company (Unit),signed_not_open,D - opening a location,,,,,connor.grimes@cbiteam.com,,1,,connor.grimes@cbiteam.com
+Barrio Queen Restaurant,signed_not_open,D - opening a location,,,,,navi@3rnvgroup.com,,1,,navi@3rnvgroup.com
+Burger King,transfers,D - opening a location,,,,,emaust@rbi.com,,,,"Development, emaust@rbi.com. The Diligence Period may only be extended by mutual agreement"
+Burger King,transfers,D - opening a location,,,,,remodeldone@whopper.com,,,,"RemodelDone@Whopper.com, specifying the Restaurant (by BK#) and location. Such notification must be"
+Burger King,transfers,D - opening a location,,RTF,to,RTF Agreements to,gbsrequest@rbi.com,,,,copy of the executed RTF Agreements to GBSrequest@rbi.com. Franchisee shall pay the balance of the
+Burger King,transfers,D - opening a location,,Agreements,to,Agreements to,gbsrequest@rbi.com,,,,email a scanned copy of the executed RTF2 Agreements to GBSrequest@rbi.com. Franchisee shall pay the
+CANDY CLOUD,transfers,D - opening a location,,,,,tarawrage@candycloudcompany.com,,,,tarawrage@candycloudcompany.com.
+CANDY CLOUD,transfers,D - opening a location,,,,,cc4@candycloudcompany.com,,,,cc4@candycloudcompany.com
+CANDY CLOUD,transfers,D - opening a location,,,,,cc5@candycloudcompany.com,,,,cc5@candycloudcompany.com
+CANDY CLOUD,transfers,D - opening a location,,,,,cc6@candycloudcompany.com,,,,cc6@candycloudcompany.com
+CANDY CLOUD,transfers,D - opening a location,,,,,cc7@candycloudcompany.com,,,,cc7@candycloudcompany.com
+CANDY CLOUD,transfers,D - opening a location,,,,,cc8@candycloudcompany.com,,,,cc8@candycloudcompany.com
+CANDY CLOUD,transfers,D - opening a location,,,,,kevin@cloud9sips.com,,,,kevin@cloud9sips.com
+CANDY CLOUD,transfers,D - opening a location,,,,,scott@cloud9sips.com,,,,scott@cloud9sips.com
+CANDY CLOUD,transfers,D - opening a location,,,,,cc12@candycloudcompany.com,,,,cc12@candycloudcompany.com
+CANDY CLOUD,transfers,D - opening a location,,,,,cc13@candycloudcompany.com,,,,cc13@candycloudcompany.com
+"Church's, Church's Chicken and Church's Texas Chicken",transfers,D - opening a location,,,,,ogclegal@churchs.com,,,,(ogclegal@churchs.com). Any party may designate a new address for notices by giving written notice of
+"Church's, Church's Chicken and Church's Texas Chicken",transfers,D - opening a location,,,,,cprusher@churchs.com,,,,Via email: cprusher@churchs.com
+"Church's, Church's Chicken and Church's Texas Chicken",transfers,D - opening a location,,,,,ogc@churchs.com,,,,E-mail: OGC@churchs.com
+"Church's, Church's Chicken and Church's Texas Chicken",transfers,D - opening a location,,Lash,e-mail,Lash at e-mail,slash@churchs.com,,,,Please return to Steve Lash at e-mail slash@churchs.com.
+Gregorys Coffee,transfers,D - opening a location,,,,,franchise@craveworthybrands.com,,,,this authorization. Notice shall be provided to the Company at both franchise@craveworthybrands.com and
+Gregorys Coffee,transfers,D - opening a location,,emailing,to,emailing it to,franchise@craveworthybrands.com,,,,"South Elgin, Illinois 60177, or by emailing it to franchise@craveworthybrands.com."
+HARDEE'S (SLA),transfers,D - opening a location,,email,to,email directed to,staracademy@ckr.com,,,,accessible by email directed to staracademy@ckr.com or to such other email address that may be designated
+LA MADELEINE FRENCH BAKERY & CAFE,transfers,D - opening a location,,,,,legalnotices@lamadeleine.com,,,,Email: LegalNotices@lamadeleine.com
+LA MADELEINE FRENCH BAKERY & CAFE,transfers,D - opening a location,,,,,legalnotices@leduffamerica.com,,,,With a mandatory copy to: Legalnotices@LeDuffAmerica.com
+LA MADELEINE FRENCH BAKERY & CAFE,transfers,D - opening a location,,Facilities,at,Facilities Manager at,wgober@lamadeleine.com,,,,"William Gober, Facilities Manager, at wgober@lamadeleine.com or 972-310-4912. Following"
+Mutabak Karak Restaurant Mutabak Karak,transfers,D - opening a location,,,,,john.smith@mutabakkarak.com,,,,"Domain Name that we designate, such as “john.smith@mutabakkarak.com or"
+Mutabak Karak Restaurant Mutabak Karak,transfers,D - opening a location,,,,,jane.jones@mutabakkarakfranchisee.com,,,,“jane.jones@MutabakKarakFranchisee.com”) (the “Permitted E-mail Address”) in
+Mutabak Karak Restaurant Mutabak Karak,transfers,D - opening a location,,Pontiac,Av,Pontiac Av,,(217) 782-4465,,,(217) 782-4465 John O. Pastore Center - 1511 Pontiac Av.
+Mutabak Karak Restaurant Mutabak Karak,transfers,D - opening a location,,,,,joozer@bkllp.ca,,,,joozer@bkllp.ca
+Mutabak Karak Restaurant Mutabak Karak,transfers,D - opening a location,,,,,info@bkllp.ca,(905) 595-9600,,,Tel: (905) 595-9600 • Fax: (905) 595-9601 • Toll-Free: 1-(844)-595-9600 • Email: info@bkllp.ca • Web: www.bkllp.ca
+Mutabak Karak Restaurant Mutabak Karak,transfers,D - opening a location,,by,at,by email at,joozer@bkllp.ca,,,,"or concerns, please contact us by email at joozer@bkllp.ca or call 905-595-9600."
+RODIZIO GRILL,transfers,D - opening a location,,,,,franchising@rodizio.com,,,,Email: franchising@rodizio.com
+RODIZIO GRILL,transfers,D - opening a location,,,,,ryan.palmer@lathropgpm.com,,,,Email: ryan.palmer@lathropgpm.com
+RODIZIO GRILL,transfers,D - opening a location,,a,to,a copy to,franchising@rodiziogrill.com,,,,"84094, or by emailing a copy to franchising@rodiziogrill.com."
+TACO BELL TRADITIONAL (UNIT),transfers,D - opening a location,,,,,julie.davis@yum.com,,,,Email: Julie.Davis@yum.com
+TACO BELL TRADITIONAL (UNIT),transfers,D - opening a location,,,,,bmay@mayerbrown.com,,,,Email: BMay@mayerbrown.com
+TACO BELL TRADITIONAL (UNIT),transfers,D - opening a location,,,,,lease.accounting@yum.com,,,,Email: lease.accounting@yum.com
+TACO BELL TRADITIONAL (UNIT),transfers,D - opening a location,,BY,TO,BY EMAIL TO,ocean.chum@yum.com,,,,"TO TACO BELL FRANCHISOR, LLC BY EMAIL TO OCEAN.CHUM@YUM.COM."
+Ace Sushi (Traditional),transfers,D - opening a location,,,,,chris.chin@acesushi.com,,,,chris.chin@acesushi.com
+Ace Sushi (Traditional),transfers,D - opening a location,,,,,keith.klein@bclplaw.com,,,,Keith.klein@bclplaw.com
+Ace Sushi (Traditional),transfers,D - opening a location,,,,,keith.klein@bryancave.com,,,,Keith.klein@bryancave.com
+BB.Q CHICKEN,signed_not_open,D - opening a location,,,,,jhsong821@gmail.com,,1,,jhsong821@gmail.com
+BB.Q CHICKEN,signed_not_open,D - opening a location,,,,,intaekim@newintra.seoulgrocery.com,,1,,intaekim@newintra.seoulgrocery.com
+Bonefish Grill,transfers,D - opening a location,,be,to,be sent to,bbisupport@bloominbrands.com,,,,"can be sent to BBISupport@bloominbrands.com. When phone lines are busy, calls will be forwarded to"
+Bonefish Grill,transfers,D - opening a location,,,,,zacharylucio@bloominbrands.com,,,,"zacharylucio@bloominbrands.com by the offer expiration date of Tuesday, October 31, 2023 or this offer will be considered null and void."
+Bonefish Grill,transfers,D - opening a location,,Lefferts,at,Lefferts at,kellylefferts@bloominbrands.com,,,,Employee must send a written notice to Kelly Lefferts at KellyLefferts@BloominBrands.com no later than the eighth
+FATBURGER,transfers,D - opening a location,,,,,legal@fatburger.com,,,,email: Legal@fatburger.com; CEO@fatburger.com and
+FATBURGER,transfers,D - opening a location,,,,,cfo@fatburger.com,,,,CFO@fatburger.com
+FATBURGER,transfers,D - opening a location,,,,,ceo@fatburger.com,,,,email: CEO@fatburger.com and CFO@fatburger.com
+FATBURGER,transfers,D - opening a location,,,,,ceo@fatbrands.com,,,,email: CEO@fatbrands.com and CFO@fatbrands.com
+FATBURGER,transfers,D - opening a location,,,,,cfo@fatbrands.com,,,,E-mail: CFO@fatbrands.com E-mail: __________________
+GREAT AMERICAN COOKIES,transfers,D - opening a location,,,,,legal@fatbrands.com,,,,email: Legal@fatbrands.com .com; CEO@fatbrands.com and
+GREAT AMERICAN COOKIES,transfers,D - opening a location,,,,,ach@gfgmanagement.com,,,,ACH@gfgmanagement.com
+GREAT AMERICAN COOKIES,transfers,D - opening a location,,,,,leagal@fatbrands.com,,,,"email: leagal@fatbrands.com, CEO@fatbrands.com and"
+Go Greek Shops,transfers,D - opening a location,,,,,david.shneer@gogreekyogurtfranchising.com,,,,Email: david.shneer@gogreekyogurtfranchising.com
+Go Greek Shops,transfers,D - opening a location,,,,,jonathan@medliciousfoods.com,,,,Jonathan@medliciousfoods.com); and (b) through Supplier’s designated website submission form or
+Go Greek Shops,transfers,D - opening a location,,,,,jacqueline@gogreekyogurt.com,,,,Jacqueline@gogreekyogurt.com
+"LONG JOHN SILVER'S SEAFOOD SHOPS LONG JOHN SILVER'S, LLC; LONG JOHN SILVER'S;",transfers,D - opening a location,,,,,franchise.info@ljsilvers.com,,,,Franchise.info@ljsilvers.com
+"LONG JOHN SILVER'S SEAFOOD SHOPS LONG JOHN SILVER'S, LLC; LONG JOHN SILVER'S;",transfers,D - opening a location,,a,to,a copy to,legal@ljsilvers.com,,,,"Department, with a copy to legal@ljsilvers.com, unless Landlord is notified otherwise in writing"
+"LONG JOHN SILVER'S SEAFOOD SHOPS LONG JOHN SILVER'S, LLC; LONG JOHN SILVER'S;",transfers,D - opening a location,,,,,agrant@alliancecost.com,,,,E-mail: agrant@alliancecost.com Phone:_________________________
+"LONG JOHN SILVER'S SEAFOOD SHOPS LONG JOHN SILVER'S, LLC; LONG JOHN SILVER'S;",transfers,D - opening a location,,,,,___________@interfacesys.com,,,,___________@interfacesys.com
+"LONG JOHN SILVER'S SEAFOOD SHOPS LONG JOHN SILVER'S, LLC; LONG JOHN SILVER'S;",transfers,D - opening a location,,email,to,email notifications to,kevin.decker@ljsilvers.com,,,,"also be followed with email notifications to Kevin.Decker@ljsilvers.com,"
+"LONG JOHN SILVER'S SEAFOOD SHOPS LONG JOHN SILVER'S, LLC; LONG JOHN SILVER'S;",transfers,D - opening a location,,,,,ljshd@ljsilvers.com,,,,ljshd@ljsilvers.com and Susan.potts@ljsilvers.com
+"LONG JOHN SILVER'S SEAFOOD SHOPS LONG JOHN SILVER'S, LLC; LONG JOHN SILVER'S;",transfers,D - opening a location,,be,to,be sent to,ljshd@ljsilvers.com,,,,3.2.8. ISS will develop weekly report of telecom updates that will be sent to ljshd@ljsilvers.com so that
+"LONG JOHN SILVER'S SEAFOOD SHOPS LONG JOHN SILVER'S, LLC; LONG JOHN SILVER'S;",transfers,D - opening a location,,via,to,via e-mail to,disputes@interfacesystems.com,,,,disputes should be notified via e-mail to disputes@interfacesystems.com or sent to the following address:
+On the Hook Fish and Chips,transfers,D - opening a location,,,,,rlane@rllanecpa.com,,,,rlane@rllanecpa.com
+On the Hook Fish and Chips,signed_not_open,D - opening a location,,,,,aragon@onthehookfishandchips.com,,1,,aragon@onthehookfishandchips.com
+On the Hook Fish and Chips,signed_not_open,D - opening a location,,,,,hollatz@onthehookfishandchips.com,,1,,hollatz@onthehookfishandchips.com
+On the Hook Fish and Chips,signed_not_open,D - opening a location,,,,,jacob@onthehookfishandchips.com,,1,,jacob@onthehookfishandchips.com
+On the Hook Fish and Chips,signed_not_open,D - opening a location,,,,,mccall@onthehookfishandchips.com,,1,,mccall@onthehookfishandchips.com
+On the Hook Fish and Chips,signed_not_open,D - opening a location,,,,,hoover@onthehookfishandchips.com,,1,,hoover@onthehookfishandchips.com
+On the Hook Fish and Chips,signed_not_open,D - opening a location,,,,,furlong@onthehookfishandchips.com,,1,,furlong@onthehookfishandchips.com ramirez@onthehookfishandchips.com
+On the Hook Fish and Chips,signed_not_open,D - opening a location,,,,,ryan@skow.org,,1,,ryan@skow.org
+On the Hook Fish and Chips,signed_not_open,D - opening a location,,,,,steve.elfvin@gmail.com,,1,,steve.elfvin@gmail.com
+PIZZERIA UNO & GRILL,transfers,D - opening a location,,,,,gherz@unos.com,,,,Email: gherz@unos.com
+"ROSATI'S PIZZA Rosati's Pizza Enterprises, Inc.",transfers,D - opening a location,,,,,info@myrosatis.com,,,,info@myrosatis.com (if allowed by this Agreement or the Manual
+"ROSATI'S PIZZA Rosati's Pizza Enterprises, Inc.",transfers,D - opening a location,FL,brokers,this,brokers offering this,,(847) 426-1414,,,"104, Fort Myers, FL 33913; (847) 426-1414. There are no sub franchisors or franchise brokers offering this"
+"ROSATI'S PIZZA Rosati's Pizza Enterprises, Inc.",transfers,D - opening a location,,,,,tmccarthy@rosatisfranchising.com,,,,tmccarthy@rosatisfranchising.com or dschmitt@therosatigroup.com
+TACO JOHN'S,transfers,D - opening a location,,,,,tjilegal@tacojohns.com,,,,address: tjilegal@tacojohns.com. Either party may change its address or e-mail address for notice from time
+TACO JOHN'S,transfers,D - opening a location,,Fred,Frederes,Fred Frederes,,(620) 433-4056,,,(620) 433-4056 Frederes; Fred Frederes
+TACO JOHN'S,transfers,D - opening a location,,Mound,Community,Mound Community,,(701) 222-1878,,,(701) 222-1878 Parshall/Lucky Mound Community
+TACO JOHN'S,developers,D - opening a location,,RETURN,TO,RETURN TO,tjilegal@tacojohns.com,,,,"AND RETURN TO TJILEGAL@TACOJOHNS.COM. ALTERNATIVELY, PLEASE IMMEDIATELY PRINT, SIGN, DATE, E-MAIL"
+THE MELTING POT,transfers,D - opening a location,,this,to,this agreement to,training@meltingpot.com,,,,and email this agreement to training@meltingpot.com no later than 10-14 days prior to the Road Warrior’s
+THE MELTING POT,transfers,D - opening a location,,,,,sevans@meltingpot.com,,,,sevans@meltingpot.com.
+THE MELTING POT,transfers,D - opening a location,,Submit,to,Submit to,sevans@meltingpot.com,,,,Submit to sevans@meltingpot.com (.pdf preferred)
+ZIGGI'S COFFEE,transfers,D - opening a location,,,,,brandon.knudsen@ziggiscoffee.com,,,,E-mail Address: Brandon.Knudsen@ziggiscoffee.com

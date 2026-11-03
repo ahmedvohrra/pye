@@ -1,0 +1,211 @@
+{
+ "generated_at": "2026-11-02 22:16",
+ "open_tracking": false,
+ "totals": {
+  "sent": 2868,
+  "reached": 1146,
+  "human": 7,
+  "robot": 26,
+  "bounced": 17,
+  "completed": 265
+ },
+ "bounce_rate": 0.59,
+ "reply_rate": 1.22,
+ "replies": {
+  "total": 44,
+  "a_person": 14,
+  "an_autoresponder": 20,
+  "interested": 3,
+  "said_no": 11,
+  "not_yet_read": 10
+ },
+ "campaigns": [
+  {
+   "name": "H-multi-location no-name",
+   "sent": 585,
+   "reached": 242,
+   "human": 0,
+   "robot": 12,
+   "bounced": 2,
+   "completed": 46,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "E-pos no-name",
+   "sent": 532,
+   "reached": 202,
+   "human": 2,
+   "robot": 3,
+   "bounced": 3,
+   "completed": 34,
+   "reply_rate": 0.99
+  },
+  {
+   "name": "D-opening no-name",
+   "sent": 433,
+   "reached": 160,
+   "human": 4,
+   "robot": 1,
+   "bounced": 4,
+   "completed": 29,
+   "reply_rate": 2.5
+  },
+  {
+   "name": "G-own-ordering no-name",
+   "sent": 289,
+   "reached": 154,
+   "human": 0,
+   "robot": 6,
+   "bounced": 2,
+   "completed": 34,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "H-multi-location named",
+   "sent": 239,
+   "reached": 81,
+   "human": 0,
+   "robot": 1,
+   "bounced": 2,
+   "completed": 28,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "E-pos named",
+   "sent": 197,
+   "reached": 62,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 27,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "G-own-ordering named",
+   "sent": 176,
+   "reached": 62,
+   "human": 0,
+   "robot": 2,
+   "bounced": 4,
+   "completed": 31,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "D-opening named",
+   "sent": 141,
+   "reached": 36,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 35,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "SO-spoton-skytab no-name",
+   "sent": 141,
+   "reached": 70,
+   "human": 0,
+   "robot": 1,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "CS-cold-stone no-name",
+   "sent": 134,
+   "reached": 76,
+   "human": 1,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 1,
+   "reply_rate": 1.32
+  },
+  {
+   "name": "SO-spoton-skytab named",
+   "sent": 1,
+   "reached": 1,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  }
+ ],
+ "inbox_type": [
+  {
+   "kind": "A shared inbox",
+   "contacted": 264,
+   "replied": 23,
+   "rate": 8.71
+  },
+  {
+   "kind": "A named person",
+   "contacted": 835,
+   "replied": 21,
+   "rate": 2.51
+  }
+ ],
+ "list": {
+  "total": 6540,
+  "send_ready": 1266,
+  "blocked": [
+   [
+    "no signal",
+    2149
+   ],
+   [
+    "outside ICP",
+    1021
+   ],
+   [
+    "one contact per business",
+    499
+   ],
+   [
+    "marketplace only",
+    405
+   ],
+   [
+    "already in HubSpot",
+    395
+   ],
+   [
+    "held pending reputation: catch-all, to be sent later in source-split batches",
+    291
+   ],
+   [
+    "failed verification (invalid)",
+    158
+   ],
+   [
+    "wrong department inbox",
+    132
+   ],
+   [
+    "failed verification (unknown)",
+    82
+   ],
+   [
+    "filing from 2024, too old to claim they have not opened yet",
+    49
+   ],
+   [
+    "not an operator",
+    45
+   ],
+   [
+    "suppressed: marked do not contact",
+    9
+   ]
+  ]
+ },
+ "runway": {
+  "owed_emails": 2196,
+  "owed_total": 5064,
+  "per_day": 270,
+  "sending_days_left": 9,
+  "dry_on": "2026-11-17",
+  "mailboxes": 9,
+  "per_mailbox": 30
+ }
+}

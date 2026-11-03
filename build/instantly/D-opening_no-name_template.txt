@@ -1,0 +1,62 @@
+CAMPAIGN: D-opening_no-name  (151 leads)
+Paste each step into Instantly. Delays: step 2 +3 days, step 3 +4 days, step 4 +7 days.
+Steps 2-4: leave the subject EMPTY so they send as replies in the same thread.
+
+SUBJECT: the counter at {{Restaurant}}
+
+----- STEP 1 -----
+Hi there,
+
+You signed on for {{Article}} {{Restaurant}} location{{NewLocation}}.
+
+Pye's kiosk takes walk-in orders at the counter, cash or card. You don't pay for the hardware. We do.
+
+{{Proof}}
+
+We have a limited number of free kiosks left. Worth ten minutes?
+
+Best,
+{{sendingAccountFirstName}}
+
+--
+Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
+Not for you? Reply and I'll stop.
+
+----- STEP 2 -----
+Taking on a store means a crew learning the counter while the place finds its rhythm.
+
+A kiosk takes orders from the first day it's switched on, without adding a shift. We cover the hardware cost.
+
+Want me to show how it works with the POS you're using?
+
+Best,
+{{sendingAccountFirstName}}
+
+--
+Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
+Not for you? Reply and I'll stop.
+
+----- STEP 3 -----
+You don't change the POS the franchise runs. Pye sits on top of it, so the menu and reporting stay where they are.
+
+It fits on a wall, a countertop or free standing. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/
+
+Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil
+
+Best,
+{{sendingAccountFirstName}}
+
+--
+Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
+Not for you? Reply and I'll stop.
+
+----- STEP 4 -----
+I'll leave it here. If the counter ever becomes the bottleneck at the store, reply and I'll pick it back up.
+
+Best,
+{{sendingAccountFirstName}}
+
+--
+Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
+Not for you? Reply and I'll stop.
+

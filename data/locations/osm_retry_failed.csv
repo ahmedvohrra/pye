@@ -1,0 +1,391 @@
+website,name,units_osm,states,amenity,evidence,site_loaded,pos_vendor,pos_confidence,pos_evidence,pos_all,email,email_grade
+https://aubreysrestaurants.com,Aubrey's,12,TN:12,restaurant,"Bristol, TN 36720 | ?, TN 37415 | ?, TN 37801 | ?, TN 37312 | Oak Ridge, TN 37830 | ?, TN 37931 | ?, TN 37919 | ?, TN 37814",no,,,,,,none
+https://johnnysph.com,Johnny's Pizza House,11,LA:11,restaurant,"?, LA  | Ruston, LA 71270 | Ruston, LA 71270 | West Monroe, LA 71291 | West Monroe, LA 71291 | Bossier City, LA 71111 | Bossier City, LA 71111-3204 | Monroe, LA 71201",no,,,,,,none
+https://mobyskabob.com,Moby Dick House of Kabob,13,VA:7 MD:6,restaurant,"Olney, MD 20832 | Rockville, MD 20850 | Bethesda, MD 20815 | Baltimore, MD 21211 | ?, MD  | Germantown, MD 20874 | Herndon, VA 20171-5891 | Arlington, VA 22201",no,,,,,,none
+https://eddiev.com,Eddie V's Prime Seafood,11,FL:2 MA:2 NJ:2 IL:1 MI:1 TN:1 TX:1 VA:1,restaurant,"Naples, FL 34103 | Tampa, FL 33607 | Chicago, IL 60611 | Boston, MA 02115 | Burlington, MA  | Troy, MI 48084 | ?, NJ  | Princeton, NJ 08540",no,,,,,,none
+https://rikospizza.com,Riko's Pizza,9,CT:4 FL:2 NY:2 MA:1,restaurant,"Fairfield, CT 06820 | ?, CT 06902 | ?, CT 06907 | ?, CT 06854 | Tequesta, FL 33469 | ?, FL 32062 | ?, MA 02747 | ?, NY 11766",no,,,,,,none
+https://wnbfactory.com,WNB Factory,12,GA:4 AL:2 CO:1 MD:1 NJ:1 OH:1 SC:1 VA:1,restaurant,"Auburn, AL 36830 | Opelika, AL 36801 | Colorado Springs, CO 80920 | ?, GA  | ?, GA 31211 | Canton, GA 30115 | Marietta, GA 30060 | Jessup, MD 20794",yes,DoorDash,low,"n-link elementor-size-sm"" href=""https://order.online/business/~236864/""",DoorDash,,none
+https://joyteriyaki.com,Joy Teriyaki,9,OR:9,restaurant,"Portland, OR 97206 | Clackamas, OR 97015 | Happy Valley, OR 97086 | Wood Village, OR 97060 | Gresham, OR 97030 | Portland, OR 97230 | Portland, OR 97230 | Troutdale, OR 97060",no,,,,,,none
+https://fourseasons.com,Bean & Gone Cafe,10,HI:4 CO:2 GA:1 IL:1 MO:1 NV:1,restaurant,"?, CO 81657 | ?, CO 81657 | ?, GA  | Kailua-Kona, HI 96740 | Kailua-Kona, HI 96740 | Kailua-Kona, HI 96740 | Kailua-Kona, HI 96740 | Chicago, IL 60611",no,,,,,,none
+https://hyatt.com,3Sixty Bistro,12,CA:1 DC:1 DE:1 FL:1 GA:1 HI:1 IL:1 IN:1 LA:1 MN:1 TX:1 WA:1,restaurant,"Burlingame, CA 94010 | Washington, DC 20001-4520 | Newark, DE 19711 | Miami Beach, FL 33140 | ?, GA  | Honolulu, HI 96815 | Chicago, IL 60601 | Indianapolis, IN 46204",no,,,,,,none
+https://hatcreekburgers.com,Hat Creek Burger Company,8,TX:8,fast_food,"Dallas, TX 75231 | ?, TX 75068 | Rowlett, TX 75088 | Round Rock, TX 78665 | Temple, TX 76502 | Georgetown, TX 78626 | Fort Worth, TX 76244 | Woodway, TX 76712",no,,,,,,none
+https://tasteofphilly.biz,Taste of Philly,8,CO:7 UT:1,restaurant,"Denver, CO 80222 | Centennial, CO 80126 | Colorado Springs, CO 80923 | Aurora, CO 80017 | Lakewood, CO 80215 | Arvada, CO 80003 | Fort Collins, CO 80524 | Salt Lake City, UT 84101",no,,,,,,none
+https://smorefood.com,Xiang's Kitchen,8,CO:1 NC:1 NJ:1 NV:1 OK:1 TX:1 WI:1 WV:1,restaurant,"?, CO  | Sanford, NC 27330 | East Rutherford, NJ 07073 | Las Vegas, NV 89141 | Owasso, OK 74055 | ?, TX 77060 | Onalaska, WI 54650 | Morgantown, WV 26505",no,,,,,,none
+https://dicarlos.pizza,DiCarlo's Pizza,7,WV:4 OH:2 TN:1,restaurant,"Westerville, OH 43081 | St. Clairsville, OH 43950 | Knoxville, TN 37902-1501 | Glen Dale, WV 26038-1735 | Triadelphia, WV 26059 | Wellsburg, WV 26070 | Wheeling, WV 26003",no,,,,,,none
+https://eltiempocantina.com,El Tiempo Cantina,7,TX:7,restaurant,"Houston, TX 77006 | Houston, TX  | Houston, TX 77063 | Houston, TX 77054 | Houston, TX 77007 | Houston, TX  | Houston, TX 77098",no,,,,,,none
+https://charlestons.com,Charleston's,7,OK:4 AZ:1 IN:1 MO:1,restaurant,"Chandler, AZ 85226 | Carmel, IN 46032 | Kansas City, MO 64114 | Oklahoma City, OK 73104 | Oklahoma City, OK 73142 | Broken Arrow, OK 74012 | Oklahoma City, OK 73159",no,,,,,,none
+https://notyouraveragejoes.com,Not Your Average Joe's,7,MA:2 PA:2 MD:1 NH:1 VA:1,restaurant,"Burlington, MA 01803 | Waltham, MA 02451 | Silver Spring, MD 20910 | Nashua, NH 03060 | Glen Mills, PA 19342 | Ardmore, PA 19003 | Reston, VA 20190",no,,,,,,none
+https://meneds.com,Me-n-Ed's Pizzeria,15,CA:15,restaurant,"?, CA  | Modesto, CA  | Fresno, CA 93711 | Fresno, CA 93720 | Fresno, CA 93720 | Fresno, CA 93722 | Clovis, CA 93611 | Bakersfield, CA 93314",yes,,,,,,none
+https://hungryghostcoffee.com,Hungry Ghost,8,NY:8,cafe,"?, NY 11215 | Brooklyn, NY 11217 | Brooklyn, NY 11238 | ?, NY 11217 | Brooklyn, NY 11211 | Brooklyn, NY 11215 | New York, NY 10007 | ?, NY 11238",no,,,,,,none
+https://rockbottom.com,Rock Bottom Restaurant & Brewery,7,CO:4 IL:2 MD:1,restaurant,"Highlands Ranch, CO 80129 | Denver, CO 80112 | Loveland, CO 80538-9013 | Colorado Springs, CO 80922 | Lombard, IL 60148 | Warrenville, IL 60555 | Bethesda, MD 20814",no,,,,,,none
+https://streetsofnewyork.com,Streets of New York,7,AZ:5 NV:2,restaurant,"Mesa, AZ 85209 | Prescott, AZ 86301 | Phoenix, AZ 85022 | ?, AZ 85382 | Phoenix, AZ 85085 | ?, NV  | ?, NV 89148",no,,,,,,none
+https://eatchinahouse.com,China House,7,NY:3 MD:2 OH:1 TX:1,restaurant,"Denton, MD  | Baltimore, MD 21202 | ?, NY 11416 | ?, NY  | ?, NY  | Wauseon, OH 43567 | Meridian, TX 76665",no,,,,,,none
+https://williesgrillandicehouse.com,Willie's Grill & Icehouse,7,TX:7,restaurant,"Houston, TX 77040 | Sugar Land, TX 77478 | San Antonio, TX 78257 | College Station, TX 77840 | Georgetown, TX 78626 | Spring, TX 77389 | Pflugerville, TX 78660",no,,,,,,none
+https://thehummusrepublic.com,Hummus Republic,11,CA:6 KS:1 MD:1 NJ:1 NV:1 OH:1,restaurant,"?, CA  | Fresno, CA 93711 | Turlock, CA 95382 | Ventura, CA 93003 | Isla Vista, CA 93117 | Burbank, CA 91502 | Lawrence, KS 66046 | Bel Air, MD 21015",no,,,,,,none
+https://wingsetc.com,Wings Etc.,14,IN:6 IL:3 MI:3 OH:2,restaurant,"Springfield, IL 62702 | Yorkville, IL 60560 | Minooka, IL 60447 | ?, IN 46725 | ?, IN  | ?, IN  | Connersville, IN 47331 | ?, IN ",no,,,,,,none
+https://bairesgrill.com,Baires grill,6,FL:6,restaurant,"Miami, FL 33130 | Sunny Isles Beach, FL 33160 | Miami Beach, FL 33139 | Coral Gables, FL 33134 | Fort Lauderdale, FL 33301 | Doral, FL 33166",yes,Shift4,high,"text-neutral-50"" href=""https://services.shift4.com/gc/BAIRESGRILLSTEAK",Shift4,,none
+https://barriquesmarket.com,Barriques - West Wash,6,WI:6,cafe,"Madison, WI 53702 | ?, WI 53562 | Fitchburg, WI 53719 | ?, WI 53705 | ?, WI 53562 | Madison, WI 53711",yes,,,,,matt@barriquesmarket.com,owner_direct
+https://bigbadbreakfast.com,Big Bad Breakfast,6,AL:2 GA:1 KY:1 SC:1 TN:1,restaurant,"?, AL 35209 | Tuscaloosa, AL 35401 | ?, GA  | ?, KY 40204 | Charleston, SC 29403 | Chattanooga, TN ",yes,DoorDash,low,"vel-1""><a target=""_blank"" href=""https://order.online/online-ordering/bus",DoorDash,azollner@bigbadbreakfast.com,owner_direct
+https://omnihotels.com,Monte's Bar,10,FL:5 TX:2 CA:1 LA:1 VA:1,restaurant,"?, CA  | Amelia Island, FL 32034 | Amelia Island, FL 32034 | Fernandina Beach, FL 32034 | Amelia Island, FL 32034 | Amelia Island, FL 32034 | New Orleans, LA 70130 | Dallas, TX 75202",no,,,,,,none
+https://cash.app,Bay Grill,6,FL:2 OR:2 SD:1 TX:1,fast_food,"Largo, FL 33771-1990 | Alva, FL 33920-4064 | Medford, OR 97501 | Newport, OR 97365 | Madison, SD 57042 | Ingram, TX 78025-3264",no,,,,,,none
+https://citybbq.com,City Barbeque,14,NC:5 OH:5 GA:1 KY:1 MI:1 SC:1,restaurant,"Snellville, GA 30078 | Lexington, KY 40504 | ?, MI  | Garner, NC 27529 | ?, NC 28262 | ?, NC  | Durham, NC 27713 | Raleigh, NC 27607",no,,,,,,none
+https://39miles.com,Big Fish House,6,CA:4 WA:2,restaurant,"?, CA  | San Mateo, CA 94401 | Dublin, CA 94568 | ?, CA  | Seattle, WA 98105 | Bellevue, WA 98007",yes,,,,,support@39miles.com,business
+https://bamboo-gardens.com,Inchin's Bamboo Garden,8,CA:2 IL:1 NC:1 OH:1 TN:1 VA:1 WA:1,restaurant,"Sunnyvale, CA 94087 | ?, CA  | Naperville, IL 60540 | Morrisville, NC 27560 | ?, OH  | Nashville, TN 37203 | Herndon, VA 20170 | ?, WA 98021",no,,,,,,none
+https://bobandedithsdiner.com,Bob and Edith's Diner,6,VA:6,restaurant,"Alexandria, VA 22303 | Springfield, VA 22150-3431 | Arlington, VA 22202 | ?, VA 22204 | Arlington, VA 22207 | Alexandria, VA 22314",no,,,,,,none
+https://eatbirdcall.com,Birdcall,6,CO:4 TX:2,fast_food,"?, CO  | ?, CO  | Centennial, CO 80122 | Denver, CO 80210;80120 | ?, TX  | Richardson, TX 75080",yes,BentoBox,low,"e>Birdcall, Birdcall Home</title> <!-- Powered by BentoBox http://getbento.com",BentoBox,jen@eatbirdcall.com,owner_direct
+https://carolinaalehouse.com,Carolina Ale House,6,NC:3 SC:2 TN:1,restaurant,"?, NC  | Cary, NC 27518 | Garner, NC 27529 | Greenville, SC 29601 | Myrtle Beach, SC 29577 | Knoxville, TN 37923",no,,,,,,none
+https://beaujos.com,Beau Jo's Pizza,6,CO:6,restaurant,"Fort Collins, CO 80524 | Idaho Springs, CO 80452 | Lone Tree, CO 80124 | Evergreen, CO 80439 | Arvada, CO 80002 | Steamboat Springs, CO 80487",yes,Toast,high,"lass=""mega-menu-link"" href=""https://www.toasttab.com/beau-jos-pizza-arva",Toast,info@beaujos.com,business
+https://sedonataphouse.com,Sedona Taphouse,8,VA:3 PA:2 KY:1 NJ:1 TN:1,restaurant,"Lexington, KY 40513 | Cliffside Park, NJ 07010 | West Chester, PA 19380 | Newtown Square, PA 19073 | Nashville, TN 37208 | Charlottesville, VA 22903-4866 | Chantilly, VA 20151 | Fredericksburg, VA 22401",no,,,,,,none
+https://colonialwilliamsburghotels.com,Museum Cafe,8,VA:8,restaurant,"Williamsburg, VA 23185 | Williamsburg, VA 23185 | Williamsburg, VA 23185 | Williamsburg, VA 23185 | Williamsburg, VA 23185 | Williamsburg, VA 23185 | ?, VA  | Williamsburg, VA 23185",no,,,,,,none
+https://ihg.com,Top of the Mark,8,GA:3 CA:1 MO:1 NC:1 SC:1 WA:1,restaurant,"?, CA  | ?, GA  | Atlanta, GA 30354 | ?, GA  | ?, MO  | ?, NC  | Charleston, SC 29407 | ?, WA ",no,,,,,,none
+https://brewedawakenings.us,Brewed Awakenings,6,OR:4 WA:2,cafe,"Sunriver, OR 97707 | Tigard, OR 97223 | Bend, OR 97701 | Portland, OR 97230 | Vancouver, WA 98661 | Vancouver, WA 98665-8840",yes,,,,,,none
+https://doner.haus,Döner Haus,6,NY:5 CA:1,fast_food,"Los Angeles, CA 90011 | ?, NY 11104 | ?, NY 10003 | Astoria, NY 11102 | New York, NY 10036 | Bayside, NY 11361",no,,,,,,none
+https://coldbeers.com,Cold Beers & Cheeseburgers,6,AZ:6,restaurant,"Peoria, AZ 85345 | ?, AZ 85286 | Phoenix, AZ 85004 | Phoenix, AZ 85032-7725 | Gilbert, AZ 85296 | Surprise, AZ 85388",no,,,,,,none
+https://brisasempanadas.com,Brisas Bakery & Restaurant,6,NJ:5 FL:1,restaurant,"Orlando, FL 32837 | Elizabeth, NJ 07208 | Elizabeth, NJ 07202 | Elizabeth, NJ 07208 | North Plainfield, NJ 07060 | Englewood, NJ 07631",yes,,,,,,none
+https://morettisrestaurants.com,Moretti's Ristorante & Pizzeria,6,IL:6,restaurant,"Rosemont, IL 60018 | Elgin, IL 60123 | Mount Prospect, IL 60056 | Morton Grove, IL 60053 | Barrington, IL 60010 | Bedford Park, IL 60638",no,,,,,,none
+https://myspace.com,Chippy's Diner,6,PA:2 CA:1 FL:1 IL:1 VA:1,bar,"Escondido, CA 92025 | ?, FL  | Chicago, IL 60647 | Pittsburgh, PA 15203 | Pittsburgh, PA 15203 | Norfolk, VA 23517",yes,,,,,,none
+https://spitz-restaurant.com,Spitz,13,UT:7 CA:2 AZ:1 OR:1 TX:1 VA:1,restaurant,"Tempe, AZ 85281 | Los Angeles, CA 90012 | Los Angeles, CA 90041 | Hillsboro, OR 97123 | ?, TX  | Salt Lake City, UT 84106 | Salt Lake City, UT 84111 | Holladay, UT 84121",no,,,,,,none
+https://smokeyrow.com,Smokey Row,6,IA:6,cafe,"Pella, IA 50219 | West Des Moines, IA 50266-3500 | ?, IA 50266 | Grimes, IA 50111 | Des Moines, IA 50314 | Ankeny, IA 50023-7600",no,,,,,,none
+https://eatatthegarage.com,Smitty's Garage Burger and Beer,6,OK:4 MO:1 NE:1,restaurant,"Kansas City, MO 64114 | Omaha, NE 68114 | Edmond, OK 73003 | ?, OK  | ?, OK 73103 | Norman, OK 73069",no,,,,,,none
+https://artichokepizza.com,Artichoke Basille's Pizza,6,NY:5 CA:1,fast_food,"Oakland, CA  | New York, NY 10012 | ?, NY 11209 | Brooklyn, NY 11237 | Brooklyn, NY 11217 | New York, NY 10003",no,,,,,,none
+https://dining.umich.edu,Bert's Cafe,6,MI:6,restaurant,"?, MI  | Ann Arbor, MI 48109 | Ann Arbor, MI 48109 | Ann Arbor, MI 48109 | Ann Arbor, MI 48109 | Ann Arbor, MI 48109-2634",no,,,,,,none
+https://wonder.com,Wonder,13,NY:8 NJ:2 VA:2 MD:1,fast_food,"Bel Air, MD 21014 | New Providence, NJ 07974 | Brick, NJ 08723 | ?, NY 10003 | ?, NY 11209 | ?, NY 11215 | New York, NY 10023 | ?, NY 11217",no,,,,,,none
+https://beefaroo.com,Beef-A-Roo,5,IL:2 MI:1 MO:1 TN:1,fast_food,"Rockford, IL 61108 | Rockford, IL 61109 | Rose City, MI 48654 | ?, MO 64836 | ?, TN ",no,,,,,,none
+https://bigtownhero.com,Big Town Hero,5,OR:5,fast_food,"?, OR  | Gresham, OR 97030 | Hillsboro, OR 97124 | Tigard, OR 97224 | Tualatin, OR 97062",no,,,,,,none
+https://zmenu.com,Perko's,7,FL:2 OR:2 CA:1 NJ:1 TN:1,restaurant,"?, CA 93210 | Mayo, FL 32066 | ?, FL  | Sayreville, NJ 08872 | Klamath Falls, OR 97603 | Cottage Grove, OR 97424 | ?, TN 37920",no,,,,,,none
+https://dazbog.com,Dazbog Coffee,6,CO:6,cafe,"Denver, CO 80218 | ?, CO 80045 | ?, CO 80045 | Aurora, CO 80017 | Loveland, CO 80538 | ?, CO ",no,,,,,,none
+https://grouchos.com,Groucho's Deli,6,SC:6,restaurant,"?, SC  | Greenville, SC 29601 | West Columbia, SC 29169-4713 | Aiken, SC 29801 | Lexington, SC 29072 | Anderson, SC 29624",no,,,,,,none
+https://thehickorytavern.com,Hickory Tavern,6,NC:5 SC:1,restaurant,"?, NC  | Mooresville, NC 28117 | ?, NC 27519 | ?, NC  | Asheville, NC 28803 | North Myrtle Beach, SC 29582",no,,,,,,none
+https://homemadetaqueria.com,Homemade Taqueria,6,NY:6,restaurant,"New York, NY 10025 | ?, NY 11375 | ?, NY 11415 | ?, NY  | ?, NY  | ?, NY 11372",no,,,,,,none
+https://colonygrill.com,Colony Grill,5,CT:2 FL:1 NY:1 VA:1,restaurant,"Stamford, CT 06902 | Shelton, CT 06484-4625 | Tampa, FL 33607 | Port Chester, NY 10573 | Arlington, VA 22201",no,,,,,,none
+https://snowshoemtn.com,Cheat Mountain Pizza,5,WV:5,restaurant,"?, WV  | ?, WV  | ?, WV  | ?, WV  | ?, WV ",no,,,,,,none
+https://comellasrestaurants.com,Comella's,5,MA:5,restaurant,"Belmont, MA 02478 | ?, MA  | Needham, MA 02492 | West Roxbury, MA 02132 | Melrose, MA 02176",no,,,,,,none
+https://exploretock.com,Noodle In A Haystack,6,CA:3 FL:1 OR:1 WA:1,restaurant,"San Francisco, CA  | Alhambra, CA 91803 | Santa Clara, CA 95051 | Miami, FL 33133 | Portland, OR 97202 | Lopez Island, WA 98261",no,,,,,,none
+https://nanxiangexpress.com,Nan Xiang Express,6,NY:3 MA:1 PA:1 TX:1,restaurant,"?, MA 02111 | ?, NY  | New York, NY 10025 | Brooklyn, NY  | North Wales, PA 19454 | Houston, TX 77065",no,,,,,,none
+https://dleonsmexicanfood.com,D'Leon's Taco Rico Mexican Food,5,NE:4 IA:1,fast_food,"Waterloo, IA 50701 | Lincoln, NE 68503 | Lincoln, NE 68506 | Lincoln, NE 68502 | Lincoln, NE 68507",no,,,,,,none
+https://locations.hurricanewings.com,Hurricane Grill & Wings,5,FL:4 NY:1,restaurant,"Stuart, FL 34997 | ?, FL  | Boynton Beach, FL 33426 | Apopka, FL 32703-5721 | Queensbury, NY 12804",no,,,,,,none
+https://crispjuicy.com,Crisp & Juicy,5,MD:3 DC:1 VA:1,fast_food,"Washington, DC 20016-4619 | Silver Spring, MD 20910 | Kensington, MD 20895 | Gaithersburg, MD 20877 | Arlington, VA 22207",no,,,,,,none
+https://isaacsrestaurants.com,Isaac's Craft Kitchen & Brewery,5,PA:5,restaurant,"?, PA  | York, PA 17404 | Lemoyne, PA 17043 | Lancaster, PA 17601 | Lititz, PA 17543",no,,,,,,none
+https://hiltonwaikoloavillage.com,Big Island Breakfast,5,HI:5,restaurant,"?, HI  | ?, HI  | ?, HI  | ?, HI  | ?, HI ",no,,,,,,none
+https://jethrosdesmoines.com,Jethro's BBQ Lakeside,5,IA:5,restaurant,"Ankeny, IA 50023 | West Des Moines, IA 50266 | West Des Moines, IA 50266 | Ames, IA 50010 | Des Moines, IA 50321-3403",no,,,,,,none
+https://theproteinbar.com,Protein Bar & Kitchen,6,IL:3 DC:2 CO:1,restaurant,"Denver, CO 80202 | Washington, DC 20006 | ?, DC  | Chicago, IL 60654 | Chicago, IL 60614 | Northbrook, IL 60062",no,,,,,,none
+https://laparrilla.com,La Parrilla,5,GA:5,restaurant,"?, GA  | Canton, GA 30115 | Athens, GA 30606 | Marietta, GA 30060 | Woodstock, GA 30189",no,,,,,,none
+https://carlosokellys.com,Carlos O'Kelly's,5,IA:2 KS:2 VA:1,restaurant,"?, IA  | ?, IA  | Wichita, KS 67216 | ?, KS  | Stafford, VA 22554",yes,Olo,low,"ht"" href=""https://carlosokellyscatering.olo.com/"" target=""_blank"">",Olo,,none
+https://latoltecamd.com,La Tolteca,5,MD:5,restaurant,"Bel Air, MD 21015 | Joppa, MD 21085 | Owings Mills, MD 21117 | ?, MD  | Aberdeen, MD 21001",no,,,,,,none
+https://freshandco.com,fresh&co,6,NY:4 FL:1 NJ:1,restaurant,"Winter Park, FL 32789 | ?, NJ 07090 | New York, NY 10019 | ?, NY 10028 | ?, NY 10001 | New York, NY 10003",no,,,,,,none
+https://colonialwilliamsburg.org,Traditions,6,VA:6,restaurant,"Williamsburg, VA 23185 | Williamsburg, VA 23185 | Williamsburg, VA 23185 | Williamsburg, VA 23185 | Williamsburg, VA 23185 | Williamsburg, VA 23185",no,,,,,,none
+https://maxsrestaurantna.com,Max's Restaurant,5,CA:2 NJ:2 FL:1,restaurant,"?, CA  | ?, CA 93309 | ?, FL  | Jersey City, NJ 07306 | Bloomfield, NJ 07003",no,,,,,,none
+https://ohmaisandwichkitchen.com,Oh Mai,5,UT:5,restaurant,"Holladay, UT 84121 | Salt Lake City, UT 84111 | Taylorsville, UT 84129 | Draper, UT 84020 | South Salt Lake, UT 84115",no,,,,,,none
+https://craftycrabrestaurant.com,Crafty Crab,5,NC:2 FL:1 NY:1 SC:1,restaurant,"Tallahassee, FL 32301 | Charlotte, NC 28262 | Raleigh, NC 27607 | Franklin Square, NY 11010 | Columbia, SC 29223",no,,,,,,none
+https://whittsbarbecue.com,Whitt's Barbecue,6,TN:6,restaurant,"?, TN 37211 | Nashville, TN 37205 | Ashland City, TN 37015 | Hermitage, TN 37076 | Smyrna, TN 37167 | Murfreesboro, TN 37129",no,,,,,,none
+https://rangecafe.com,Range Café,5,NM:5,restaurant,"Bernalillo, NM 87004 | Albuquerque, NM 87102 | Albuquerque, NM 87104 | Albuquerque, NM 87114 | Albuquerque, NM 87111",no,,,,,,none
+https://friedmansrestaurant.com,Friedman's,5,NY:5,restaurant,"?, NY 10282 | New York, NY 10023 | ?, NY 10018 | New York, NY 10002 | New York, NY 10011",no,,,,,,none
+https://menupix.com,Pioneer Cafe,6,AK:1 FL:1 IA:1 ME:1 TN:1 TX:1,restaurant,"?, AK 99901 | Port Orange, FL 32129 | Delhi, IA 52223 | China, ME 04358 | ?, TN 37643 | Dallas, TX 75211-3808",no,,,,,,none
+https://solagave.com,Sol Agave,5,CA:3 UT:2,restaurant,"?, CA  | ?, CA  | ?, CA  | American Fork, UT 84003 | Salt Lake City, UT 84101",no,,,,,,none
+https://slicehouse.com,Slice House by Tony Gemignani,5,CA:5,restaurant,"Simi Valley, CA 93063 | Thousand Oaks, CA 91362 | Castro Valley, CA 94546 | ?, CA  | ?, CA ",no,,,,,,none
+https://tarkaindiankitchen.com,Tarka Indian Kitchen,5,TX:5,restaurant,"Round Rock, TX 78665 | Sunset Valley, TX 78745 | Cedar Park, TX 78613 | Spring, TX 77380 | Austin, TX 78745",no,,,,,,none
+https://thesmokedtaco.com,The Smoked Taco,5,UT:5,restaurant,"Bountiful, UT 84010 | ?, UT  | Riverdale, UT 84405 | American Fork, UT 84003 | Saratoga Spring, UT 84045",yes,Toast,high,:{&quot;url&quot;:&quot;https:\/\/order.toasttab.com\/online\/locations\,Toast,,none
+https://cabincoffeecompany.com,Cabin Coffee Co.,5,IN:2 IA:1 MN:1 MO:1,cafe,"Ames, IA 50010-8661 | ?, IN  | Avon, IN 46123 | ?, MN 55972 | Savannah, MO 64485",no,,,,,,none
+https://roccostacos.com,Rocco's Tacos,5,FL:5,restaurant,"?, FL  | West Palm Beach, FL 33401 | Boca Raton, FL 33486 | Fort Lauderdale, FL 33301 | Orlando, FL ",no,,,,,,none
+https://truetxbbq.com,True Texas BBQ,5,TX:5,restaurant,"Austin, TX 78703 | Plano, TX 75093 | ?, TX 75033 | ?, TX 76177 | Irving, TX 75063",no,,,,,,none
+https://thehalalbros.com,Halal Bros,5,TX:5,restaurant,"Austin, TX 78758 | Austin, TX 78705 | Round Rock, TX 78664 | Austin, TX 78704 | Austin, TX 78726",no,,,,,,none
+https://hogwildpitbbq.com,Hog Wild Pit Bar-B-Q,5,KS:3 NE:2,fast_food,"Wichita, KS 67207 | Wichita, KS 67205 | Topeka, KS 66604 | Omaha, NE 68137 | Lincoln, NE 68504",no,,,,,,none
+https://angelicopizzeria.com,Angelico La Pizzeria,4,DC:4,fast_food,"Washington, DC 20016-4619 | Washington, DC 20012 | Washington, DC 20010-2103 | Washington, DC 20007-1873",yes,,,,,,none
+https://greenmill.com,Green Mill,5,MN:4 WI:1,restaurant,"?, MN  | Shoreview, MN 55126 | Duluth, MN 55802 | Fairmont, MN 56031 | Hudson, WI 54016",no,,,,,,none
+https://manhattanpizza.com,Manhattan Pizza,5,VA:4 NC:1,restaurant,"Holly Springs, NC 27540 | Herndon, VA 20171 | Ashburn, VA 20147 | ?, VA  | Leesburg, VA 20176",no,,,,,,none
+https://eggharborcafe.com,Egg Harbor Cafe,5,IL:3 GA:1 WI:1,restaurant,"Atlanta, GA 30309 | Naperville, IL 60540 | Oak Park, IL 60302 | Wilmette, IL 60091 | ?, WI ",no,,,,,,none
+https://cherryst.com,Cherry Street Coffee House,4,WA:4,cafe,"Seattle, WA 98121 | Seattle, WA 98104 | Seattle, WA 98101 | Seattle, WA 98109",no,,,,,,none
+https://mlb.com,ChiSox Bar & Grill,4,MA:2 IL:1 MO:1,restaurant,"Chicago, IL 60616 | ?, MA  | ?, MA  | Saint Louis, MO 63102",no,,,,,,none
+https://crackincrab.com,Crackin' Crab Seafood Boil,4,NM:2 TX:2,restaurant,"Albuquerque, NM 87110 | Albuquerque, NM 87109 | Amarillo, TX 79121 | Amarillo, TX 79109",no,,,,,,none
+https://mountainsunpub.com,Southern Sun Pub & Brewery,5,CO:5,pub,"?, CO  | Denver, CO 80206 | Boulder, CO 80302 | Longmont, CO 80501 | ?, CO ",no,,,,,,none
+https://dolcezzagelato.com,Dolcezza,4,DC:3 VA:1,ice_cream,"Washington, DC 20002 | Washington, DC 20001 | ?, DC  | Fairfax, VA 22031",yes,Toast,high,"om menu-item-3749""><a href=""https://www.toasttab.com/dolcezza-at-bethesd",Toast,violeta@dolcezzagelato.com,owner_direct
+https://chopstop.com,Chop Stop,5,CA:5,restaurant,"West Hollywood, CA 90069 | ?, CA  | Santa Clarita, CA 91355 | San Jose, CA 95131 | Burbank, CA 91504",no,,,,,,none
+https://donutconnection.com,Donut Connection,4,PA:2 MI:1 WV:1,fast_food,"?, MI 49829 | ?, PA 16648 | Natrona Heights, PA 15065 | Charleston, WV 25304",no,,,,,,none
+https://homegrownkitchen.com,HomeGrown,5,MO:2 AR:1 IA:1 VA:1,restaurant,"Bentonville, AR 72712 | Des Moines, IA 50309-3349 | Liberty, MO 64068 | ?, MO  | Alexandria, VA 22314",no,,,,,,none
+https://hopsndrops.com,Hops n Drops,5,WA:4 OR:1,restaurant,"Sherwood, OR 97140 | Maple Valley, WA 98038 | Richland, WA 99352 | Marysville, WA 98271 | Milton, WA 98354",no,,,,,,none
+https://jimmysegg.com,Jimmy's Egg,5,TX:3 NE:1 OK:1,restaurant,"Omaha, NE 68144 | Broken Arrow, OK 74012 | Amarillo, TX 79119 | Temple, TX 76502 | Killeen, TX 76549",no,,,,,,none
+https://elaztecaatlanta.com,El Azteca,4,GA:4,restaurant,"Dunwoody, GA 30338 | Sandy Springs, GA 30328 | Sandy Springs, GA 30328 | Atlanta, GA 30309",no,,,,,,none
+https://eggspectation.com,Eggspectation,4,VA:3 MD:1,restaurant,"?, MD  | ?, VA  | Chantilly, VA 20151 | Richmond, VA 23235",no,,,,,,none
+https://famousfamiglia.com,Famous Famiglia,4,NY:3 TX:1,fast_food,"New York, NY 10025 | New York, NY 10025 | ?, NY 11224 | College Station, TX 77840",no,,,,,,none
+https://gocodough.com,Good Company Doughnuts & Cafe,4,DC:2 VA:2,cafe,"?, DC 20024 | Washington, DC 20001 | ?, VA  | ?, VA ",no,,,,,,none
+https://graduatehotels.com,Poindexter Coffee,5,WA:2 MI:1 OH:1 TN:1,cafe,"?, MI  | Columbus, OH 43215 | Nashville, TN 37203 | Seattle, WA 98105 | Seattle, WA 98105",no,,,,,,none
+https://connorsrestaurant.com,Connor's Steak & Seafood,4,FL:3 TN:1,restaurant,"Fort Myers, FL 33913 | ?, FL  | Tallahassee, FL 32312 | ?, TN 37934",no,,,,,,none
+https://infinitos.securetree.com,Infinito's Pizza,4,PA:4,restaurant,"Lancaster, PA 17601 | Lebanon, PA 17042 | Phoenixville, PA 19460 | Reading, PA 19605",no,,,,,,none
+https://myjakesdiner.com,Jake's Diner,4,NC:4,restaurant,"Greensboro, NC 27407 | Greensboro, NC 27407 | ?, NC  | ?, NC ",no,,,,,,none
+https://vivachicken.com,Viva Chicken,5,NC:4 UT:1,restaurant,"Charlotte, NC 28204 | ?, NC  | Concord, NC 28027 | ?, NC  | ?, UT ",no,,,,,,none
+https://liveon.psu.edu,Waring Square,5,PA:5,restaurant,"?, PA  | ?, PA  | ?, PA  | ?, PA  | ?, PA ",no,,,,,,none
+https://ambarrestaurant.com,Ambar,4,DC:2 IL:1 VA:1,restaurant,"Washington, DC 20003 | Washington, DC 20001 | ?, IL  | Arlington, VA 22201",no,,,,,,none
+https://locations.badasscoffee.com,Bad Ass Coffee of Hawaii,4,CA:1 CO:1 FL:1 NV:1,cafe,"Tustin, CA 92780 | Peyton, CO 80831 | Lutz, FL 33559 | Las Vegas, NV 89146",no,,,,,,none
+https://dcms.uscg.mil,Base Kodiak Galley,4,AK:2 CA:1 MD:1,restaurant,"Kodiak, AK 99615 | ?, AK  | Alameda, CA 94501 | Baltimore, MD 21226",no,,,,,,none
+https://pizzaguys.com,Pizza Guys,5,CA:3 NV:1 TX:1,fast_food,"Temecula, CA 92592 | San Jose, CA 95132 | Dixon, CA 95620 | Sparks, NV 89436 | Plano, TX 75075",no,,,,,,none
+https://bozzellideli.com,Bozzelli's,4,DC:2 VA:2,restaurant,"Washington, DC 20005 | ?, DC  | ?, VA 22150 | Arlington, VA 22202-3566",no,,,,,,none
+https://madduckcraft.com,Mad Duck Craft Brewing Co,4,CA:4,restaurant,"Fresno, CA 93710 | Clovis, CA 93612 | Fresno, CA 93711 | Fresno, CA 93730",no,,,,,,none
+https://cantbelieveitsnotmeat.com,Can't Believe It's Not Meat,4,IL:4,restaurant,"Chicago, IL 60615 | Chicago, IL 60610 | Chicago, IL 60654 | Orland Park, IL 60462",no,,,,,,none
+https://diciccos.com,DiCicco's,4,CA:4,restaurant,"Fresno, CA 93711 | Fresno, CA 93727 | Fresno, CA 93720 | Madera, CA ",no,,,,,,none
+https://deeppurplchicago.com,Deep Purpl,4,IL:4,fast_food,"Chicago, IL 60615 | Chicago, IL 60610 | ?, IL 60601 | Chicago, IL 60622",no,,,,,,none
+https://crookedpint.com,Crooked Pint Ale House,4,MN:3 WI:1,restaurant,"Waite Park, MN 56387 | Minneapolis, MN 55415 | Savage, MN 55378 | Onalaska, WI 54650",no,,,,,,none
+https://niftyfiftys.com,Nifty Fifty's,4,PA:3 NJ:1,restaurant,"Turnersville, NJ 08012 | Newtown Square, PA 19073 | Philadelphia, PA 19114 | Folsam, PA 19033",no,,,,,,none
+https://longdoggers.com,Long Doggers,4,FL:4,restaurant,"?, FL 32904 | ?, FL 32937 | Melbourne, FL 32935 | Rockledge, FL 32955",no,,,,,,none
+https://fikanyc.com,FIKA 7th Avenue,4,NY:4,cafe,"?, NY  | ?, NY  | ?, NY  | ?, NY ",no,,,,,,none
+https://mypizzapub.com,Pizza Pub,4,MN:4,restaurant,"Forest Lake, MN 55025 | ?, MN 55006 | ?, MN  | Cambridge, MN ",no,,,,,,none
+https://elephantcastle.com,Elephant & Castle,4,IL:2 DC:1 WA:1,pub,"Washington, DC 20004 | Chicago, IL 60603 | Chicago, IL 60601 | Seattle, WA 98101",no,,,,,,none
+https://lafresheria.com,Fresheria,4,CA:4,restaurant,"La Jolla, CA 92037 | Chula Vista, CA 91913 | Bonita, CA 91902 | San Diego, CA 92113",no,,,,,,none
+https://locu.com,Genwa Korean BBQ,4,CA:1 FL:1 MO:1 TN:1,restaurant,"Los Angeles, CA 90036 | Neptune Beach, FL 32266 | St. Louis, MO 63118 | ?, TN 37172",no,,,,,,none
+https://rorisartisanalcreamery.com,Rori's Artisanal Creamery,4,CA:4,ice_cream,"West Hollywood, CA 90069 | Santa Barbara, CA 93101 | Montecito, CA 93108 | Goleta, CA 93117",no,,,,,,none
+https://saucybrewworks.com,Saucy Brew Works - Taproom and Coffeehouse,4,OH:4,pub,"Beachwood, OH 44122 | Columbus, OH 43201-3363 | Beachwood, OH 44122-4234 | Put-in-Bay, OH 43456-6836",yes,Toast,high,"m menu-item-15828""><a href=""https://www.toasttab.com/saucybrewworks/gift",Toast|Square|DoorDash,ohiocity@saucybrewworks.com,owner_direct
+https://sipandsavorchicago.com,Sip & Savor,4,IL:4,cafe,"Chicago, IL 60615 | Chicago, IL 60653 | Chicago, IL 60653 | Chicago, IL 60660",no,,,,,,none
+https://guaposrestaurant.com,Guapo's,4,VA:2 DC:1 MD:1,restaurant,"Washington, DC 20007-5100 | ?, MD  | Fairfax, VA 22033 | Arlington, VA 22206",no,,,,,,none
+https://winterparkresort.com,Sunspot,4,CO:4,restaurant,"?, CO  | ?, CO  | ?, CO  | ?, CO ",no,,,,,,none
+https://thehamptonsocial.com,The Hampton Social,4,CO:1 FL:1 IL:1 TN:1,restaurant,"Denver, CO 80211 | Naples, FL 34108 | Chicago, IL 60654 | ?, TN 37201",no,,,,,,none
+https://trejostacos.com,Trejo‘s Tacos,4,CA:4,fast_food,"Santa Monica, CA 90401 | Los Angeles, CA 90036 | Los Angeles, CA 90028 | Los Angeles, CA 90019",no,,,,,,none
+https://hinodeyaramen.com,Hinodeya Ramen & Bar,4,CA:4,restaurant,"San Francisco, CA 94102 | Newark, CA 94560 | ?, CA  | San Francisco, CA ",no,,,,,,none
+https://yanagisushigrill.com,Yanagi Sushi & Grill,4,CA:4,restaurant,"San Luis Obispo, CA 93401 | ?, CA  | ?, CA  | ?, CA 93449",no,,,,,,none
+https://13coins.com,13 Coins,3,WA:3,restaurant,"Bellevue, WA 98004 | Seattle, WA 98104 | Vancouver, WA 98660",no,,,,,,none
+https://stellinapizzeria.com,Stellina Pizzeria,4,DC:2 VA:2,restaurant,"?, DC  | Washington, DC 20001-2533 | ?, VA  | Arlington, VA 22206",no,,,,,,none
+https://restaurants.basspro.com,Islamorada Fish Company,4,FL:1 IA:1 IL:1 MO:1,restaurant,"Tampa, FL 33619 | Altoona, IA 50009 | Bolingbrook, IL 60490 | ?, MO 65616",no,,,,,,none
+https://elizabar.com,Eli's Bar 91,4,NY:4,restaurant,"?, NY 10128 | ?, NY 10028 | ?, NY  | ?, NY ",no,,,,,,none
+https://atheniangrill.com,Athenian Grill,3,KY:3,restaurant,"Lexington, KY 40502 | Lexington, KY 40507 | Lexington, KY 40503",no,,,,,,none
+https://ilovemrpizza.com,Mr. Pizza,4,MI:4,restaurant,"Belleville, MI 48111 | Ypsilanti, MI 48198 | Ypsilanti, MI 48197 | Garden City, MI 48135",no,,,,,,none
+https://order.bibibop.com,BIBIBOP Asian Grill,3,IL:2 OH:1,restaurant,"Chicago, IL 60618 | Vernon Hills, IL 60061 | Hilliard, OH 43026",no,,,,,,none
+https://pitadelite.com,Pita Delite,4,NC:4,restaurant,"High Point, NC 27265 | Greensboro, NC 27403 | Greensboro, NC 27408 | ?, NC ",no,,,,,,none
+https://thechophouse.com,The Chop House,4,TN:3 AL:1,restaurant,"Madison, AL 35758 | Kingsport, TN 37664 | ?, TN 37129 | ?, TN 37922",no,,,,,,none
+https://slcairport.com,Thirst,4,UT:4,restaurant,"?, UT  | ?, UT  | ?, UT  | ?, UT ",no,,,,,,none
+https://eatbarbacoa.com,Barbacoa,3,UT:3,restaurant,"?, UT  | South Jordan, UT 84095 | Millcreek, UT 84124",no,,,,,,none
+https://armisticecoffeeco.com,Armistice,3,WA:3,cafe,"Seattle, WA 98115 | Seattle, WA 98102 | Seattle, WA 98101",yes,Toast,high,"oopener noreferrer"" href=""https://order.toasttab.com/online/locations/cf",Toast,info@armisticecoffeeco.com,business
+https://andiamoitalia.com,Andiamo Detroit Riverfront,3,MI:3,restaurant,"Detroit, MI 48243 | Bloomfield Hills, MI 48301 | Warren, MI 48092",yes,,,,,,none
+https://bandidotm.com,Bandido Taqueria Mexicana,3,KY:3,fast_food,"Louisville, KY 40217 | Louisville, KY 40241 | Louisville, KY 40207",yes,DoorDash,low,"t-link menu-item-378""><a href=""https://order.online/business/bandido-ta",DoorDash,,none
+https://gldining.com,Blackbird Gastropub,3,OK:3,restaurant,"Norman, OK 73069 | Norman, OK 73069 | Norman, OK 73079",no,,,,,,none
+https://springfields.com,Rachel's Roadhouse,4,PA:4,restaurant,"Harmony, PA 16037 | Mercer, PA 16137 | Mercer, PA 16137 | Butler, PA 16001",no,,,,,,none
+https://bigwhiskeys.com,Big Whiskey's American Restaurant & Bar,3,AL:1 AR:1 MO:1,restaurant,"Madison, AL 35758 | Fayetteville, AR 72703 | ?, MO 65738",no,,,,,,none
+https://birrieriaaguinaga.com,Birrieria Aguiñaga,3,TX:3,restaurant,"?, TX 75208 | Royse City, TX 75189 | ?, TX ",no,,,,,,none
+https://olympiacoffee.com,Olympia Coffee,4,WA:4,cafe,"Seattle, WA 98118 | ?, WA  | Seattle, WA 98116 | Seattle, WA 98101",no,,,,,,none
+https://boilbay.com,Boil Bay Seafood City,3,VA:3,restaurant,"Norfolk, VA 23502 | ?, VA 23235 | Colonial Heights, VA 23834",no,,,,,,none
+https://boloco.com,Boloco,3,MA:2 NH:1,restaurant,"Lynnfield, MA 01940 | Natick, MA 01760 | Hanover, NH 03755",no,,,,,,none
+https://bobbios.com,Bobbio's Pizza,3,OR:3,restaurant,"Central Point, OR 97502 | ?, OR  | White City, OR 97503",no,,,,,,none
+https://bombaystreetfood.us,Bombay Street Food 3,3,DC:3,restaurant,"Washington, DC 20009-1706 | Washington, DC 20010 | Washington, DC 20003",no,,,,,,none
+https://boonboonacoffee.com,Boon Boona Coffee,3,WA:3,cafe,"Seattle, WA 98122 | Renton, WA 98057 | Seattle, WA 98001",no,,,,,,none
+https://breakfaststationcentral.com,Breakfast Station,3,FL:3,restaurant,"Crawfordville, FL 32327 | Homosassa, FL 34446 | New Port Richey, FL 34654",no,,,,,,none
+https://montanaclub.com,The Montana Club,4,MT:4,restaurant,"Kalispell, MT 59901-5763 | Missoula, MT 59801 | Missoula, MT 59808 | Butte, MT 59701",no,,,,,,none
+https://pjclarkes.com,P.J. Clarke’s,4,NY:3 DC:1,restaurant,"Washington, DC 20006 | New York, NY 10281 | New York, NY 10022 | New York, NY 10023",no,,,,,,none
+https://buddysbbf.com,"Buddy's Burgers, Breasts and Fries",3,PA:3,fast_food,"Exton, PA 19341 | West Chester, PA 19380 | Kennett Square, PA 19348",no,,,,,,none
+https://artillerybrewing.com,Artillery Brewing Co.,3,PA:3,pub,"West Chester, PA 19380 | Pottstown, PA 19464 | Drexel Hill, PA ",no,,,,,,none
+https://bluegrasshospitality.com,Malone's Steakhouse,4,KY:3 TN:1,restaurant,"Lexington, KY 40502-3407 | Louisville, KY 40241 | Lexington, KY 40509-2412 | ?, TN 37421",no,,,,,,none
+https://cafetola.com,Cafe Tola #3,3,IL:3,cafe,"Chicago, IL 60613 | Chicago, IL 60618 | Chicago, IL 60613",no,,,,,,none
+https://chaipani.com,Chai Pani,3,DC:1 GA:1 NC:1,restaurant,"Washington, DC 20002 | ?, GA  | Asheville, NC 28801",no,,,,,,none
+https://applebarrelcafe.com,Apple Barrel Cafe,3,OK:3,restaurant,"Broken Arrow, OK 74011 | Owasso, OK 74055 | Bixby, OK 74008",no,,,,,,none
+https://charminarmi.com,Charminar Biriyani House,3,MI:3,restaurant,"Detroit, MI 48201 | Detroit, MI 48226 | ?, MI ",no,,,,,,none
+https://babasaj.com,Baba Saj,3,IL:3,restaurant,"Oak Lawn, IL 60453 | Palos Hills, IL 60465 | Oak Lawn, IL 60453",no,,,,,,none
+https://chookchicken.com,Chook,3,CO:3,restaurant,"Greenwood Village, CO 80121 | Denver, CO 80220 | Denver, CO 80210",no,,,,,,none
+https://chuck-a-rama.com,Chuck-a-Rama,3,UT:3,restaurant,"Salt Lake City, UT 84102 | Draper, UT 84020 | Lehi, UT 84043",no,,,,,,none
+https://cornucopiaeugene.com,Cornucopia,3,OR:3,restaurant,"Eugene, OR 97402 | Eugene, OR 97401 | Springfield, OR 97477",no,,,,,,none
+https://coffeecocafe.com,Coffee Co.,3,PA:3,cafe,"?, PA  | Lancaster, PA 17602 | New Holland, PA 17557",no,,,,,,none
+https://coffeeandteazone.com,Coffee and Tea Zone,3,CO:3,cafe,"?, CO 80921 | Colorado Springs, CO 80922 | Colorado Springs, CO 80903",yes,,,,,,none
+https://bigmoeskitchen.com,Big Moe's Kitchen,3,MI:3,restaurant,"?, MI  | Canton, MI 48187 | Sterling Heights, MI 48310",no,,,,,,none
+https://billysimsbbq.com,Billy Sim's BBQ,3,KS:1 OK:1 WI:1,restaurant,"?, KS  | Jenks, OK  | West Bend, WI 53090",no,,,,,,none
+https://thebagelshack.com,Bagel Shack,3,CA:3,restaurant,"?, CA 92630 | Dana Point, CA 92629 | San Clemente, CA 92672",no,,,,,,none
+https://crabhutrestaurant.com,Crab Hut,3,CA:3,restaurant,"San Diego, CA 92101 | San Diego, CA 92111 | San Diego, CA 92126",no,,,,,,none
+https://dailyprovisionsnyc.com,Daily Provisions,3,NY:3,cafe,"?, NY 10014 | New York, NY 10003 | ?, NY ",no,,,,,,none
+https://bordercafe.com,Border Cafe,3,MA:2 NJ:1,restaurant,"Saugus, MA 01906 | Burlington, MA 01803 | ?, NJ 07004",no,,,,,,none
+https://desibites.com,Desi Bites,3,CO:1 TX:1 VA:1,restaurant,"Aurora, CO 80015 | Irving, TX 75063 | Henrico, VA 23233",yes,,,,,,none
+https://dickswingsandgrill.com,Dick's Wings and Grill,3,FL:2 GA:1,restaurant,"?, FL  | Jacksonville, FL 32250 | Hazlehurst, GA ",no,,,,,,none
+https://cafepatachou.com,Cafe Patachou,3,IN:3,restaurant,"Carmel, IN 46032 | Indianapolis, IN 46204 | Indianapolis, IN 46205",no,,,,,,none
+https://discourse.coffee,Discourse Coffee Workshop,3,WI:2 IL:1,cafe,"?, IL  | Milwaukee, WI 53204 | Milwaukee, WI 53202",yes,Toast,high,"y=""true""><a target="""" href=""https://www.toasttab.com/discourse-coffee-do",Toast,joinourteam@discoursecoffee.com,owner_direct
+https://brookrest.com,Brookfields,3,CA:3,restaurant,"?, CA  | ?, CA  | ?, CA 95661",no,,,,,,none
+https://ogbrotherspizza.com,Brother's Pizza,3,PA:3,restaurant,"State College, PA 16803 | Port Matilda, PA 16870 | Snow Shoe, PA 16874",no,,,,,,none
+https://baltcoffee.com,Baltimore Coffee and Tea Company,3,MD:3,restaurant,"?, MD  | ?, MD  | Annapolis Junction, MD 20701",no,,,,,,none
+https://dollop.coffee,Dollop Coffee,3,IL:3,cafe,"Chicago, IL 60613 | Chicago, IL 60611 | Chicago, IL 60606",no,,,,,,none
+https://campbarakel.org,Dining Hall,3,MI:3,restaurant,"?, MI  | ?, MI  | ?, MI ",yes,,,,,,none
+https://daodimsum.com,DimSum Garden,3,NY:3,restaurant,"?, NY  | New York, NY 10016 | ?, NY ",yes,,,,,,none
+https://dining.gwu.edu,Buff and Brew Café,3,DC:3,cafe,"?, DC  | ?, DC  | ?, DC ",no,,,,,,none
+https://juanmeanburrito.com,Burrito Bandito,3,CA:3,fast_food,"?, CA 96001 | Red Bluff, CA 96080 | ?, CA ",no,,,,,,none
+https://docbsfreshkitchen.com,Doc B's Fresh Kitchen,3,FL:1 IL:1 TX:1,restaurant,"?, FL 33301 | Chicago, IL 60611 | Fort Worth, TX 76109",no,,,,,,none
+https://stearnswharf.org,Char West Fish & Chips,3,CA:3,restaurant,"Santa Barbara, CA 93101 | Santa Barbara, CA 93101 | Santa Barbara, CA 93101",no,,,,,,none
+https://dogwoodcoffee.com,Dogwood Coffee,3,MN:3,cafe,"Saint Paul, MN  | Minneapolis, MN 55413 | Saint Paul, MN 55105",yes,Square,high,"nk"" href=""https://my-site-106034-105963.square.site/""> ORDE",Square,info@dogwoodcoffee.com,business
+https://crackinandstackin.com,Crackin & Stackin,3,OR:3,restaurant,"Central Point, OR 97502 | Medford, OR 97501 | Eagle Point, OR 97524",no,,,,,,none
+https://donpollogroup.com,Don Pollo,3,MD:2 VA:1,fast_food,"Silver Spring, MD 20910 | Silver Spring, MD 20904 | ?, VA 22180",yes,,,,,,none
+https://mandalaybay.mgmresorts.com,Caramá,3,NV:3,restaurant,"?, NV 89117 | ?, NV  | ?, NV ",no,,,,,,none
+https://dukesseafood.com,Duke's Seafood,3,WA:3,restaurant,"Seattle, WA 98103 | Seattle, WA 98109 | ?, WA ",no,,,,,,none
+https://dutchwayfarmmarket.com,Dutch-Way Family Restaurant,3,PA:3,restaurant,"Myerstown, PA 17067 | Gap, PA 17527 | Ephrata, PA 17522",no,,,,,,none
+https://doughnutplant.com,Doughnut Plant,3,NY:3,cafe,"Brooklyn, NY 11249 | New York, NY 10002 | Brooklyn, NY 11217",yes,BentoBox,low,lant | Doughnuts & Coffee</title> <!-- Powered by BentoBox http://getbento.com,BentoBox,,none
+https://donjuliomexicanrestaurant.com,Don Julio,3,MN:3,restaurant,"?, MN 55110 | ?, MN 55063 | Lino Lakes, MN 55014-3047",yes,,,,,,none
+https://donutvilladiner.com,Donut Villa Brunch & Bar,3,MA:3,restaurant,"Arlington, MA 02474 | Cambridge, MA  | Malden, MA ",yes,Toast,high,"on=""false"" data-link-url=""https://order.toasttab.com/online/donut-villa-",Toast|SpotHopper,info@donutvilladiner.com,business
+https://edaleendairy.com,Edaleen Dairy,3,WA:3,ice_cream,"Lynden, WA 98264 | Blaine, WA 98230 | Ferndale, WA ",yes,,,,,info@edaleendairy.com,business
+https://ebandbean.com,Eb & Bean,3,OR:3,ice_cream,"Portland, OR 97209 | Portland, OR 97232 | Portland, OR 97202",yes,Square,high,"--external""> <a href=""https://app.squareup.com/gift/ZH53ZSRJDGV8H/",Square,casey@ebandbean.com,owner_direct
+https://vail.com,Eagle’s Nest,3,CO:3,restaurant,"?, CO  | ?, CO  | ?, CO ",no,,,,,,none
+https://dunhuangfood.com,Dun Huang,3,NY:2 NJ:1,restaurant,"Edison, NJ 08817 | ?, NY  | New York, NY 10027",yes,,,,,,none
+https://eerkins.com,Eerkin's Uyghur Cuisine,3,DC:1 MD:1 VA:1,restaurant,"Washington, DC 20007 | Rockville, MD 20850 | Fairfax, VA 22030",yes,,,,,info@eerkins.com,business
+https://elfamousburrito.net,El Famous Burrito,3,IL:3,restaurant,"Glendale Heights, IL 60139-3402 | Wheeling, IL 60090-3202 | Lombard, IL 60148-4404",no,,,,,,none
+https://eatelcharro.com,El Charro,3,VA:3,restaurant,"Harrisonburg, VA 22801 | Bridgewater, VA 22812 | Harrisonburg, VA 22801",yes,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering,,none
+https://embop.com,E.M. Bop Korean BBQ,3,GA:2 SC:1,restaurant,"?, GA  | Duluth, GA 30096 | Greenville, SC 29607",yes,,,,,,none
+https://eddiesgrills.com,Eddie's Grill,3,CA:3,restaurant,"?, CA  | Ventura, CA 93003 | Goleta, CA 93117",yes,Square,high,"b-menu-link"" href=""https://eddiesgrills.square.site/?location=11ef84ded",Square|Clover|SpotHopper,j.carlosmeza1995@yahoo.com,freemail
+https://elparaisomexicangrill.com,El Paraiso Mexican Grill,3,WA:3,restaurant,"Snohomish, WA 98290 | Everett, WA 98208 | ?, WA ",yes,UberEats,low,"tton=""false"" data-link-url=""https://www.ubereats.com/store/el-paraiso-mexican-",SpotHopper|UberEats,elparaisomexicangrill@comcast.net,freemail
+https://ebonyandivorycoffee.com,Ebony and Ivory Coffee,3,WA:3,cafe,"Federal Way, WA 98001 | ?, WA  | Tacoma, WA 98402",yes,,,,,,none
+https://eggholic.com,Egg Holic,3,CA:1 DC:1 IL:1,restaurant,"San Diego, CA 92126 | ?, DC  | Niles, IL 60714",yes,Toast,high,"you spend.</p></p><a href=""https://www.toasttab.com/eggholic-schaumburg",Toast,,none
+https://eljinetemexicanrestaurant.com,El Jinete Mexican Restaurant,3,GA:3,restaurant,"Roswell, GA 30075 | Snellville, GA 30039 | Dawsonville, GA 30534",yes,DoorDash,low,"nu-item-object-custom""><a href=""https://order.online/store/ElJinete-2748",DoorDash,,none
+https://dotsdiner.com,Dots Diner,3,LA:3,restaurant,"Kenner, LA 70062 | Jefferson, LA 70121 | Luling, LA 70070",no,,,,,,none
+https://eljarrito1.com,El Jarrito Mexican Grill,3,LA:3,restaurant,"West Monroe, LA 71291 | Arcadia, LA 71001 | Ruston, LA 71270",yes,ChowNow,low,"ass=""greenButton"" href=""http://ordering.chownow.com/order/39524/locatio",ChowNow|DoorDash,,none
+https://elrincontx.com,El Rincon,3,TX:3,restaurant,"Addison, TX 75001 | Carrollton, TX 75006 | McKinney, TX 75070",yes,Toast,high,"><a target=""_blank"" href=""https://order.toasttab.com/online/locations/a3",Toast,catering@elrincontx.com,business
+https://elementalpizza.com,Elemental Pizza - U-Village,3,WA:3,restaurant,"?, WA  | Tacoma, WA 98402 | ?, WA ",no,,,,,,none
+https://elixrcoffee.com,Elixr Coffee Roasters,3,PA:3,cafe,"State College, PA 16801 | Philadelphia, PA 19102 | Philadelphia, PA 19107",yes,,,,,orders@elixrcoffee.com,business
+https://eltapatioca.com,El Tapatio,3,CA:2 OR:1,restaurant,"Sacramento, CA 95834 | Auburn, CA 95603 | Cottage Grove, OR 97424",no,,,,,,none
+https://elsitiorestaurantsb.com,El Sitio,3,CA:3,restaurant,"Goleta, CA 93117 | Goleta, CA 93117 | Santa Barbara, CA 93105",yes,,,,,elsitiorestaurantsb@gmail.com,freemail
+https://eldiabloburritos.com,"El Diablo Burritos, Pike Creek",3,DE:3,restaurant,"Wilmington, DE 19808 | Newark, DE 19711 | Wilmington, DE 19806",yes,,,,,,none
+https://epicburger.com,Epic Burger,3,IL:3,fast_food,"Skokie, IL 60077 | Barrington, IL 60010 | Naperville, IL 60540",yes,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/online/locations/7e",Toast,feedback@epicburger.com,business
+https://espressoroyalecu.com,Espresso Royale,3,IL:3,cafe,"Urbana, IL 61801 | ?, IL  | Urbana, IL 61801-3715",yes,Square,high,"cu.com"",""subdomain"":""218648238882376598.square.site"",""site_id"":65010918",Square,office@espressoroyalecu.com,business
+https://dierkswhiskeyrow.com,Dierks Bentley’s Whiskey Row,3,AZ:1 CO:1 TN:1,restaurant,"Gilbert, AZ 85234 | Denver, CO 80202 | Nashville, TN 37203",yes,,,,,,none
+https://enospizza.com,Eno's Pizza Tavern,3,TX:3,restaurant,"Dallas, TX 75208 | Forney, TX 75126 | Coppell, TX 75019",yes,Toast,high,"om menu-item-1132""><a href=""https://www.toasttab.com/enos1/giftcards"">Gi",Toast,,none
+https://evvivatrattoria.com,Evviva Trattoria,3,MA:3,restaurant,"Stoneham, MA 02180 | ?, MA 01752 | ?, MA ",no,,,,,,none
+https://extractjuicery.com,Extract Juicery,3,IL:2 MN:1,fast_food,"Saint Charles, IL 60174-6215 | Wheaton, IL 60187-5327 | Edina, MN 55424-1289",no,,,,,,none
+https://exlinespizza.com,Exlines' Pizza,3,TN:3,restaurant,"Germantown, TN 38138 | Memphis, TN 38119 | Bartlett, TN 38134",yes,Toast,high,"ext-align:center;""><a href=""https://www.toasttab.com/exlines-best-pizza-",Toast,,none
+https://dar525.com,Dar 525,3,NY:3,restaurant,"Brooklyn, NY 11222 | ?, NY  | ?, NY ",no,,,,,,none
+https://familyhouseofpancakes.com,Family House of Pancakes,3,CA:3,restaurant,"?, CA 91945 | National City, CA  | Chula Vista, CA 91910",yes,,,,,snspezzano7@gmail.com,freemail
+https://online.cottageinn.com,Cottage Inn Pizza,3,MI:2 OH:1,restaurant,"Okemos, MI 48864 | Grand Blanc, MI  | Columbus, OH 43201",no,,,,,,none
+https://fnfeat.com,F&F Japanese Grill,3,TX:3,restaurant,"Irving, TX 75063 | ?, TX  | ?, TX ",yes,ChowNow,low,"-creative-menu""><a href=""https://direct.chownow.com/order/20851/locatio",ChowNow|DoorDash,,none
+https://elks.org,Elks Lodge,3,AK:1 NJ:1 PA:1,bar,"?, AK 99701 | ?, NJ 08723 | Pringle, PA 18704",no,,,,,,none
+https://familypancakehouse.com,Family Pancake House,3,WA:3,restaurant,"?, WA  | Port Orchard, WA 98366 | Bremerton, WA 98310",yes,,,,,,none
+https://dukesgrocery.com,Duke's Grocery,3,DC:2 MD:1,pub,"Washington, DC 20036 | Washington, DC 20006-1801 | Potomac, MD 20854",no,,,,,,none
+https://eskamoes.com,Eskamoe's Frozen Custard & More,3,LA:3,ice_cream,"Ruston, LA 71270 | West Monroe, LA 71291 | Sterlington, LA 71280",yes,DoorDash,low,"> <a href=""https://www.doordash.com/store/the-parody-pint-mon",DoorDash,,none
+https://dzpizzeria.com,Doppio Zero,3,CA:3,restaurant,"Mountain View, CA  | ?, CA  | San Francisco, CA 94102",no,,,,,,none
+https://famoustoastery.com,Famous Toastery,3,NC:2 SC:1,restaurant,"Davidson, NC 28036 | ?, NC 28117 | Lake Wylie, SC 29710",yes,Toast,high,"class=""toast-link"" href=""https://order.toasttab.com/online/famous-toast",Toast|DoorDash,,none
+https://dimassi.com,Dimassi's Mediterranean Buffet,3,TX:3,restaurant,"?, TX  | Sugar Land, TX 77479 | Katy, TX 77450",no,,,,,,none
+https://fadiscuisine.com,Fadi's Mediterranean Grill,3,TX:3,restaurant,"Sugar Land, TX 77478 | Katy, TX 77077 | Houston, TX 77024",yes,Toast,high,"9""><a target=""_blank"" href=""https://www.toasttab.com/catering/locations/",Toast,,none
+https://fiddleheadscoffee.com,Fiddleheads Coffee,3,WI:3,cafe,"?, WI  | ?, WI 53211 | Wauwatosa, WI 53226",yes,,,,,marketing@fiddleheadscoffee.com,owner_direct
+https://figopasta.com,Figo Pasta,3,GA:3,restaurant,"?, GA  | ?, GA  | ?, GA ",yes,,,,,comments@figopasta.com,owner_direct
+https://portlandwings.com,Fire On the Mountain,3,OR:3,restaurant,"Portland, OR 97213 | Portland, OR 97214 | Portland, OR 97217",yes,,,,,fotm@portlandwings.com,owner_direct
+https://firebowlcafe.com,Fire Bowl Cafe,3,TX:2 CO:1,restaurant,"Centennial, CO 80112 | Cedar Park, TX 78613 | Sunset Valley, TX 78745",yes,Toast,high,"stom menu-item-54""><a href=""https://www.toasttab.com/fire-bowl-cafe-brod",Toast,,none
+https://fishntails.com,Fish N' Tails Oyster Bar,3,TX:3,restaurant,"?, TX  | ?, TX  | Garland, TX 75040",yes,Toast,high,"class=""dropdown-item"" href=""https://www.toasttab.com/fishntailsrichardso",Toast,info@fishntails.com,business
+https://eatfatboyspizza.com,Fat Boy's Pizza,3,LA:2 MS:1,restaurant,"New Orleans, LA 70130 | Kenner, LA 70062 | Hattiesburg, MS 39401",yes,,,,,,none
+https://fikafikacoffee.com,Fika Fika Coffee,3,CA:3,cafe,"?, CA 91106 | Los Angeles, CA 90046 | Arcadia, CA 91007",yes,Square,high,"ref&quot;: &quot;https://fikafikacoffee.square.site/&quot;,",Square,,none
+https://firedpie.com,Fired Pie,3,AZ:3,restaurant,"Tucson, AZ 85701 | Phoenix, AZ  | Phoenix, AZ 85027",no,,,,,,none
+https://fishtacoonline.com,Fish Taco,3,VA:2 MD:1,restaurant,"Bethesda, MD 20814 | Tysons, VA 22102 | Falls Church, VA 22046",yes,Toast,high,"9""><a target=""_blank"" href=""https://www.toasttab.com/fish-taco-mclean/gi",Toast,catering@fishtacoonline.com,business
+https://finsboston.com,Fin's Sushi & Grill,3,MA:3,restaurant,"?, MA 02451 | Boston, MA 02114 | Brighton, MA 02135",yes,,,,,,none
+https://flapjacks.com,Flapjack's Pancake Cabin,3,TN:3,restaurant,"Sevierville, TN 37862-4326 | Gatlinburg, TN 37738 | Gatlinburg, TN 37738",yes,Toast,high,"y Policy</a> | <br><a href=""https://www.toasttab.com/flapjacks-seviervil",Toast,,none
+https://vaquerorestaurant.com,El Vaquero Mexican Restaurant,3,OH:3,restaurant,"Columbus, OH 43235 | Columbus, OH 43202 | Delaware, OH 43015",no,,,,,,none
+https://eatforage.com,Forage Kitchen,3,WI:2 IL:1,restaurant,"Champaign, IL 61820 | ?, WI  | Monona, WI 53716",yes,,,,,hello@eatforage.com,business
+https://greenleafchopshop.com,Greenleaf,3,CA:3,restaurant,"Beverly Hills, CA 90212 | Venice, CA 90291 | ?, CA ",no,,,,,,none
+https://elvaquerowestrestaurant.com,El Vaquero West,3,VA:3,restaurant,"Palmyra, VA 22963 | Orange, VA  | Locust Grove, VA 22508",yes,,,,,,none
+https://grabngosubs.com,Grab & Go Subs,3,CA:3,fast_food,"San Diego, CA 92123 | San Diego, CA 92101-3912 | San Diego, CA 92101-3352",no,,,,,,none
+https://ghirardelli.com,Ghirardelli Soda Fountain & Chocolate Shop,3,CA:3,ice_cream,"Anaheim, CA 92802 | San Francisco, CA 94109 | San Diego, CA 92101",no,,,,,,none
+https://flyingfishinthe.net,Flying Fish,3,TX:3,restaurant,"Dallas, TX 75225 | Dallas, TX 75207 | Plano, TX 75075",yes,Olo,low,"nimation-grow"" href=""https://flyingfish.olo.com/"" target=""_blank"">",Olo,,none
+https://wholefoodsmarket.com,Floodcraft Brewing Company,3,CA:1 IN:1 OR:1,cafe,"Santa Clara, CA 95054 | ?, IN  | Portland, OR 97209",yes,,,,,,none
+https://guadalajaramexicanva.com,Guadalajara,3,VA:3,restaurant,"?, VA  | Charlottesville, VA 22911 | Charlottesville, VA 22902",no,,,,,,none
+https://halfandhalfteaexpress.com,Half & Half Tea Express,3,CA:3,cafe,"Arcadia, CA 91007 | San Gabriel, CA 91776 | Monterey Park, CA 91754",yes,,,,,,none
+https://hopworksbeer.com,Hopworks Urban Brewery,3,OR:3,pub,"Portland, OR 97218 | Portland, OR 97202 | Portland, OR 97217",no,,,,,,none
+https://houseofpies.com,House of Pies,3,TX:3,restaurant,"?, TX  | Houston, TX 77098 | Houston, TX 77057",no,,,,,,none
+https://grillsmith.com,Grillsmith,3,FL:3,restaurant,"Lakeland, FL 33803 | Clearwater, FL 33761 | Wesley Chapel, FL 33543",yes,,,,,,none
+https://idahopizzacompany.com,Idaho Pizza Company,3,ID:3,restaurant,"Meridian, ID 83642 | Weiser, ID 83672 | Boise, ID 83706",yes,,,,,donotreply@idahopizzacompany.com,owner_direct
+https://gustavs.net,Gustav's,3,OR:2 WA:1,restaurant,"Clackamas, OR 97015 | Tigard, OR 97223 | Vancouver, WA 98683",no,,,,,,none
+https://josepeppers.com,Jose Pepper's,3,KS:3,restaurant,"Topeka, KS 66604 | Olathe, KS 66062 | ?, KS 66212-1804",no,,,,,,none
+https://horseshoecouncilbluffs.com,JB's Cafe,3,IA:3,cafe,"?, IA 51501 | ?, IA 51501 | ?, IA 51501",no,,,,,,none
+https://joyoftokyo.tv,Joy of Tokyo,3,SC:3,restaurant,"Greenville, SC 29609 | Greer, SC 29650 | ?, SC ",no,,,,,,none
+https://fobpokebar.com,FOB Poke Bar,3,WA:3,fast_food,"Seattle, WA 98121 | Seattle, WA 98122 | Bellevue, WA 98004",no,,,,,,none
+https://infinituspie.com,Infinitus Pizza Pie (iPIE),3,CO:3,restaurant,"Wheat Ridge, CO 80212 | Broomfield, CO  | Denver, CO 80204",yes,WebOrder,low,"ss=""kc_button"" href="" https://infinitus.weborder.net/. "" target=""_blank""",WebOrder,,none
+https://farmhousethai.com,Farmhouse Kitchen,3,CA:2 OR:1,restaurant,"?, CA  | ?, CA  | Portland, OR 97209",no,,,,,,none
+https://emissarydc.com,Emissary,3,DC:3,cafe,"Washington, DC 20009 | Washington, DC 20036 | Washington, DC 20036",yes,,,,,info@emissarydc.com,business
+https://fiestaenjalisco.net,Fiesta En Jalisco,3,MT:2 WA:1,restaurant,"Missoula, MT 59801-7312 | Missoula, MT 59808-1406 | ?, WA 99328",no,,,,,,none
+https://jalapenosinc.com,Jalapeno's,3,GA:3,restaurant,"Pooler, GA 31322 | Savannah, GA 31410 | Savannah, GA 31401",no,,,,,,none
+https://foreveryogurt.com,Forever Yogurt,3,IL:2 FL:1,ice_cream,"?, FL  | Chicago, IL 60647 | La Grange, IL 60525",no,,,,,,none
+https://fivewattcoffee.com,Five Watt Coffee,3,MN:3,cafe,"Minneapolis, MN 55408 | Minneapolis, MN 55409 | ?, MN ",no,,,,,,none
+https://louiesgrillandbar.com,Louie's Grill & Bar,3,OK:3,restaurant,"Norman, OK 73069 | ?, OK  | ?, OK 73110",no,,,,,,none
+https://galindoskitchen.net,Galindos Kitchen,3,NJ:3,restaurant,"Long Branch, NJ 07740 | Long Branch, NJ 07740-5396 | Bradley Beach, NJ 07720-1029",no,,,,,,none
+https://luanneswildgingernyc.com,Luanne's,3,NY:3,restaurant,"?, NY  | ?, NY  | ?, NY ",no,,,,,,none
+https://governorsrestaurant.com,Governor's Restaurant and Bakery,3,ME:3,restaurant,"?, ME  | Presque Isle, ME 04769 | Old Town, ME 04468",no,,,,,,none
+https://madmushroom.com,Mad Mushroom,3,IN:2 KY:1,restaurant,"West Lafayette, IN 47906 | West Lafayette, IN 47906 | Richmond, KY 40475",no,,,,,,none
+https://haystackburgers.com,Haystack Burgers & Barley,3,TX:3,restaurant,"Richardson, TX 75080 | ?, TX  | Dallas, TX 75248",no,,,,,,none
+https://hudsongrille.com,Hudson Grille,3,GA:3,restaurant,"?, GA  | ?, GA  | ?, GA ",no,,,,,,none
+https://mccraystavern.com,McCray's Tavern,3,GA:3,restaurant,"?, GA  | ?, GA  | Lawrenceville, GA ",no,,,,,,none
+https://mediterraneangrill.com,Mediterranean Grill,3,GA:3,restaurant,"?, GA  | Decatur, GA 30033 | Marietta, GA 30068",no,,,,,,none
+https://losrancherosrestaurante.com,Los Rancheros,3,IL:3,restaurant,"Springfield, IL 62704 | DeKalb, IL 60115 | Litchfield, IL 62056",no,,,,,,none
+https://inclinedburgersandbrew.com,Inclined Burgers and Brews,3,NV:2 CA:1,restaurant,"?, CA  | Incline Village, NV 89451 | Reno, NV 89523",no,,,,,,none
+https://islandfinpoke.com,Island Fin,3,FL:2 MA:1,fast_food,"Tallahassee, FL 32312 | Orlando, FL 32827 | ?, MA ",no,,,,,,none
+https://micksallamericanpub.com,Mick's All-American Pub,3,PA:3,restaurant,"Mount Joy, PA 17552 | Lititz, PA 17543 | Lebanon, PA 17042",no,,,,,,none
+https://jalapenos-wa.com,Jalapeños Mexican Grill,3,WA:3,restaurant,"Bellingham, WA 98225 | Bellingham, WA 98226 | ?, WA ",no,,,,,,none
+https://jimmyspizza.com,Jimmy's Pizza,3,MN:2 SD:1,restaurant,"Sleepy Eye, MN 56085 | Granite Falls, MN 56241 | ?, SD 57401",no,,,,,,none
+https://metaburger.com,Meta Burger,3,CO:3,restaurant,"?, CO  | Denver, CO 80247 | Edgewater, CO 80214",no,,,,,,none
+https://miguelsjr.com,Miguel's Jr.,3,CA:3,fast_food,"Orange, CA 92867 | Corona, CA 92882 | Fontana, CA 92336",no,,,,,,none
+https://milkandpull.com,Milk & Pull,3,NY:3,cafe,"?, NY  | ?, NY  | Brooklyn, NY 11233",yes,,,,,hi@milkandpull.com,owner_direct
+https://lightning.hotchicken.org,Nashville Hot Chicken,3,CA:2 NV:1,restaurant,"Pacoima, CA 91331 | Stevenson Ranch, CA 91381 | Las Vegas, NV 89102",no,,,,,,none
+https://m.zmenu.com,Highlander BBQ,3,TN:3,restaurant,"?, TN 37687 | ?, TN 37658 | Elizabethton, TN 37643",no,,,,,,none
+https://nievestiamimi.com,Nieves Tia Mimi,3,NY:3,ice_cream,"?, NY  | ?, NY  | ?, NY ",no,,,,,,none
+https://ohsobrewery.com,OHSO Brewery,3,AZ:3,pub,"Phoenix, AZ 85028 | ?, AZ  | ?, AZ ",no,,,,,,none
+https://milknhoneycafe.com,Milk & Honey Cafe,3,MD:2 DC:1,restaurant,"Washington, DC 20024 | ?, MD 20705 | ?, MD 20705",no,,,,,,none
+https://oasisgrill.com,Oasis Grill,3,CA:3,restaurant,"?, CA 94105 | San Francisco, CA 94111 | San Francisco, CA ",no,,,,,,none
+https://los2potrillos.com,Los Dos Potrillos,3,CO:3,restaurant,"Littleton, CO 80127 | Parker, CO 80138 | Castle Rock, CO 80108",no,,,,,,none
+https://paesanspizza.com,Paesan's Pizza,3,NY:3,restaurant,"Schenectady, NY 12306 | ?, NY 12144 | Latham, NY 12110",no,,,,,,none
+https://oscarstacoshop.com,Oscar's Taco Shop,3,TN:2 AZ:1,restaurant,"Scottsdale, AZ 85255 | Nashville, TN 37219 | Nashville, TN 37210",no,,,,,,none
+https://estiatoriomilos.com,Estiatorio Milos,3,FL:2 NY:1,restaurant,"West Palm Beach, FL 33401 | Miami Beach, FL 33139 | ?, NY 10019",yes,,,,,,none
+https://whosyourpapi.com,Papi Grande's Mexican Restaurant & Cantina,3,NY:3,restaurant,"Amherst, NY 14226 | ?, NY  | Lancaster, NY 14086",no,,,,,,none
+https://kanelabreakfastclub.com,Kanela Breakfast Club,3,IL:3,cafe,"Chicago, IL 60611 | Chicago, IL 60640 | Chicago, IL 60622",no,,,,,,none
+https://lapalmerafmr.com,La Palmera - Mill Creek,3,WA:3,restaurant,"Mill Creek, WA 98012 | Everett, WA  | Edmonds, WA 98020",no,,,,,,none
+https://parlorchicago.com,Parlor Pizza Bar,3,IL:3,restaurant,"Chicago, IL 60654 | Chicago, IL 60622 | Chicago, IL 60607",no,,,,,,none
+https://pie-tap.com,Pie Tap Pizza Workshop + Bar,3,TX:3,restaurant,"Addison, TX 75254 | Dallas, TX 75207 | Dallas, TX 75206",no,,,,,,none
+https://louies-pizza.com,Louie's Pizza,3,CO:3,restaurant,"?, CO  | Colorado Springs, CO 80920 | Colorado Springs, CO 80903",no,,,,,,none
+https://ogzazamn.com,OG ZaZa,3,MN:3,restaurant,"Minneapolis, MN  | ?, MN  | Saint Paul, MN 55105",yes,Toast,high,"<a class=""link-class"" href=""https://www.toasttab.com/og-zaza-shakopee-28",Toast|SpotHopper,ogzazallc@gmail.com,freemail
+https://rareteausa.com,Rare Tea,3,CA:3,cafe,"?, CA  | Berkeley, CA 94704 | ?, CA ",no,,,,,,none
+https://magnumhospitality.com,Red Mesa Grill,3,MI:3,restaurant,"?, MI  | Elk Rapids, MI 49629 | Traverse City, MI 49686",no,,,,,,none
+https://richfarmicecream.com,Rich Farm Ice Cream,3,CT:3,ice_cream,"Brookfield, CT 06804 | Middlefield, CT 06481 | Bristol, CT 06010",yes,,,,,richfarmicecream@gmail.com,freemail
+https://us.mojo.coffee,Mojo Coffee,3,IL:3,cafe,"Chicago, IL 60603 | Chicago, IL 60606 | Chicago, IL 60611",yes,,,,,,none
+https://laharanch.com,Mariano's Hacienda,3,TX:3,restaurant,"Dallas, TX 75252 | Arlington, TX 76011 | ?, TX ",no,,,,,,none
+https://farouticecream.com,Far Out Ice Cream,3,MA:3,ice_cream,"?, MA  | Boston, MA  | Boston, MA 02215",yes,Toast,high,"rline"">About</a> <a href=""https://order.toasttab.com/egiftcards/far-out-",Toast,,none
+https://rockandbrews.com,Rock & Brews,3,CA:2 TX:1,restaurant,"Buena Park, CA 90620 | El Segundo, CA 90245 | San Antonio, TX 78249",no,,,,,,none
+https://rumbacubana.com,Rumba Cubana,3,NJ:3,restaurant,"Guttenberg, NJ 07093 | Rochelle Park, NJ  | ?, NJ ",no,,,,,,none
+https://leonas.com,Leona's Pizzeria,3,IL:3,restaurant,"Chicago, IL 60641 | McHenry, IL 60050 | Chicago, IL 60622",no,,,,,,none
+https://mkt.com,Sames & Cook,3,OH:1 UT:1 WA:1,cafe,"Mount Gilead, OH 43338 | ?, UT  | Seattle, WA 98118",no,,,,,,none
+https://samurainoodle.com,Samurai Noodle,3,WA:2 UT:1,restaurant,"Draper, UT 84120 | Seattle, WA 98105 | Seattle, WA 98104",no,,,,,,none
+https://senorsams.com,Senor Sam’s,3,OR:3,restaurant,"Medford, OR 97501 | Central Point, OR 97502 | Medford, OR 97504",yes,DoorDash,low,"<p><a href=""https://order.online/business/senor-sams",DoorDash,,none
+https://pappsfoodtruck.com,Papp's Food Truck,3,OK:3,fast_food,"Muskogee, OK 74401-6248 | Muskogee, OK 74401-4431 | Muskogee, OK 74401",no,,,,,,none
+https://scramblersrestaurants.com,Scramblers,3,OH:3,restaurant,"Columbus, OH 43215 | Mentor, OH 44060 | Cincinnati, OH 45227",no,,,,,,none
+https://momentumcoffee.org,Momentum Coffee,3,IL:3,cafe,"Chicago, IL 60616 | Chicago, IL 60621 | Chicago, IL 60608",no,,,,,,none
+https://shogundining.com,Shogun Bistro,3,KY:3,restaurant,"Glasgow, KY 42141 | Bowling Green, KY 42104 | Elizabethtown, KY 42701",no,,,,,,none
+https://potomacpizza.com,Potomac Pizza,3,MD:3,restaurant,"College Park, MD 20740 | Middle River, MD 21220 | Potomac, MD 20854",no,,,,,,none
+https://pubbellyglobal.com,Pubbelly Sushi Miami Beach,3,FL:3,restaurant,"Miami Beach, FL 33139 | Boca Raton, FL 33486 | Aventura, FL 33180",no,,,,,,none
+https://reggiospizza.com,Reggio's Pizza,3,IL:3,fast_food,"?, IL  | Chicago, IL 60619 | Chicago, IL 60653",no,,,,,,none
+https://nanxiangxiaolongbao.com,Nan Xiang Xiao Long Bao,3,NY:3,restaurant,"Flushing, NY 11354 | New York, NY 10003 | ?, NY 10001",no,,,,,,none
+https://naturesgrillcafe.com,Nature's Grill,3,NY:3,fast_food,"?, NY  | ?, NY  | Staten Island, NY 10308",no,,,,,,none
+https://stonehotpizza.com,Stone Hot Pizza,3,VA:3,restaurant,"Falls Church, VA 22041 | Alexandria, VA 22315 | ?, VA ",no,,,,,,none
+https://solitudemountain.com,St. Bernard's Restaurant,3,UT:3,restaurant,"?, UT  | ?, UT  | ?, UT ",no,,,,,,none
+https://swamiscafe.com,Swami's Cafe,3,CA:3,restaurant,"La Mesa, CA 91941 | Carlsbad, CA 92008 | Oceanside, CA 92056",no,,,,,,none
+https://nybagelsnbialys.com,New York Bagels 'N Bialys,3,AZ:3,restaurant,"Tempe, AZ 85281 | Scottsdale, AZ 85257 | Scottsdale, AZ 85255",no,,,,,,none
+https://sweetbasilcafes.com,Sweet Basil Cafe of Peoria,3,IL:3,restaurant,"Peoria, IL 61614 | Rockford, IL 61108 | Riverwoods, IL 60015",no,,,,,,none
+https://tacoinnlincoln.com,Taco Inn,3,NE:3,fast_food,"Lincoln, NE 68510 | Lincoln, NE 68521 | Lincoln, NE 68504",no,,,,,,none
+https://tacomesa.com,Taco Mesa,3,CA:3,restaurant,"Ladera Ranch, CA 92694 | ?, CA 92691 | Costa Mesa, CA 92627",no,,,,,,none
+https://taqueriadelsol.com,Taqueria del Sol,3,GA:3,restaurant,"?, GA  | Atlanta, GA 30324 | Athens, GA 30601",no,,,,,,none
+https://taimfalafel.com,Taïm,3,NY:3,fast_food,"New York, NY 10014 | ?, NY 10012 | ?, NY 10038",no,,,,,,none
+https://sevenmilecafe.com,Seven Mile Cafe,3,TX:3,restaurant,"?, TX  | Mesquite, TX 75150 | Denton, TX 76205",no,,,,,,none
+https://nashvillecoop.com,Nashville Coop,3,MN:3,fast_food,"Minneapolis, MN 55414 | Saint Paul, MN 55105 | ?, MN ",yes,,,,,,none
+https://thecapitalburger.com,The Capital Burger,3,DC:1 MA:1 VA:1,restaurant,"Washington, DC 20001 | Boston, MA 02116 | Reston, VA 20190",no,,,,,,none
+https://chickenshackca.com,The Chicken Shack,3,CA:3,fast_food,"Fresno, CA 93720 | Fresno, CA 93722 | Fresno, CA 93721",no,,,,,,none
+https://theoceanaire.com,The Oceanaire Seafood Room,3,DC:1 MA:1 MN:1,restaurant,"Washington, DC 20004-1214 | ?, MA  | Minneapolis, MN 55402",no,,,,,,none
+https://luckylab.com,The Lucky Labrador Brew Pub,3,OR:3,pub,"Portland, OR 97214 | Portland, OR 97209 | Portland, OR 97219",no,,,,,,none
+https://therepublicgrille.com,The Republic Grille,3,TX:3,restaurant,"The Woodlands, TX 77381 | Magnolia, TX 77354 | Spring, TX 77386",no,,,,,,none
+https://tinybubblesteabar.com,Tiny Bubbles Tea Bar,3,GA:3,cafe,"?, GA  | ?, GA  | Marietta, GA 30060",no,,,,,,none
+https://tricky-fish.com,Tricky Fish,3,TX:3,restaurant,"?, TX 76109 | Richardson, TX 75082 | Frisco, TX 75034",no,,,,,,none
+https://tsurutontan.com,TsuruTonTan,3,NY:2 HI:1,restaurant,"Honolulu, HI 96815 | ?, NY 10003 | New York, NY 10036",no,,,,,,none
+https://prospectpark.org,Pony Express Snack Bar,3,NY:3,fast_food,"?, NY  | ?, NY  | ?, NY ",no,,,,,,none
+https://yelp.to,Touch of Soul,3,CA:2 OR:1,restaurant,"?, CA 94608 | ?, CA 94608 | Portland, OR 97216",no,,,,,,none
+https://tacoboy.net,Taco Boy,3,SC:2 NC:1,restaurant,"Charlotte, NC 28217 | Charleston, SC 29403 | Folly Beach, SC 29439",no,,,,,,none
+https://viewhouse.com,ViewHouse,3,CO:3,restaurant,"Centennial, CO 80112 | ?, CO  | Colorado Springs, CO 80920",no,,,,,,none
+https://locations.randrbbq.com,R&R BBQ,3,UT:2 ID:1,restaurant,"Boise, ID 83702 | Salt Lake City, UT 84101 | North Salt Lake, UT 84054",no,,,,,,none
+https://tophersgrill.com,Topher's Rock 'n Roll Grill,3,MS:3,restaurant,"Hattiesburg, MS 39401 | Hattiesburg, MS 39402 | Hattiesburg, MS 39402",no,,,,,,none
+https://thecookshack.com,The Cookshack,3,TX:3,restaurant,"Houston, TX 77007 | ?, TX  | Spring, TX 77379",no,,,,,,none
+https://mysantinis.com,Santini's New York Style Deli,3,VA:3,restaurant,"Reston, VA 20191 | Sterling, VA 20164 | Chantilly, VA 20151",no,,,,,,none
+https://santotacos.com,Santo Taco,3,UT:3,restaurant,"Salt Lake City, UT 84116 | Salt Lake City, UT 84111 | ?, UT ",no,,,,,,none
+https://winkinglizard.com,Winking Lizard Tavern,3,OH:3,restaurant,"Mentor, OH 44060 | North Canton, OH 44720 | Cleveland, OH 44114",no,,,,,,none
+https://sweetparis.com,Sweet Paris Crêperie & Café,3,TX:2 MN:1,restaurant,"Woodbury, MN 55125 | College Station, TX 77840 | Dallas, TX 75205",no,,,,,,none
+https://wharfdc.com,Union Pie,3,DC:3,restaurant,"Washington, DC 20024 | Washington, DC 20024 | Washington, DC 20024",yes,,,,,,none
+https://zamamex.com,Zama Mexican Cuisine and Margarita Bar,3,GA:3,restaurant,"?, GA  | Alpharetta, GA 30022 | ?, GA ",no,,,,,,none
+https://zorbaz.com,Zorbaz,3,MN:3,restaurant,"Lake Shore, MN 56468 | ?, MN  | Alexandria, MN 56308",no,,,,,,none
+https://smithburgerco.com,Smith Burger Company,3,IL:3,fast_food,"Urbana, IL 61801 | Champaign, IL 61820 | Mahomet, IL 61853",no,,,,,,none
+https://anotgexperience.com,Vesper Tavern,3,NJ:3,restaurant,"?, NJ  | ?, NJ  | ?, NJ ",yes,,,,,,none
+https://tokyo-wako.com,Tokyo Wako,3,CA:3,restaurant,"Long Beach, CA  | Pasadena, CA 91101 | Arcadia, CA 91006",no,,,,,,none
+https://townhallburgerandbeer.com,Town Hall Burger & Beer,3,NC:3,restaurant,"Chapel Hill, NC 27516 | Holly Springs, NC 27540 | Durham, NC 27713",no,,,,,,none
+https://plantshed.com,PlantShed,3,NY:3,cafe,"New York, NY 10012 | New York, NY 10025 | New York, NY 10003",no,,,,,,none
+https://paradisebiryanicleveland.com,Paradise Biryani Pointe,3,OH:3,restaurant,"Gates Mills, OH 44040 | Aurora, OH 44202 | Parma, OH ",no,,,,,,none
+https://thescottsdaleresort.com,The Social Boardroom,3,AZ:3,restaurant,"Scottsdale, AZ 85258 | Scottsdale, AZ 85258 | Scottsdale, AZ 85258",no,,,,,,none
+https://vpizza.com,V Pizza,3,FL:2 NC:1,restaurant,"Gainesville, FL 32601 | Jacksonville, FL 32223 | ?, NC 27511",no,,,,,,none
+https://vinason.net,Vinason,3,WA:3,restaurant,"Seattle, WA 98121 | Sammamish, WA 98074 | ?, WA ",no,,,,,,none
+https://williamsburgpizza.com,Williamsburg Pizza,3,NY:3,fast_food,"?, NY 10028 | New York, NY 10002 | ?, NY ",no,,,,,,none
+https://zkgrill.com,ZK Grill,3,AZ:3,fast_food,"?, AZ  | ?, AZ  | ?, AZ ",no,,,,,,none
+https://upstairscircus.com,Upstairs Circus,3,CO:1 MN:1 TX:1,bar,"Greenwood Village, CO 80111 | Minneapolis, MN 55401 | Austin, TX 78701",no,,,,,,none
+https://sisenorcolumbus.com,Sí Señor,3,OH:3,restaurant,"Columbus, OH 43215 | Columbus, OH 43215 | Columbus, OH 43212",no,,,,,,none
+https://juliobertos.com,Julioberto's,3,AZ:3,fast_food,"?, AZ  | Phoenix, AZ 85023 | Phoenix, AZ 85016",no,,,,,,none

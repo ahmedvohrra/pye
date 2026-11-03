@@ -1,0 +1,206 @@
+﻿severity,finding,email,restaurant,city,state,sequence,website
+high,"business name says ""Hotel"", may not be a restaurant",elkostarcatering@yahoo.com,"The Star Hotel 246 SILVER ST, ELKO, NV 89801",,,SO,https://www.elkostarhotel.com/
+high,"business name says ""Inn"", may not be a restaurant",angel.figueroa@mexicaninncafe.com,Mexican Inn Cafe,Fort Worth,TX,G,https://mexicaninncafe.com
+high,"business name says ""University"", may not be a restaurant",catering@thescentedleaf.com,Scented Leaf Tea House - University,Tucson,AZ,H,https://thescentedleaf.com
+med,copy names ChowNow with no evidence string on the row,mr.mas@poquitomas.com,Poquito Mas,Studio City,CA,G,https://poquitomas.com
+med,copy names ChowNow with no evidence string on the row,info@sfbarbara.com,Barbara Pinseria & Cocktail Bar,San Francisco,CA,G,https://www.sfbarbara.com/
+med,copy names ChowNow with no evidence string on the row,info@caffecentral.com,Caffe Central,San Francisco,CA,G,https://www.caffecentral.com/
+med,copy names ChowNow with no evidence string on the row,crepesoncole@gmail.com,Crepes on Cole,San Francisco,CA,G,https://crepesoncole.com/
+med,copy names ChowNow with no evidence string on the row,gakusanjose@gmail.com,Gaku Yakitori,San Jose,CA,G,https://www.gakurestaurant.com
+med,copy names ChowNow with no evidence string on the row,hamitbachsd@gmail.com,Hamitbach Street Food,San Diego,CA,G,https://www.hamitbachstreetfood.com
+med,copy names ChowNow with no evidence string on the row,eatindya@gmail.com,Indya,San Diego,CA,G,https://eatindya.com/
+med,copy names ChowNow with no evidence string on the row,primopizzasf@aol.com,Primo Pizza,San Francisco,CA,G,https://www.primopizzasf.com/
+med,copy names ChowNow with no evidence string on the row,yoga@trilogysanctuary.com,Trilogy Sanctuary,San Diego,CA,G,https://www.trilogysanctuary.com/
+low,email on abcfranchisegroup.com but signal read from iheartmacandcheese.com,deli@abcfranchisegroup.com,I Heart Mac & Cheese,Miami,FL,G,https://iheartmacandcheese.com
+low,email on allanticovinaiola.com but signal read from allanticovinaiousa.com,info@allanticovinaiola.com,All'Antico Vinaio,Los Angeles,CA,E,https://www.allanticovinaiousa.com/location/koreatown/
+low,email on aol.com but signal read from primopizzasf.com,primopizzasf@aol.com,Primo Pizza,San Francisco,CA,G,https://www.primopizzasf.com/
+low,email on aol.com but signal read from valleluna.com,vluna1@aol.com,Valle Luna Bell Rd,,,SO,https://valleluna.com/locations/
+low,email on blacktapnyc.com but signal read from blacktap.com,events@blacktapnyc.com,Black Tap,New York,NY,E,https://blacktap.com/location/soho/
+low,email on burritofactorysanjose.com but signal read from burritofactory.net,info@burritofactorysanjose.com,Burrito Factory,San Jose,CA,E,http://burritofactory.net
+low,email on chefdriven.com but signal read from cafedalsace.com,cafedalsace@chefdriven.com,Cafe d'Alsace,New York,NY,G,https://www.cafedalsace.com
+low,email on civilgoats.com but signal read from civilgoat.com,info@civilgoats.com,Civil Goat Coffee,Austin,TX,E,https://civilgoat.com
+low,email on comcast.net but signal read from rodneysrestaurant.com,rodneysrestaurant@comcast.net,Rodney's Restaurant,,,SO,https://www.rodneysrestaurant.com/
+low,email on craveworthybrands.com but signal read from taimkitchen.com,catering@craveworthybrands.com,Taim Mediterranean Kitchen,New York,NY,H,https://taimkitchen.com
+low,email on discoursecoffee.com but signal read from discourse.coffee,joinourteam@discoursecoffee.com,Discourse Coffee Workshop,Milwaukee,WI,E,https://discourse.coffee
+low,email on elwaysdia.com but signal read from elways.com,info@elwaysdia.com,Elway's,Denver,CO,H,https://elways.com
+low,email on gmail.com but signal read from 151coffee.com,lakeviewdesignsbyjmg@gmail.com,151 Coffee,Roanoke,TX,H,https://151coffee.com
+low,email on gmail.com but signal read from 3catea.com,3catea@gmail.com,3CAT Handcrafted Beverage,San Diego,CA,H,https://www.3catea.com
+low,email on gmail.com but signal read from alchemistcp.com,alchemistcp@gmail.com,Alchemist Coffee Project at the Pearl,Los Angeles,CA,E,https://alchemistcp.com/
+low,email on gmail.com but signal read from alexanderschi.com,erikdmizhospitality@gmail.com,ALEXANDER'S,Chicago,IL,E,https://www.alexanderschi.com/
+low,email on gmail.com but signal read from alsburgershack.com,cfarris12@gmail.com,Al's Burger Shack,Chapel Hill,NC,E,https://alsburgershack.com
+low,email on gmail.com but signal read from amicis.com,amicisjk@gmail.com,Amici's Pizzeria,Dublin,CA,H,https://amicis.com
+low,email on gmail.com but signal read from anokha.us,anokha2009@gmail.com,ANOKHA CUISINE OF INDIA,,,SO,https://www.anokha.us/
+low,email on gmail.com but signal read from antojoseaterycafe0199.s4shops.com,antojostf@gmail.com,ANTOJOS EATERY AND CAFE,,,SO,https://antojoseaterycafe0199.s4shops.com/
+low,email on gmail.com but signal read from aroundthecorneredmond.com,thevista.ads@gmail.com,Around the Corner Restaurant,,,SO,https://www.aroundthecorneredmond.com/
+low,email on gmail.com but signal read from astoriaseafoodnyc.com,astoriaseafood@gmail.com,Astoria Seafood,New York,NY,G,https://www.astoriaseafoodnyc.com/
+low,email on gmail.com but signal read from barrelhousechicago.com,barrelhousechicago@gmail.com,BARREL HOUSE KITCHEN & TAP,,,SO,https://barrelhousechicago.com/
+low,email on gmail.com but signal read from bbqrice.com,doskimsllc@gmail.com,BBQ+Rice,Los Angeles,CA,G,https://www.bbqrice.com/west-la
+low,email on gmail.com but signal read from bennucoffee.com,bennucoffee@gmail.com,Bennu Coffee,Austin,TX,H,https://bennucoffee.com
+low,email on gmail.com but signal read from billscafe.com,billscafe@gmail.com,Bill's Cafe,San Jose,CA,H,https://www.billscafe.com/
+low,email on gmail.com but signal read from bonitarestaura8.wixsite.com,casabonitarestaurant000@gmail.com,Bonita New Mexican and Mexican Restaurant,,,SO,https://bonitarestaura8.wixsite.com/bonitarestaurant
+low,email on gmail.com but signal read from bravopizzany.com,bravorutherford07073@gmail.com,Bravo Pizza,New York,NY,H,https://bravopizzany.com
+low,email on gmail.com but signal read from breakfasthousechicago.com,breakfasthousechicago@gmail.com,BREAKFAST HOUSE RESTAURANT INC.,Chicago,IL,E,https://www.breakfasthousechicago.com/
+low,email on gmail.com but signal read from brewnorthcafe.com,brewnorthcafe@gmail.com,BREW NORTH CAFE,,,SO,https://www.brewnorthcafe.com/
+low,email on gmail.com but signal read from buzzsbarandgrill.com,buzzsbarinfo@gmail.com,Buzz's Bar and Grill,,,SO,https://buzzsbarandgrill.com/
+low,email on gmail.com but signal read from cadariorestaurants.com,cadariosb@gmail.com,Ca'Dario Ristorante,Santa Barbara,CA,H,https://cadariorestaurants.com
+low,email on gmail.com but signal read from cafeclementine.com,cafeclementinenyc@gmail.com,Cafe Clementine,New York,NY,G,https://cafeclementine.com/
+low,email on gmail.com but signal read from casitadelcampo.net,saravictoriaprla@gmail.com,Casita Del Campo,Los Angeles,CA,G,https://www.casitadelcampo.net/
+low,email on gmail.com but signal read from casitaofbk.com,casitaofbk@gmail.com,Casita of Brooklyn,New York,NY,H,https://casitaofbk.com
+low,email on gmail.com but signal read from chengduimpression.com,cdir.chicago@gmail.com,CHENGDU IMPRESSION RESTAURANT,Chicago,IL,H,https://www.chengduimpression.com/
+low,email on gmail.com but signal read from cherylsglobalsoul.com,cherylsglobalfood@gmail.com,Cheryl's Global Soul,New York,NY,G,https://cherylsglobalsoul.com/
+low,email on gmail.com but signal read from chubbyscafe.com,chubbyscafe@gmail.com,Chubby's Cafe,Pleasant Grove,UT,E,https://chubbyscafe.com
+low,email on gmail.com but signal read from cibellis.com,cibellisfamily@gmail.com,Cibelli's,Redmond,OR,H,https://cibellis.com
+low,email on gmail.com but signal read from citytacossd.com,citytacos123@gmail.com,City Tacos,San Diego,CA,E,https://citytacossd.com/sorrento-valley/
+low,email on gmail.com but signal read from clovelasvegas.com,clovelasvegas@gmail.com,Clove Indian Cuisine & Bar,Las Vegas,NV,G,https://clovelasvegas.com/
+low,email on gmail.com but signal read from cocinaazul.com,originalcocinaazul@gmail.com,The Original Cocina Azul,,,SO,https://cocinaazul.com/
+low,email on gmail.com but signal read from cosmospizza.com,rhoadesc@gmail.com,Cosmo's Pizza,Boulder,CO,H,https://cosmospizza.com
+low,email on gmail.com but signal read from crepesoncole.com,crepesoncole@gmail.com,Crepes on Cole,San Francisco,CA,G,https://crepesoncole.com/
+low,email on gmail.com but signal read from dimsumpalace.com,dimsumreservation@gmail.com,Dim Sum Palace,New York,NY,E,https://dimsumpalace.com
+low,email on gmail.com but signal read from discadatx.com,discadatx@gmail.com,Discada,Austin,,E,https://discadatx.com
+low,email on gmail.com but signal read from doughologydonuts.com,doughologyny@gmail.com,Doughology,New York,NY,G,https://www.doughologydonuts.com/
+low,email on gmail.com but signal read from eaglerockkabob.com,eaglerockkabob@gmail.com,Eagle Rock Kabob,Los Angeles,CA,G,https://eaglerockkabob.com/
+low,email on gmail.com but signal read from earlybirdbrunch.com,filleremail@gmail.com,Early Bird Brunch,Omaha,NE,E,https://earlybirdbrunch.com
+low,email on gmail.com but signal read from eatgrassburger.com,eatgrassburger@gmail.com,Grassburger,Albuquerque,NM,E,https://eatgrassburger.com
+low,email on gmail.com but signal read from eatindya.com,eatindya@gmail.com,Indya,San Diego,CA,G,https://eatindya.com/
+low,email on gmail.com but signal read from eatmainchick.com,eatmainchick@gmail.com,Main Chick Hot Chicken,San Diego,CA,H,https://www.eatmainchick.com
+low,email on gmail.com but signal read from elrodeopa.com,elrodeo717@gmail.com,El Rodeo,Mechanicsburg,PA,H,https://elrodeopa.com
+low,email on gmail.com but signal read from elsitiorestaurantsb.com,elsitiorestaurantsb@gmail.com,El Sitio,Goleta,CA,H,https://elsitiorestaurantsb.com
+low,email on gmail.com but signal read from energyfuelny.com,energyfuelny@gmail.com,Energy Fuel,New York,NY,H,https://www.energyfuelny.com/
+low,email on gmail.com but signal read from familyhouseofpancakes.com,snspezzano7@gmail.com,Family House of Pancakes,National City,CA,H,https://familyhouseofpancakes.com
+low,email on gmail.com but signal read from fcorner.com,falafelcitysf@gmail.com,Falafel City,San Francisco,CA,H,https://fcorner.com
+low,email on gmail.com but signal read from firestonegrill.com,corydhg@gmail.com,Dog House Grill,Fresno,CA,G,https://www.firestonegrill.com/locations/dog-house-grill-fresno/
+low,email on gmail.com but signal read from frenchmarketchicago.com,bluespotsushi@gmail.com,BLUE SPOT SUSHI CORP.,Chicago,IL,E,https://frenchmarketchicago.com/vendor/blue-spot-sushi/
+low,email on gmail.com but signal read from funkymonkeysshavedice.com,funkymonkeysshavedice@gmail.com,Funky Monkeys Shaved Ice,Arkansas City,KS,H,https://funkymonkeysshavedice.com
+low,email on gmail.com but signal read from gakurestaurant.com,gakusanjose@gmail.com,Gaku Yakitori,San Jose,CA,G,https://www.gakurestaurant.com
+low,email on gmail.com but signal read from gasparespizza.com,gasparespizzeria@gmail.com,Gaspare's,San Francisco,CA,E,https://www.gasparespizza.com/
+low,email on gmail.com but signal read from ghienbanhmisf.com,ghienbanhmisf@gmail.com,Ghien Banh Mi,San Francisco,CA,E,https://www.ghienbanhmisf.com/
+low,email on gmail.com but signal read from giacobbis.com,giacobbiscucina@gmail.com,Giacobbi's Cucina Citta,New York,NY,G,http://giacobbis.com/
+low,email on gmail.com but signal read from grassapdx.com,grassapdx@gmail.com,Grassa,Portland,OR,E,https://grassapdx.com
+low,email on gmail.com but signal read from greeneggscafe.com,gecphiladelphia@gmail.com,Green Eggs Cafe,Philadelphia,PA,H,https://greeneggscafe.com
+low,email on gmail.com but signal read from guacshopmexicangrill.com,guacshopgardencity@gmail.com,Guac Shop Mexican Grill,New York,NY,E,https://www.guacshopmexicangrill.com/
+low,email on gmail.com but signal read from guisados.la,guisadostacos@gmail.com,Guisados,Los Angeles,CA,E,https://www.guisados.la/
+low,email on gmail.com but signal read from gumbohousealaska.com,gumbohousealaska@gmail.com,Gumbo House,,,SO,https://www.gumbohousealaska.com/
+low,email on gmail.com but signal read from hamitbachstreetfood.com,hamitbachsd@gmail.com,Hamitbach Street Food,San Diego,CA,G,https://www.hamitbachstreetfood.com
+low,email on gmail.com but signal read from hanaramenlv.com,hanaramenlv@gmail.com,Hanaramen,,NV,E,https://www.hanaramenlv.com/
+low,email on gmail.com but signal read from harumamasd.com,bohm.lj.ca@gmail.com,Blue Ocean/Harumama,San Diego,CA,E,https://www.harumamasd.com/la-jolla-menu
+low,email on gmail.com but signal read from hayfieldsmarket.com,hayfieldsnorthsalem@gmail.com,Hayfields Cafe & Florist,New York,NY,E,https://hayfieldsmarket.com/
+low,email on gmail.com but signal read from heavenlydonut.com,heavenlydoughnut@gmail.com,Heavenly Donuts,Gladstone,OR,H,https://heavenlydonut.com
+low,email on gmail.com but signal read from hokkaidoramen.life,hokkaidoramengroup@gmail.com,Hokkaido Ramen House,Bozeman,MT,H,https://hokkaidoramen.life
+low,email on gmail.com but signal read from hotspringpho0090.s4shops.com,tastynationllc@gmail.com,Hot Spring Pho,,,SO,http://hotspringpho0090.s4shops.com/
+low,email on gmail.com but signal read from iguanacafe.com,iguanacafechicago@gmail.com,IGUANA CAFE,Chicago,IL,G,https://www.iguanacafe.com/
+low,email on gmail.com but signal read from indiannepalikitchenmontpeliervt.com,indiannepalikitchen@gmail.com,Namaste Indian Nepali Kitchen,,,SO,https://indiannepalikitchenmontpeliervt.com/
+low,email on gmail.com but signal read from intimpls.com,intimpls@gmail.com,INTI Kitchen & Bar,,,SO,https://www.intimpls.com/
+low,email on gmail.com but signal read from jerkyjerk.net,jerkyjerkrareform@gmail.com,Jerky Jerk,Chicago,IL,H,https://www.jerkyjerk.net/
+low,email on gmail.com but signal read from jpedwardsgrillandbar.com,jpedwardscatering@gmail.com,Jp Edwards,,,SO,https://www.jpedwardsgrillandbar.com/
+low,email on gmail.com but signal read from juicestoplincoln.com,juicestop.lincoln@gmail.com,Juice Stop,Lincoln,NE,H,https://juicestoplincoln.com
+low,email on gmail.com but signal read from kanakcville.com,kanakcville@gmail.com,KANAK INDIAN KITCHEN,,,SO,http://www.kanakcville.com/
+low,email on gmail.com but signal read from kerbyskoneyisland.com,kerbysadm@gmail.com,Kerby's Koney Island,Dearborn,MI,H,https://kerbyskoneyisland.com
+low,email on gmail.com but signal read from kikischicken.com,kikischickenplaceofficial@gmail.com,Kiki's Wings & Tenders,Sacramento,CA,H,https://kikischicken.com/
+low,email on gmail.com but signal read from kingsgotsushi.com,kingsgotsushi@gmail.com,King's Burgers / Got Sushi,Los Angeles,CA,G,https://www.kingsgotsushi.com
+low,email on gmail.com but signal read from kreungkitchen.com,kreungkitchen@gmail.com,Kreung LA,Los Angeles,CA,E,https://www.kreungkitchen.com/
+low,email on gmail.com but signal read from laautenticamexicanrestaurantnewton.com,fjuan7284@gmail.com,La Auténtica Mexican Restaurant - Newton,,,SO,https://laautenticamexicanrestaurantnewton.com/
+low,email on gmail.com but signal read from ladybugbikiniespresso.com,ladybugespresso@gmail.com,Ladybug Bikini Espresso,Mount Vernon,WA,H,https://ladybugbikiniespresso.com
+low,email on gmail.com but signal read from laterrazitamexicangrills.com,laterrazitadecatur@gmail.com,La Terrazita,,,SO,https://laterrazitamexicangrills.com/
+low,email on gmail.com but signal read from lavarockkitchen.com,lavarockkitchen@gmail.com,Lava Rock Kitchen,New York,NY,E,https://www.lavarockkitchen.com/
+low,email on gmail.com but signal read from leonispizza.com,leonisgm1@gmail.com,Leoni's Pizzeria,Naples,FL,H,https://leonispizza.com
+low,email on gmail.com but signal read from localfeedky.com,localfeed.georgetown@gmail.com,Local Feed,,,SO,https://www.localfeedky.com/
+low,email on gmail.com but signal read from locations.eggtuck.com,datastudio@gmail.com,Egg Tuck,Los Angeles,CA,H,https://locations.eggtuck.com/ll/us/ca/los-angeles/3340-la-cienega-blvd/
+low,email on gmail.com but signal read from losjalapenossc.com,losjalapenos2025@gmail.com,LOS JALAPENOS MEXICAN RESTAURANT HOLLY HILL,,,SO,https://losjalapenossc.com/
+low,email on gmail.com but signal read from lotusbanhmi.com,lotusbanhmi@gmail.com,LOTUS BANH MI,Chicago,IL,E,https://www.lotusbanhmi.com/
+low,email on gmail.com but signal read from ltok.com,reservations.ltok@gmail.com,LAKE TIAK-O'KHATA,,,SO,https://ltok.com/
+low,email on gmail.com but signal read from malelani.cafe,malelanicafe.com@gmail.com,Malelani Cafe,,,SO,https://www.malelani.cafe/
+low,email on gmail.com but signal read from mamaphobk.com,mamaphonyc@gmail.com,Mama Pho,New York,NY,H,https://www.mamaphobk.com
+low,email on gmail.com but signal read from mamaspizzaomaha.com,mplavista@gmail.com,Mama's Pizza,Omaha,NE,E,https://mamaspizzaomaha.com
+low,email on gmail.com but signal read from marinact.us,marinaindianrestaurant.ct@gmail.com,MARINA INDIAN RESTAURANT,,,SO,https://marinact.us/
+low,email on gmail.com but signal read from mexcarrollsdiner.com,mcdinner192@gmail.com,Mex Carrol's Diner,New York,NY,G,https://www.mexcarrollsdiner.com/
+low,email on gmail.com but signal read from michaelangelosnyc.com,m.angelosbx@gmail.com,Michaelangelo's Little Italy,New York,NY,E,https://michaelangelosnyc.com/
+low,email on gmail.com but signal read from milanoaustin.com,cafemilanoaustin@gmail.com,Milano Cafe,Austin,,E,https://milanoaustin.com
+low,email on gmail.com but signal read from milkjarcafe.com,teammilkbar@gmail.com,Milk Jar,Cincinnati,OH,H,https://milkjarcafe.com
+low,email on gmail.com but signal read from minnewaskahouse.com,minnewaskahouse@gmail.com,Minnewaska House Brewing Co + Grill,Long Beach,CA,E,https://www.minnewaskahouse.com/
+low,email on gmail.com but signal read from miveracruzclt.com,hernandez02157885@gmail.com,MI VERACRUZ MEXICAN RESTAURANT,,,SO,https://miveracruzclt.com/
+low,email on gmail.com but signal read from movidapizzapub.com,movida.pizzapub@gmail.com,Movida Pizza Pub,,,SO,https://movidapizzapub.com/food-menu
+low,email on gmail.com but signal read from mrgyrosofindy.com,mrgyrosofindianapolis@gmail.com,MR. GYROS,,,SO,https://mrgyrosofindy.com/
+low,email on gmail.com but signal read from mrshoespizza.com,mrshoespizza@gmail.com,Mr. Shoes Pizza,New York,NY,G,https://www.mrshoespizza.com/
+low,email on gmail.com but signal read from nadeaussubs.com,nadeausubs@gmail.com,Nadeau's Subs,Manchester,NH,H,https://nadeaussubs.com
+low,email on gmail.com but signal read from newdelhipalacetucson.com,newdelhipalacetucson@gmail.com,New Delhi Palace,,,SO,https://newdelhipalacetucson.com/
+low,email on gmail.com but signal read from newyorkgyro.com,newyorkgyro1@gmail.com,New York Gyro,Minneapolis,MN,H,https://newyorkgyro.com
+low,email on gmail.com but signal read from nourishthai.com,nourishthai@gmail.com,Nourish,New York,NY,G,https://www.nourishthai.com
+low,email on gmail.com but signal read from ogzazamn.com,ogzazallc@gmail.com,OG ZaZa,Minneapolis,MN,E,https://ogzazamn.com
+low,email on gmail.com but signal read from ohmygoshfood.com,omgsnackbar@gmail.com,Oh My Gosh @ Government Center Cafe,,,SO,https://ohmygoshfood.com/
+low,email on gmail.com but signal read from order.online,nomadcafe6500@gmail.com,Nomad Cafe,Oakland,CA,H,https://order.online/store/1304915?pickup=true&redirected=true
+low,email on gmail.com but signal read from pastramitoms.com,pastramitomsgrill@gmail.com,Pastrami Tom's East Coast Deli & Grill,,,SO,https://pastramitoms.com/
+low,email on gmail.com but signal read from pickybarista.com,pickybarista@gmail.com,Picky Barista,New York,NY,H,https://pickybarista.com
+low,email on gmail.com but signal read from realcheesepizza.com,goappr@gmail.com,Filippi's Pizza Grotto Little Italy,San Diego,CA,E,https://realcheesepizza.com/little-italy
+low,email on gmail.com but signal read from rebarlv.com,rebarderek@gmail.com,reBar,Las Vegas,NV,G,https://rebarlv.com/
+low,email on gmail.com but signal read from redwhiteusa.com,redwhitevegan@gmail.com,REDWHITE BONELESS RAMEN,Los Angeles,CA,H,https://redwhiteusa.com/redwhitebonelessramenstudiocity
+low,email on gmail.com but signal read from richfarmicecream.com,richfarmicecream@gmail.com,Rich Farm Ice Cream,Brookfield,CT,H,https://richfarmicecream.com
+low,email on gmail.com but signal read from route66classicgrill.com,route66classicgrill@gmail.com,ROUTE 66 CLASSIC GRILL,,,SO,https://route66classicgrill.com/food-menu
+low,email on gmail.com but signal read from sawsbbq.com,sawsstreetkitchen@gmail.com,Saw's BBQ,Birmingham,,E,https://www.sawsbbq.com/locations/saws-bbq-southside/
+low,email on gmail.com but signal read from shewhatcafe.com,shewhatcafe@gmail.com,Shewhat Cafe,Oakland,CA,G,https://www.shewhatcafe.com/
+low,email on gmail.com but signal read from smittyspizzaohio.com,smittyspizza3@gmail.com,Smitty's Pizza,Reno,OH,H,https://smittyspizzaohio.com
+low,email on gmail.com but signal read from songteapoke.com,clover168mn@gmail.com,Song Tea & Poke,Blaine,MN,H,https://songteapoke.com
+low,email on gmail.com but signal read from southerncraftbbq.com,southerncraftbbq.catering@gmail.com,Southern Craft BBQ,Norton,VA,E,https://southerncraftbbq.com
+low,email on gmail.com but signal read from starwoodcafe.com,starwoodcafe@gmail.com,Starwood Cafe,Farmers Branch,TX,H,https://starwoodcafe.com
+low,email on gmail.com but signal read from stonecroftmanor1868.com,stonecroftmanor830@gmail.com,Stonecroft Manor,Oakland,CA,E,https://stonecroftmanor1868.com/
+low,email on gmail.com but signal read from sunriseespressobar.com,sunriseespressobar@gmail.com,Sunrise Espresso & Bar,New York,NY,G,https://www.sunriseespressobar.com
+low,email on gmail.com but signal read from sunriseshackhawaii.com,sunriseshackhawaii@gmail.com,The Sunrise Shack,Long Beach,CA,E,https://www.sunriseshackhawaii.com/
+low,email on gmail.com but signal read from tacoseltijuanense.com,eltijuanense19@gmail.com,El Tijuanense,Los Angeles,CA,E,https://www.tacoseltijuanense.com/
+low,email on gmail.com but signal read from tallowhouseburger.com,tallowhouseburger@gmail.com,Tallow House,,,SO,https://tallowhouseburger.com/
+low,email on gmail.com but signal read from taqueriaytiendadelvalle0733.s4shops.com,taqueriaytiendadelvallesc@gmail.com,TACOS MI VALLE,,,SO,https://taqueriaytiendadelvalle0733.s4shops.com/
+low,email on gmail.com but signal read from tastynoodlehouse.us,tastynoodlehouseca@gmail.com,Tasty Noodle House,Los Angeles,CA,H,https://www.tastynoodlehouse.us/sawtelle
+low,email on gmail.com but signal read from tealeafandcreamery.com,tealeafandcreamery@gmail.com,Tea Leaf & Creamery,Atlanta,GA,H,https://tealeafandcreamery.com
+low,email on gmail.com but signal read from tenkatoriwla.com,tenkatoriwestla@gmail.com,Tenkatori,Los Angeles,CA,G,https://www.tenkatoriwla.com/
+low,email on gmail.com but signal read from thaibodia.com,thaibodia88@gmail.com,Thaibodia,San Jose,CA,E,https://www.thaibodia.com/
+low,email on gmail.com but signal read from the-blue-pointnj.com,thebluepointgm@gmail.com,The Blue Point GM,,,SO,https://www.the-blue-pointnj.com/
+low,email on gmail.com but signal read from thegoodfoodplace.food,thegoodfoodplacemt@gmail.com,The Good Food Place,,,SO,https://thegoodfoodplace.food/
+low,email on gmail.com but signal read from themainscoopicecream.com,themainscoopmahomet@gmail.com,The Main Scoop,Urbana,IL,E,https://themainscoopicecream.com
+low,email on gmail.com but signal read from themayorlakeview.com,themayorlakeview@gmail.com,THE MAYOR,,,SO,https://www.themayorlakeview.com/
+low,email on gmail.com but signal read from themissionsd.com,themissionsd@gmail.com,The Mission,San Diego,CA,E,https://themissionsd.com
+low,email on gmail.com but signal read from thenepalhouse.net,nepalhousedevonave@gmail.com,NEPAL HOUSE,Chicago,IL,H,https://www.thenepalhouse.net/
+low,email on gmail.com but signal read from theoriginalcasapalomino.com,casapalominoaz@gmail.com,Casa Palomino Casa Grande,,,SO,https://theoriginalcasapalomino.com/
+low,email on gmail.com but signal read from theoriginalstevesdiner.com,vdedes10@gmail.com,The Original Steve's Diner,New York,NY,H,https://theoriginalstevesdiner.com/
+low,email on gmail.com but signal read from theuppercrustbing.com,theuppercrust15@gmail.com,The Upper Crust,New York,NY,E,https://www.theuppercrustbing.com/
+low,email on gmail.com but signal read from twostonespub.com,christophermeyer1@gmail.com,Two Stones Pub,Wilmington,DE,E,https://twostonespub.com
+low,email on gmail.com but signal read from undergrindcafe.com,undergrindcafe@gmail.com,Undergrind,Los Angeles,CA,G,https://undergrindcafe.com/
+low,email on gmail.com but signal read from urbanhotpot.com,urbanhotpot@gmail.com,Urban Hot Pot,Fairfax,VA,G,https://urbanhotpot.com
+low,email on gmail.com but signal read from uswingsanddeli.com,uswingsanddelidm@gmail.com,US Wings & Deli,Columbia,SC,G,https://uswingsanddeli.com
+low,email on gmail.com but signal read from vegandeadlysins.net,vegandeadly.sac@gmail.com,Vegan Deadly Sins,Sacramento,CA,G,https://www.vegandeadlysins.net
+low,email on gmail.com but signal read from voyagercraftcoffeeorders.com,voyagercraftcoffee@gmail.com,Voyager Craft Coffee,San Jose,CA,E,https://www.voyagercraftcoffeeorders.com/home
+low,email on gmail.com but signal read from wildgoatscafe.com,wgcafe319@gmail.com,Wild Goats Cafe,,,SO,https://wildgoatscafe.com/
+low,email on gmail.com but signal read from worldofpizzas.com,wopbargrill@gmail.com,World of Pizza Bar and Grill,,,SO,https://www.worldofpizzas.com/
+low,email on gmail.com but signal read from xochimilcochicago.net,xochimilcomexicanrestaurant@gmail.com,XOchimilco Mexican Restaurant,,,SO,https://www.xochimilcochicago.net/
+low,email on gmail.com but signal read from yatscajuncreole.com,kyle.yats@gmail.com,Occasionally Yours,Noblesville,IN,H,https://yatscajuncreole.com
+low,email on gmail.com but signal read from yukokitchen.com,yukokitchenla@gmail.com,Yuko Kitchen,Los Angeles,CA,G,https://www.yukokitchen.com
+low,email on gmail.com but signal read from zenramensushiburrito.com,soso730125@gmail.com,Zen Ramen & Sushi Burrito,Clemson,SC,H,https://zenramensushiburrito.com
+low,email on gmail.com but signal read from ziziscafechicago.com,ziziscafe4@gmail.com,ZIZI'S CAFE,Chicago,IL,G,http://www.ziziscafechicago.com/
+low,email on happycamperchicago.com but signal read from happycamper.pizza,wrigley@happycamperchicago.com,PARADISE PARK,Chicago,NV,H,https://happycamper.pizza/paradise-park/
+low,email on hillcountryny.com but signal read from hillcountry.com,info@hillcountryny.com,Hill Country Barbecue Market,New York,NY,G,https://www.hillcountry.com
+low,email on hotmail.com but signal read from bistronomic.net,bistronomic@hotmail.com,BISTRONOMIC,Chicago,IL,G,https://www.bistronomic.net
+low,email on hotmail.com but signal read from casatequilarestaurant.com,jcmelendez3@hotmail.com,Casa Tequila Bar & Grill,Lorton,VA,E,https://casatequilarestaurant.com
+low,email on hotmail.com but signal read from eatatdspot.com,dspotmaplewood@hotmail.com,D-Spot,,,SO,https://eatatdspot.com/
+low,email on icloud.com but signal read from fuego-taqueria.com,fuegotaqueria@icloud.com,Fuego Taqueria,Lodi,CA,H,https://fuego-taqueria.com
+low,email on kalyenyc.com but signal read from kalye.com,info@kalyenyc.com,Kalye,New York,NY,E,https://www.kalye.com/
+low,email on kazunorisushi.com but signal read from handrollbar.com,westwood@kazunorisushi.com,KazuNori,Los Angeles,CA,G,https://www.handrollbar.com/locations/westwood/
+low,email on killerburgerhouston.com but signal read from killerburger.com,hello@killerburgerhouston.com,Killer Burger,Gresham,OR,E,https://killerburger.com
+low,email on live.com but signal read from peppersmexicancantina.com,peppers3inc@live.com,Pepper's Mexican Grill and Cantina,Tallahassee,FL,H,https://peppersmexicancantina.com
+low,email on mdb38.com but signal read from maddogandbeans.com,info@mdb38.com,Mad Dog & Beans Mexican Cantina,New York,NY,G,https://www.maddogandbeans.com
+low,email on menchesbrosmassillon.com but signal read from menchesbros.com,tom3@menchesbrosmassillon.com,Menches Brothers Restaurant & Pub,,,SO,https://menchesbros.com/
+low,email on msn.com but signal read from kingstreetbar.com,kingstreetbar@msn.com,King Street Bar & Oven,,,SO,https://kingstreetbar.com/
+low,email on olioepiu.nyc but signal read from olioepiu.com,bryantpark@olioepiu.nyc,Olio e Più,New York,NY,G,https://www.olioepiu.com
+low,email on royalroasterynola.com but signal read from royalroastery.com,info@royalroasterynola.com,Royal Roastery,Houston,TX,H,https://royalroastery.com
+low,email on sbcglobal.net but signal read from broncossportsbar.com,faurot5@sbcglobal.net,Bronco's Sports Bar and Grill,,,SO,https://broncossportsbar.com/
+low,email on stemistryaz.com but signal read from stemistry.com,frontdesk@stemistryaz.com,Stemistry,Phoenix,AZ,H,https://stemistry.com
+low,email on yahoo.com but signal read from ackeebamboo.com,ackeebamboo@yahoo.com,Ackee Bamboo,Los Angeles,CA,G,https://ackeebamboo.com
+low,email on yahoo.com but signal read from cedarlakegrill0159.s4shops.com,cedarlakegrill@yahoo.com,Cedar Lake Grill,,,SO,http://cedarlakegrill0159.s4shops.com/
+low,email on yahoo.com but signal read from elkostarhotel.com,elkostarcatering@yahoo.com,"The Star Hotel 246 SILVER ST, ELKO, NV 89801",,,SO,https://www.elkostarhotel.com/
+low,email on yahoo.com but signal read from huckleberrys.com,perkoswatt8075@yahoo.com,Huckleberry's,Fresno,CA,H,https://www.huckleberrys.com/
+low,email on yahoo.com but signal read from sunsetpizzeriaonline.com,virgobutterflyjg@yahoo.com,Sunset Bar,Henderson,NV,G,https://www.sunsetpizzeriaonline.com/
+low,email on yahoo.com but signal read from tandooritasteofindia.com,bharat3656@yahoo.com,Tandoori-Taste of India,New York,NY,G,https://www.tandooritasteofindia.com/
+low,email on yosemiteranchssrh.com but signal read from yosemiteranch.com,gianni@yosemiteranchssrh.com,Yosemite Ranch,Fresno,CA,G,https://yosemiteranch.com/
+low,"we say 11 locations, their site shows 9",tath@bellagiospizza.com,Bellagios Pizza,Beaverton,OR,H,https://bellagiospizza.com
+low,"we say 19 locations, their site shows 15",dearborn@dostoros.com,Dos Toros Taqueria,New York,NY,H,https://www.dostoros.com/locations/new-york#downtown-brooklyn
+low,"we say 4 locations, their site shows 3",info@redhawkcoffee.com,Redhawk Coffee Roasters,Pittsburgh,PA,H,https://redhawkcoffee.com
+low,"we say 4 locations, their site shows 3",energyfuelny@gmail.com,Energy Fuel,New York,NY,H,https://www.energyfuelny.com/
+low,"we say 7 locations, their site shows 6",info@bruxie.com,Bruxie,Los Angeles,CA,H,https://www.bruxie.com/order/bruxie-westwood
+low,"we say 8 locations, their site shows 6",catering.fl@puravidamiami.com,Pura Vida Miami,Miami Beach,FL,H,https://puravidamiami.com
+low,"we say 9 locations, their site shows 4",info@bodhileafcoffee.com,Bodhi Leaf Coffee Traders,Anaheim,CA,H,https://bodhileafcoffee.com

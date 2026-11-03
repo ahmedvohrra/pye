@@ -1,0 +1,272 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine
+,,,Nomad Cafe,,order.online,https://order.online/store/1304915?pickup=true&redirected=true,,,Oakland,1,nomadcafe6500@gmail.com,+1 510 496-4200,coffee_shop
+,,,Off the Hook Seafood & Super Burritos,,yelp.com,https://www.yelp.com/biz/off-the-hook-oakland,,,Oakland,1,,+1-510-834-8182,mexican;barbecue
+,,,Delah Coffee,,delahcoffee.com,https://delahcoffee.com/,,,Oakland,1,,,coffee_shop;yemeni
+,,,Gold Palm,,instagram.com,https://www.instagram.com/goldpalmoakland/,,,Oakland,1,,,pakistani
+,,,Lin Jia Asian Kitchen,,linjiakitchen.com,http://www.linjiakitchen.com/,,,Oakland,1,,+1-510-835-8322,chinese
+,,,Oaklandia Cafe x Bakery,,oaklandiacafe.com,https://www.oaklandiacafe.com/,,,Oakland,1,,,
+,,,Hawking Bird,,hawkingbird.com,https://www.hawkingbird.com/,,,Oakland,1,,+1-510-5932376,asian;thai;sandwich
+,,,Burma Superstar,,burmasuperstar.co,https://www.burmasuperstar.co/,,,Oakland,1,,+1 510-652-2900,asian;burmese
+,,,Pyeong Chang Tofu House,,pctofu.com,https://www.pctofu.com/,,,Oakland,1,,,korean
+,,,Dragon Gate Bar & Grille,,dragongatebarandgrill.com,http://www.dragongatebarandgrill.com/,,,Oakland,1,,,taiwanese
+,,,Bakesale Betty's,,bakesalebetty.us,https://www.bakesalebetty.us/,,,Oakland,1,,+1-510-985-1213,american
+,,,Pizzaiolo,,pizzaiolooakland.com,https://www.pizzaiolooakland.com/,,,Oakland,1,,+1-510-652-4888,italian
+,,,True Burger,,trueburgeroakland.com,https://trueburgeroakland.com/,,,Oakland,1,,+1 510-208-5678,burger
+,,,Cactus Taqueria,,cactustaqueria.com,https://www.cactustaqueria.com/,,,Oakland,1,,,mexican
+,,,Barney's,,barneyshamburgers.com,https://www.barneyshamburgers.com/,,,Oakland,1,,,burger
+,,,Basil Pizzeria,,basilpizzeriaoakland.com,https://www.basilpizzeriaoakland.com/,,,Oakland,1,,,pizza
+,,,Mua Lounge,,muaoakland.com,http://muaoakland.com/;http://www.muaoakland.com,,,Oakland,1,info@muaoakland.com,+1 510 238 1100,
+,,,Shaan Indian Cuisine,,shaanindianoakland.com,https://shaanindianoakland.com/,,,Oakland,1,,+1-510-531-1172,indian
+,,,Dimond Slice Pizza,,dimondpizza.com,https://www.dimondpizza.com/,,,Oakland,1,slices@dimondpizza.com,+1 510 8428773,pizza
+,,,Quinn's Lighthouse,,facebook.com,https://www.facebook.com/QuinnsLighthouse/,,,Oakland,1,,,seafood
+,,,Shapeshifters Cafe,,shapeshifterscafe.square.site,https://shapeshifterscafe.square.site/,,,Oakland,1,,,
+,,,Shan Dong Restaurant,,places.singleplatform.com,http://places.singleplatform.com/shan-dong-restaurant/menu,,,Oakland,1,shandongrestaurant.store@gmail.com,+1-510-839-2299,chinese
+,,,Popoca Oakland,,popocaoakland.com,https://www.popocaoakland.com/,,,Oakland,1,,+1-510-457-1724,salvadoran;latin_american
+,,,Cafe Romanat,,cafe-romanat.com,https://www.cafe-romanat.com/,,,Oakland,1,,+1-510-444-1800,ethiopian
+,,,Lucuma Kitchen & Bar,,lucumakitchen.com,https://www.lucumakitchen.com/,,,Oakland,1,,,peruvian
+,,,Pho 84,,pho84.com,http://pho84.com/,,,Oakland,1,,+1-510-832-1338,vietnamese
+,,,Yoshi's Oakland,,yoshis.com,https://yoshis.com/restaurant,,,Oakland,1,,+1-510-238-9200,japanese
+,,,Ebiko,,ebikosushi.com,https://www.ebikosushi.com/,,,Oakland,1,,,sushi
+,,,Judoku Sushi,,judokusushi.com,https://www.judokusushi.com/copy-of-location-1,,,Oakland,1,,+1-510-645-1912,sushi
+,,,Homeroom,,homeroom510.com,https://homeroom510.com/,,,Oakland,1,,+1 510-597-0400,american
+,,,Commis,,commisrestaurant.com,https://commisrestaurant.com/,,,Oakland,1,info@commisrestaurant.com,+1-510-653-3902,fine_dining
+,,,Cafe Santana Roasting Company,,cafesantanaroastingcompany.com,https://cafesantanaroastingcompany.com/,,,Oakland,1,,,coffee
+,,,Xolo Taqueria,,xolotaqueria.com,http://xolotaqueria.com/,,,Oakland,1,,+1-510-986-0151,mexican
+,,,Persian Nights,,persiannights.co,https://www.persiannights.co,,,Oakland,1,Info@PersianNights.co,+1-510-879-7729,persian
+,,,Reem’s Jack London Square,,reemscalifornia.com,https://www.reemscalifornia.com/visit,,,Oakland,1,,,arab;bakery
+,,,Mama's Royal Cafe,,mamasroyalcafeoakland.com,https://mamasroyalcafeoakland.com/,,,Oakland,1,,+1-510-547-7600,
+,,,Cafe Colucci,,cafecolucci.com,https://cafecolucci.com/,,,Oakland,1,,+1-510-601-7999,ethiopian
+,,,Paradise Park Café,,parkcafelife.com,https://parkcafelife.com/locations/paradise-park-cafe/,,,Oakland,1,,+1-510-756-3131,
+,,,Bird & Buffalo,,birdandbuffalo.net,https://birdandbuffalo.net/,,,Oakland,1,,+1-510-338-3536,
+,,,The Wood Tavern,,woodtavern.net,https://www.woodtavern.net/,,,Oakland,1,,+1-510-654-6607,
+,,,Lulu Cafe,,lulucafeoakland.com,https://www.lulucafeoakland.com/,,,Oakland,1,,,
+,,,Shooting Star Cafe,,shootingstarhkcafe.com,https://www.shootingstarhkcafe.com,,,Oakland,1,,+1-510-251-9882,chinese;hong_kong
+,,,Broken Dreams,,brokendreamsoakland.com,https://www.brokendreamsoakland.com/,,,Oakland,1,,,vietnamese
+,,,Revolution Cafe,,revcafeoak.com,http://revcafeoak.com,,,Oakland,1,,+1-510-625-0149,
+,,,Asmara,,asmararestaurantoakland.com,https://asmararestaurantoakland.com/,,,Oakland,1,,+1-510-547-5100,ethiopian;eritrean
+,,,States Coffee,,statescoffee.com,https://www.statescoffee.com/,,,Oakland,1,,,coffee_shop
+,,,KEFA Cafe,,kefacoffee.com,www.kefacoffee.com,,,Oakland,1,,,coffee_shop
+,,,Wise Sons,,wisesonsdeli.com,https://www.wisesonsdeli.com/location/temescal-oakland/,,,Oakland,1,,+1-510-788-6098,coffee_shop
+,,,Red Boy Pizza,,redboypizza.com,https://www.redboypizza.com/,,,Oakland,1,,,pizza
+,,,Bellanico,,bellanico.net,https://www.bellanico.net/,,,Oakland,1,,,italian
+,,,Marzano,,marzanorestaurant.com,http://marzanorestaurant.com/,,,Oakland,1,,+1-510-479-1448,pizza
+,,,Park Burger,,parkburgeroakland.com,https://www.parkburgeroakland.com/,,,Oakland,1,,+1-510-479-1402,burger
+,,,Portal,,portaloakland.com,https://www.portaloakland.com/,,,Oakland,1,,,
+,,,Cole Coffee,,colecoffee.com,https://www.colecoffee.com/,,,Oakland,1,,+1 510 653 5453,coffee_shop
+,,,Everett and Jones Barbecue,,eandjbbq.com,https://eandjbbq.com/,,,Oakland,1,,,barbecue
+,,,Tay Ho Restaurant,,tayho-oakland.com,https://www.tayho-oakland.com/,,,Oakland,1,,,vietnamese
+,,,Phnom Penh,,phnompenhhouse.com,http://phnompenhhouse.com,,,Oakland,1,,+1-510-482-8989,oriental
+,,,Ben 'N Nick's Bar & Grill,,benandnicks.com,https://www.benandnicks.com/,,,Oakland,1,,+1-510-923-0327,bar_and_grill;pub
+,,,Oori,,oorifoods.com,https://www.oorifoods.com/,,,Oakland,1,,+1 510 2509833,japanese;onigiri;tacos
+,,,Highwire Coffee Roasters,,highwirecoffee.com,https://www.highwirecoffee.com/pages/locations/rockridge,,,Oakland,1,,,coffee_shop
+,,,Bangkok Garden,,bangkokgardentogo.com,https://bangkokgardentogo.com/,,,Oakland,1,,,thai
+,,,Lois the Pie Queen,,loisthepiequeen.com,https://loisthepiequeen.com,,,Oakland,1,,+1-510-658-5616,breakfast
+,,,Awaken Cafe,,awakencafe.com,https://www.awakencafe.com,,,Oakland,1,info@awakencafe.com,+1-510-863-1440,coffee_shop
+,,,"T'chaka, Taste of Haiti",,tchakaoak.online,https://www.tchakaoak.online/,,,Oakland,1,tchakaoakland@gmail.com,+1-415-299-2680,haitian
+,,,Bar César,,barcesar.com,https://www.barcesar.com/,,,Oakland,1,,+1-510-985-1200,spanish
+,,,alaMar Dominican Kitchen and Bar,,alamaroakland.com,https://www.alamaroakland.com/,,,Oakland,1,,+1-510-907-7555,
+,,,The Cook and Her Farmer,,thecookandherfarmer.com,https://www.thecookandherfarmer.com,,,Oakland,1,,,
+,,,Daytrip Counter,,daytripcounter.com,https://www.daytripcounter.com/,,,Oakland,1,info@daytripcounter.com,,rotisserie;california
+,,,Huangcheng Noodle House,,huangchengnoodlehouse.com,https://www.huangchengnoodlehouse.com/,,,Oakland,1,,+1-702-481-3124,chinese
+,,,New Gold Medal,,newgoldmedal.shop,https://newgoldmedal.shop,,,Oakland,1,,+1-510-465-1940,chinese
+,,,Marin's Coffee and Kitchen,,marinskitchenandcoffee.com,https://marinskitchenandcoffee.com/,,,Oakland,1,,+1-510-764-1880,
+,,,Jebena Cafe,,jebenacafes.com,https://www.jebenacafes.com/,,,Oakland,1,,,ethiopian;coffee_shop
+,,,Nick's Pizza,,oaklandstylepizza.com,http://oaklandstylepizza.com/,,,Oakland,1,,+1 510 658 3903,pizza
+,,,Shawarmaji,,theshawarmaji.com,https://www.theshawarmaji.com/,,,Oakland,1,,,middle_eastern
+,,,Pizza Marica,,maricaoakland.com,https://www.maricaoakland.com/,,,Oakland,1,,+1-510-985-8388,pizza
+,,,Aburaya,,aburayaoakland.com,https://aburayaoakland.com/,,,Oakland,1,,+1-510-502-7743,fried_chicken;japanese
+,,,Rico Rico Taco,,ricoricotaco.com,https://www.ricoricotaco.com/,,,Oakland,1,,+1-510-922-8262,mexican
+,,,Souley Vegan,,souleyvegan.com,https://www.souleyvegan.com/,,,Oakland,1,,,
+,,,La Furia Chalaca,,lafuriachalaca.com,http://www.lafuriachalaca.com/,,,Oakland,1,,,peruvian
+,,,The Salty Pearl,,saltypearl.us,https://www.saltypearl.us/,,,Oakland,1,danny@saltypearl.us,,oyster;seafood
+,,,Biryani Kabab Halal Indian and Pakistani Cuisine,,thebiryanikabab.com,https://thebiryanikabab.com,,,Oakland,1,,+1-510-835-3777,pakistani;indian
+,,,Spices 3!,,spices3-oakland.com,https://spices3-oakland.com/,,,Oakland,1,,+1-510-625-8889,chinese;szechuan
+,,,Spices Noodle House,,spicesnoodlehouse-oakland.com,https://www.spicesnoodlehouse-oakland.com/,,,Oakland,1,,+1-510-250-9577,chinese
+,,,Alma,,almabarcocina.com,https://almabarcocina.com,,,Oakland,1,,,mexican
+,,,Kingston 11 Cuisine,,kingston11eats.com,https://kingston11eats.com/,,,Oakland,1,,,jamaican
+,,,Town Fare,,museumca.org,https://museumca.org/cafe,,,Oakland,1,,,
+,,,Battambang,,battambangoakland.weebly.com,https://battambangoakland.weebly.com/,,,Oakland,1,,+1-510-839-8815,cambodian
+,,,Modern Coffee,,moderncoffeeoakland.com,https://www.moderncoffeeoakland.com/,,,Oakland,1,,+1-510-858-7601,
+,,,Lounge Chinatown,,loungechinatown.com,https://www.loungechinatown.com/,,,Oakland,1,,,chinese
+,,,Imperial Soup,,imperialsoupoakland.com,https://www.imperialsoupoakland.com/,,,Oakland,1,,+1-510-893-2288,chinese
+,,,Ying Kee Restaurant,,yingkeerestaurant.com,https://www.yingkeerestaurant.com/,,,Oakland,1,,+1-510-465-1888,chinese
+,,,Cam Anh,,camanhdelirestaurant.com,https://www.camanhdelirestaurant.com/,,,Oakland,1,,+1-510-451-4389,vietnamese;sandwich;deli
+,,,Lazeez Kitchen,,lazeezkitchen.com,https://lazeezkitchen.com/,,,Oakland,1,nurevas@lazeezkitchen.com,+1-510-380-4423,middle_eastern
+,,,Annapurna,,annapurnaoakland.com,https://www.annapurnaoakland.com/,,,Oakland,1,,+1-510-250-9696,indian
+,,,Ramen Shop,,ramenshop.com,https://www.ramenshop.com/,,,Oakland,1,info@ramenshop.com,,ramen
+,,,Cam Huong Deli Restaurant,,camhuong.com,http://www.camhuong.com/,,,Oakland,1,,+1-510-444-2500,vietnamese
+,,,Pho Ao Sen,,phoaosen.com,http://phoaosen.com/,,,Oakland,1,,+1-510-835-5588,vietnamese
+,,,Banh Mi Ba Le,,banh-mi-ba-le.cafe-inspector.com,https://banh-mi-ba-le.cafe-inspector.com/,,,Oakland,1,,+1-510-261-9800,vietnamese;banh_mi
+,,,Comal Next Door,,comalnextdoor.com,https://www.comalnextdoor.com/,,,Oakland,1,,,mexican
+,,,Cholita Linda,,cholitalinda.com,https://www.cholitalinda.com/,,,Oakland,1,info@cholitalinda.com,+1 510 5947610,latin_american
+,,,Koryo,,gotkoryosushi.com,https://gotkoryosushi.com/,,,Oakland,1,,+1-510-594-0661,sushi
+,,,Itani Ramen,,itaniramen.com,https://www.itaniramen.com/,,,Oakland,1,,+1-510-788-7489,ramen
+,,,Taava Kitchen,,taavakitchen.com,https://www.taavakitchen.com/,,,Oakland,1,,,indian
+,,,Sticky Rice Cafe,,stickyriceoakland.com,https://stickyriceoakland.com/,,,Oakland,1,,+15105364605,
+,,,Enoteca Molinari,,enoteca-molinari.com,https://enoteca-molinari.com/,,,Oakland,1,,+1 510 428 4078,italian
+,,,Aung Myanmar,,aungmyanmarca.com,https://www.aungmyanmarca.com/,,,Oakland,1,info@aungmyanmarca.com,+1-415-730-4841,burmese
+,,,Lana's,,lanasoakland.com,https://www.lanasoakland.com,,,Oakland,1,,+1-510-250-9240,burger;ice_cream
+,,,Agave Uptown,,agaveuptown.com,https://www.agaveuptown.com/,,,Oakland,1,,,mexican
+,,,Blind Tiger,,blindtigeroakland.com,https://www.blindtigeroakland.com/,,,Oakland,1,,,korean
+,,,Khatan Sushi,,khatansushi.com,https://www.khatansushi.com/,,,Oakland,1,info@khatansushi.com,+1-341-231-3213,sushi
+,,,Mujiri,,mujiri-oakland.com,https://mujiri-oakland.com/,,,Oakland,1,,+1-510-879-6597,sushi
+,,,Baja on Piedmont,,bajaonpiedmont.com,https://bajaonpiedmont.com/,,,Oakland,1,,+1-510-547-2252,mexican
+,,,Philomena,,philomenapizza.com,https://www.philomenapizza.com/,,,Oakland,1,,+1-510-532-2399,pizza
+,,,Samurai Sushi Boat,,samuraisushiboat.com,https://samuraisushiboat.com/,,,Oakland,1,,+1-510-419-0601,sushi
+,,,Almond & Oak,,almondandoak.com,https://www.almondandoak.com/,,,Oakland,1,,+1-510-250-9550,american
+,,,Rockridge Cafe,,rockridgecafe.com,https://www.rockridgecafe.com/,,,Oakland,1,rockridgecafe@gmail.com,+1 510-653-1567,breakfast;american
+,,,The Chocolate Dragon,,chocolatedragoncafe.com,https://www.chocolatedragoncafe.com/,,,Oakland,1,,,
+,,,The Burrito Shop,,burritoshops.com,http://burritoshops.com/,,,Oakland,1,,,mexican
+,,,Im Moment Kaffee,,immomentkaffee.com,https://immomentkaffee.com/,,,Oakland,1,,,coffee_shop
+,,,Marufuku Ramen,,marufukuramen.com,https://www.marufukuramen.com/,,,Oakland,1,,+1 510-823-2416,ramen
+,,,Wahpepah's Kitchen,,wahpepahskitchen.com,https://wahpepahskitchen.com/,,,Oakland,1,,,native_american
+,,,Joodooboo,,joodooboo.co,https://joodooboo.co/,,,Oakland,1,,+1-510-500-1001,korean;banchan
+,,,Shangri-La Vegan,,shangrilavegantelegraph.com,https://shangrilavegantelegraph.com/,,,Oakland,1,,+1 510-250-9918,
+,,,Blue Nile,,bluenilefood.com,https://www.bluenilefood.com/,,,Oakland,1,,+1-510-250-9609,ethiopian
+,,,Seoul Gom Tang,,seoulgomtang.co,https://seoulgomtang.co/,,,Oakland,1,,+1 510 5979989,korean;soup
+,,,Equator Coffees & Teas,,equatorcoffees.com,https://www.equatorcoffees.com/pages/cafes#section-east-bay,,,Oakland,1,,+1-510-828-1536,coffee_shop;sandwich;tea
+,,,Souvenir Coffee,,cattownoakland.org,https://www.cattownoakland.org/souvenir-coffee,,,Oakland,1,,,
+,,,Mägo,,magorestaurant.com,https://www.magorestaurant.com/,,,Oakland,1,,+1-510-344-7214,
+,,,Laughing Buddha,,laughingbuddhaoakland.com,https://www.laughingbuddhaoakland.com/,,,Oakland,1,,+1-510-817-4498,chinese
+,,,Monster Phở,,monsterpho.com,https://www.monsterpho.com/,,,Oakland,1,,+1-510-788-4459,vietnamese
+,,,Thai Taste Kitchen,,thaitastekitchen.com,https://www.thaitastekitchen.com,,,Oakland,1,,+1-510-350-7542,thai
+,,,A+ Burger,,aplusburger.menu11.com,https://aplusburger.menu11.com,,,Oakland,1,,+1 510-250-9598,burger
+,,,Saysetha Thai Cuisine,,foodeist.com,https://foodeist.com/place/saysetha-thai,,,Oakland,1,,+1-510-653-2837,thai
+,,,Perle,,perlewinebar.com,https://www.perlewinebar.com/,,,Oakland,1,,+1-510-808-7767,
+,,,United Dumplings,,uniteddumplings.com,https://www.uniteddumplings.com/,,,Oakland,1,,+1 510-817-4070,chinese
+,,,Artichoke basille's pizza,,artichokepizza.com,https://www.artichokepizza.com/,,,Oakland,1,,,pizza
+,,,Smokin Woods BBQ,,smokinwoodsbbq.com,https://smokinwoodsbbq.com,,,Oakland,1,,,southern;barbecue
+,,,Proyecto Diaz Coffee,,proyectodiazcoffee.com,https://www.proyectodiazcoffee.com/,,,Oakland,1,,,
+,,,Nidos' Backyard,,backyardoakland.com,https://www.backyardoakland.com/,,,Oakland,1,,,
+,,,Tacos Oscar,,tacososcar.com,https://www.tacososcar.com/,,,Oakland,1,,+1-510-735-9620,tacos;mexican
+,,,Ruth's Buka,,ruthsbuka.com,https://ruthsbuka.com/,,,Oakland,1,,+1-510-698-4086,nigerian;african
+,,,North Beach Sandwicheez,,sandwicheez.com,https://www.sandwicheez.com/location/north-beach-deli-kaiser-center/,,,Oakland,1,,,sandwich
+,,,Mama Oakland,,mama-oakland.com,https://mama-oakland.com/,,,Oakland,1,,+1-510-974-6372,italian
+,,,Southie,,southieoakland.com,https://www.southieoakland.com/,,,Oakland,1,,+1-510-654-0100,american
+,,,Peerless Coffee and Tea Espresso and Shop,,peerlesscoffee.com,https://www.peerlesscoffee.com/,,,Oakland,1,info@peerlesscoffee.com,+1 510-763-1763,
+,,,The Lumpia Company,,thelumpiacompany.com,https://www.thelumpiacompany.com/,,,Oakland,1,,,
+,,,The Korner Store,,kornerstoreanddeli.com,http://www.kornerstoreanddeli.com/,,,Oakland,1,,+12074653292,pizza
+,,,Sunrise Bagel,,sunrisebagelme.com,https://sunrisebagelme.com/,,,Oakland,1,,+1-207-716-1014,bagel;breakfast;coffee_shop
+,,,Doña,,donaoakland.com,https://www.donaoakland.com/,,,Oakland,1,,+1-510-450-0522,mexican
+,,,Yimm,,yimmoakland.com,https://www.yimmoakland.com/,,,Oakland,1,,,japanese
+,,,Rare Tea,,rareteausa.com,https://www.rareteausa.com/,,,Oakland,1,,+1 510-817-4435,bubble_tea
+,,,Millennium,,millenniumrestaurant.com,https://www.millenniumrestaurant.com/,,,Oakland,1,,+1-510-735-9459,
+,,,Ohgane,,ohgane.com,https://www.ohgane.com/,,,Oakland,1,,,korean
+,,,Brenda's,,brendasoakland.com,https://brendasoakland.com/,,,Oakland,1,,+1-510-929-0510,creole
+,,,Holy Basil Pho,,holybasilpho.com,https://www.holybasilpho.com/,,,Oakland,1,,+1-510-601-8818,vietnamese
+,,,Noori Chicken,,noorichicken.com,https://noorichicken.com/,,,Oakland,1,,,chicken;korean
+,,,Oakland Street Food Co.,,oaklandstreetfood.com,https://oaklandstreetfood.com/,,,Oakland,1,,,
+,,,Desta Ethiopian Cafe,,destaethiopiancafeca.com,https://destaethiopiancafeca.com/,,,Oakland,1,,+1-510-737-3565,ethiopian
+,,,donut savant,,donutsavant.com,https://www.donutsavant.com/,,,Oakland,1,,,donut
+,,,Yummy Yummy Hibachi,,yummy-yummy-hibachi.com,https://www.yummy-yummy-hibachi.com/,,,Oakland,1,,+1-510-907-3904,
+,,,The Posh Bagel,,theposhbagel.com,http://www.theposhbagel.com/,,,Oakland,1,,+1-510-597-0381,bagel
+,,,Pomet,,pomet-oakland.com,https://pomet-oakland.com/,,,Oakland,1,,+1-510-420-6962,
+,,,Shewhat Cafe,,shewhatcafe.com,https://www.shewhatcafe.com/,,,Oakland,1,shewhatcafe@gmail.com,+1-510-250-9533,ethiopian;eritrean;east_african
+,,,Open Test Kitchen,,oaklandbloom.org,https://oaklandbloom.org/programs/,,,Oakland,1,,,
+,,,Sliver Pizzeria,,sliverpizzeria.com,https://www.sliverpizzeria.com/locations,,,Oakland,1,info@sliverpizzeria.com,+1 510 817 4144,pizza
+,,,Kotobuki,,kotobukirestaurantca.com,https://kotobukirestaurantca.com/,,,Oakland,1,kotobukijapaneserestaurant@gmail.com,+1-510-658-3119,japanese
+,,,Sideshow Kitchen,,sideshowkitchen.com,https://sideshowkitchen.com/,,,Oakland,1,sideshowoakland@gmail.com,+1-510-725-9429,american;burger;fried_chicken
+,,,Rio California,,riocalifornia.com,http://www.riocalifornia.com,,,Oakland,1,,,brazilian
+,,,Early Bird Restaurant,,watervillemenus.com,https://www.watervillemenus.com/early_bird.html,,,Oakland,1,,+12074659608,breakfast
+,,,Mela Bistro,,melabistro.com,https://melabistro.com/,,,Oakland,1,,+1-510-844-4886,ethiopian
+,,,Poke Parlor,,pokeparlor.com,http://www.pokeparlor.com/,,,Oakland,1,,,poke
+,,,Comfort Collective,,eatdrinkcomfort.com,https://www.eatdrinkcomfort.com/,,,Oakland,1,,,
+,,,UC Dessert,,ucdessert.com,http://www.ucdessert.com/,,,Oakland,1,,+1-510-922-8857,dessert;chinese
+,,,Belly,,bellyrestaurants.com,https://www.bellyrestaurants.com/,,,Oakland,1,,,mexican;fusion
+,,,Todos Cantina + Cocina,,todosbuenos.com,https://www.todosbuenos.com,,,Oakland,1,,,mexican
+,,,Jaji,,jajioak.com,https://www.jajioak.com/,,,Oakland,1,hello@jajioak.com,+1-510-373-7988,afghan
+,,,Bloom,,bloomoakland.com,https://www.bloomoakland.com/,,,Oakland,1,,,pizza
+,,,Yonsei Handrolls,,yonseihandrolls.com,https://www.yonseihandrolls.com/oakland,,,Oakland,1,info@yonseihandrolls.com,+1-510-588-6924,sushi
+,,,To The Moon,,tothemoon0301.com,https://tothemoon0301.com/index.php,,,Oakland,1,,+1-510-907-3182,korean
+,,,Mr. Green Bubble,,greenbubblecafe.com,https://www.greenbubblecafe.com/,,,Oakland,1,,+1-510-788-4160,bubble_tea
+,,,Mama's Boy,,mamasboypizza.com,https://www.mamasboypizza.com/,,,Oakland,1,,+15104005404,pizza
+,,,TGI Oni Sushi,,tgionisushi.com,http://www.tgionisushi.com/,,,Oakland,1,,+1-510-879-7008,sushi
+,,,Piedmont Cafe & Bakery,,piedmontcafebakery.com,https://www.piedmontcafebakery.com,,,Oakland,1,,+1 510-653-8560,american;breakfast;donut
+,,,Cafe Eritrea d' Afrique,,cafeeritreadafrique.com,https://cafeeritreadafrique.com/,,,Oakland,1,erecafee@gmail.com,+1-510-547-4520,ethiopian;eritrean
+,,,Ok's Deli,,oksdeli.com,https://oksdeli.com/,,,Oakland,1,hello@oksdeli.com,,deli;sandwich
+,,,9jagrills,,9jagrills.com,https://9jagrills.com/,,,Oakland,1,,+1-510-485-3147,nigerian;african
+,,,Ming's Tasty Restaurant,,mingstastyres.com,https://www.mingstastyres.com/,,,Oakland,1,,+1-510-918-8988,chinese;dim_sum
+,,,WAWA Thai Food,,wawathaifood.com,https://www.wawathaifood.com/,,,Oakland,1,,+1-510-479-3465,thai
+,,,Swahili Spot,,swahilispot.com,https://www.swahilispot.com/,,,Oakland,1,,,tanzanian
+,,,Soluna Taco,,solunataco.com,https://www.solunataco.com/,,,Oakland,1,,+1 407-604-1212,
+,,,Bicycle Coffee & Roastery,,bicyclecoffeeco.com,https://www.bicyclecoffeeco.com/,,,Oakland,1,,,
+,,,Stonecroft Manor,,stonecroftmanor1868.com,https://stonecroftmanor1868.com/,,,Oakland,1,,+1-240-488-1104,american
+,,,DesiLicious,,desiliciousfoodcompany.com,https://www.desiliciousfoodcompany.com/,,,Oakland,1,,,pakistani
+,,,Planet Squeeze,,planetsqueeze.com,https://www.planetsqueeze.com/,,,Oakland,1,,,juice
+,,,Delage,,delageoakland.com,http://www.delageoakland.com/,,,Oakland,1,,+1-510-823-2050,sushi;japanese
+,,,9 Julio Empanada Kitchen,,9julio.com,https://www.9julio.com/,,,Oakland,1,,+1 510-698-9535,
+,,,Kuidaore Handroll Bar,,kuidaorehandrollbar.com,https://www.kuidaorehandrollbar.com/,,,Oakland,1,kuidaorehandrollbar@yahoo.com,+1-510-392-2288,sushi
+,,,Dove’s Donut—The Vegan Cafe,,vegan-bistro-oakland.square.site,https://vegan-bistro-oakland.square.site,,,Oakland,1,,+1-510-839-8748,coffee_shop;donut;tea;vietnamese
+,,,Korner Kitchen and Bar,,korneroakland.com,https://www.korneroakland.com/,,,Oakland,1,,,
+,,,Belotti,,belottirb.com,https://belottirb.com/,,,Oakland,1,,+1-510-788-7890,italian
+,,,The Star,,thestarongrand.com,thestarongrand.com,,,Oakland,1,,,american
+,,,New Parkway Theater Cafe,,thenewparkway.com,https://www.thenewparkway.com/cafe/,,,Oakland,1,,,
+,,,Classic Gullin Rice Noodles,,fencuisine.com,https://fencuisine.com/,,,Oakland,1,,+1-510-250-9333,
+,,,Bab Al-Yemen,,babalyemenrestaurant.com,https://babalyemenrestaurant.com/,,,Oakland,1,,,mediterranean
+,,,June’s Pizza,,junespizza.com,https://junespizza.com,,,Oakland,1,info@junespizza.com,+1-415-930-0502,pizza
+,,,Sun Moon Studio,,sunmoonstudio.com,https://www.sunmoonstudio.com/,,,Oakland,1,hello@sunmoonstudio.com,+1-510-947-4178,fine_dining
+,,,Monk's Kettle,,monkskettle.com,https://www.monkskettle.com,,,Oakland,1,,,
+,,,Taqueria La Venganza,,venganzafoods.com,https://www.venganzafoods.com/,,,Oakland,1,,+1 510 817 4405,mexican
+,,,Vientian Cafe,,vientiancafe.com,https://www.vientiancafe.com,,,Oakland,1,,+1-510-535-2218,lao;thai;vietnamese
+,,,Lucky Three Seven,,lucky-three-seven.com,https://lucky-three-seven.com/,,,Oakland,1,,+1-510-866-2023,filipino
+,,,Citizen Pizza,,citizenpizzacompany.com,https://www.citizenpizzacompany.com/,,,Oakland,1,,,pizza
+,,,drink thicc,,drinkthicc.com,https://www.drinkthicc.com/,,,Oakland,1,,+1-510-619-0229,juice;smoothies;protein;fiber;fast_food
+,,,Pagarung Thai Cuisine,,pagarungthai.com,http://www.pagarungthai.com/,,,Oakland,1,,+1-510-339-0566,
+,,,Chuan Yu,,chuanyuca.com,https://www.chuanyuca.com/,,,Oakland,1,,+1-510-891-1781,chinese;szechuan
+,,,Sakura Bistro,,sakuraoakland.com,https://www.sakuraoakland.com/menu,,,Oakland,1,,+1-510-891-1781,japanese;sushi
+,,,Soul Blends Coffee,,soulblendscoffee.com,https://www.soulblendscoffee.com/,,,Oakland,1,,,coffee_shop
+,,,Marigold Indian Eats,,marigoldeats.com,https://www.marigoldeats.com/,,,Oakland,1,,,indian
+,,,Woo Can Cook,,woocancook.com,https://www.woocancook.com,,,Oakland,1,,,taiwanese
+,,,Fatto a Mano Alimentari,,fattoamanoalimentari.com,https://fattoamanoalimentari.com/,,,Oakland,1,,,italian
+,,,Cafe Noir,,cafenoiroak.com,https://www.cafenoiroak.com/,,,Oakland,1,cafenoiroakland@gmail.com,,coffee_shop
+,,,Fast Times,,fasttimesburgers.com,https://www.fasttimesburgers.com/services-1,,,Oakland,1,,,burger
+,,,Flour + Water Pizza Shop,,fwpizzashop.com,https://www.fwpizzashop.com/oakland,,,Oakland,1,,,pizza
+,,,Black Forest Kitchen (at Forage Kitchen),,blackforestkitchen.square.site,https://blackforestkitchen.square.site/,,,Oakland,1,,,
+,,,Saints Smokehouse,,saintssmokehouse.com,https://www.saintssmokehouse.com/,,,Oakland,1,,,barbecue
+,,,Grand Lake Kitchen,,grandlakekitchen.com,http://www.grandlakekitchen.com/,,,Oakland,1,,+1-510-866-2639,
+,,,Fez Coffee Roasters,,fezcoffeeco.com,https://www.fezcoffeeco.com/,,,Oakland,1,,,coffee_shop
+,,,Krispy Joe's Coffee House,,krispyjoes.com,https://www.krispyjoes.com/,,,Oakland,1,,+1-669-233-6769,sandwich
+,,,Pizza Factory,,pizzafactory.com,https://www.pizzafactory.com/oakland/,,,Oakland,1,,,
+,,,The Burrito Truck,,theburritotruck.com,https://www.theburritotruck.com/,,,Oakland,1,jbeltran68@yahoo.com,+1-510-305-0856,mexican
+,,,Neighborhood Sports Club Cafe,,neighborhoodsc.com,https://www.neighborhoodsc.com/,,,Oakland,1,,,
+,,,Tamaleria Azteca,,yelp.to,https://yelp.to/zQWeQM8wCN,,,Oakland,1,,+1-510-200-3190,mexican
+,,,Guilin Rice Noodle,,guilinricenoodles.com,https://www.guilinricenoodles.com/,,,Oakland,1,,+1-510-930-8588,chinese
+,,,Saffron Kitchen,,saffronk.com,https://saffronk.com/,,,Oakland,1,hello@saffronk.com,+1-510-379-7025,afghan
+,,,Sushi Place,,dinfo.me,https://dinfo.me/sushiplace/,,,Oakland,1,,+1-510-988-8382,sushi
+,,,Sushi Salon,,sushi-salon.com,https://www.sushi-salon.com/,,,Oakland,1,hello@sushi-salon.com,+1-510-350-6753,sushi
+,,,Kitava Kitchen,,kitava.com,https://www.kitava.com,,,Oakland,1,,,
+,,,Roderick's BBQ,,rodericksbbq.com,https://rodericksbbq.com,,,Oakland,1,rodericksbbq06@gmail.com,+1-510-564-4648,barbecue
+,,,Plank,,plankoakland.com,https://www.plankoakland.com,,,Oakland,1,,,
+,,,Kamdesh Afghani Kabab House,,orderkamdeshafghankababhouse.com,http://orderkamdeshafghankababhouse.com/,,,Oakland,1,,+1-510-286-1900,afghan
+,,,Daughter Thai Kitchen,,daughterthai.com,http://www.daughterthai.com/,,,Oakland,1,eat@daughterthai.com,+1-510-823-2354,thai
+,,,Fentons Creamery,,fentonscreamery.com,https://www.fentonscreamery.com/oakland-american-restaurant,,,Oakland,1,info@fentonscreamery.com,+1 510-658-7000,ice_cream;american;burger;hot_dog
+,,,Tomsa Sushi,,tomsasushi.com,https://tomsasushi.com/,,,Oakland,1,,+1-510-530-8564,sushi
+,,,Jo's Modern Thai,,josmodernthai.com,https://www.josmodernthai.com/,,,Oakland,1,,+1-510-479-3167,thai
+,,,Sequoia Diner,,sequoiadiner.com,https://www.sequoiadiner.com/,,,Oakland,1,,+1-510-482-3719,american
+,,,Shimizu,,shimizucuisine.com,http://shimizucuisine.com,,,Oakland,1,,+1-510-653-7622,sushi;japanese
+,,,Paulista Brazilian Kitchen & Taproom,,paulista510.com,http://paulista510.com/,,,Oakland,1,,+1-510-866-2133,brazilian
+,,,Bombera Bar & Grill,,bomberaoakland.com,https://www.bomberaoakland.com/,,,Oakland,1,info@bomberaoakland.com,+1-510-452-5900,mexican
+,,,Champa Garden,,champagardenoakland.com,http://www.champagardenoakland.com/,,,Oakland,1,,+1-510-238-8819,lao
+,,,Eve's Waterfront,,eveswaterfront.com,https://www.eveswaterfront.com/,,,Oakland,1,,,
+,,,Burdell,,burdelloakland.com,https://www.burdelloakland.com/,,,Oakland,1,didyoueatyet@burdelloakland.com,+1-510-239-9287,southern;soul
+,,,Hyphy Burger,,hyphyburger.com,https://hyphyburger.com/,,,Oakland,1,,,burger
+,,,Caspers Hot Dogs,,caspershotdogs.com,https://caspershotdogs.com/,,,Oakland,1,,+1-510-652-1668,hot_dog
+,,,Sirene,,sirene-oak.com,https://sirene-oak.com/,,,Oakland,1,info@sirene-oak.com,+1-510-200-8750,seafood
+,,,Soba Ichi,,sobaichioakland.com,https://sobaichioakland.com,,,Oakland,1,,+1-510-465-1969,japanese;soba
+,,,Oakland Grill,,oaklandgrill.net,http://www.oaklandgrill.net/,,,Oakland,1,,,breakfast;american;burger;diner;sandwich
+,,,Haste Muerte,,hastamuertecoffee.com,https://www.hastamuertecoffee.com/,,,Oakland,1,,,
+,,,Taqueria Los Comales,,loscomalestaqueria.com,https://www.loscomalestaqueria.com/,,,Oakland,1,,+1 510 5313660,mexican
+,,,Guadalajara Restaurant & Tequila Bar,,guadalajaraoakland.com,http://www.guadalajaraoakland.com/,,,Oakland,1,,+1-510-533-7194,mexican
+,,,Monaghan's on the Hill,,monaghansoakland.com,http://www.monaghansoakland.com/,,,Oakland,1,,,
+,,,Enssaro,,enssarooakland.com,http://www.enssarooakland.com/,,,Oakland,1,,+15102389050,ethiopian
+,,,Xochi the Dog Cafe,,xochithedogcafe.com,https://www.xochithedogcafe.com/,,,Oakland,1,xochithedogcafe@gmail.com,+1-510-388-6926,empanadas
+,,,Mẹ Và Con Vietnamese Kitchen,,mevacon.info,https://www.mevacon.info/,,,Oakland,1,,+1-510-806-5006,vietnamese
+,,,Addis Ethiopian,,addisoakland.com,https://www.addisoakland.com/,,,Oakland,1,,+1-510-653-3456,ethiopian
+,,,Red Sea,,eatredsea.com,https://eatredsea.com/,,,Oakland,1,,+1-510-655-3757,ethiopian;eritrean
+,,,Kansai,,orderkansai.com,http://www.orderkansai.com,,,Oakland,1,,+1-510-658-7273,sushi;japanese
+,,,Lovely’s,,lovelysburgers.com,https://www.lovelysburgers.com/oakland,,,Oakland,1,,,
+,,,Geta Sushi,,getapiedmont.com,https://getapiedmont.com/,,,Oakland,1,,+1-510-653-4643,japanese
+,,,Buttercup Grill,,buttercupgrillandbar.com,http://buttercupgrillandbar.com,,,Oakland,1,,,
+,,,Sweitzers BBQ,,sweitzersbbq.com,https://sweitzersbbq.com,,,Oakland,1,,+1 240-321-9540,barbecue
+,,,Alem's Coffee,,alemscoffee.wixsite.com,https://alemscoffee.wixsite.com/site,,,Oakland,1,alemscoffee@gmail.com,+1-510-655-6003,ethiopian;eritrean;east_african
+,,,Barcote,,barcote.com,https://barcote.com/,,,Oakland,1,info@barcote.com,+1-510-923-6181,ethiopian

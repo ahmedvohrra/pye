@@ -1,0 +1,15 @@
+# Live credentials. Seven keys: Apify, Instantly, MillionVerifier, HubSpot,
+# Slack, Serper. Never commit this; .env.example lists the names only.
+.env
+
+# Raw scraper dumps, 47MB. Re-fetchable from Apify, never edited by hand, and
+# they contain API keys scraped off third-party sites, which must not be
+# versioned. Ignoring them does not delete them: they stay on disk.
+build/apify/
+
+# Logs and interpreter leftovers.
+*.log
+*.err
+__pycache__/
+*.pyc
+~$*

@@ -1,0 +1,155 @@
+state,lat,lon,name,brand,brand_wikidata,amenity,website,housenumber,street,city,postcode
+VT,42.9601288,-72.9202562,The Bullwheel,,,restaurant,https://www.mountsnow.com/explore-the-resort/during-your-stay/dining/the-bullwheel.aspx,,,,
+VT,43.1533691,-72.8930626,Red Fox Inn,,,pub,https://www.redfoxinn.com/,,,,
+VT,43.177327,-73.0557812,Up for Breakfast,,,restaurant,https://www.upforbreakfastvt.com,4935,Main Street,Manchester Center,05255
+VT,43.1441291,-72.8779113,The Fox Stop,,,cafe,,,,,
+VT,42.8851086,-73.1974886,The Blue Benn,,,restaurant,https://www.bluebenn.com,314,North Street,,
+VT,42.8830611,-73.1964207,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/vt/bennington/227-north-st,227,North Street,Bennington,05201
+VT,42.8995494,-73.2091679,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/vt/bennington/207-northside-drive,207,Northside Drive,Bennington,05201
+VT,42.8999236,-73.209821,Dunkin' Donuts,Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/vt/bennington/209-northside-drive/339195,209,Northside Drive,Bennington,05201
+VT,42.8980216,-73.2080614,"Fuji Hibachi, Sushi and Asian Bistro",,,restaurant,,,,,
+VT,42.8917424,-73.2082045,The Grille at Mt Anthony Country Club,,,restaurant,,,,,
+VT,42.851539,-72.5962712,Cai's Dim Sum Teahouse,,,cafe,https://www.dimsumvt.com/,814,Western Avenue,Brattleboro,05301
+VT,42.8817654,-72.5579516,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/vt/brattleboro/1007-putney-road,1007,Putney Road,Brattleboro,05301
+VT,43.1732306,-73.0493669,Ben & Jerry's,Ben & Jerry's,Q816412,ice_cream,https://www.benjerry.com/manchestervt,454,Depot Street,Manchester Center,05255
+VT,43.1930091,-72.814681,The Corner,,,cafe,,1,Main Street,,05155
+VT,43.1729534,-73.0470351,Fire Fly,,,restaurant,,,,,
+VT,43.2016169,-72.7728411,Black Line Tavern,,,pub,https://www.magicmtn.com/nightlife.php,,,,
+VT,43.194154,-72.8143958,SoLo Farm & Table,,,restaurant,https://www.solofarmandtable.com/,95,Middletown Road,South Londonderry,05155
+VT,42.8650335,-72.8594334,Wahoo's,,,fast_food,,,,,
+VT,42.9090074,-72.8473332,Creemee Stand,,,restaurant,,,,,
+VT,43.13347,-72.44388,Flatiron Exchange,,,cafe,http://www.flatironexchangevt.com/,51,Square,Bellows Falls,05101
+VT,43.133983,-72.443987,Popolo,,,restaurant,,,,,
+VT,43.1365087,-72.4477245,China Garden,,,restaurant,https://www.chinagardenvt.com,117,Rockingham Street,Bellows Falls,05101
+VT,43.1349183,-72.4505211,Famous Pizza,,,restaurant,,,,,
+VT,43.1335656,-72.4433746,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/vt/bellows-falls/61-square,61,Square,Bellows Falls,05101
+VT,43.1352799,-72.4461687,Donovan's,,,pub,,,,,
+VT,42.8513435,-72.5579477,Flat Street Pub (Restaurant & Bar),,,restaurant,,,,,
+VT,42.8718863,-72.5586647,Top of the Hill Grill,,,restaurant,,,,,
+VT,42.8524746,-72.5579525,Amy's Bakery Arts Cafe,,,restaurant,,,,,
+VT,43.178301,-73.0161508,Bob's Diner,,,restaurant,,,,,
+VT,42.8510694,-72.5577672,Superfresh! Organic Cafe,,,restaurant,,,,,
+VT,42.8519636,-72.5580213,Mocha Joe's Cafe,,,cafe,,,,,
+VT,42.8723463,-72.5589829,The Porch Too,,,cafe,https://www.theporchtoo.com/,648,Putney Road,Brattleboro,05301
+VT,42.868246,-72.8714815,Cady & Dugan,,,bar,,,,,
+VT,42.9778469,-72.5114543,Dining Hall,,,restaurant,,,,,
+VT,42.8854885,-72.5558269,Village Pizza,,,restaurant,,,,,
+VT,42.8551986,-72.6018786,West Brattleboro Pizza,,,restaurant,,,,,
+VT,42.8817241,-72.5579126,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/vt/brattleboro/1007-putney-road.html,1007,Putney Road,Brattleboro,05301
+VT,42.8512093,-72.5573942,Blue Moose Italian Bistro,,,restaurant,,,,,
+VT,43.1656457,-73.0706077,The Copper Grouse,,,restaurant,https://www.coppergrouse.com/,3835,Main Street,Manchester,05254
+VT,42.8684626,-72.8706813,Maple Leaf Tavern,,,restaurant,,3,North Main Street,Wilmington,05363
+VT,42.8663684,-72.8676463,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/vt/wilmington/43-e-main-st/354915,43,East Main Street,Wilmington,05363
+VT,43.1778725,-73.0558757,Gourmet Deli & Cafe,,,restaurant,,4961,Main Street,Manchester Center,05255
+VT,43.1783855,-73.0555712,Sushi Boat Japanese Restaurant,,,restaurant,https://www.sushiboatvt.com/,4971,Main Street,Manchester Center,05255
+VT,43.1743703,-73.0503159,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1008660/depot-st-center-hill-road-365-depot-street-b-manchester-vt-052559745-us,365,Depot Street,Manchester Center,05255
+VT,43.175071,-73.0506475,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/vt/manchester-center/369-depot-street,369,Depot Street,Manchester Center,05255
+VT,43.1731197,-73.0492199,Depot Street Burgers,,,restaurant,https://www.depotstreetburgers.com/,468,Depot Street,Manchester Center,05255
+VT,43.1752802,-73.0579099,The Little Rooster Cafe,,,cafe,,,,,
+VT,43.1136462,-72.9070516,Benedict's Eatery,,,restaurant,,,,,
+VT,43.113354,-72.9081806,Grizzly's Bar,,,restaurant,,,,,
+VT,43.2116647,-72.7865674,Revival Kitchen,,,restaurant,,3928,Vermont Route 11,Londonderry,05148
+VT,43.1135342,-72.90811,The Market,,,restaurant,,,,,
+VT,43.1057436,-72.9108178,Mountain Smoke,,,restaurant,,,,,
+VT,43.1057221,-72.9109868,Mid Mountain Bar,,,bar,,,,,
+VT,43.1134813,-72.9066588,The Drift,,,bar,,,,,
+VT,43.1135146,-72.9065736,Green Door Pub,,,bar,,,,,
+VT,43.113587,-72.9065608,Mulligan's at Stratton,,,restaurant,https://www.mulligansstratton.com/,,,,
+VT,43.1136006,-72.9063868,Snowfish Sushi Bar,,,restaurant,,,,,
+VT,43.1135929,-72.9054153,Bar 802,,,bar,,,,,
+VT,43.1135417,-72.9052845,Upper Standard Coffee Company,,,cafe,,,,,
+VT,43.1134327,-72.9058905,T-Bar,,,restaurant,,,,,
+VT,43.1134241,-72.9046833,Firetower at Stratton,,,restaurant,,,,,
+VT,43.1463586,-72.8415148,Ungrounded Coffee Roasters,,,cafe,https://ungroundedcoffee.com,,,,
+VT,43.1463533,-72.8416774,Family Kitchen & Pizzeria,,,restaurant,https://www.familykitchenpizzeria.com,,,,
+VT,42.8789009,-73.1868266,The Miller's Toll Dinner Club & Lounge,,,restaurant,https://millerstoll.space/,716,Main Street,Bennington,05201
+VT,42.8762943,-72.8617907,Cup & Saucer,,,cafe,,,,,
+VT,42.8775756,-72.862124,North Star Pizza,,,restaurant,,,,,
+VT,42.9290601,-72.8485526,Snow Republic,,,pub,,,,,
+VT,42.9435478,-72.8610232,TC's Restaurant,,,restaurant,https://www.tcsrestaurantvt.com/https://www.tcsrestaurantvt.com/,178,Vermont Route 100,West Dover,05356
+VT,42.9440556,-72.862881,American Flatbread,,,restaurant,,,,,
+VT,42.9450194,-72.8631395,Tony's Pizza,,,restaurant,,,,,
+VT,42.9497358,-72.8749805,Last Chair,,,restaurant,,,,,
+VT,42.851648,-72.5599781,Kipling’s Tavern,,,pub,https://kiplingstavern.com/,78,Elliot Street,Brattleboro,05301
+VT,42.8519886,-72.5594506,The Tower Bar and Lounge,,,bar,,55,Elliot Street,Brattleboro,05301
+VT,42.8531037,-72.5587076,Midnights,,,bar,,2,High Street,Brattleboro,05301
+VT,42.8775482,-73.1973479,The Avocado Pit,,,fast_food,,201,South Street,Bennington,05201
+VT,42.879876,-73.1750875,Island Flavor Jamaican Café,,,restaurant,https://islandflavorvt.com/,1001,Main Street,Bennington,05201
+VT,43.1134161,-72.9085131,Biergarten,,,bar,,,,,
+VT,43.1135628,-72.9053459,Burro Loco,,,restaurant,,,,,
+VT,43.1774053,-73.053918,The Avocado Pit,,,restaurant,,5036,Main Street,,
+VT,43.124957,-72.9047259,Green Apron,,,restaurant,,,,,
+VT,42.8530176,-72.5599279,Green Mountain Ramen,,,restaurant,,11,Green Street,Brattleboro,05301
+VT,42.8527965,-72.7932277,Hogback Mountain Creamee,,,ice_cream,,,,,
+VT,42.8520199,-72.5580476,Saxton's Distillery,,,bar,,,,,
+VT,42.8515062,-72.5575423,Shin La Restaurant,,,restaurant,,,,,
+VT,42.8680571,-72.8714659,The Anchor,,,restaurant,http://anchorseafoodrestaurant.com,8,South Main Street,,
+VT,43.1772647,-73.0560441,The Maple Reserve Cafe,,,cafe,,4927,Main Street,,05255
+VT,43.1773019,-73.0559062,Christos' Pizza and Pasta,,,restaurant,https://christospizzaandpasta.com,4931,Main Street,Manchester Center,05255
+VT,43.172914,-73.0625984,Moonwink,,,restaurant,https://m.facebook.com/moonwinkvt,4479,Main Street,Manchester,05255
+VT,42.8818472,-73.198523,Kelli's Tavern,,,restaurant,https://kellistavern.com/,135,Depot Street,Bennington,05201
+VT,42.8873019,-73.2002139,The Freeze,,,fast_food,,344,North Street,Bennington,
+VT,43.1738766,-73.0282316,Zoey's Double Hex,,,restaurant,https://www.zoeys.com/hex.shtml,1568,Depot Street,,
+VT,42.8790056,-73.1973211,Lil' Britain,,,restaurant,,126,North Street,,05201
+VT,42.895491,-73.2047806,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/vt/bennington/112-northside-dr/22198.html,112,Northside Drive,,
+VT,43.1770237,-73.0570997,Bonnet & Main Café,,,cafe,https://www.bonnetandmain.com,15,Bonnet Street,Manchester Center,05255
+VT,42.839727,-72.5662091,Bruegger's Bagels,Bruegger's Bagels,Q4978656,fast_food,,,,,
+VT,42.8395516,-72.5667375,FC Chinese,,,restaurant,,,,,
+VT,42.8395158,-72.5646009,Vermont Inn Pizza,,,restaurant,,460,Canal Street,Brattleboro,
+VT,42.928578,-73.2425269,Pangaea,,,restaurant,,1,Prospect Street,North Bennington,
+VT,42.8833394,-72.557368,Dunkin' Donuts,Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/vt/brattleboro/1071-putney-rd/307890,1071,Putney Road,Brattleboro,05301
+VT,42.8829738,-72.5574074,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/vt/brattleboro/1059-putney-road,1059,Putney Road,Brattleboro,05301
+VT,42.8784397,-73.196343,Madison Brewing Co.,,,pub,https://www.madisonbrewingco.com/,428,Main Street,Bennington,05201
+VT,42.8785167,-73.1952345,Lucky Dragon,,,restaurant,https://www.menuguide.com/VT/Bennington/Lucky-Dragon,460,Main Street,Bennington,05201
+VT,43.1749225,-73.0541252,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/vt/manchester/188-depot-street/8031.html,188,Depot Street,Manchester Center,05255
+VT,42.8772723,-72.5596931,Fast Eddie's Bakery,,,restaurant,,833,Putney Road,Brattleboro,05301
+VT,43.1459884,-72.8414568,Honeypie,,,restaurant,https://www.eatathoneypie.com/,8811,Vermont Route 30,Jamaica,05343
+VT,42.9071224,-73.2190767,China Wok,,,restaurant,,68,Bennington Plaza,,
+VT,42.9067075,-73.2200938,Chili's,Chili's,Q1072948,restaurant,,24,Hannaford Square,,
+VT,42.8843665,-72.5565518,Ramunto's Brick Oven Pizza,Ford,,restaurant,,1111,Putney Road,Brattleboro,
+VT,42.8394639,-72.5653838,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/vt/brattleboro/469-canal-st/304874,469,Canal Street,Brattleboro,05301
+VT,42.9081144,-72.8480252,Robert's Roadhouse,,,restaurant,,4,Old Ark Road,Wilmington,
+VT,42.8531946,-72.7935801,Beer Naked Brewery,,,pub,,7678,Vermont Route 9,Marlboro,05301
+VT,42.8500305,-72.5824497,Vermont Country Deli,,,fast_food,https://www.vermontcountrydeli.com/home,436,Western Avenue,Brattleboro,
+VT,42.8519876,-72.5598878,Martocci's Restaurant,,,restaurant,https://www.martoccis.com/home,75,Elliot Street,Brattleboro,05301
+VT,42.8676946,-72.558084,The Marina,,,restaurant,,28,Spring Tree Road,Brattleboro,05301
+VT,42.8777733,-73.1929826,Ramunto's Brick Oven Pizza,Ramunto's Brick Oven Pizza,,restaurant,https://ramuntos.com/,519,Main Street,Bennington,05201
+VT,42.8533732,-72.5590605,India Masala House,,,restaurant,,7,High Street,Brattleboro,05301
+VT,42.8821229,-72.5576023,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/vt/brattleboro/1027-putney-rd/3021.html,1027,Putney Road,Brattleboro,
+VT,42.8817406,-72.5579374,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/vt/brattleboro/987-putney-rd,1007,Putney Road,Brattleboro,05301
+VT,42.8407382,-72.5648556,House of Pizza,,,restaurant,,419,Canal Street,Brattleboro,
+VT,43.1731344,-73.0608512,Seasons,,,restaurant,https://www.seasonsvt.com,4566,Main Street,Manchester,05255
+VT,43.1728946,-73.0606767,Hound Dogs,,,fast_food,,4570,Main Street,,
+VT,43.1737677,-73.0603993,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/vt/manchester-center/4604-main-st/337758,4604,Main Street,Manchester,05255
+VT,42.852212,-72.558345,Snow Republic,,,bar,,100,Main Street,Brattleboro,
+VT,43.1641149,-73.0717894,The Silver Fork,,,restaurant,https://thesilverforkvt.com,48,West Road,Manchester,05254
+VT,42.9832626,-72.6556509,Fat Crow,,,restaurant,,550,Vermont Route 30,Newfane,
+VT,43.1674664,-73.0676558,The Crooked Ram,,,pub,https://www.thecrookedramvt.com/,4026,Main Street,Manchester,05254
+VT,43.1725793,-73.0622782,Sam's Wood Fired Pizza Co.,,,restaurant,https://www.samswoodfiredpizzavt.com/,4478,Main Street,Manchester,05255
+VT,43.1745529,-73.0602174,Cold Cow Creamery,,,ice_cream,https://coldcowcreamery.com/,4645,Main Street,Manchester Center,05255
+VT,43.1746879,-73.059893,Ponce Bistro,,,restaurant,http://poncebistro.com/,4659,Main Street,Manchester Center,05255
+VT,43.169804,-73.0661124,Dina’s Bakery Cafe,,,cafe,https://dinasbakerycafe.com/,4201,Main Street,Manchester,05255
+VT,43.166165,-73.0690836,Mulligan's Pub & Restaurant,,,restaurant,https://www.mulligans-vt.com/,3912,Main Street,Manchester,05255
+VT,43.1769685,-73.0558856,Mystic Cafe & Wine Bar,,,restaurant,http://mysticcafeandwinebar.com/,4928,Main Street,Manchester Center,05255
+VT,43.1771052,-73.0556809,Thai Basil,,,restaurant,http://www.thaibasilvt.com/,4940,Main Street,Manchester Center,05255
+VT,43.1747459,-73.0533119,The Works Café,,,restaurant,https://workscafe.com/,13,Riverside Heights,Manchester Center,05255
+VT,43.1779469,-73.05283,Gringo Jack's,,,restaurant,http://www.gringojacks.com,5103,Main Street,Manchester Center,05255
+VT,43.1737524,-73.0508158,Willoughby's Depot Eatery,,,fast_food,https://www.willoughbysdepoteatery.com/,374,Depot Street,Manchester Center,05255
+VT,42.879215,-73.1966604,Your Belly's Deli,,,restaurant,,100,Pleasant Street,,
+VT,42.8862,-72.556474,Ninety Nine Restaurant & Pub,Ninety Nine Restaurant & Pub,Q64358371,restaurant,,1184,Putney Road,Brattleboro,
+VT,43.0959311,-72.9205034,Hubert Haus,,,cafe,,,,,
+VT,42.8528384,-72.796003,Vermont Distillers,,,bar,https://www.vermontdistillers.com/distillery-outlet-and-store,7755,Vermont Route 9,West Marlboro,05363
+VT,43.1371582,-72.4501297,Dari Joy,,,restaurant,,140,Rockingham Street,Bellows Falls,05101
+VT,43.1485323,-72.4584143,Joy Wah,,,restaurant,https://joywahrestaurant.com/,287,Rockingham Road,Bellows Falls,
+VT,42.9595516,-72.8911265,Waffle Cabin,,,restaurant,,,,,
+VT,42.8675283,-72.6212168,Chelsea Royal Diner,,,restaurant,,487,Marlboro Road,Brattleboro,05301
+VT,42.8784455,-73.1962133,Bennington Pizza House,,,fast_food,https://benningtonpizzahouse.com/,430,Main Street,Bennington,05201
+VT,43.0927962,-73.1405701,Bronwyn on Battenkill,,,restaurant,https://www.bronwynonbattenkill.com/,5403,Vermont Route 7A,Arlington,05250
+VT,42.8780002,-73.1964315,The 421 Craft Bar & Kitchen,,,restaurant,https://www.the421craftbar.com/,421,Main Street,Bennington,05201
+VT,43.1132262,-72.9088079,Waffle Cabin,Waffle Cabin,Q132455388,fast_food,,,,,
+VT,42.8825416,-73.1677907,Papa Pete's,,,restaurant,,1104,Woodford Road,Bennington,05201
+VT,42.8993894,-73.2104326,Burger King,Burger King,Q177054,fast_food,,216,Northside Drive,,
+VT,43.1361878,-72.4474028,PK's Irish Pub,,,pub,,113,Rockingham Street,Bellows Falls,
+VT,43.1361183,-72.447215,Pizza Palace,,,restaurant,,111,Rockingham Street,Bellows Falls,
+VT,43.1344344,-72.444686,Rockingham Roasters,,,cafe,,,,,
+VT,42.9457873,-72.8656944,1MTN,,,restaurant,https://www.1mtndining.com/,1,Mountain Park Plaza,West Dover,05356

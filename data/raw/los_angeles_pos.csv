@@ -1,0 +1,1093 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine,rest_email,rest_email_grade,pos_vendor,pos_confidence,pos_evidence,pos_all
+,,,Philippe The Original,,philippes.com,https://www.philippes.com/,,,Los Angeles,1,customerservice@philippes.com,+1-213-628-3781,american,customerservice@philippes.com,osm,,,,
+,,,Cole's P.E. Buffet,,colesfrenchdip.com,https://www.colesfrenchdip.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Bottega Louie,,bottegalouie.com,https://bottegalouie.com/dtla,,,Los Angeles,1,dtla@bottegalouie.com,+1 213-802-1470,italian,dtla@bottegalouie.com,osm,,,,
+,,,Daikokuya,,group.bishamon-ten.com,https://group.bishamon-ten.com/daikokuya/littletokyo/,,,Los Angeles,1,,+1 213-626-1680,japanese,,none,Toast,high,"-5 d-block mx-auto"" href=""https://order.toasttab.com/online/daikokuya-an",Toast|ChowNow|DoorDash
+,,,Wokcano,,wokcanorestaurant.com,https://www.wokcanorestaurant.com/,,,Los Angeles,1,,,asian,,none,,,,
+,,,Marie's Coffee & Deli,,mariescoffeedeli.com,https://mariescoffeedeli.com/home,,,Los Angeles,1,,+1-213-622-5283,coffee_shop;sandwich,,none,,,,
+,,,Izakaya Gazen,,gazen-la.com,https://gazen-la.com/,,,Los Angeles,1,,,japanese,,none,,,,
+,,,Purgatory Pizza,,eatpurgatorypizza.com,https://www.eatpurgatorypizza.com/,,,Los Angeles,1,,,,,none,Clover,high,"-testid=""linkElement"" href=""https://www.clover.com/online-ordering/pur",Clover
+,,,Cafe de Leche,,cafedeleche.net,https://www.cafedeleche.net,,,Los Angeles,1,info@cafedeleche.net,+1-323-551-6828,coffee_shop,info@cafedeleche.net,osm,ChowNow,low,"<a href=""https://ordering.chownow.com/order/19574/locatio",ChowNow
+,,,Hugo's,,hugosrestaurant.com,https://www.hugosrestaurant.com/,,,Los Angeles,1,,+1-818-761-8985,american,,none,,,,
+,,,Charlie's Trio,,charliestrio.com,https://charliestrio.com/,,,Los Angeles,1,ctcafe@msn.com,+1 323-223-3871,italian,ctcafe@msn.com,osm,,,,
+,,,Musso & Frank,,mussoandfrank.com,https://mussoandfrank.com,,,Los Angeles,1,,+1-323-467-7788,american;steak_house;italian,events@mussoandfrank.com,business,Toast,high,"<a href=""https://www.toasttab.com/the-musso-and-frank",Toast
+,,,Unincorporated Coffee Roasters,,unincorporated.coffee,https://unincorporated.coffee/,,,Los Angeles,1,,,cafe,paco@unincorporated.coffee,owner_direct,,,,
+,,,Messhall Kitchen,,messhallkitchen.com,https://www.messhallkitchen.com/,,,Los Angeles,1,,+1-323-660-6377,american;drinks;barbecue,info@messhallkitchen.com,business,,,,
+,,,Encanto,,encantola.com,https://www.encantola.com/contact,,,Los Angeles,1,,+1 323-741-0140,mexican,info@encantola.com,business,Toast,high,"--external""> <a href=""https://www.toasttab.com/encanto-2121-hillhu",Toast
+,,,Pattaya Bai Thai Restaurant,,pattayabaythai.com,http://www.pattayabaythai.com/,,,Los Angeles,1,,+1-323-666-0880,thai;asian,,none,,,,
+,,,Simply Thai,,simplythailosfeliz.net,https://simplythailosfeliz.net/,,,Los Angeles,1,,+1-323-665-6958,asian;thai,,none,,,,
+,,,Chi Dynasty,,chidynasty.com,https://chidynasty.com/,,,Los Angeles,1,,+1-323-667-3388,chinese;asian,,none,Toast,high,"e-creative-menu""><a href=""https://order.toasttab.com/online/chi-dynasty-",Toast
+,,,Guac Daddy,,tacostumadre.com,https://tacostumadre.com/,,,Los Angeles,1,,,mexican,,none,BentoBox,low,"=""og:image"" content=""https://assets-cdn.getbento.com/static/bento_fronte",BentoBox
+,,,Alcove Cafe & Bakery,,alcovecafe.com,https://www.alcovecafe.com/,,,Los Angeles,1,,+1-323-644-0100,american;coffee;bakery;drinks,info@alcovecafe.com,business,Toast,high,": { &quot;href&quot;: &quot;https://www.toasttab.com/alcovebigbar&quot;,",Toast
+,,,Baja California Tacos,,bajacaliforniatacos.com,https://www.bajacaliforniatacos.com/,,,Los Angeles,1,,+1-323-407-6015,mexican,,none,,,,
+,,,Louvre Banquet Hall,,louvrehall.com,http://www.louvrehall.com/,,,Los Angeles,1,,+1-323-953-4777,,,none,,,,
+,,,Fred 62,,fred62.com,https://fred62.com/,,,Los Angeles,1,,+1-323-667-0062,american;diner,info@fred62.com,business,Toast,high,"om menu-item-6130""><a href=""https://www.toasttab.com/fred-62-1850-n-verm",Toast|ChowNow
+,,,Figaro Bistrot,,figarobistrot.com,https://www.figarobistrot.com/,,,Los Angeles,1,,+1-323-662-1587,french,,none,,,,
+,,,Desert Rose,,desertrosemenu.com,desertrosemenu.com,,,Los Angeles,1,,+1-323-666-1166,mediterranean;drinks,,none,,,,
+,,,Trattoria Farfalla,,trattoriafarfalla.com,http://trattoriafarfalla.com/,,,Los Angeles,1,,+1-323-661-7365,italian;wine;pizza;pasta,,none,,,,
+,,,Sushi Ai,,sushiailosfeliz.com,http://sushiailosfeliz.com/,,,Los Angeles,1,,+1 323-664-1891,sushi,sushiai2ndstreet@gmail.com,freemail,,,,
+,,,Palermo Italian Restaurant,,palermorestaurant.net,https://palermorestaurant.net/,,,Los Angeles,1,,+1-323-663-1178,italian,,none,,,,
+,,,The Dresden Restaurant & Lounge,,thedresden.com,https://www.thedresden.com/,,,Los Angeles,1,,+1-323-665-4294,steak;seafood;pasta;american,info.thedresden@gmail.com,freemail,Toast,high,"ass=""site-nav-link "" href=""https://www.toasttab.com/the-dresden-restaur",Toast|BentoBox
+,,,Green Leaves Vegan,,glvegan.com,https://glvegan.com/,,,Los Angeles,1,,+1-323-668-2345,thai,,none,Square,high,"tton_one"" href=""http://greenleavesvegan.square.site"">Order Now</a>",Square
+,,,House of Pies,,houseofpiesla.com,http://houseofpiesla.com/,,,Los Angeles,1,,+1-323-666-9961,american,info@houseofpiesla.com,business,DoorDash,low,"=UTF-8#\"",\""doordashUrl\"":\""https://www.doordash.com/store/house-of-pies-los-a",DoorDash|UberEats|Grubhub
+,,,Lucy's Drive In,,lucysdrivein.com,https://www.lucysdrivein.com/,,,Los Angeles,1,Info@lucysdrivein.com,,mexican,Info@lucysdrivein.com,osm,,,,
+,,,Shanghai Rose,,shanghairosedimsum.com,https://shanghairosedimsum.com/,,,Los Angeles,1,,+1 818-762-2542,chinese,,none,,,,
+,,,Prado's,,greatwhite.cafe,https://www.greatwhite.cafe/,,,Los Angeles,1,,+1-323-745-5059,breakfast;pizza,info@greatwhite.cafe\,business,,,,
+,,,Sinful Pizza,,sinfulpizza.com,https://www.sinfulpizza.com/,,,Los Angeles,1,,+1 213-513-1300,pizza,,none,,,,
+,,,Wurstküche,,wurstkuche.com,https://www.wurstkuche.com/,,,Los Angeles,1,DTLA@wurstkuche.com,+1 213-687-4444,german,DTLA@wurstkuche.com,osm,Toast,high,"e-space:pre-wrap;""><a href=""https://www.toasttab.com/locations/f88ca31c-",Toast
+,,,Govinda's Buffet,,iskconla.com,https://www.iskconla.com/govindas-buffet/,,,Los Angeles,1,,,,,none,,,,
+,,,Mr. Ramen,,mrramendtla.com,https://www.mrramendtla.com/,,,Los Angeles,1,,+1 213-626-4252,japanese,,none,,,,
+,,,Rakkan Ramen,,rakkanramen.com,https://rakkanramen.com/locations/dtla/,,,Los Angeles,1,,+1 213-680-4166,japanese,,none,DoorDash,low,"er""> <a href=""https://www.doordash.com/store/rakkan-ramen-los-an",DoorDash|Grubhub
+,,,Korean BBQ House,,koreabbqhouse.com,https://www.koreabbqhouse.com/,,,Los Angeles,1,,+1-213-680-1826,korean,,none,Grubhub,low,"-testid=""linkElement"" href=""https://www.grubhub.com/restaurant/korea-bbq-house-123",Grubhub
+,,,JinCook,,jincooks.com,https://www.jincooks.com,,,Los Angeles,1,,+1 213-577-1128,korean,,none,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/online/jincook"" tar",Toast
+,,,Zen Buffet,,zenbuffetwh.com,http://zenbuffetwh.com,,,Los Angeles,1,,,,,none,,,,
+,,,Untitled Café,,legacy.asucla.ucla.edu,http://legacy.asucla.ucla.edu/restaurants/hours.asp,,,Los Angeles,1,,+1-310-206-0720,coffee,,none,,,,
+,,,Sugarfish,,sugarfishsushi.com,https://sugarfishsushi.com/,,,Los Angeles,1,,,sushi,eat@sugarfishsushi.com,owner_direct,,,,
+,,,Pizza Next Door,,pizzanextdoor.com,http://www.pizzanextdoor.com/,,,Los Angeles,1,,+1-213-622-6595,pizza,,none,DoorDash,low,"&nbsp; &nbsp;&nbsp;<a href=""https://www.doordash.com/store/pizza-next-door-los",DoorDash|UberEats|Grubhub
+,,,Roy's Hawaiian Fusion,,roysrestaurant.com,https://www.roysrestaurant.com/,,,Los Angeles,1,,+1-213-488-4994,,,none,,,,
+,,,SanSai Japanese Grill,,sansaigrill.com,https://www.sansaigrill.com/,,,Los Angeles,1,,+1-213-627-2053,japanese,,none,,,,
+,,,Simply Salad,,simplysalad.com,https://simplysalad.com/,,,Los Angeles,1,,+1 213-488-9191,salad,recruiting@simplysalad.com,owner_direct,,,,
+,,,Panini Cafe Downtown,,mypaninicafe.com,mypaninicafe.com,,,Los Angeles,1,,+1-213-489-4200,sandwich,,none,,,,
+,,,Community,,communitylosfeliz.com,http://communitylosfeliz.com,,,Los Angeles,1,,+1-323-913-0478,,,none,,,,
+,,,Yen Sushi & Sake Bar,,yenrestaurants.com,https://www.yenrestaurants.com/,,,Los Angeles,1,,+1-323-666-1400,sushi,,none,,,,
+,,,Guisados,,guisados.la,https://www.guisados.la/,,,Los Angeles,1,,+1 213-250-7600,mexican;tacos,guisadostacos@gmail.com,freemail,Square,high,"r:[]},s.async=1,s.src=""https://guisados.square.site/"",t.insertBefore(s,",Square
+,,,Home Restaurant,,homerestaurantla.com,https://www.homerestaurantla.com/los-feliz,,,Los Angeles,1,,+1-323-669-0211,american;drinks,,none,,,,
+,,,Carousel Restaurant,,carouselrestaurant.com,https://www.carouselrestaurant.com/,,,Los Angeles,1,,+1-323-660-8060,,,none,,,,
+,,,Buggy Whip,,buggywhipsteakhouse.com,http://www.buggywhipsteakhouse.com/,,,Los Angeles,1,,,steak_house,,none,,,,
+,,,El Tepeyac (Manuel's),,manuelseltepeyac.com,http://www.manuelseltepeyac.com/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,Bäco Mercat,,bacomercat.com,http://www.bacomercat.com,,,Los Angeles,1,,+1-213-687-8808,,,none,,,,
+,,,Lamonica's NY Pizza,,lamonicasnypizza.com,https://www.lamonicasnypizza.com/,,,Los Angeles,1,,,pizza,,none,,,,
+,,,Sultan Chicken Restaurant,,sultanchicken.com,http://sultanchicken.com/,,,Los Angeles,1,,+1 213-236-0604,chicken,,none,,,,
+,,,Kiss Pizza & Deli,,kisspizzadeli.com,https://www.kisspizzadeli.com/,,,Los Angeles,1,info@kisspizzadeli.com,+1 213-629-5033,pizza,info@kisspizzadeli.com,osm,,,,
+,,,Tempo Cantina,,tempocantina.com,https://tempocantina.com/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,Kyochon Chicken,,kyochonus.com,https://www.kyochonus.com/,,,Los Angeles,1,,+1 213-739-9292,korean;chicken,info@kyochonus.com,business,,,,
+,,,Greco's New York Pizzeria,,californiawingscafe.info,http://www.californiawingscafe.info/,,,Los Angeles,1,,+1-323-465-2000,pizza,,none,,,,
+,,,Saint Felix Hollywood,,saintfelix.net,https://www.saintfelix.net/,,,Los Angeles,1,saintfelix.libertine@gmail.com,+1 323-469-5001,,saintfelix.libertine@gmail.com,osm,,,,
+,,,Beso Hollywood,,besohollywood.com,http://besohollywood.com/,,,Los Angeles,1,info@besohollywood.com,+1-323-467-7991,,info@besohollywood.com,osm,,,,
+,,,Cinespace,,cinespace.info,https://www.cinespace.info/Welcome.html,,,Los Angeles,1,,+1 323-817-3456,,,none,,,,
+,,,Katsuya Hollywood,,katsuyarestaurant.com,https://www.katsuyarestaurant.com/hollywood/,,,Los Angeles,1,,+1 323-871-8777,japanese,,none,,,,
+,,,Ten Forward Coffee and Tea Lounge,,10forwardcoffee.com,http://www.10forwardcoffee.com/,,,Los Angeles,1,,+1 323-871-4104,,,none,,,,
+,,,Dos Burritos,,dosburritosla.com,http://www.dosburritosla.com,,,Los Angeles,1,,+1 323-460-4178,mexican,,none,,,,
+,,,The Highland Cafe,,thehighlandcafela.com,https://thehighlandcafela.com/,,,Los Angeles,1,,+1-213-334-8713,breakfast;burger;coffee_shop;sandwich,,none,UberEats,low,"tton=""false"" data-link-url=""https://www.ubereats.com/store/highland-cafe/36uSe",UberEats
+,,,Taqueria Los Anaya,,taquerialosanaya.com,https://www.taquerialosanaya.com/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,The Park's Finest BBQ,,theparksfinest.com,https://www.theparksfinest.com/,,,Los Angeles,1,,,american,,none,,,,
+,,,All' Angolo,,allangolopizza.com,https://www.allangolopizza.com/Home.html,,,Los Angeles,1,,,pizza,,none,,,,
+,,,Little Dom's,,littledoms.com,https://www.littledoms.com/,,,Los Angeles,1,,+1-323-661-0055,american;italian;drinks,parties@littledoms.com,owner_direct,DoorDash,low,"item--external""> <a href=""https://order.online/business/little-dom",DoorDash
+,,,Bollywood Bites,,thebollywoodbites.com,https://www.thebollywoodbites.com/,,,Los Angeles,1,,,indian,info@thebollywoodbites.com,business,,,,
+,,,Elysee,,elyseebakery.com,https://www.elyseebakery.com/,,,Los Angeles,1,,,french,,none,,,,
+,,,Headlines!,,headlinesdiner.com,https://headlinesdiner.com/,,,Los Angeles,1,,,,,none,,,,
+,,,KazuNori,,handrollbar.com,https://www.handrollbar.com/locations/westwood/,,,Los Angeles,1,westwood@kazunorisushi.com,+1 310-935-3974,sushi,westwood@kazunorisushi.com,osm,ChowNow,low,"ce-details""><p> <a href=""https://direct.chownow.com/order/6340/location",ChowNow
+,,,Bruxie,,bruxie.com,https://www.bruxie.com/order/bruxie-westwood,,,Los Angeles,1,,+1-323-955-2789,chicken,info@bruxie.com,business,,,,
+,,,Polanco Modern Mexican Steakhouse,,polancorestaurantgroup.com,https://polancorestaurantgroup.com/,,,Los Angeles,1,,+1-213-265-7085,mexican,,none,,,,
+,,,Mr. Noodle,,misternoodle.com,https://misternoodle.com/,,,Los Angeles,1,,,thai,,none,,,,
+,,,Caffé Pinguini,,caffepinguini.com,https://www.caffepinguini.com/,,,Los Angeles,1,,+1-310-306-0117,italian,cpinguini@gmail.com,freemail,Slice,low,"><a class=""sub-menu-link"" href=""https://slicelife.com/restaurants/ca/play",Slice|Grubhub
+,,,Cantalini's Salerno Beach Restaurant,,salernobeach.com,https://salernobeach.com/,,,Los Angeles,1,,,italian,,none,Toast,high,"</h4> <a href=""https://www.toasttab.com/cantalinissalernobe",Toast|Grubhub
+,,,Paper or Plastik Cafe,,paperorplastikcafe.com,https://www.paperorplastikcafe.com/,,,Los Angeles,1,,,sandwich,,none,,,,
+,,,Burgerlords,,burgerlords.com,https://www.burgerlords.com/,,,Los Angeles,1,,,burger,,none,,,,
+,,,Tanner's,,tanners.coffee,http://www.tanners.coffee/,,,Los Angeles,1,,+13105742739,,,none,,,,
+,,,Shamshiri Grill,,shamshiri.com,https://shamshiri.com/,,,Los Angeles,1,,+1 310 474-1410,persian,hamid@shamshiri.com,owner_direct,Toast,high,"blank"" rel=""noopener"" href=""https://www.toasttab.com/shamshiri-grill2-17",Toast
+,,,Le Petit Jardin Cafe & Flowers,,lepetitjardinla.com,https://www.lepetitjardinla.com/,,,Los Angeles,1,,+1-310-278-5294,french,,none,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Cafe Gratitude,,cafegratitude.com,https://cafegratitude.com/,,,Los Angeles,1,,+1 323 580 6383,,,none,,,,
+,,,The Cow's End Cafe,,thecowsendcafe.com,http://thecowsendcafe.com/,,,Los Angeles,1,,,coffee_shop;sandwich;smoothie,,none,,,,
+,,,Toshi's Sushi,,toshi-la.com,http://www.toshi-la.com/,,,Los Angeles,1,,+1 818 986-4461,japanese,,none,,,,
+,,,Sabor y Cultura Café,,flavorandculture.wordpress.com,https://flavorandculture.wordpress.com/,,,Los Angeles,1,,+1 323 466 0481,,,none,,,,
+,,,Organico,,organico.co,https://www.organico.co/,,,Los Angeles,1,,+1-213-256-0376,,,none,,,,
+,,,Wolfgang Puck Express,,wolfgangpuck.com,https://www.wolfgangpuck.com/restaurants/casual-dining/wolfgang-puck-express/7632/section-overview,,,Los Angeles,1,,,italian,,none,,,,
+,,,Barnrau Thai Halal,,barnrau.com,https://www.barnrau.com/,,,Los Angeles,1,,+1 818 762-7152,thai,,none,MenuFy,low,"rel=""preconnect"" href=""https://checkout.menufy.com"" crossorigin>",MenuFy
+,,,Cheebo,,cheebo.com,https://cheebo.com/,,,Los Angeles,1,,,,,none,,,,
+,,,The Black Cat,,theblackcatla.com,https://www.theblackcatla.com/,,,Los Angeles,1,,+1-323-661-6369,american;pub,reservation@theblackcatla.com,owner_direct,Toast,high,"gb(61, 142, 185);""><a href=""https://www.toasttab.com/theblackcatla/giftc",Toast|BentoBox|UberEats
+,,,Tahntawan Thai Kitchen,,tahntawanthai.com,https://www.tahntawanthai.com/,,,Los Angeles,1,,+1 310 578 4199,thai,,none,,,,
+,,,Antigua Bread,,antiguabread.com,https://www.antiguabread.com/,,,Los Angeles,1,,+1-323-276-7820,guatemalan,,none,,,,
+,,,Justice Urban Tavern,,justicela.com,http://www.justicela.com,,,Los Angeles,1,,+1-213-253-9235,american,,none,,,,
+,,,Rocco's Italian Market and Deli,,roccos-deli.com,https://roccos-deli.com/,,,Los Angeles,1,,+1-323-403-0900,deli;italian,,none,,,,
+,,,il Capriccio,,ilcapriccioonvermont.com,https://ilcapriccioonvermont.com/,,,Los Angeles,1,,+1-323-662-5900,italian,,none,,,,
+,,,Starfish Sushi,,yelp.com,https://www.yelp.com/biz/starfish-sushi-los-angeles-2,,,Los Angeles,1,,+1-323-665-4294,sushi;asian,,none,,,,
+,,,Sidewalk Grill,,thesidewalkgrill.com,https://thesidewalkgrill.com/,,,Los Angeles,1,,+1-323-669-3354,mediterranean,,none,BentoBox,low,"D4.png"", mobile_icon: ""https%3A//images.getbento.com/accounts/de2b2a9b86",BentoBox
+,,,Bru Coffeebar,,brucoffeebar.com,https://www.brucoffeebar.com/,,,Los Angeles,1,,+1-323-664-7500,coffee_shop,info@brucoffeebar.com,business,,,,
+,,,Thai Patio,,thaipatio.menutoeat.com,https://thaipatio.menutoeat.com/,,,Los Angeles,1,,+1-323-466-3894,thai,,none,,,,
+,,,Crispy Pork Gang,,crispyporkgangla.com,https://www.crispyporkgangla.com/,,,Los Angeles,1,,+1-323-465-9796,thai,,none,,,,
+,,,Tatsu Ramen,,tatsuramen.com,https://www.tatsuramen.com/,,,Los Angeles,1,,+1 323 747 1388,japanese,mail@tatsuramen.com,business,Toast,high,"ex flex-col gap-2""><a href=""https://www.toasttab.com/tatsu-ramen-melrose",Toast|DoorDash
+,,,Engine Co. No. 28,,flylax.com,https://www.flylax.com/lax-dining-and-shopping-details?id=1170,,,Los Angeles,1,,+1-213-235-0244,,,none,,,,
+,,,Bruin Plate,,bruinplate.hhs.ucla.edu,http://bruinplate.hhs.ucla.edu/,,,Los Angeles,1,,,health_food,,none,,,,
+,,,Anarbagh Indian Restaurant,,anarbaghlaca.com,https://www.anarbaghlaca.com,,,Los Angeles,1,,+1-323-660-8800,indian,,none,,,,
+,,,Ondo Coffee,,ondocoffee.co,https://ondocoffee.co,,,Los Angeles,1,,,coffee_shop,,none,Square,high,"tons""><li><a href=""https://ondocoffeeco.square.site/"" class=""button n01",Square
+,,,GoGoJuice,,gogojuicebar.com,https://gogojuicebar.com/,,,Los Angeles,1,,,juice,info@gogojuicebar.com,business,Clover,high,"ink rel='dns-prefetch' href='//checkout.clover.com' /> <link rel=""alte",Clover
+,,,Cielito Lindo,,cielitolindo.org,https://www.cielitolindo.org/,,,Los Angeles,1,info@cielitolindo.org,+1-213-687-4391,mexican,info@cielitolindo.org,osm,Toast,high,&quot;href&quot;: &quot;https://order.toasttab.com/online/cielitolindo,Toast
+,,,Genwa Korean BBQ,,locu.com,https://locu.com/places/genwa-los-angeles-us/,,,Los Angeles,1,,+1-323-549-0760,korean,,none,,,,
+,,,Amara Kitchen,,amarakitchen.com,https://www.amarakitchen.com/,,,Los Angeles,1,,+1-323-255-2220,,management@amarakitchen.com,business,Toast,high,"--external""> <a href=""https://www.toasttab.com/amara-kitchen-la/gi",Toast
+,,,Eggsellent Cafe,,places.singleplatform.com,https://places.singleplatform.com/eggsellent-cafe/menu,,,Los Angeles,1,,+1-747-203-1274,breakfast,,none,,,,
+,,,Simmzy's,,simmzys.com,https://www.simmzys.com/,,,Los Angeles,1,,+1 310 823 7547,burger;american,,none,,,,
+,,,Mercede's Grille,,mercedesgrille.com,http://www.mercedesgrille.com/,,,Los Angeles,1,,+1 310 827 6209,,,none,,,,
+,,,Cabo Cantina,,cabocantina.com,https://www.cabocantina.com/,,,Los Angeles,1,,+1 310 306 2500,mexican,,none,,,,
+,,,"Mom, Please",,cafe.mom-please.com,https://cafe.mom-please.com/,,,Los Angeles,1,,+1-310-901-8664,ukrainian,,none,,,,
+,,,800 Degrees Pizza,,800degreespizza.com,https://800degreespizza.com/,,,Los Angeles,1,,+1 310-307-7528,pizza,,none,Toast,high,"-md-1 pb-md-0""> <a href=""https://www.toasttab.com/locations/c131b514-",Toast
+,,,Shin-Sen-Gumi Hakata Ramen,,shinsengumigroup.com,https://shinsengumigroup.com/restaurants/shin-sen-gumi-hakata-ramen-little-tokyo/,,,Los Angeles,1,,+1 213-687-7108,ramen,,none,Toast,high,"mR10 mL10 block-xs"" href=""https://order.toasttab.com/online/shin-sen-gum",Toast|UberEats
+,,,Dulan’s on Crenshaw,,dulansoulfood.com,https://dulansoulfood.com/,,,Los Angeles,1,dulanscatering@yahoo.com,+1-323-296-3034,american;regional,dulanscatering@yahoo.com,osm,,,,
+,,,Pho Saigon 1,,phosaigon1.info,http://www.phosaigon1.info/,,,Los Angeles,1,,+1 818 709 2066,vietnamese,,none,,,,
+,,,Frankies - New York Italian Restaurant,,frankiesonmelrose.com,http://www.frankiesonmelrose.com/,,,Los Angeles,1,,+1-323-937-2801,,,none,UberEats,low,"p><a class=""ubereats"" href=""https://www.ubereats.com/store/frankies-on-melrose",UberEats
+,,,Murakami,,murakamimelrose.com,https://www.murakamimelrose.com/,,,Los Angeles,1,,,sushi,murakamimelrose@gmail.com,freemail,,,,
+,,,Melrose Squeeze,,melrosesqueeze.com,https://melrosesqueeze.com/,,,Los Angeles,1,,+1-323-988-1119,juice,info@melrosesqueeze.com,business,DoorDash,low,"t-center""> <a href=""https://www.doordash.com/store/naturewell-2-los-an",DoorDash|Grubhub
+,,,Maos Kitchen,,maoskitchen.com,https://www.maoskitchen.com/,,,Los Angeles,1,,+1-323-932-9681,chinese,mao@maoskitchen.com,owner_direct,Square,high,"""linkElement"" href=""http://maos-kitchen.square.site"" target=""_blank"" re",Square
+,,,Old New York Deli & Bakery Co.,,oldnewyork.com,https://www.oldnewyork.com/,,,Los Angeles,1,,+1 818-887-3354,deli,oldnewyorkcares@oldnewyork.com,owner_direct,,,,
+,,,"RING Baked Tofu Donuts, Sea Salt Coffee, Matcha Tea",,ringdonuts.com,https://ringdonuts.com/,,,Los Angeles,1,,,japanese,,none,,,,
+,,,Glass Hookah Lounge,,glasshookahlounge.com,https://glasshookahlounge.com/,,,Los Angeles,1,,,,,none,,,,
+,,,La Creme Cafe,,lacremecafela.com,http://www.lacremecafela.com/,,,Los Angeles,1,,+1-323-951-1007,,,none,,,,
+,,,Zira Uzbek Kitchen,,ta-eemgrillinc.com,https://www.ta-eemgrillinc.com/,,,Los Angeles,1,,+1 213-332-4086,,,none,,,,
+,,,Something's Fishy,,somethingsfishyonline.com,https://www.somethingsfishyonline.com/,,,Los Angeles,1,,,seafood,,none,,,,
+,,,Shirin,,shirinrestaurant.com,https://shirinrestaurant.com/,,,Los Angeles,1,,+1-818-887-1010,persian,,none,,,,
+,,,Tatsuki,,tatsukirestaurants.com,https://tatsukirestaurants.com/,,,Los Angeles,1,,+1-818-340-8690,sushi,,none,,,,
+,,,The China Garden,,thechinagarden.com,http://www.thechinagarden.com,,,Los Angeles,1,contact@thechinagarden.com,+1-818-347-0100,chinese,contact@thechinagarden.com,osm,,,,
+,,,Follow Your Heart Cafe,,followyourheart.com,https://followyourheart.com/follow-your-heart-market-and-cafe/,,,Los Angeles,1,cbesancon@followyourheart.com,,,cbesancon@followyourheart.com,osm,,,,
+,,,Ay Papa Que Rico,,aypapaquerico.com,https://www.aypapaquerico.com/,,,Los Angeles,1,,+1-818-564-4358,cuban;chicken;grill;spanish,info@aypapaquerico.com,business,,,,
+,,,All about the Bread,,allaboutthebread.com,https://www.allaboutthebread.com/,,,Los Angeles,1,,,sandwich,,none,,,,
+,,,Anarkali,,anarkaliindianrestaurant.com,https://www.anarkaliindianrestaurant.com,,,Los Angeles,1,,,indian,anarkali-la@hotmail.com,freemail,,,,
+,,,Ruam Mitr,,bulanthai.com,https://bulanthai.com/,,,Los Angeles,1,,+1-323-857-1882,thai,,none,,,,
+,,,Tsuri,,tsurila.com,http://www.tsurila.com/,,,Los Angeles,1,,,sushi,,none,,,,
+,,,Gjelina,,gjelina.com,https://www.gjelina.com/,,,Los Angeles,1,,+1-310-450-1429,,nybookings@gjelina.com,owner_direct,Toast,high,"4>GIFT CARDS</h4><a href=""https://order.toasttab.com/egiftcards/gjelina-",Toast|BentoBox|DoorDash
+,,,Intelligentsia Coffee,,intelligentsiacoffee.com,https://www.intelligentsiacoffee.com/location/venice-coffeebar,,,Los Angeles,1,,+1 310 399 1233,,press@intelligentsiacoffee.com,owner_direct,,,,
+,,,Pa Ord Noodle,,paordnoodle.com,http://www.paordnoodle.com,,,Los Angeles,1,,+1-323-464-2989,thai,,none,,,,
+,,,Shalimar,,shalimarindian.com,http://shalimarindian.com,,,Los Angeles,1,,+1-818-225-7794,indian,shalimarwoodlandhiilsca@gmail.com,freemail,,,,
+,,,Stout,,stoutburgersandbeers.com,https://www.stoutburgersandbeers.com/,,,Los Angeles,1,info@stoutburgersandbeers.com,+1-323-469-3801,burger,info@stoutburgersandbeers.com,osm,,,,
+,,,Madre,,madrerestaurants.com,https://madrerestaurants.com/madre-palms/,,,Los Angeles,1,,+1-310-559-4732,mexican,,none,ChowNow,low,"<a target=""_blank"" href=""https://direct.chownow.com/order/1885/location",ChowNow
+,,,The Vegan Joint,,theveganjoint.com,https://theveganjoint.com/,,,Los Angeles,1,,+1 310-559-1357,american;mexican;thai,,none,BentoBox,low,"=""og:image"" content=""https://assets-cdn.getbento.com/static/bento_fronte",BentoBox
+,,,Gloria's Cafe,,glorias-cafe.com,http://www.glorias-cafe.com,,,Los Angeles,1,,+1-310-838-0963,salvadoran,,none,,,,
+,,,Vespaio,,vespaiodtla.com,https://www.vespaiodtla.com/,,,Los Angeles,1,,+1 213-221-7244,italian,,none,,,,
+,,,Munch Box,,foodeist.com,https://foodeist.com/place/munchbox,,,Los Angeles,1,,,,,none,,,,
+,,,Crave Cafe,,cravecafestudiocity.com,https://www.cravecafestudiocity.com/,,,Los Angeles,1,,+18187639000,american,sam@cravecafestudiocity.com,owner_direct,SkyTab,high,"y\"":\""skytab\"",\""url\"":\""https://online.skytab.com/176faa63945ae89b235",SkyTab|ChowNow
+,,,Roladin,,roladinrestaurant.com,https://roladinrestaurant.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Garage Pizza,,garagepizzala.com,http://www.garagepizzala.com/,,,Los Angeles,1,,+1-323-668-1190,pizza,,none,,,,
+,,,Pine & Crane Silverlake,,pineandcrane.com,https://www.pineandcrane.com/silverlake,,,Los Angeles,1,,+1-323-668-1128,taiwanese,dtla@pineandcrane.com,owner_direct,Toast,high,: { &quot;href&quot;: &quot;https://www.toasttab.com/todaystartshere&quo,Toast
+,,,No Ghost Bears,,coffeecolab.com,http://www.coffeecolab.com,,,Los Angeles,1,,,coffee_shop,,none,,,,
+,,,TBLA Catering & Cafe,,tblacaters.com,http://www.tblacaters.com/,,,Los Angeles,1,,,,,none,ChowNow,low,"if(a.item(i).href == ""https://facebook.chownow.com/search/locationPick",ChowNow
+,,,Guero's Cocina Mexicana,,guerosla.com,http://guerosla.com/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,Wood Spoon,,woodspoonla.com,https://www.woodspoonla.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Peking Tavern,,pekingtavern.com,http://pekingtavern.com/,,,Los Angeles,1,,,chinese,,none,Square,high,"com"",""subdomain"":""my-site-103122-107388.square.site"",""site_id"":88376473",Square
+,,,Terroni,,terroni.com,https://www.terroni.com/,,,Los Angeles,1,,,italian,employment@terroni.com,owner_direct,Toast,high,"enu-link-holder""><a href=""https://order.toasttab.com/egiftcards/terroni-",Toast|DoorDash
+,,,Two Boots,,twoboots.com,https://twoboots.com/,,,Los Angeles,1,,,pizza,,none,Toast,high,"t""><a target=""_blank"" href=""https://www.toasttab.com/locations/634d257e-",Toast
+,,,Umami Burger,,umamiburger.com,https://umamiburger.com/,,,Los Angeles,1,,,burger,,none,,,,
+,,,Masa of Echo Park,,masaofechopark.com,https://www.masaofechopark.com/,,,Los Angeles,1,,+1 213-989-1558,pizza,,none,DoorDash,low,"ER ONLINE</li> <li><a href=""https://order.online/business/MasaofEcho",DoorDash
+,,,WOOD,,woodsilverlake.com,https://woodsilverlake.com/,,,Los Angeles,1,mailto:info@woodsilverlake.com,+1-323-667-9940,pizza;pasta;salad;steak_house,mailto:info@woodsilverlake.com,osm,,,,
+,,,Silverlake Ramen,,silverlakeramen.com,https://www.silverlakeramen.com/,,,Los Angeles,1,,+1-323-660-8100,noodle;japanese;sushi,,none,DoorDash,low,"<a href=""https://order.online/business/silverlake",DoorDash
+,,,Chiguacle,,chiguacle.com,https://chiguacle.com/,,,Los Angeles,1,,+1 323-741-0001,mexican,,none,,,,
+,,,Siam Chan,,siamchanrestaurant.com,http://www.siamchanrestaurant.com,,,Los Angeles,1,,+1-310-444-4981,thai,,none,ChowNow,low,"ow-order-online"" href=""https://ordering.chownow.com/order/12592/locatio",ChowNow
+,,,Clay Pit,,indiasclaypit.com,https://www.indiasclaypit.com/,,,Los Angeles,1,,+1-323-644-6989,indian,,none,,,,
+,,,Hong Kong BBQ,,hongkongbbqla.com,http://www.hongkongbbqla.com/,,,Los Angeles,1,,+1 213-687-7238,chinese,,none,,,,
+,,,Hop Woo BBQ & Seafood Restaurant,,hopwoo.com,https://hopwoo.com/,,,Los Angeles,1,,+1 213-617-3038,chinese,,none,,,,
+,,,Yang Chow Restaurant,,yangchow.com,https://yangchow.com/,,,Los Angeles,1,,+1 213-625-0811,chinese,manager@yangchow.com,business,,,,
+,,,Franklin's Cafe & Market - Griffith Park,,franklinsatgriffithpark.com,http://franklinsatgriffithpark.com/,,,Los Angeles,1,,+1-323-545-0444,bar_and_grill;coffee_shop;market,,none,,,,
+,,,Bacari Silverlake,,eatwithbacari.com,https://www.eatwithbacari.com/silverlake,,,Los Angeles,1,bacarisilverlake@bacari.us,+1-323-928-2098,tapas;mediterranean,bacarisilverlake@bacari.us,osm,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/egiftcards/bacari-l",Toast
+,,,El Condor,,elcondorla.com,https://www.elcondorla.com/,,,Los Angeles,1,info@elcondorLA.com,+1-323-660-4500,mexican,info@elcondorLA.com,osm,,,,
+,,,Millie's Cafe,,milliescafela.com,https://www.milliescafela.com/,,,Los Angeles,1,,+1-323-664-0404,american;breakfast;sandwich;burger;fish;Burritos;salad,,none,Square,high,"> <a href=""https://millies-cafe.square.site"" class=""sqs-blo",Square
+,,,Wah's Golden Hen,,wahs-golden-hen.com,http://www.wahs-golden-hen.com/,,,Los Angeles,1,,+1-323-661-0093,chinese,,none,,,,
+,,,Hail Mary Pizza,,hailmarypizzala.com,https://hailmarypizzala.com,,,Los Angeles,1,,+1-323-284-8879,pizza,info@hailmarypizzala.com,business,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/online/hailmary-la""",Toast
+,,,All'Acqua,,allacquarestaurant.com,https://www.allacquarestaurant.com/,,,Los Angeles,1,,+1 323-663-3280,italian,,none,,,,
+,,,Tam O'Shanter,,lawrysonline.com,https://www.lawrysonline.com/tam-oshanter/,,,Los Angeles,1,,+1-323-664-0228,fish_and_chips;sandwich;steak_house,tamevents@lawrysonline.com,owner_direct,,,,
+,,,Giamela's,,giamelas.com,https://www.giamelas.com/,,,Los Angeles,1,,+1-323-661-9444,pizza;sandwich,,none,,,,
+,,,Trimana,,trimana.com,https://www.trimana.com/,,,Los Angeles,1,,+1 310-208-2946,burger;italian;sandwich;grill;mexican;breakfast;american;deli;pasta;bagel,,none,BentoBox,low,"=""og:image"" content=""https://assets-cdn.getbento.com/static/bento_fronte",BentoBox
+,,,Cafe Tropical,,cafetrop.com,https://cafetrop.com/,,,Los Angeles,1,,+1-323-661-8391,coffee_shop;cuban,,none,,,,
+,,,Bodega Park,,bodegapark.la,https://www.bodegapark.la/,,,Los Angeles,1,https://www.instagram.com/bodegapark/,,sandwich;breakfast;wings;salad,https://www.instagram.com/bodegapark/,osm,Square,high,"ark.la"",""subdomain"":""178973644539523924.square.site"",""site_id"":73221270",Square
+,,,Velevt Margareta,,velvetmargarita.com,https://www.velvetmargarita.com/,,,Los Angeles,1,,+1 323-469-2000,mexican,,none,,,,
+,,,Langer's,,langersdeli.com,https://www.langersdeli.com/,,,Los Angeles,1,,+1 213-483-8050,jewish,langerscredit@gmail.com,freemail,DoorDash,low,"n-image""> <a href=""https://www.doordash.com/store/langer%E2%80%99s-de",DoorDash|UberEats|Grubhub
+,,,Greenleaf,,greenleafchopshop.com,https://www.greenleafchopshop.com/,,,Los Angeles,1,,+1 310 399 9400,,,none,,,,
+,,,The Butcher's Daughter,,thebutchersdaughter.com,https://www.thebutchersdaughter.com/,,,Los Angeles,1,,+1 310 981 3004,,bd.nolita@thebutchersdaughter.com,owner_direct,,,,
+,,,Otium,,otiumla.com,https://otiumla.com/,,,Los Angeles,1,,,,,none,,,,
+,,,HomeState,,myhomestate.com,https://myhomestate.com/,,,Los Angeles,1,,+1-323-906-1122,tacos,guestcare@myhomestate.com,owner_direct,Toast,high,"class=""nav-styled""><a href=""https://www.toasttab.com/catering/locations/",Toast
+,,,Cafe 50's,,cafe50s.menu,http://cafe50s.menu,,,Los Angeles,1,,+1 310-479-1955,american,,none,Square,high,"s.menu"",""subdomain"":""309912140937802442.square.site"",""site_id"":72909249",Square
+,,,Alfred Coffee Silverlake,,alfred.la,https://alfred.la/,,,Los Angeles,1,,+1-323-522-6984,coffee_shop;coffee,apporders@alfred.la,owner_direct,,,,
+,,,Si! Mon,,si-mon.la,https://www.si-mon.la/,,,Los Angeles,1,,+1-310-302-0016,american,info@si-mon.la,business,Toast,high,"-align:center;""> <a href=""https://www.toasttab.com/si-mon/giftcards"" t",Toast
+,,,71Above,,71above.com,https://www.71above.com/,,,Los Angeles,1,,+1 213-712-2683,american,,none,,,,
+,,,The Ramona Room,,theramonaroom.com,https://theramonaroom.com/,,,Los Angeles,1,,+1-213-699-9056,,,none,,,,
+,,,Go Get 'Em Tiger,,gget.com,https://gget.com/,,,Los Angeles,1,,+1-323-543-4438,coffee;coffee_shop,,none,Square,high,"<a href=""https://ggetla.square.site/s/splash"" tabindex=",Square
+,,,Casa Leo,,casaleola.com,https://www.casaleola.com/,,,Los Angeles,1,,+1-323-284-8990,american;brunch;coffee,,none,,,,
+,,,Dune,,dune.kitchen,http://dune.kitchen,,,Los Angeles,1,eat@dune.kitchen,+1-323-486-7073,,eat@dune.kitchen,osm,,,,
+,,,Honey Hi,,honeyhi.co,https://honeyhi.co/,,,Los Angeles,1,hi@honeyhi.co,+1-213-221-7810,breakfast;lunch,hi@honeyhi.co,osm,Toast,high,"<a href=""https://www.toasttab.com/honey-hi-1620-sunse",Toast|ChowNow
+,,,Canter's Bakery Deli and Bar,,cantersdeli.com,https://cantersdeli.com/,,,Los Angeles,1,,+1-323-651-2030,,,none,,,,
+,,,The Crabby Crab,,crabbycrab.com,https://crabbycrab.com/,,,Los Angeles,1,,+1-818-789-2722,,,none,Toast,high,"mentor-animation-bob"" href=""https://www.toasttab.com/the-crabby-crab-445",Toast
+,,,Hamptons818,,hamptons818.com,https://hamptons818.com/,,,Los Angeles,1,,+1-818-501-2700,,,none,,,,
+,,,Anejo Cantina and Grill,,anejola.com,https://www.anejola.com/,,,Los Angeles,1,,+1-818-380-3180,,,none,,,,
+,,,Vicious Dogs,,viciousdogs.com,http://www.viciousdogs.com,,,Los Angeles,1,,+1 818-985-3647,,,none,,,,
+,,,Salomi Indian & Bangladeshi Restaurant,,salomiindiannoho.com,https://www.salomiindiannoho.com/,,,Los Angeles,1,,+1 818-506-0130,,,none,,,,
+,,,Amazing Thai Cuisine,,amazingthaicuisine.com,http://www.amazingthaicuisine.com,,,Los Angeles,1,,+1-818-766-5433,thai,,none,,,,
+,,,The Magnolia Grille,,themagnoliagrille.com,https://www.themagnoliagrille.com/,,,Los Angeles,1,,+1 818-766-8698,,themagnoliagrille@gmail.com,freemail,DoorDash,low,"<a href=""https://www.doordash.com/store/the-magnolia-grille",DoorDash|Grubhub
+,,,Pearl's Finest Tea,,pearlsfinestteas.com,https://pearlsfinestteas.com/menu/,,,Los Angeles,1,,,,,none,,,,
+,,,Marmalade Cafe,,site.marmaladecafe.com,http://www.site.marmaladecafe.com,,,Los Angeles,1,,+1-818-905-8872,breakfast,,none,,,,
+,,,Eat That Burger,,hollywoodeatthatburger.com,http://www.hollywoodeatthatburger.com/,,,Los Angeles,1,,,burger,,none,,,,
+,,,Soo Raa Thai-American,,sooraa.net,http://www.sooraa.net/,,,Los Angeles,1,,+1-818-505-8216,thai,,none,,,,
+,,,Malbec Argentinian Cuisine,,malbeccuisine.com,https://www.malbeccuisine.com/toluca-lake,,,Los Angeles,1,,+1-818-762-4860,argentinian,,none,,,,
+,,,Sharky's Woodfired Mexican Grill,,sharkys.com,https://www.sharkys.com/,,,Los Angeles,1,,+1-818-508-1900,mexican,,none,Olo,low,"-size-sm"" href=""https://sharkyscatering.olo.com/"" id=""order-sharkys",Olo
+,,,Timmy Nolan's Tavern and Grill,,timmynolans.net,http://timmynolans.net/,,,Los Angeles,1,,+1-818-985-3359,irish,info@timmynolans.net,business,,,,
+,,,Nick & Stef's Steakhouse,,nickandstefs.com,https://www.nickandstefs.com/,,,Los Angeles,1,,+1-213-680-0330,steak_house,,none,,,,
+,,,Uncle John's Cafe,,unclejohnsdtla.com,http://unclejohnsdtla.com,,,Los Angeles,1,,+1-213-623-3555,american;chinese;vietnamese,,none,,,,
+,,,The Oinkster,,theoinkster.com,https://www.theoinkster.com/,,,Los Angeles,1,,+1 323-255-6465,burger,eat@theoinkster.com,owner_direct,ChowNow,low,"ow-order-online"" href=""https://ordering.chownow.com/order/14397/locatio",ChowNow
+,,,Napoleon and Josephine,,napoleonandjosephine.net,http://www.napoleonandjosephine.net/,,,Los Angeles,1,,+1-323-424-7487,corsican,,none,,,,
+,,,The Pie Hole,,thepieholela.com,https://www.thepieholela.com/locations/hollywood/,,,Los Angeles,1,,+1 323-963-5174,coffee_shop;bakery;pie,,none,,,,
+,,,Chado Tea Room,,chadotea.com,https://www.chadotea.com/,,,Los Angeles,1,ChadoHollywood@gmail.com,+1-323-472-8111,tea,ChadoHollywood@gmail.com,osm,,,,
+,,,Koi Kaze Ramen,,koikazeramen.com,https://koikazeramen.com/,,,Los Angeles,1,koikazeramen@gmail.com,+1-213-277-1123,ramen,koikazeramen@gmail.com,osm,,,,
+,,,The Little Jewel of New Orleans,,littlejewel.net,https://littlejewel.net/,,,Los Angeles,1,eunah.kang@gmail.com,+1-213-620-0461,cajun,eunah.kang@gmail.com,osm,,,,
+,,,Sun Nong Dan,,sunnongdanusa.com,https://sunnongdanusa.com/,,,Los Angeles,1,,+1-213-365-0303,korean,,none,,,,
+,,,Gokoku Vegetarian Ramen Shop,,gokokuramen.com,http://www.gokokuramen.com/,,,Los Angeles,1,,+1-818-505-8113,japanese;noodle,,none,,,,
+,,,Lotus Vegan,,lotusveganla.com,https://lotusveganla.com/,,,Los Angeles,1,,+1 818-760-8088,thai,,none,Toast,high,"elementor-size-sm"" href=""https://order.toasttab.com/online/lotusveganla",Toast
+,,,Las Anitas,,lasanitas.com,https://www.lasanitas.com/,,,Los Angeles,1,info@lasanitas.com,+1 213-623-1153,mexican,info@lasanitas.com,osm,Toast,high,&quot;href&quot;: &quot;https://order.toasttab.com/online/las-anitas&q,Toast
+,,,Juanita's Cafe,,juanitascafela.com,https://www.juanitascafela.com/,,,Los Angeles,1,,+1 213-628-1013,mexican,,none,,,,
+,,,Sushi & Teri,,sushiandteri.com,https://www.sushiandteri.com/,,,Los Angeles,1,suhijvp@gmail.com,+1 213-687-8368,sushi;japanese,suhijvp@gmail.com,osm,,,,
+,,,Maruya,,ramenmaruyala.com,http://ramenmaruyala.com/,,,Los Angeles,1,,+1 213-613-9988,ramen,,none,,,,
+,,,Shabu-Shabu House,,shabuhouselosangeles.com,https://www.shabuhouselosangeles.com/,,,Los Angeles,1,shabushabuhousejvp@gmail.com,+1 213-537-0165,japanese,shabushabuhousejvp@gmail.com,osm,,,,
+,,,Ramen Yamadaya,,ramen-yamadaya.com,https://www.ramen-yamadaya.com/,,,Los Angeles,1,info@ramen-yamadaya.com,+1 213-265-7288,ramen;japanese,info@ramen-yamadaya.com,osm,,,,
+,,,Kope PokI,,kopepokila.com,http://kopepokila.com,,,Los Angeles,1,,+1-323-522-3182,regional,,none,,,,
+,,,Kassi Venice Beach,,https:,"http://
+https://www.kassiclub.com/",,,Los Angeles,1,,+1 310 452 1111,,,none,,,,
+,,,Venice Ramen,,veniceramen.com,https://www.veniceramen.com/,,,Los Angeles,1,,+1-310-448-8886,noodle,,none,,,,
+,,,Providence,,providencela.com,https://providencela.com/,,,Los Angeles,1,,+1-323-460-4170,french,,none,,,,
+,,,Pitchoun,,pitchounbakery.com,https://pitchounbakery.com/,,,Los Angeles,1,,+1-213-689-3240,french;breakfast;cake;coffee_shop,sales@pitchounbakery.com,business,,,,
+,,,République,,republiquela.com,https://republiquela.com/,,,Los Angeles,1,,+1-310-362-6115,french;american,events@republiquela.com,business,Toast,high,"""><a target=""_blank"" href=""https://www.toasttab.com/catering/republique",Toast|DoorDash
+,,,Guelaguetza,,ilovemole.com,https://www.ilovemole.com/,,,Los Angeles,1,,+1-213-427-0608,mexican;oaxacan,hello@ilovemole.com,business,Toast,high,"ink "" href=""https://order.toasttab.com/egiftcards/ilovemol",Toast
+,,,Emporium Thai,,ethaicuisine.com,https://www.ethaicuisine.com/,,,Los Angeles,1,,,thai,,none,,,,
+,,,Hae Jang Chon,,haejangchon.com,https://www.haejangchon.com/,,,Los Angeles,1,,+1-213-389-8777,korean;barbecue,,none,,,,
+,,,The Gala Thai,,galathainoho.com,http://www.galathainoho.com/,,,Los Angeles,1,,+1-818-200-1714,thai,,none,,,,
+,,,Tamashii,,tamashiiramenusa.com,https://tamashiiramenusa.com/,,,Los Angeles,1,,+1-818-980-2388,japanese,,none,,,,
+,,,Kahuna Tiki,,kahunatiki.com,https://www.kahunatiki.com/,,,Los Angeles,1,,+1 818-853-7447,sushi;seafood;hawaiian,,none,,,,
+,,,Redbird LA,,redbird.la,https://redbird.la,,,Los Angeles,1,,+1-213-788-1191,american,press@redbird.la,owner_direct,Toast,high,"nk elementor-size-sm"" href=""https://www.toasttab.com/redbird-la/giftcard",Toast
+,,,Cafe Dulce,,cafedulcelittletokyo.square.site,https://cafedulcelittletokyo.square.site/,,,Los Angeles,1,,+1 213-346-9910,cake;coffee_shop;donut;sandwich,,none,Square,high,"n"":"""",""subdomain"":""cafedulcelittletokyo.square.site"",""site_id"":77829942",Square
+,,,Bagel Broker,,bagelbroker.com,https://www.bagelbroker.com/,,,Los Angeles,1,,+1-323-931-1258,,,none,,,,
+,,,Pitfire Artisan Pizza,,pitfirepizza.com,https://www.pitfirepizza.com/location/north-hollywood/,,,Los Angeles,1,,+1-818-980-2949,pizza,,none,Toast,high,"ss=""site-nav-link "" href=""https://www.toasttab.com/pit-fire-pizza-cost",Toast|BentoBox
+,,,Hollywood Burgers,,hollywood-burger.com,https://www.hollywood-burger.com/,,,Los Angeles,1,,+1 323-378-5668,burger;american;breakfast,,none,,,,
+,,,Gogobop Korean Rice Bar,,gogobop.com,https://www.gogobop.com/location/gogobop-koreatown/,,,Los Angeles,1,catering@gogobop.com,+1-213-385-1089,korean,catering@gogobop.com,osm,Toast,high,"ss=""site-nav-link "" href=""https://www.toasttab.com/gogobop-westwood/gi",Toast|BentoBox
+,,,W Brazilian Steak House,,wsteak.net,https://www.wsteak.net/,,,Los Angeles,1,,+1 213-908-5396,steak_house;brazilian,,none,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,The Boiling Crab,,theboilingcrab.com,https://theboilingcrab.com/locations/koreatown/,,,Los Angeles,1,,+1-213-389-2722,seafood,,none,UberEats,low,"form:none;""><p> <a href=""https://www.ubereats.com/store/the-boiling-crab-kt",UberEats
+,,,Neri's,,nerisrestaurant.com,https://www.nerisrestaurant.com/,,,Los Angeles,1,,,filipino,,none,,,,
+,,,HealthyCA.US,,healthyca.us,http://www.healthyca.us/,,,Los Angeles,1,,+1-818-505-1035,salad;sandwich,,none,,,,
+,,,The Little Door,,thelittledoor.com,https://thelittledoor.com,,,Los Angeles,1,,+1-323-951-1210,french;european,sean@thelittledoor.com,owner_direct,,,,
+,,,New Kamara Restaurant,,newkamararestaurant.com,https://www.newkamararestaurant.com/,,,Los Angeles,1,,+1 213-620-1090,cambodian,,none,MenuFy,low,"rel=""preconnect"" href=""https://checkout.menufy.com"" crossorigin>",MenuFy
+,,,Blue C Sushi,,bluecsushi.com,http://www.bluecsushi.com,,,Los Angeles,1,,+1-323-391-2241,sushi,,none,,,,
+,,,Wonder Bakery,,wonderbakery.com,https://www.wonderbakery.com/,,,Los Angeles,1,sales@wonderbakery.com,+1-213-680-1111,,sales@wonderbakery.com,osm,,,,
+,,,Cafe Midi,,cafemidi.com,cafemidi.com,,,Los Angeles,1,,+1-323-939-9860,,,none,,,,
+,,,Boo's Philly Cheesesteaks Silverlake,,boosphilly.com,https://boosphilly.com/,,,Los Angeles,1,,+1-323-661-1955,,info@boosphilly.com,business,Square,high,"<a href=""https://boos-philly-llc-107914.square.site/s/order"">pick up</a",Square
+,,,Alisa: Wine & Friends,,alisarest.com,https://alisarest.com/,,,Los Angeles,1,,+1-310-486-8722,greek,hello@alisarest.com,business,Toast,high,"247"":[{""rule"":""contains"",""value"":""order.toasttab.com/order-and-pay/alisa",Toast
+,,,Crossroads Kitchen,,crossroadskitchen.com,https://crossroadskitchen.com,,,Los Angeles,1,info.melrose@crossroadskitchen.com,+1 323-782-9245,mediterranean,info.melrose@crossroadskitchen.com,osm,UberEats,low,"-testid=""linkElement"" href=""https://www.ubereats.com/store/crossroads-kitchen/",UberEats
+,,,Sqirl,,sqirlla.com,https://sqirlla.com/,,,Los Angeles,1,info@sqirlla.com,+1-323-284-8147,,info@sqirlla.com,osm,Toast,high,"te"" href=""https://www.toasttab.com/sqirl/v3#!/""",Toast|UberEats
+,,,Odd One Out Tea,,oootea.world,https://www.oootea.world/us,,,Los Angeles,1,,+1-213-778-8633,bubble_tea,accessibility@oootea.world,owner_direct,Square,high,"-testid=""linkElement"" href=""https://app.squareup.com/gift/MLY8EYX7CRGEG/",Square
+,,,Greekman's,,greekmansla.com,https://www.greekmansla.com/,,,Los Angeles,1,mailto:info@freedmansLA.com?subject=Hey Greekman's!,+1 213-500-0916,greek,mailto:info@freedmansLA.com?subject=Hey Greekman's!,osm,,,,
+,,,Café Tondo,,cafetondo.com,https://cafetondo.com/,,,Los Angeles,1,info@cafetondo.com,,mexican,info@cafetondo.com,osm,,,,
+,,,Sushi by H,,m.yelp.com,https://m.yelp.com/biz_redir?s=196fb5ced531fd88e8cd963e1e811eb0ae3718750f387e5704fa7187adb878d6&src_bizid=Wg2VeeGsAcOEa_0qI1vgQw&url=http%3A%2F%2Fwww.sushibyh.com&website_link_type=website,,,Los Angeles,1,,,sushi,,none,,,,
+,,,Donut Friend,,donut-friend-desserts.com,https://donut-friend-desserts.com,,,Los Angeles,1,,+1-213-908-2745,donut;ice_cream,,none,Square,high,"-desserts.com"",""subdomain"":""donutfriend.square.site"",""site_id"":23656442",Square
+,,,Broadway Cuisine,,broadway-cuisine.com,https://broadway-cuisine.com/,,,Los Angeles,1,,+1 213-265-7140,chinese,,none,,,,
+,,,B Twentyfour,,btwentyfourcafe.com,https://www.btwentyfourcafe.com/,,,Los Angeles,1,,+1-323-352-8566,,,none,,,,
+,,,Pez Cantina,,pezcantina.com,https://www.pezcantina.com,,,Los Angeles,1,,+1-213-258-2280,mexican;seafood,info@pezcantina.com,business,Toast,high,"rimary"" > <a href=""https://www.toasttab.com/local/order/pez-can",Toast
+,,,Yuko Kitchen,,yukokitchen.com,https://www.yukokitchen.com,,,Los Angeles,1,yukokitchenla@gmail.com,+1 213-266-0046,bubble_tea;coffee_shop;japanese;noodles;tea,yukokitchenla@gmail.com,osm,ChowNow,low,"<li class=""""><a href=""https://order.chownow.com/order/39937/locatio",ChowNow|UberEats
+,,,Blossom,,sageblossomrestaurant.com,https://sageblossomrestaurant.com/,,,Los Angeles,1,,+1-213-626-8345,vietnamese,,none,,,,
+,,,Ramen of York by Silverlake Ramen,,ramenofyork.com,https://ramenofyork.com/,,,Los Angeles,1,,+1-323-999-7988,noodle,,none,,,,
+,,,Mustard Seed Cafe,,mustardlosfeliz.com,https://mustardlosfeliz.com/,,,Los Angeles,1,,+1-323-660-0670,lunch;brunch;american,,none,,,,
+,,,All Time,,alltimelosangeles.com,https://alltimelosangeles.com/,,,Los Angeles,1,,+1-323-660-3868,coffee;breakfast;lunch;dinner,hello@alltimelosangeles.com,business,Toast,high,"""1""></circle></svg><a href=""https://www.toasttab.com/alltime/v3"" target=",Toast
+,,,Maru Coffee,,marucoffee.com,https://www.marucoffee.com/,,,Los Angeles,1,,+1-323-741-8483,coffee_shop,roy@marucoffee.com,owner_direct,,,,
+,,,La Pergoletta,,lapergoletta.com,https://www.lapergoletta.com/,,,Los Angeles,1,,+1-323-664-8259,italian;noodle,contactus@lapergoletta.com,owner_direct,Clover,high,"em menu-item-1159""><a href=""https://www.clover.com/online-ordering/la-",Clover
+,,,The Guest House,,theguesthousela.com,https://www.theguesthousela.com/,,,Los Angeles,1,,+1-323-660-9930,mediterranean;american;coffee_shop,,none,,,,
+,,,Kismet,,kismetlosangeles.com,https://www.kismetlosangeles.com/,,,Los Angeles,1,,+1-323-409-0404,mediterranean;family_style,info@kismetlosangeles.com,business,,,,
+,,,WKNDR,,wkndr.cafe,https://wkndr.cafe/,,,Los Angeles,1,,,coffee_shop;breakfast,,none,,,,
+,,,Mixto Comida Latina,,mixtomixto.com,https://www.mixtomixto.com/,,,Los Angeles,1,,+1-323-668-1818,latin_american;mexican,,none,BentoBox,low,on Cuisine in Los Angeles</title> <!-- Powered by BentoBox http://getbento.com,BentoBox
+,,,What the Fish,,whatthefishsushi.com,https://whatthefishsushi.com/,,,Los Angeles,1,,+1-323-284-8442,sushi;asian,,none,,,,
+,,,The Fix Burger,,thefixburger.com,https://thefixburger.com/,,,Los Angeles,1,,+1-323-661-8494,burger;american,,none,,,,
+,,,Mi Corazón Mexican Cuisine,,mi-corazon.net,https://mi-corazon.net/,,,Los Angeles,1,,+1-323-522-3320,mexican,info@mi-corazon.net,business,Toast,high,"0:00"",""made_of_food"":false,""link_name"":""ToastTab"",""target"":null,""web",Toast|ChowNow
+,,,Speranza,,trycaviar.com,https://www.trycaviar.com/la/speranza-4068,,,Los Angeles,1,,+1-323-644-1918,italian,,none,,,,
+,,,Hyperion Public,,hyperionpublic.com,https://www.hyperionpublic.com/,,,Los Angeles,1,,+1-323-761-6440,american,,none,,,,
+,,,Barbrix,,barbrix.com,https://www.barbrix.com/home,,,Los Angeles,1,,+1-323-662-2442,mediterranean,,none,,,,
+,,,Casita Del Campo,,casitadelcampo.net,https://www.casitadelcampo.net/,,,Los Angeles,1,,+1-323-662-4255,mexican,saravictoriaprla@gmail.com,freemail,BentoBox,low,<title>Casita Del Campo</title> <!-- Powered by BentoBox http://getbento.com,BentoBox|UberEats
+,,,El Cid,,elcidsunset.com,https://www.elcidsunset.com/,,,Los Angeles,1,,+1-323-668-0318,spanish,,none,,,,
+,,,Dinosaur Coffee,,dinosaurcoffee.com,https://dinosaurcoffee.com/,,,Los Angeles,1,,,coffee;coffee_shop;american,,none,,,,
+,,,My Vegan Gold,,myvegangold.com,https://myvegangold.com/,,,Los Angeles,1,,+1-323-522-6500,burger;noodle;pasta;salad,,none,,,,
+,,,Cafe Stella,,cafestella.com,https://cafestella.com/,,,Los Angeles,1,,+1-323-666-0265,french,info@cafestella.com,business,,,,
+,,,Pizzanista,,pizzanista.com,https://pizzanista.com/,,,Los Angeles,1,,+1-213-627-1430,italian_pizza,thecallup@pizzanista.com,owner_direct,,,,
+,,,BBQ+Rice,,bbqrice.com,https://www.bbqrice.com/west-la,,,Los Angeles,1,,,korean,doskimsllc@gmail.com,freemail,ChowNow,low,&quot;href&quot;: &quot;https://order.chownow.com/order/10003/locatio,ChowNow
+,,,n/naka,,n-naka.com,https://n-naka.com/,,,Los Angeles,1,,+1-310-836-6252,japanese;kaiseki,,none,,,,
+,,,El Compadre,,elcompadrerestaurant.com,https://www.elcompadrerestaurant.com/,,,Los Angeles,1,,+1-323-874-7924,mexican,,none,,,,
+,,,Kombu Sushi,,kombusushica.com,https://kombusushica.com/,,,Los Angeles,1,,+1-323-663-1048,japanese;sushi,,none,,,,
+,,,Night + Market Song,,nightmarketla.com,http://www.nightmarketla.com/,,,Los Angeles,1,,+1-323-665-5899,thai,,none,,,,
+,,,Ali Mama Cafe,,alimamasilverlake.com,https://www.alimamasilverlake.com/,,,Los Angeles,1,,+1-323-668-0856,,,none,,,,
+,,,Mixt,,mixt.com,https://www.mixt.com/locations/silver-lake/,,,Los Angeles,1,,+1 415-296-8009,salad;Bowl,catering@mixt.com,business,,,,
+,,,Sichuan Impression,,sichuanimpressions.com,https://sichuanimpressions.com/,,,Los Angeles,1,,+1-310-444-7171,chinese;sichuanese,simpression2015@gmail.com,freemail,DoorDash,low,"data-framer-name=""Image"" href=""https://order.online/business-group/1086",DoorDash
+,,,La Numero Uno,,ordersnapp.com,https://ordersnapp.com/,,,Los Angeles,1,,+1-323-957-1111,mexican,,none,,,,
+,,,88 Hotdog & Juicy,,88hotdog-juicy.com,https://www.88hotdog-juicy.com/,,,Los Angeles,1,sales@88hotdog-juicy.com,+1-213-264-1905,hot_dog;juice,sales@88hotdog-juicy.com,osm,,,,
+,,,Osen Izakaya,,osenizakaya.com,https://osenizakaya.com/,,,Los Angeles,1,,+1-323-928-2220,japanese;noodle,,none,,,,
+,,,Mae Ploy Restaurant,,maeployrestaurant.com,maeployrestaurant.com,,,Los Angeles,1,,+1-213-353-9635,thai,,none,,,,
+,,,Edendale,,theedendale.com,https://www.theedendale.com/,,,Los Angeles,1,,+1-323-666-2000,american,edendale56@gmail.com,freemail,DoorDash,low,"n-link elementor-size-sm"" href=""https://order.online/business/edendale-4",DoorDash
+,,,Salazar,,salazarla.com,https://www.salazarla.com/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,Sweetfin,,sweetfin.com,https://www.sweetfin.com/,,,Los Angeles,1,,+1-323-300-6210,poké,info@sweetfin.com,business,Olo,low,"ow</a><a href=""https://sweetfincatering.olo.com/"" class=""button is-",Olo
+,,,Scopa Italian Roots,,scopaitalianroots.com,https://www.scopaitalianroots.com/,,,Los Angeles,1,,+1-310-821-1100,italian;pasta;tapas,care@scopaitalianroots.com,owner_direct,DoorDash,low,"custom menu-item-2792""><a href=""https://order.online/store/744?hideModal",DoorDash
+,,,Nueva,,sunnyspotvenice.com,http://www.sunnyspotvenice.com/,,,Los Angeles,1,,+1-310-448-8884,tacos;breakfast;brunch;lunch,,none,Toast,high,"class=""link-order-sh"" href=""https://www.toasttab.com/nueva-822-washingto",Toast
+,,,The Corner Deli & Grill,,thecornerdeliandgrill.com,https://thecornerdeliandgrill.com/,,,Los Angeles,1,,+1 310-477-5760,american;sandwich;breakfast;tacos,,none,,,,
+,,,Wolfgang Puck Pizza,,laxshopdine.com,https://www.laxshopdine.com/store-details/38073,,,Los Angeles,1,,,pizza,,none,,,,
+,,,Qwench,,qwenchjuice.com,https://www.qwenchjuice.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Pomodoro Trattoria-Pizzeria,,pomodorowestwood.com,https://www.pomodorowestwood.com,,,Los Angeles,1,,+1 310-445-9998,italian,,none,Heartland,high,"nter""> <a href='https://pomodoro.hrpos.heartland.us/menu' target='_blan",Heartland|DoorDash
+,,,Muma Kitchen,,mumakitchen.com,https://mumakitchen.com/,,,Los Angeles,1,mzumakitchen@gmail.com,+1-310-446-0055,mediterranean;turkish,mzumakitchen@gmail.com,osm,,,,
+,,,Full House Seafood,,fullhouseseafood.com,https://www.fullhouseseafood.com/,,,Los Angeles,1,,+1-213-617-8382,chinese;seafood;cantonese,,none,,,,
+,,,Triple Beam Pizza,,triplebeampizza.com,https://www.triplebeampizza.com/location/highland-park/,,,Los Angeles,1,highlandpark@triplebeampizza.com,+1 323-545-3534,pizza,highlandpark@triplebeampizza.com,osm,BentoBox,low,"Pizza in Los Angeles, CA</title> <!-- Powered by BentoBox http://getbento.com",BentoBox|DoorDash
+,,,Full Moon House,,fullmoonhouse.com,https://www.fullmoonhouse.com/,,,Los Angeles,1,,+1-213-537-0792,chinese,,none,,,,
+,,,Goldburger,,goldburgerla.com,https://www.goldburgerla.com/,,,Los Angeles,1,,+1-323-274-4303,burger,hello@goldburgerla.com,business,Square,high,"burgerla.com"",""subdomain"":""goldburgerla.square.site"",""site_id"":98642041",Square
+,,,Urban Plates,,urbanplates.com,https://urbanplates.com/store-details/?store_id=003,,,Los Angeles,1,,+1 424-256-7274,american,,none,,,,
+,,,Wild Living Foods,,wildlivingfoods.com,https://www.wildlivingfoods.com/,,,Los Angeles,1,,,burger;sandwich;sushi,,none,,,,
+,,,Aroma,,aromasunset.com,http://www.aromasunset.com,,,Los Angeles,1,,+1-323-850-8120,american;turkish;grill;breakfast;kebab;seafood;pasta;pizza;beef_bowl;fine_dining;fish;sandwich;international;burger;barbecue;mediterranean,,none,,,,
+,,,Fig Tree,,figtreevenice.com,https://www.figtreevenice.com/,,,Los Angeles,1,,,breakfast;burger;fish,info@figtreevenice.com,business,Toast,high,"--external""> <a href=""https://www.toasttab.com/figtree-cafe-429-oc",Toast
+,,,Fat Sal’s,,fatsalsdeli.com,https://fatsalsdeli.com/,,,Los Angeles,1,,+1-855-682-4373,sandwich;american;italian,,none,BentoBox,low,ndwich Shop in California</title> <!-- Powered by BentoBox http://getbento.com,BentoBox|DoorDash
+,,,El Cholo,,elcholo.com,https://elcholo.com/location/los-angeles,,,Los Angeles,1,,+1-323-734-2773,mexican,,none,,,,
+,,,Sticky Rice,,eatstickyrice.com,https://www.eatstickyrice.com/echopark,,,Los Angeles,1,,+1-323-284-8744,thai,hi@eatstickyrice.com\,owner_direct,Toast,high,"rder.eatstickyrice.com"")>-1||h.indexOf(""toasttab.com"")>-1)&&oaiq(""measur",Toast
+,,,Tere's Mexican Grill,,teresmexicangrill.com,https://www.teresmexicangrill.com/home,,,Los Angeles,1,,+1-323-468-9345,mexican,,none,,,,
+,,,Eight Korean BBQ,,eightkoreanbbq.com,https://eightkoreanbbq.com/los-angeles,,,Los Angeles,1,info@8colorsfnb.com,+1-213-365-1750,korean;barbecue,info@8colorsfnb.com,osm,,,,
+,,,Pho Legend Noodle and Grill,,pholegendnoodleandgrill.com,http://www.pholegendnoodleandgrill.com/,,,Los Angeles,1,,+1-213-381-3300,vietnamese,,none,,,,
+,,,Bavel,,baveldtla.com,https://baveldtla.com,,,Los Angeles,1,info@baveldtla.com,+1-213-232-4966,middle_eastern,info@baveldtla.com,osm,Toast,high,"tact/"">Contact</a> <a href=""https://www.toasttab.com/bavel-500-mateo-st/",Toast
+,,,Seoul House of Tofu,,seoulhouseoftofu.com,https://www.seoulhouseoftofu.com/,,,Los Angeles,1,,+1-310-444-9988,korean,,none,,,,
+,,,Chinchikurin,,chinchikurin-usa.com,https://www.chinchikurin-usa.com/l-sawtelle.html,,,Los Angeles,1,,+1-310-478-0521,japanese;okonomiyaki,,none,,,,
+,,,Thai Original BBQ & Restaurant,,thaibbqla.com,http://www.thaibbqla.com,,,Los Angeles,1,,+1-213-383-8571,,thaioriginalbbq@gmail.com,freemail,,,,
+,,,Kotoya Ramen,,kotoya-la.com,https://kotoya-la.com,,,Los Angeles,1,info@kotoya-la.com,,ramen,info@kotoya-la.com,osm,,,,
+,,,Lasita,,lasita-la.com,https://www.lasita-la.com/,,,Los Angeles,1,hello@lasita-la.com,+1-213-443-6163,filipino,hello@lasita-la.com,osm,Toast,high,"external""> <a href=""https://www.toasttab.com/lasa-727-n-broadway",Toast
+,,,Howlin' Ray's,,howlinrays.com,https://howlinrays.com/,,,Los Angeles,1,hello@howlinrays.com,+1 213-935-8399,american;chicken;sandwich,hello@howlinrays.com,osm,,,,
+,,,El Borrego De Oro Restaurant,,borregodeoro.com,http://borregodeoro.com,,,Los Angeles,1,,+1 323-780-4213,,,none,,,,
+,,,Vala Kitchen,,valakitchen.com,https://valakitchen.com/,,,Los Angeles,1,,+1-323-800-0081,persian,,none,,,,
+,,,Toasted Bun,,toastedbunrestaurant.com,https://toastedbunrestaurant.com,,,Los Angeles,1,,+1-818-453-8557,,,none,,,,
+,,,Cindy's Diner,,cindyseaglerock.com,https://www.cindyseaglerock.com/,,,Los Angeles,1,info@cindyseaglerock.com,+1 323-257-7375,american,info@cindyseaglerock.com,osm,,,,
+,,,Sanamluang Cafe,,sanamluangcafe.com,https://sanamluangcafe.com/,,,Los Angeles,1,,+1-323-660-8006,thai,,none,,,,
+,,,Chicken Day,,chickendayla.com,https://www.chickendayla.com/,,,Los Angeles,1,,+1-213-387-9933,,,none,,,,
+,,,Monty's Good Burger,,montysgoodburger.com,https://montysgoodburger.com/locations/koreatown-los-angeles,,,Los Angeles,1,,+1 213-915-0257,american;burger,app@montysgoodburger.com,owner_direct,,,,
+,,,Churros Calientes,,churroscalientes.com,http://churroscalientes.com,,,Los Angeles,1,,,mexican,mailto:churros@churroscalientes.com,owner_direct,UberEats,low,"cta hero-cta-buttons"" href=""https://www.ubereats.com/store/churros-calientes/b",UberEats
+,,,Tocaya Organica,,tocayaorganica.com,https://www.tocayaorganica.com,,,Los Angeles,1,,+1-424-744-8692,mexican,,none,,,,
+,,,Genghis Cohen,,genghiscohen.com,https://www.genghiscohen.com/,,,Los Angeles,1,,+1-323-653-0640,chinese,info@genghiscohen.com,business,ChowNow,low,"-cta-mobile-btn"" href=""https://ordering.chownow.com/order/25993/locatio",ChowNow|DoorDash|Grubhub
+,,,Bestia,,bestiala.com,https://bestiala.com/,,,Los Angeles,1,,+1-213-514-5724,italian,press@bestiala.com,owner_direct,Toast,high,"7""><a target=""_blank"" href=""https://www.toasttab.com/bestia-2121-east-7t",Toast
+,,,Poppy + Rose,,poppyandrose.com,https://www.poppyandrose.com,,,Los Angeles,1,,+1 213-995-7799,,,none,,,,
+,,,Tokyo Fried Chicken,,tokyofriedchicken.com,https://tokyofriedchicken.com/,,,Los Angeles,1,,+1-213-278-0458,american;japanese,,none,,,,
+,,,Orochon Ramen,,orochonramenla.com,https://www.orochonramenla.com/,,,Los Angeles,1,,+1 213-617-1766,japanese,,none,Toast,high,"-testid=""linkElement"" href=""https://www.toasttab.com/oronchon-ramen/v3""",Toast|DoorDash|Grubhub
+,,,Burger District,,burgerdistrict.com,https://burgerdistrict.com,,,Los Angeles,1,,+1 213-291-9269,burger,,none,BentoBox,low,"aurant in Los Angeles, CA</title> <!-- Powered by BentoBox http://getbento.com",BentoBox
+,,,Sushi Gen,,sushigen-dtla.com,http://www.sushigen-dtla.com/,,,Los Angeles,1,,+1-213-617-0552,japanese;sushi,,none,,,,
+,,,Prime Pizza,,primepizza.com,https://primepizza.com/,,,Los Angeles,1,,+1 213-256-0011,pizza,marketing@primepizza.la,owner_direct,Toast,high,"ge-block-link href=""https://www.toasttab.com/prime-pizza-fairfax",Toast
+,,,Fukurou Ramen,,fukurouramenca.com,https://www.fukurouramenca.com/,,,Los Angeles,1,,+1 323-719-9011,ramen;japanese,,none,MenuFy,low,"rel=""preconnect"" href=""https://checkout.menufy.com"" crossorigin>",MenuFy
+,,,Saffy's,,saffysla.com,https://www.saffysla.com/,,,Los Angeles,1,,+1-424-699-4845,arabic;kebab;coffee;chicken;beef;lamb;sandwich;pastries,press@saffysla.com,owner_direct,Toast,high,"8""><a target=""_blank"" href=""https://www.toasttab.com/saffys-4845-fountai",Toast
+,,,Melrose Cafe,,melrose-cafe.com,https://www.melrose-cafe.com/,,,Los Angeles,1,,+1-323-461-0077,cafe;italian,,none,MenuFy,low,"em-3842""><a href=""https://melrosecafeca.menufy.com/"">ORDER ONLINE</a><",MenuFy
+,,,Ramen Tatsunoya,,tatsunoya.net,https://www.tatsunoya.net/,,,Los Angeles,1,,+1-323-522-6639,japanese;ramen,,none,,,,
+,,,Aliki‘s Greek Tavern,,alikis-greek-taverna.restaurants-world.com,https://alikis-greek-taverna.restaurants-world.com/,,,Los Angeles,1,,+1-310-645-9555,greek,,none,,,,
+,,,Bird's Nest Cafe - Adams Normandie,,birdsnestla.com,https://birdsnestla.com/,,,Los Angeles,1,,+1-323-641-7986,american,,none,,,,
+,,,Phorage,,phoragela.com,https://phoragela.com/,,,Los Angeles,1,contact@phoragela.com,+1 310 876 0910,vietnamese,contact@phoragela.com,osm,,,,
+,,,The Doughroom,,thedoughroom.com,https://www.thedoughroom.com,,,Los Angeles,1,doughroom@gmail.com,+1-424-258-6194,italian;pizza;american,doughroom@gmail.com,osm,Toast,high,""",""clickthroughUrl"":{""url"":""https://www.toasttab.com/the-doughroom-3409-",Toast|DoorDash|Grubhub
+,,,Petit Trois,,valley.petittrois.com,https://valley.petittrois.com/,,,Los Angeles,1,,+1-818-989-2600,,,none,Toast,high,"al""> <a href=""https://www.toasttab.com/petit-trois-hollywo",Toast
+,,,The Bazaar by José Andrés,,thebazaar.com,https://www.thebazaar.com/beverly-hills/,,,Los Angeles,1,,+1-310-246-5555,spanish;tapas,,none,,,,
+,,,Open Sesame,,opensesamecafe.com,https://www.opensesamecafe.com/,,,Los Angeles,1,,+1-323-525-1698,mediterranean;lebanese,,none,Toast,high,"=""site-nav-link "" href=""https://order.toasttab.com/online/locations/0e",Toast|BentoBox
+,,,Takami Sushi & Robata,,takamisushi.com,https://www.takamisushi.com/,,,Los Angeles,1,,+1-213-236-9600,japanese;sushi,,none,DoorDash,low,""":750976,""spot_id"":19879,""url"":""https://order.online/store/takami-sushi-",DoorDash
+,,,Big Daddy's Shawarma,,bigdaddysshawarma.com,https://bigdaddysshawarma.com/,,,Los Angeles,1,,+1-747-205-2406,mediterranean,,none,,,,
+,,,SushiStop,,sushistop.com,https://sushistop.com/locations/sushi-stop-sawtelle-north-los-angeles/,,,Los Angeles,1,,+1-310-473-3999,sushi,,none,Toast,high,"ol-md-12""> <a href=""https://order.toasttab.com/online/sushi-stop-s",Toast|DoorDash|UberEats|Grubhub
+,,,Joe's Pizza,,joespizza.it,https://joespizza.it/joespizzawestla,,,Los Angeles,1,,+1 310-730-6316,pizza,,none,,,,
+,,,"Chef Marilyn's, Queen of Down Home Southern Goodies",,chefmarilyns2638.com,https://www.chefmarilyns2638.com,,,Los Angeles,1,,,barbecue;southern,,none,MenuFy,low,"rel=""preconnect"" href=""https://checkout.menufy.com"" crossorigin>",MenuFy
+,,,Pasta Sisters,,pastasisters.com,https://www.pastasisters.com,,,Los Angeles,1,,+1-213-652-2275,italian;pasta,,none,,,,
+,,,Holbox,,holboxla.com,https://www.holboxla.com,,,Los Angeles,1,info@holboxla.com,+1 213-986-9972,mexican;seafood,info@holboxla.com,osm,Toast,high,"itle"":""Gift Cards"",""url"":""https:\/\/www.toasttab.com\/holbox-3655-south-",Toast
+,,,It's Boba Time,,itsbobatime.com,https://itsbobatime.com/,,,Los Angeles,1,,+1-213-263-9120,bubble_tea,,none,,,,
+,,,Chunju Han Il Kwan,,chikkoreanrestaurant.com,https://www.chikkoreanrestaurant.com/,,,Los Angeles,1,info@chunju-han.com,+1-213-480-1799,korean,info@chunju-han.com,osm,,,,
+,,,Tang Huo Kung Fu Spicy Hot Pot,,tanghuokungfula.com,https://tanghuokungfula.com/,,,Los Angeles,1,,+1-213-915-0177,chinese,,none,,,,
+,,,Tsubaki,,tsubakila.com,https://tsubakila.com/,,,Los Angeles,1,hello@tsubakila.com,+1-213-900-4900,japanese,hello@tsubakila.com,osm,Toast,high,"ntor-size-default""><a href=""https://www.toasttab.com/local/order/tsubaki",Toast
+,,,Homeboy Diner,,homeboyindustries.org,https://homeboyindustries.org/,,,Los Angeles,1,info@homeboyindustries.org,+1-213-542-6190,american,info@homeboyindustries.org,osm,,,,
+,,,Hinoki & the Bird,,hinokiandthebird.com,https://www.hinokiandthebird.com/,,,Los Angeles,1,,+1-310-552-1200,american,events@hinokiandthebird.com,business,,,,
+,,,Craft,,craftlosangeles.com,https://www.craftlosangeles.com/,,,Los Angeles,1,,+1-310-279-4180,american,,none,BentoBox,low,"=""og:image"" content=""https://assets-cdn.getbento.com/static/bento_fronte",BentoBox
+,,,Ramenya,,ramenya-la.com,https://www.ramenya-la.com/,,,Los Angeles,1,,+1-310-575-9337,japanese,,none,DoorDash,low,"<a href=""https://www.doordash.com/store/ramenya-los-angeles",DoorDash|Grubhub
+,,,Majordomo,,majordomo.la,https://www.majordomo.la,,,Los Angeles,1,,+1-323-545-4880,american;new_american,,none,Toast,high,"eam"" target=""_self"" href=""https://order.toasttab.com/online/majordomo"">O",Toast|DoorDash
+,,,Chateau Marmont,,chateaumarmont.com,http://www.chateaumarmont.com/therestaurant.php,,,Los Angeles,1,,+1-323-656-1010,fine_dining,concierge@chateaumarmont.com,owner_direct,,,,
+,,,First Draft Taproom & Kitchen,,firstdraft.beer,https://www.firstdraft.beer,,,Los Angeles,1,,+1-213-536-5267,american,,none,,,,
+,,,NIGHT + MARKET Sahm,,nightmarketsong.com,http://www.nightmarketsong.com/nm-sahm/,,,Los Angeles,1,,+1-310-301-0333,thai;asian,,none,,,,
+,,,Mian,,miantaste.com,https://miantaste.com,,,Los Angeles,1,,+1-323-332-6176,chinese,,none,,,,
+,,,Chill Since '93,,chillsince93.com,https://chillsince93.com/chill-since-93-los-angeles/,,,Los Angeles,1,,+1 323-433-7635,,,none,Slice,low,https://restaurant-widgets-integrations.slicelife.com/widget.js'); Slice,Slice|DoorDash|UberEats|Grubhub
+,,,Zweet Cafe,,zweetcafe.com,https://www.zweetcafe.com/food.html,,,Los Angeles,1,,+1-323-305-4038,coffee_shop;cafe;pastry;organic,,none,,,,
+,,,Abbot's Pizza Company,,abbotspizzaco.com,https://www.abbotspizzaco.com,,,Los Angeles,1,info@abbotspizzaco.com,+1-310-396-7334,pizza,info@abbotspizzaco.com,osm,Square,high,"tspizzaco.com"",""subdomain"":""abbotspizza.square.site"",""site_id"":54707450",Square
+,,,Firefly,,fireflystudiocity.com,https://www.fireflystudiocity.com/,,,Los Angeles,1,,+1-818-762-1833,american;fish;local;steak_house,,none,,,,
+,,,Cognoscenti Coffee,,cogcoffee.com,https://cogcoffee.com/,,,Los Angeles,1,,,coffee_shop,info@cogcoffee.com,business,,,,
+,,,endorffeine,,endorffeine.coffee,https://endorffeine.coffee/,,,Los Angeles,1,jack@endorffeine.coffee,,coffee_shop,jack@endorffeine.coffee,osm,,,,
+,,,Valerie,,valerieechopark.com,https://www.valerieechopark.com/,,,Los Angeles,1,shop@valerieconfections.com,+1 213-250-9365,pastry;sandwich,shop@valerieconfections.com,osm,Square,high,"opark.com"",""subdomain"":""valeriedelivery.square.site"",""site_id"":96910798",Square
+,,,Eleven City Deli LA,,elevencityla.com,https://www.elevencityla.com,,,Los Angeles,1,,+1-323-761-1211,diner,,none,,,,
+,,,Top Tier Treats,,toptiertreats.com,https://toptiertreats.com,,,Los Angeles,1,,+1-310-358-1971,,info@toptiertreats.com,business,,,,
+,,,Coffee Commissary,,coffeecommissary.com,https://coffeecommissary.com,,,Los Angeles,1,,+1-323-782-1465,coffee_shop,,none,Square,high,"href=""https://coffee-commissary.square.site/""",Square
+,,,Natalee Thai,,nataleethai.com,https://nataleethai.com,,,Los Angeles,1,,+1-310-855-9380,thai,,none,,,,
+,,,Nice Coffee,,nicecoffee.com,https://www.nicecoffee.com/,,,Los Angeles,1,,,coffee_shop;pastry,,none,Toast,high,"<a href=""https://order.toasttab.com/egiftcards/nicecoff",Toast
+,,,Hamburger Habit,,hamburger-habit.com,http://www.hamburger-habit.com/,,,Los Angeles,1,,+1-310-478-5000,burger,,none,,,,
+,,,Little Ripper,,littleripper.la,https://www.littleripper.la/,,,Los Angeles,1,,,coffee_shop,info@littleripper.la,business,Toast,high,&quot;href&quot;: &quot;https://order.toasttab.com/online/little-rippe,Toast
+,,,Tomato Pie,,tomatopiepizzajoint.com,https://www.tomatopiepizzajoint.com/location/silver-lake/,,,Los Angeles,1,,+1-323-661-6474,pizza,,none,Toast,high,"<li> <a href=""https://order.toasttab.com/online/tomato-pie-p",Toast|BentoBox
+,,,Gingergrass Silverlake,,gingergrass.com,https://www.gingergrass.com/,,,Los Angeles,1,,+1 323-644-1600,asian;vietnamese,,none,,,,
+,,,LOQUI,,eatloqui.com,https://www.eatloqui.com/,,,Los Angeles,1,,+1-747-203-1287,tacos;mexican,ari@eatloqui.com,owner_direct,,,,
+,,,Alchemist Coffee Project at the Pearl,,alchemistcp.com,https://alchemistcp.com/,,,Los Angeles,1,alchemistcp@gmail.com,+1-213-315-5700,,alchemistcp@gmail.com,osm,Square,high,"href=""https://alchemistcp.square.site/""",Square|DoorDash
+,,,Bolt EaHo,,bolteaho.com,https://bolteaho.com/,,,Los Angeles,1,,+1 323-484-2658,american;coffee_shop;breakfast;Lunch,,none,BentoBox,low,"| BOLT in Los Angeles, CA</title> <!-- Powered by BentoBox http://getbento.com",BentoBox
+,,,Alfred Coffee,,locations.alfred.la,https://locations.alfred.la/koreatown,,,Los Angeles,1,,+1-213-510-2700,coffee_shop,,none,,,,
+,,,Burgers Never Say Die,,burgers-never-say-die.com,https://burgers-never-say-die.com/,,,Los Angeles,1,,+1 323-922-6161,burger,,none,,,,
+,,,Yupdduk LA,,almghospitality.com,https://www.almghospitality.com/ydla,,,Los Angeles,1,info@almghospitality.com,+1 213-263-2355,korean,info@almghospitality.com,osm,,,,
+,,,Big Mama's & Papa's Pizzeria,,eaglerockca.bmpp.com,https://eaglerockca.bmpp.com/,,,Los Angeles,1,,+1-323-255-8500,pizza,,none,,,,
+,,,Cassell's Hamburger,,cassellshamburgers.com,https://www.cassellshamburgers.com/,,,Los Angeles,1,,+1 213-387-5502,burger,info@cassellshamburgers.com,business,Toast,high,"al""> <a href=""https://www.toasttab.com/cassells-hamburgers",Toast|DoorDash
+,,,Glowing Plant-Based Eatery,,glowingeatery.com,https://glowingeatery.com/,,,Los Angeles,1,,+1-213-537-0680,,,none,,,,
+,,,My Vegan,,myveganeaglerock.com,https://www.myveganeaglerock.com/home,,,Los Angeles,1,,+1-323-739-0285,,,none,Clover,high,"al""> <a href=""https://www.clover.com/online-ordering/my-",Clover
+,,,Taco/Social,,tacosocial.com,https://tacosocial.com/,,,Los Angeles,1,,+1 323 739 0383,,eaglerock@tacosocial.com,owner_direct,Toast,high,"al""> <a href=""https://www.toasttab.com/taco-social-new/gif",Toast|DoorDash
+,,,ecco un poco - Natural Italian Gelato,,eccounpoco.com,https://www.eccounpoco.com/,,,Los Angeles,1,,+1-310-595-0466,ice_cream,eccounpocogelato@gmail.com,freemail,Square,high,"px auto 40px;""> <form action=""https://squareup.com/outreach/3nZ2tc/sub",Square
+,,,Hippo,,hipporestaurant.com,https://www.hipporestaurant.com/,,,Los Angeles,1,hello@hipporestaurant.com,+1 323-545-3536,italian;pizza,hello@hipporestaurant.com,osm,Toast,high,"rnal""> <a href=""https://www.toasttab.com/5916-1-2-n-figueroa",Toast|DoorDash
+,,,Raffallo's Pizza,,raffallospizzaonline.com,https://raffallospizzaonline.com/,,,Los Angeles,1,,+1 323 851402,pizza,,none,,,,
+,,,Flore Vegan,,florevegan.com,http://www.florevegan.com/,,,Los Angeles,1,,+1 323-953-0611,,,none,,,,
+,,,Hangari Kalguksu,,hangarikalguksu.com,https://www.hangarikalguksu.com/,,,Los Angeles,1,,+1-213-388-2326,korean,,none,ChowNow,low,"ods/"" ], ""hasMenu"": ""https://direct.chownow.com/order/22927/locatio",ChowNow
+,,,Dining Commons,,uclahealth.org,https://www.uclahealth.org/hospitals/reagan/patients-visitors/dining-commons,,,Los Angeles,1,,,,,none,,,,
+,,,Ameci Pizza & Pasta,,amecipizzapastanorthridge.com,https://www.amecipizzapastanorthridge.com/,,,Los Angeles,1,,,pizza,,none,Slice,low,"Order online for delivery or pickup on Slicelife.com""/><meta data-react-",Slice
+,,,Musashi,,musashirestaurant.com,https://www.musashirestaurant.com/,,,Los Angeles,1,,+1-818-360-8884,japanese;teppanyaki,,none,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Mediterranean Bistro,,medbistrola.com,https://www.medbistrola.com/,,,Los Angeles,1,reservations@medbistrola.com,+1-818-831-1122,mediterranean,reservations@medbistrola.com,osm,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Gus's BBQ,,gussbbq.com,https://www.gussbbq.com/,,,Los Angeles,1,porterranch@gussbbq.com,+1-818-341-3000,barbecue,porterranch@gussbbq.com,osm,,,,
+,,,Hu's Szechwan Restaurant,,husrestaurant.com,https://husrestaurant.com/,,,Los Angeles,1,,,chinese,husrestaurant@gmail.com,freemail,Square,high,"an.com"",""subdomain"":""324735771747895538.square.site"",""site_id"":36281792",Square
+,,,Boba Truck Cafe,,thebobatruck.com,https://www.thebobatruck.com,,,Los Angeles,1,info@thebobatruck.com,,bubble_tea,info@thebobatruck.com,osm,,,,
+,,,Calif Chicken Cafe,,califchickencafe.com,https://califchickencafe.com/,,,Los Angeles,1,,,,catering@califchickencafe.com,business,,,,
+,,,Emle's California Mediterranean,,emlesnorthridge.com,https://emlesnorthridge.com/,,,Los Angeles,1,,+1 818-772-2203,mediterranean;breakfast;california,,none,,,,
+,,,Tacos Villa Corona,,tacosvillacorona.net,https://www.tacosvillacorona.net/,,,Los Angeles,1,,+1-323-661-3458,mexican,,none,Toast,high,"e-height:1.8em;""><a href=""https://order.toasttab.com/online/tacos-villa-",Toast|Wix ordering
+,,,Songbird Cafe,,songbirdcafela.com,https://www.songbirdcafela.com/,,,Los Angeles,1,songbirdcafela@gmail.com,,coffee_shop,songbirdcafela@gmail.com,osm,,,,
+,,,Bulan Thai Vegeterian Kitchen,,bulanthaikitchen.com,http://www.bulanthaikitchen.com/,,,Los Angeles,1,,+1 323-913-1488,thai,,none,,,,
+,,,A La Carte Thai Bistro / Thai Dishes,,alacartethaibistro.com,https://www.alacartethaibistro.com/,,,Los Angeles,1,,+1-310-216-4240,thai,,none,,,,
+,,,El Burrito Panzon,,el-burrito-panzon.com,http://www.el-burrito-panzon.com/,,,Los Angeles,1,,+1-213-413-5076,mexican,,none,,,,
+,,,Loupiotte Kitchen,,instagram.com,https://www.instagram.com/loupiottekitchen/,,,Los Angeles,1,christiane@loupiottekitchen.com,+1 323-445-2738,french;sandwich;soup;salad;breakfast;burger,christiane@loupiottekitchen.com,osm,,,,
+,,,Burger Lounge,,burgerlounge.com,https://www.burgerlounge.com/locations/culver-city,,,Los Angeles,1,,+1-310-842-8800,burger,,none,Toast,high,"<a class=""nav-link"" href=""https://order.toasttab.com/egiftcards/burgerlo",Toast
+,,,Heavy Handed,,heavyhanded.la,https://heavyhanded.la/,,,Los Angeles,1,,,burger,catering@heavyhanded.la,business,Toast,high,"""/></svg></div></a><a href=""https://www.toasttab.com/heavyhanded/marketi",Toast
+,,,The Mulberry,,themulberrylosangeles.com,https://www.themulberrylosangeles.com/,,,Los Angeles,1,,+1 310-598-5191,korean,,none,,,,
+,,,Tsujita Artisan Noodle,,tsujita.com,https://www.tsujita.com/sawtelle-la,,,Los Angeles,1,,,noodle;japanese;ramen,,none,,,,
+,,,Food,,food-la.com,https://food-la.com/,,,Los Angeles,1,,,,judy@food-la.com,owner_direct,ChowNow,low,"target=""_blank"" href=""https://ordering.chownow.com/order/28003/locatio",ChowNow
+,,,Oops! Sushi and Sake,,oopssushi.com,https://oopssushi.com/,,,Los Angeles,1,oopssushi@gmail.com,+1-310-478-8991,sushi,oopssushi@gmail.com,osm,Toast,high,"ass=""link-order-sh"" href=""https://order.toasttab.com/online/oops-sushi-a",Toast
+,,,Redwood Bar and Grill,,theredwoodbar.com,http://theredwoodbar.com/,,,Los Angeles,1,info@theredwoodbar.com,+1-213-680-2600,,info@theredwoodbar.com,osm,,,,
+,,,Attari,,attarisandwiches.com,https://www.attarisandwiches.com/,,,Los Angeles,1,,+1-310-441-5488,sandwich,,none,DoorDash,low,"order-logo-links""><a href=""https://www.doordash.com/store/attari-sandwich-sho",DoorDash|Grubhub
+,,,Undergrind,,undergrindcafe.com,https://undergrindcafe.com/,,,Los Angeles,1,,+1-310-730-6392,,undergrindcafe@gmail.com,freemail,ChowNow,low,"_bg_layout_light"" href=""http://ordering.chownow.com/order/37657/locatio",ChowNow
+,,,Sunnin Lebanese Café,,sunnin.com,https://sunnin.com/,,,Los Angeles,1,westwood@sunnin.com,+1-310-475-3358,lebanese,westwood@sunnin.com,osm,,,,
+,,,Mason's Dumpling Shop,,masonsdumplingshop.com,https://www.masonsdumplingshop.com,,,Los Angeles,1,,+1 323-999-7187,chinese,,none,Toast,high,"mary"" > <a href=""https://order.toasttab.com/online/masons-dumpl",Toast|DoorDash
+,,,La Monarca Bakery & Cafe,,lamonarcabakery.com,https://lamonarcabakery.com/,,,Los Angeles,1,,+1 323-507-2515,,info@lamonarcabakery.com,business,,,,
+,,,Tropicana Pool & Café,,thehollywoodroosevelt.com,https://www.thehollywoodroosevelt.com/pool/tropicana-pool-cafe,,,Los Angeles,1,,,,,none,,,,
+,,,Izakaya Bizan,,izakayabizan.com,https://www.izakayabizan.com/,,,Los Angeles,1,,+1-213-625-1184,japanese,,none,,,,
+,,,Hana lchimonme,,hanaichimonmeusa.com,https://www.hanaichimonmeusa.com/,,,Los Angeles,1,,,,nfo@hanaichimonmeusa.com,owner_direct,DoorDash,low,"om menu-item-1456""><a href=""https://www.doordash.com/store/hana-ichimonme-los-",DoorDash|Grubhub
+,,,Men Oh Tokushima Ramen,,menohusa.com,https://www.menohusa.com/,,,Los Angeles,1,,+1-213-687-8485,japanese,,none,DoorDash,low,"item--external""> <a href=""https://order.online/business/men-oh-tok",DoorDash
+,,,Fathers Office,,fathersoffice.com,https://fathersoffice.com/location/culver-city/,,,Los Angeles,1,info@fathersoffice.com,+1 310-736-2224,american;burger,info@fathersoffice.com,osm,,,,
+,,,Westwood Thai Cafe,,westwoodthaicafe.com,https://westwoodthaicafe.com/,,,Los Angeles,1,,+1 310-477-7031,thai,,none,,,,
+,,,Millet Crepe,,milletcrepe.com,https://www.milletcrepe.com/,,,Los Angeles,1,info@milletcrepe.com,,crepe,info@milletcrepe.com,osm,Square,high,"com"",""subdomain"":""my-site-108484-106345.square.site"",""site_id"":22663971",Square
+,,,B Sweet,,mybsweet.com,https://www.mybsweet.com/,,,Los Angeles,1,,,dessert,info@mybsweet.com,business,,,,
+,,,DISTRICT,,districtdtla.com,https://www.districtdtla.com/,,,Los Angeles,1,,,,events@districtdtla.com,business,,,,
+,,,Verve Coffee,,vervecoffee.com,https://www.vervecoffee.com/pages/los-angeles-arts-district-cafe-roastery,,,Los Angeles,1,,+1-831-216-4448,breakfast;coffee_shop;pastry;sandwich,wholesale@vervecoffee.com,owner_direct,Toast,high,"<a class=""btn"" href=""https://order.toasttab.com/online/verve-coffee",Toast
+,,,Ten-Raku,,tenrakukbbq.com,https://www.tenrakukbbq.com,,,Los Angeles,1,sukim0966@gmail.com,+1-213-380-8382,barbecue;korean,sukim0966@gmail.com,osm,,,,
+,,,Egg Tuck,,locations.eggtuck.com,https://locations.eggtuck.com/ll/us/ca/los-angeles/3340-la-cienega-blvd/,,,Los Angeles,1,,+1 213-657-5189,american;breakfast;sandwich,datastudio@gmail.com,freemail,,,,
+,,,Las Cazuelas Restaurant,,lascazuelas-la.com,https://lascazuelas-la.com/,,,Los Angeles,1,,+1-323-255-4719,mexican; Salvadorian,,none,Toast,high,"tton=""false"" data-link-url=""https://www.toasttab.com/local/order/pupusas",Toast
+,,,Volcano Tea House,,volcanoteahouse2111.com,https://www.volcanoteahouse2111.com/,,,Los Angeles,1,,+1-310-445-5326,bubble_tea,,none,,,,
+,,,Manpuku,,manpuku.takefiveusa.com,https://manpuku.takefiveusa.com/locations/west-la,,,Los Angeles,1,,+1-310-473-0580,japanese,,none,DoorDash,low,"utton"">Reservations</a><a href=""https://order.online/en/business/~401187",DoorDash
+,,,FuRaiBo,,furaibousa.com,https://www.furaibousa.com/,,,Los Angeles,1,furaibo2068@gmail.com,+1-310-444-1432,japanese,furaibo2068@gmail.com,osm,DoorDash,low,"<a data-testid=""link"" href=""https://www.doordash.com/store/furaibo-teba-saki-c",DoorDash|Grubhub|Wix ordering
+,,,Nong La,,nonglacafe.com,https://www.nonglacafe.com/sawtelle,,,Los Angeles,1,,+1-310-268-1881,vietnamese,hungry@nonglacafe.com,owner_direct,Toast,high,"al""> <a href=""https://www.toasttab.com/nong-la-cafe-sawtel",Toast|DoorDash|Grubhub
+,,,Killer Noodle,,killernoodle.com,https://www.killernoodle.com/,,,Los Angeles,1,,+1 424-293-0474,noodle,,none,Toast,high,"estid=""linkElement-1"" href=""https://www.toasttab.com/killer-noodle-tsuji",Toast
+,,,Hermanito,,barhermanito.com,https://www.barhermanito.com/,,,Los Angeles,1,,+1 424-388-2585,mexican,,none,,,,
+,,,Big Boi,,gobigboi.com,https://www.gobigboi.com/,,,Los Angeles,1,,+1-310-963-9769,filipino,info@gobigboi.com,business,,,,
+,,,Sonoritas Prime Tacos,,sonoritastacos.com,https://www.sonoritastacos.com/,,,Los Angeles,1,,+1-310-444-9100,mexican,,none,,,,
+,,,Mizu 212,,mizu212-sawtelle.com,https://mizu212-sawtelle.com/,,,Los Angeles,1,,+1-310-235-2120,asian,,none,,,,
+,,,LA Prime Caffe,,la-prime-caffe.business.site,https://la-prime-caffe.business.site/,,,Los Angeles,1,,+1-310-312-5100,,,none,,,,
+,,,Chitchat,,chitchatla.com,https://www.chitchatla.com/,,,Los Angeles,1,hello@chitchatla.com,,coffee_shop,hello@chitchatla.com,osm,,,,
+,,,Spitz - Little Tokyo,,spitz-restaurant.com,https://spitz-restaurant.com/,,,Los Angeles,1,,+1-213-613-0101,mediterranean,,none,,,,
+,,,Sunright Tea Studio,,snrtea.com,https://www.snrtea.com/,,,Los Angeles,1,,,bubble_tea,,none,Toast,high,"""/redirect?redirect=https%3A%2F%2Forder.toasttab.com%2Fegiftcards%2Fsunr",Toast
+,,,Loteria! Grill,,loteriagrill.com,https://loteriagrill.com/,,,Los Angeles,1,,+1-323-465-2500,,,none,,,,
+,,,Izakaya Sasaya,,izakaya-sasaya.com,izakaya-sasaya.com,,,Los Angeles,1,,+1-310-477-4404,japanese,izakayasasaya@outlook.com,freemail,Square,high,"asaya.com"",""subdomain"":""izakaya-sasaya1.square.site"",""site_id"":20002534",Square
+,,,Gus's World Famous Fried Chicken,,gusfriedchicken.com,https://gusfriedchicken.com,,,Los Angeles,1,,+1-323-402-0232,fried_chicken;chicken,communications@gusfriedchicken.com,owner_direct,DoorDash,low,"hidden""><a id=""ordernow"" href=""https://order.online/business/gus&#x27;s",DoorDash
+,,,Flame,,flamepersiancuisine.com,www.flamepersiancuisine.com,,,Los Angeles,1,info@flamepersiancuisine.com,+1 310-470-3399,persian,info@flamepersiancuisine.com,osm,,,,
+,,,Carmine's,,carminesla.com,https://carminesla.com/,,,Los Angeles,1,bossatcarmines@gmail.com,+1 310-441-4706,italian,bossatcarmines@gmail.com,osm,,,,
+,,,Tuscan Son,,tuscansonla.com,https://www.tuscansonla.com/,,,Los Angeles,1,son@tuscansonla.com,+1 424-535-3096,italian,son@tuscansonla.com,osm,Square,high,"ement"" href=""https://ts-online-ordering.square.site/"" target=""_blank"" r",Square
+,,,Milksha,,milksha.us,https://www.milksha.us/pages/locations/in-los-angeles-ca-1009-Broxton-Avenue,,,Los Angeles,1,,,bubble_tea,,none,Olo,low,"<a href=""https://milksha.olo.com/"" id=""s",Olo
+,,,Alana's Coffee Roasters,,alanascoffeeroasters.com,https://alanascoffeeroasters.com,,,Los Angeles,1,,+1 310-295-0099,coffee_shop,,none,,,,
+,,,Pita Cafe,,mypitacafe.com,https://mypitacafe.com/,,,Los Angeles,1,,+1 310-444-0088,mediterranean,contact@mypitacafe.com,business,ChowNow,low,"""> <a href=""https://eat.chownow.com/order/10570/locatio",ChowNow|DoorDash|UberEats|Grubhub
+,,,Poke & Nori,,pokenori.getbento.com,https://pokenori.getbento.com,,,Los Angeles,1,,,asian,,none,BentoBox,low,<title>Home | Poke & Nori</title> <!-- Powered by BentoBox http://getbento.com,BentoBox
+,,,Rinaldi's,,originalrinaldis.com,https://originalrinaldis.com/,,,Los Angeles,1,,,sandwich;smoothie,,none,ChowNow,low,"ary"" > <a href=""https://direct.chownow.com/order/1140/location",ChowNow
+,,,SACHI.LA,,sachi.la,https://www.sachi.la,,,Los Angeles,1,,+1 213-785-7225,coffee_shop,u003e@sachi.la,owner_direct,,,,
+,,,Teaspoon,,teaspoonlife.com,https://www.teaspoonlife.com/,,,Los Angeles,1,,+1-424-465-9021,bubble_tea,,none,,,,
+,,,Menya Tigre,,tigre-la.com,https://tigre-la.com/,,,Los Angeles,1,,+1-310-231-9290,noodle,,none,Clover,high,"<li><a href=""https://www.clover.com/online-ordering/tig",Clover|ChowNow
+,,,Anzu,,anzu-usa.com,https://www.anzu-usa.com/,,,Los Angeles,1,,+1-310-231-1033,japanese;chicken,,none,ChowNow,low,"p class=""order""><a href=""https://direct.chownow.com/order/20877/locatio",ChowNow
+,,,Aquarela Coffee,,aquarelacoffee.com,https://www.aquarelacoffee.com/,,,Los Angeles,1,,+1-323-388-1705,coffee_shop,,none,,,,
+,,,Delphi,,delphigreek.com,https://www.delphigreek.com/,,,Los Angeles,1,,+1 310-478-2900,greek,,none,,,,
+,,,M Street Coffee,,mstreetcoffee.com,https://mstreetcoffee.com/,,,Los Angeles,1,info@mstreetcoffee.com,+1-818-907-1400,coffee_shop,info@mstreetcoffee.com,osm,Square,high,"1-g""><a data-ux=""Element"" href=""https://squareup.com/gift/2502SVCZWGTCN/",Square
+,,,Irori Sushi,,irorisushi.com,https://www.irorisushi.com/,,,Los Angeles,1,,+1-310-822-3700,japanese,,none,Toast,high,"font-size:11px;""><a href=""https://order.toasttab.com/online/irori"" targe",Toast|DoorDash|UberEats|Grubhub
+,,,Chi-Chi's Pizza,,chichispizza.com,https://www.chichispizza.com/,,,Los Angeles,1,,+1 818 9939911,pizza,,none,,,,
+,,,Noodle Art,,noodleartfarmersmarket.com,https://www.noodleartfarmersmarket.com/,,,Los Angeles,1,,+1-323-433-4777,chinese,,none,,,,
+,,,Trejo‘s Tacos,,hhttps:,hhttps://www.trejostacos.com/farmers-market,,,Los Angeles,1,,+1-323-452-9008,mexican;tacos;burritos;quesadillas;empanada;taquitos,,none,,,,
+,,,Dudley Market,,dudleymarketvenice.com,https://www.dudleymarketvenice.com/,,,Los Angeles,1,,,seafood;fish,hello@dudleymarketvenice.com,business,Toast,high,"--external""> <a href=""https://www.toasttab.com/dudley-market-9-dud",Toast
+,,,Little Fatty,,littlefattyla.com,https://littlefattyla.com,,,Los Angeles,1,info@littlefattyla.com,+1 310-853-5417,asian;chinese,info@littlefattyla.com,osm,Toast,high,"<a href=""https://www.toasttab.com/little-fatty/giftca",Toast
+,,,Kabuki,,kabukirestaurants.com,https://www.kabukirestaurants.com/location/kabuki-restaurants-howard-hughes-center/,,,Los Angeles,1,,,sushi;japanese,,none,Toast,high,"=""site-nav-link "" href=""https://order.toasttab.com/online/locations/bf",Toast|BentoBox
+,,,Trejo's Coffee and Donuts,,trejosdonuts.com,https://trejosdonuts.com,,,Los Angeles,1,info@trejosdonuts.com;catering@trejostacos.com,+1-323-462-4600,donut;coffee;doughnut;breakfast;breakfast_burrito;breakfast_sandwich,info@trejosdonuts.com;catering@trejostacos.com,osm,DoorDash,low,&quot;href&quot;: &quot;https://order.online/store/~288236/?hide,DoorDash
+,,,Open Face Food Shop,,openfacefoodshop.com,https://openfacefoodshop.com/,,,Los Angeles,1,info@openfacefoodshop.com,+1 855-676-3223,sandwich,info@openfacefoodshop.com,osm,SpotOn,high,"menu-item-3080""><a href=""https://order.spoton.com/so-open-face-food-s",SpotOn
+,,,Hamasaku,,hamasakula.com,https://www.hamasakula.com/,,,Los Angeles,1,info@hamasakula.com,+1 310-479-7636,sushi,info@hamasakula.com,osm,Toast,high,"external""> <a href=""https://www.toasttab.com/hamasakula"" target=",Toast
+,,,My Thai Kitchen,,mythaiktown.com,https://mythaiktown.com/,,,Los Angeles,1,,+1-213-738-8849,thai,mythaiktownla@gmail.com,freemail,,,,
+,,,Boba Story,,bobastory.com,https://bobastory.com,,,Los Angeles,1,,+1-213-384-3200,bubble_tea,,none,,,,
+,,,Lucifers Pizza,,luciferspizza.com,https://www.luciferspizza.com/,,,Los Angeles,1,,+1-818-691-3201,,info@luciferspizza.com,business,DoorDash,low,"r-top-right-radius:365px"" href=""https://order.online/business/~51964/"" t",DoorDash
+,,,Krispy Rice,,getreef.com,https://www.getreef.com/?utm_source=GoogleMyBusiness&utm_medium=local-listing&y_source=1_MjQzMTk1MDItNzE1LWxvY2F0aW9uLmdvb2dsZV93ZWJzaXRlX292ZXJyaWRl,,,Los Angeles,1,,+1-800-746-2884,,,none,,,,
+,,,Thai Valley Restaurant,,thaivalleychatsworthca.com,https://thaivalleychatsworthca.com,,,Los Angeles,1,,+1-818-341-8370,thai,,none,MenuFy,low,"rel=""preconnect"" href=""https://checkout.menufy.com"" crossorigin>",MenuFy
+,,,Jack's Family Kitchen,,jacksfamilykitchen.com,https://www.jacksfamilykitchen.com,,,Los Angeles,1,,+1 323-296-5215,american,,none,,,,
+,,,Pearl River Deli,,pearlriverdeli.com,https://pearlriverdeli.com/,,,Los Angeles,1,,+1-213-331-1696,chinese,,none,,,,
+,,,Melo Melo,,melomelo.us,https://www.melomelo.us/,,,Los Angeles,1,,+1-310-235-1101,dessert,,none,,,,
+,,,Dan Modern Chinese,,danmodernchinese.com,https://www.danmodernchinese.com/pages/sawtelle,,,Los Angeles,1,,+1-310-235-2089,chinese,,none,,,,
+,,,Sea Salt Poke,,seasaltpoke.com,https://www.seasaltpoke.com/,,,Los Angeles,1,,+1-424-293-0723,poke,,none,ChowNow,low,"<a href=""https://direct.chownow.com/order/5672/location",ChowNow|DoorDash
+,,,Gorditas Durango Mexican Grill,,gorditas-grill.keeq.io,https://gorditas-grill.keeq.io/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,GOTO@SILOG,,gotoatsilog.com,https://gotoatsilog.com/,,,Los Angeles,1,,,asian,,none,,,,
+,,,JuiceCrafters,,juicecrafters.com,https://www.juicecrafters.com/,,,Los Angeles,1,,,juice,,none,Toast,high,"> <ol> <li><a href=""https://www.toasttab.com/juice-crafters-down",Toast
+,,,Park's BBQ,,parksbbq.com,https://www.parksbbq.com/,,,Los Angeles,1,hello@parksbbq.com,+1 213-380-1717,korean,hello@parksbbq.com,osm,ChowNow,low,"menu-item-1896""><a href=""http://direct.chownow.com/order/36767/locatio",ChowNow
+,,,Quarter Sheets Pizza,,quartersheetspizza.com,https://www.quartersheetspizza.com/,,,Los Angeles,1,info@quartersheetspizza.com,+1 424-543-4970,pizza,info@quartersheetspizza.com,osm,Square,high,"target=\""_blank\"" href=\""https://qspies.square.site/\"">Find them here!<",Square
+,,,L & E Oyster Bar,,leoysterbar.com,https://leoysterbar.com,,,Los Angeles,1,,+1-323-660-2255,seafood,,none,,,,
+,,,Matte Black Coffee,,matteblackcoffee.com,https://matteblackcoffee.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Think Cafe,,thinkcafesanpedro.com,https://www.thinkcafesanpedro.com/,,,Los Angeles,1,,,american,,none,,,,
+,,,Sushi Hon,,losangelessushirolls.com,https://losangelessushirolls.com/,,,Los Angeles,1,,+1-323-274-1607,sushi,,none,,,,
+,,,Pho Cafe plus,,phocafeplus.us,http://www.phocafeplus.us,,,Los Angeles,1,,+1-213-739-7998,,,none,,,,
+,,,JOOM Bangkok Cafe,,joombangkok.com,http://joombangkok.com/,,,Los Angeles,1,,+1-323-938-9650,thai,,none,ChowNow,low,"enu-item-599""><a href=""https://ordering.chownow.com/order/4144/location",ChowNow
+,,,Wood & Water,,woodandwaterla.com,https://www.woodandwaterla.com/,,,Los Angeles,1,,+1-818-855-1661,american,,none,,,,
+,,,Lacha Somtum,,lachasomtum.com,https://lachasomtum.com,,,Los Angeles,1,,+1 323-486-7380,thai,,none,,,,
+,,,Met Him at a Bar,,methimatabar.com,https://www.methimatabar.com,,,Los Angeles,1,,+1-323-852-3321,italian,ciao@methimatabar.com,owner_direct,Toast,high,"al""> <a href=""https://www.toasttab.com/met-him-at-a-bar-80",Toast|DoorDash|UberEats
+,,,Black Sheep Burgers,,orderblacksheepburgers.com,https://orderblacksheepburgers.com/,,,Los Angeles,1,,+1-424-372-9210,burger,,none,,,,
+,,,Mary and Robb's Westwood Cafe,,westwood.cafe,https://westwood.cafe,,,Los Angeles,1,,,american,,none,,,,
+,,,Sipp Coffee House,,sipplacoffee.com,https://sipplacoffee.com/,,,Los Angeles,1,info@sipplacoffee.com,+1 424-832-7499,coffee_shop,info@sipplacoffee.com,osm,Toast,high,"premium-button-none"" href=""https://www.toasttab.com/local/order/sippla-",Toast
+,,,Ondal seafood,,ondalseafood.com,https://www.ondalseafood.com/,,,Los Angeles,1,,+1 213 382 8844,korean;seafood,,none,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Tom's Junior Burger,,tomsjuniorburger.com,https://tomsjuniorburger.com,,,Los Angeles,1,,+1-323-756-1097,burger;fries;breakfast,,none,,,,
+,,,Tel Aviv Fish Grill,,telaviv-fishgrill.com,https://www.telaviv-fishgrill.com/,,,Los Angeles,1,,,seafood;breakfast,,none,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Tulsi Indian Eatery,,tulsieatery.com,https://tulsieatery.com,,,Los Angeles,1,,+1-818-208-1994,,media@tulsieatery.com,owner_direct,Toast,high,"pb_bg_layout_light"" href=""https://order.toasttab.com/online/tulsinorthri",Toast|Square
+,,,Kiff Kafe,,kiffkafe.com,https://www.kiffkafe.com/,,,Los Angeles,1,,,breakfast;coffee_shop;sandwich,,none,,,,
+,,,The Manchester,,themanchester.la,https://www.themanchester.la/,,,Los Angeles,1,,+1-424-541-7097,,,none,BentoBox,low,t & Cocktail Bar Near LAX</title> <!-- Powered by BentoBox http://getbento.com,BentoBox
+,,,Benny's Tacos & Rotisserie Chicken,,bennystacos.com,https://bennystacos.com/bennys-tacos-westchester/,,,Los Angeles,1,,+1 310-670-8226,mexican,bennystacoscontact@gmail.com,freemail,,,,
+,,,WADAYA,,wadaya.co,http://wadaya.co,,,Los Angeles,1,,+1-424-371-5085,japanese,info@wadaya.co,business,SpotOn,high,"ass=""sub-menu-link"" href=""https://order.spoton.com/so-wadaya-wla-16375",SpotOn
+,,,Petros Grill,,petrosbrand.com,https://www.petrosbrand.com/locations/petros-griill,,,Los Angeles,1,petroscc@petrosbrand.com,+1 424-372-3012,greek,petroscc@petrosbrand.com,osm,,,,
+,,,Il Moro,,ilmoro.com,https://ilmoro.com/,,,Los Angeles,1,,+1-310-575-3530,italian,events@ilmoro.com,business,UberEats,low,"ge-block-link href=""https://www.ubereats.com/store/il-moro-restaurant/",UberEats|Grubhub
+,,,MidiCi - Wood Fired Pizza,,midicimdr.com,https://www.midicimdr.com/,,,Los Angeles,1,,+1-424-289-8485,pizza,,none,,,,
+,,,Burger Bitch,,burgerbitch.net,https://www.burgerbitch.net/,,,Los Angeles,1,,,burger,,none,,,,
+,,,Kimbap Paradise,,kimbapparadise.com,https://www.kimbapparadise.com,,,Los Angeles,1,,+1 310-325-8282,korean,,none,,,,
+,,,Gushiya Sushi & Ramen,,gushiyasushi.com,http://gushiyasushi.com,,,Los Angeles,1,,+1 424-263-5427,japanese,,none,,,,
+,,,Azay,,azaylittletokyo.com,https://www.azaylittletokyo.com/,,,Los Angeles,1,,+1-213-628-3431,japanese;french,azay.littletokyo@gmail.com,freemail,,,,
+,,,Midori Matcha,,midorimatchatea.com,https://midorimatchatea.com/,,,Los Angeles,1,,,tea,,none,,,,
+,,,The French Way,,thefrenchway.pages.dev,https://thefrenchway.pages.dev,,,Los Angeles,1,thefrenchway.corp@gmail.com,+1-424-407-6119,french,thefrenchway.corp@gmail.com,osm,,,,
+,,,Bak's Kitchen,,bakskitchen.com,http://bakskitchen.com,,,Los Angeles,1,,,asian,,none,,,,
+,,,Delphine Eatery & Bar,,delphinehollywood.com,http://www.delphinehollywood.com/,,,Los Angeles,1,,+1 323-798-1355,bistro;seafood,,none,,,,
+,,,Cinque Terre,,cinqueterrewest.com,https://cinqueterrewest.com/,,,Los Angeles,1,,+13103941315,italian,info@cinqueterrewest.com,business,UberEats,low,"<a target=\""_blank\"" href=\""https://www.ubereats.com/store/cinque-terre-west/r",UberEats|Grubhub
+,,,The Firehouse,,thefirehousevenice.com,https://www.thefirehousevenice.com/,,,Los Angeles,1,,+1-310-396-6810,breakfast;burger,,none,,,,
+,,,Oomasa,,oomasarestaurant.com,https://www.oomasarestaurant.com/,,,Los Angeles,1,Oomasa.customer@gmail.com,+1 213-628-9048,japanese,Oomasa.customer@gmail.com,osm,,,,
+,,,TOT Little Tokyo,,kagurausa.com,https://kagurausa.com/?loc=tot,,,Los Angeles,1,,+1 213-680-0344,japanese,,none,Toast,high,"/span></span></a><a href=""https://order.toasttab.com/online/kagura-el-se",Toast|DoorDash
+,,,Kouraku,,kouraku.square.site,https://kouraku.square.site/,,,Los Angeles,1,kouraku8@gmail.com,+1 213-687-4972,japanese;ramen,kouraku8@gmail.com,osm,Square,high,"rty=""og:image"" content=""https://kouraku.square.site/uploads/b/ed14e960-",Square
+,,,Tasty Noodle House,,tastynoodlehouse.us,https://www.tastynoodlehouse.us/sawtelle,,,Los Angeles,1,,+1-424-248-3232,chinese;shanghainese,tastynoodlehouseca@gmail.com,freemail,,,,
+,,,10 Speed Coffee,,10speedcoffee.com,https://www.10speedcoffee.com/sawtelle,,,Los Angeles,1,,+1-424-208-3445,coffee_shop,,none,Toast,high,"external""> <a href=""https://order.toasttab.com/egiftcards/pedalers",Toast|DoorDash
+,,,The Sushi by Jin,,thesushibyjin.com,https://thesushibyjin.com/,,,Los Angeles,1,,+1-818-985-6010,sushi,impallari@gmail.com,freemail,,,,
+,,,Skaf's Grill,,skafslebanese.net,https://skafslebanese.net/,,,Los Angeles,1,,+1-818-551-5540,lebanese,,none,,,,
+,,,Rockbird,,rockbirdla.com,https://www.rockbirdla.com/,,,Los Angeles,1,,+1-323-522-6322,chicken,,none,,,,
+,,,Jitlada Restaurant,,jitladala.com,https://jitladala.com/,,,Los Angeles,1,,+1-323-667-9809,thai,sugar@jitladala.com,owner_direct,,,,
+,,,Amboy Quality Meats & Delicious Burgers,,amboyqmdb.square.site,https://amboyqmdb.square.site/?location=CA95XQF6N4AMA#DG7AJ6RZBNK7ZENFBTXCCRB3,,,Los Angeles,1,chefalvincailan@gmail.com,+1-213-935-8188,burger,chefalvincailan@gmail.com,osm,Square,high,"ustom_domain"":"""",""subdomain"":""amboyqmdb.square.site"",""site_id"":16647210",Square
+,,,Black Elephant Coffee,,blackelephantcoffee.com,https://blackelephantcoffee.com,,,Los Angeles,1,,+1-323-486-7848,coffee_shop;sandwich,,none,,,,
+,,,Daybird,,daybirdla.com,https://www.daybirdla.com,,,Los Angeles,1,,,chicken;sandwich,,none,Square,high,"<a href=""https://daybirdla.square.site/?location=QTW8T1KY4",Square
+,,,Hugo's Tacos,,hugostacos.com,https://www.hugostacos.com/,,,Los Angeles,1,,+1-323-664-9400,mexican,,none,,,,
+,,,786 Degrees,,786degrees.com,https://786degrees.com/,,,Los Angeles,1,,+1-818-939-6566,pizza,,none,Square,high,"epth-1""><a href='https://saporipasadena.square.site/' data-level='2'><s",Square
+,,,Cafe Glace,,cafe-glace.com,https://www.cafe-glace.com/,,,Los Angeles,1,,+1-310-478-8080,pizza;regional;sandwich;persian,cafeglace26@gmail.com,freemail,Toast,high,{ &quot;href&quot;: &quot;https://order.toasttab.com/online/cafe-glace-n,Toast
+,,,Ackee Bamboo,,ackeebamboo.com,https://ackeebamboo.com,,,Los Angeles,1,,+1 323-295-7275,jamaican,ackeebamboo@yahoo.com,freemail,ChowNow,low,"btn btn-primary"" href=""https://ordering.chownow.com/order/27410/locatio",ChowNow
+,,,HH Brazilian Steakhouse,,hhsteakhouse.com,https://www.hhsteakhouse.com/location/hh-brazilian-steakhouse/,,,Los Angeles,1,info@hhsteakhouse.com,+1 213-266-8103,steak_house;brazilian,info@hhsteakhouse.com,osm,BentoBox,low,"khouse in Los Angeles, CA</title> <!-- Powered by BentoBox http://getbento.com",BentoBox
+,,,Forage,,foragela.com,http://www.foragela.com/,,,Los Angeles,1,,+1 323-407-6377,breakfast;sandwich;salad;fish;steak_house,catering@foragela.com,business,Toast,high,ual parties. <p><a href=https://www.toasttab.com/catering/forage-276,Toast|DoorDash
+,,,Botanica Restaurant & Market,,botanicarestaurant.com,https://botanicarestaurant.com,,,Los Angeles,1,hello@botanicarestaurant.com,+1-323-522-6106,,hello@botanicarestaurant.com,osm,Toast,high,"ontact Us</div></a><a href=""https://www.toasttab.com/botanica/giftcards?",Toast|DoorDash
+,,,Vegan Tacos,,mihijodesumadre.com,https://www.mihijodesumadre.com,,,Los Angeles,1,,+1-424-385-4672,mexican,,none,,,,
+,,,La Bocca Felice,,bfelice.com,https://bfelice.com/,,,Los Angeles,1,,+1-310-935-2135,italian,,none,,,,
+,,,Rafaello Ristorante,,raffaelloristorante.com,https://www.raffaelloristorante.com/,,,Los Angeles,1,,+1-310-514-0900,italian,,none,,,,
+,,,La Siciliana,,eatlasiciliana.com,https://eatlasiciliana.com/,,,Los Angeles,1,,+1-424-570-0101,italian,,none,,,,
+,,,KoRyu Ramen San Pedro,,koryuramen.com,https://koryuramen.com/,,,Los Angeles,1,,+1-310-935-2886,ramen,coppermug@outlook.com,freemail,,,,
+,,,Baramee Thai Restaurant,,barameethai.com,https://www.barameethai.com,,,Los Angeles,1,,+1-310-521-9400,thai,,none,,,,
+,,,Sebastian's Mediterranean Cuisine,,sebastiansmc.com,https://www.sebastiansmc.com/,,,Los Angeles,1,,+1-310-684-1351,mediterranean,,none,,,,
+,,,Happy Diner,,happydinersp.com,http://happydinersp.com/,,,Los Angeles,1,,+1-310-241-0917,diner,,none,,,,
+,,,Hojas Tea House,,hojastea.com,https://www.hojastea.com/,,,Los Angeles,1,,+1-310-514-8779,,almaortiz@hojastea.com,owner_direct,,,,
+,,,Breakfast Republic,,breakfastrepublic.com,https://breakfastrepublic.com,,,Los Angeles,1,,,,info@breakfastrepublic.com,business,DoorDash,low,"arrow""><a target=""_blank"" href=""https://order.online/business/breakfast-",DoorDash
+,,,Nashville Hot Chicken,,lightning.hotchicken.org,https://lightning.hotchicken.org/,,,Los Angeles,1,,+1-818-890-4444,american;chicken;fried_chicken;fried_food;fries,,none,,,,
+,,,Wat Dong Moon Lek Noodle,,watdongmoonlek.net,https://www.watdongmoonlek.net/,,,Los Angeles,1,,+1-323-666-5993,thai,,none,,,,
+,,,mdk noodles,,mdknoodles.com,http://www.mdknoodles.com/,,,Los Angeles,1,,,noodle;korean,impallari@gmail.com,freemail,,,,
+,,,Bon Shabu,,bonshabula.com,https://www.bonshabula.com/,,,Los Angeles,1,info@bonshabula.com,+1-213-318-5004,japanese,info@bonshabula.com,osm,,,,
+,,,Quarters,,quarterskbbq.com,https://www.quarterskbbq.com/,,,Los Angeles,1,info@quarterskbbq.com,+1-213-468-0065,korean;barbecue,info@quarterskbbq.com,osm,,,,
+,,,Sushizanmai,,sushizanmai-usa.com,https://sushizanmai-usa.com/,,,Los Angeles,1,,+1 213-529-4008,japanese;sushi,info@sushizanmai-usa.com,business,,,,
+,,,Cha Redefine,,charedefine.com,https://charedefine.com/,,,Los Angeles,1,,,bubble_tea,,none,Toast,high,"red-link--wrap""> <a href=""https://order.toasttab.com/online/cha-redefine",Toast
+,,,Cap't Loui,,captloui.com,https://captloui.com/los-angeles-koreatown-ca,,,Los Angeles,1,,+1 213-315-5191,seafood,ca028@captloui.com,owner_direct,DoorDash,low,"ow gap-3 sm:gap-4""><a href=""https://www.doordash.com/store/cap&#x27;t-loui-kto",DoorDash
+,,,Origin Korean BBQ,,originkbbq.com,https://www.originkbbq.com/,,,Los Angeles,1,hello@originkbbq.com,+1-213-451-6067,korean;barbecue,hello@originkbbq.com,osm,Toast,high,"--external""> <a href=""https://www.toasttab.com/origin-korean-bbq-3",Toast
+,,,Escala,,escalaktown.com,https://escalaktown.com/,,,Los Angeles,1,info@escalaktown.com,+1-213-387-1113,korean;colombian,info@escalaktown.com,osm,,,,
+,,,Louders,,loudersla.com,https://www.loudersla.com/,,,Los Angeles,1,,,korean,,none,,,,
+,,,Le Comptoir,,lecomptoirla.com,https://www.lecomptoirla.com/,,,Los Angeles,1,lecomptoirla@gmail.com,+1-213-290-0750,french,lecomptoirla@gmail.com,osm,,,,
+,,,King Chang,,kingchangla.com,https://kingchangla.com/,,,Los Angeles,1,,+1 213-318-5250,korean,,none,DoorDash,low,"_text"" role=""button"" href=""https://www.doordash.com/store/kingchangla-los-ang",DoorDash|UberEats
+,,,Ahgassi Gopchang,,kijung.com,https://www.kijung.com/ahgassi-gopchang/,,,Los Angeles,1,,,korean;barbecue,,none,,,,
+,,,3THYME Coffee & Herbs,,3thyme.com,https://3thyme.com/index.html,,,Los Angeles,1,,+1 213-568-3435,coffee_shop,,none,DoorDash,low,"height=""30px""></a><a href=""https://www.doordash.com/store/3thyme-coffee-los-a",DoorDash|UberEats
+,,,Chifa,,chifa-la.com,https://www.chifa-la.com/,,,Los Angeles,1,,,chinese;peruvian,info@chifa-la.com,business,Toast,high,"-testid=""linkElement"" href=""https://www.toasttab.com/chifa-4374-eagle-ro",Toast
+,,,Chulita,,chulita.com,https://www.chulita.com/,,,Los Angeles,1,,,mexican,,none,Toast,high,"w-dropdown-list""><a href=""https://order.toasttab.com/online/chulita"" cla",Toast
+,,,Vĩnh Lợi,,vinhloitofu.com,https://www.vinhloitofu.com/,,,Los Angeles,1,,+1-818-996-9776,asian;filipino;indonesian;noodles;oriental;thai,,none,,,,
+,,,Izakaya Go,,izakayago.com,https://izakayago.com/,,,Los Angeles,1,izakayagola@gmail.com,+1-213-265-7324,japanese,izakayagola@gmail.com,osm,,,,
+,,,Tenno,,tennosushi.com,https://www.tennosushi.com/,,,Los Angeles,1,,,sushi,,none,DoorDash,low,"-testid=""linkElement"" href=""https://www.doordash.com/store/tenno-sushi-los-ang",DoorDash|Grubhub
+,,,Sushi Gala,,sushigala.com,https://www.sushigala.com/,,,Los Angeles,1,lasushigala@gmail.com,+1-213-687-4811,sushi,lasushigala@gmail.com,osm,,,,
+,,,Korea Town Pizza,,koreatownpizzaco.com,https://koreatownpizzaco.com/,,,Los Angeles,1,koreatownpizzaco.la@gmail.com,+1-213-738-0077,korean;pizza;sandwich,koreatownpizzaco.la@gmail.com,osm,,,,
+,,,Paco's Tacos,,pacoscantina.com,https://pacoscantina.com/directions-%26-hours-1,,,Los Angeles,1,,+1-310-391-9616,mexican,,none,,,,
+,,,Bak Kung Korean B.B.Q,,bakkungbbq.com,https://www.bakkungbbq.com/,,,Los Angeles,1,info@bakkung.com,+1 323-734-9292,korean,info@bakkung.com,osm,,,,
+,,,Miss Cheese,,order.misscheese.com,https://order.misscheese.com/,,,Los Angeles,1,,+1 213-757-7463,bubble_tea,,none,Square,high,".com"",""subdomain"":""miss-cheese-tea-cafe.square.site"",""site_id"":70260800",Square
+,,,Sol Agave,,solagave.com,https://www.solagave.com/los-angeles,,,Los Angeles,1,,+1 213-536-5287,mexican,,none,,,,
+,,,Cafe Mukbang,,cafemukbangusc.com,https://cafemukbangusc.com/,,,Los Angeles,1,,,korean,,none,,,,
+,,,Pokitomik,,pokitomik.com,https://www.pokitomik.com/,,,Los Angeles,1,,+1-818-854-6719,american;japanese;poke,,none,,,,
+,,,Crumbs & Whiskers,,crumbsandwhiskers.com,https://crumbsandwhiskers.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Boxx Coffee Roasters Co.,,boxxcoffee.la,https://boxxcoffee.la,,,Los Angeles,1,,+1-424-313-2533,coffee_shop;dessert,coffee@boxxcoffee.com,owner_direct,,,,
+,,,Lobster Guys Rolls and Fries,,lobsterguys.com,https://lobsterguys.com/,,,Los Angeles,1,,+1 818-854-6638,seafood,,none,Toast,high,"ass=""sub-menu-link"" href=""https://order.toasttab.com/online/lobster-guys",Toast|Square
+,,,Golden Tree,,goldentreerestaurantla.com,https://goldentreerestaurantla.com/,,,Los Angeles,1,,+1-213-878-9818,chinese,,none,,,,
+,,,Escuela Taqueria,,escuela-taqueria.business.site,https://escuela-taqueria.business.site/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,Rustic Spoon,,rusticspoon.info,https://www.rusticspoon.info/menu,,,Los Angeles,1,,,thai,,none,,,,
+,,,Villa's Tacos,,villastacos.com,https://villastacos.com/,,,Los Angeles,1,,+1-818-741-8011,mexican,villastacoslosangeles@gmail.com,freemail,,,,
+,,,Wow Tamales,,wowtamales.com,https://www.wowtamales.com,,,Los Angeles,1,,+1 818-975-8252,mexican,,none,,,,
+,,,A Tea Thing,,ateathingus.com,https://www.ateathingus.com/,,,Los Angeles,1,customerservice@ateathingus.com,+1 818-938-9217,bubble_tea,customerservice@ateathingus.com,osm,,,,
+,,,Sandwich Express,,sandwichexpressgo.site,https://sandwichexpressgo.site,,,Los Angeles,1,,+1 818-757-7698,sandwich;vietnamese,,none,,,,
+,,,Stereoscope Coffee,,stereoscopecoffee.com,https://www.stereoscopecoffee.com/,,,Los Angeles,1,,+1 213-265-7099,coffee_shop,info@stereoscopecoffee.com,business,UberEats,low,"900c3dfd6\"",\""Uber Eats\"",\""https://www.ubereats.com/store/stereoscope-coffee-",UberEats
+,,,Gyoza Bar,,gyozabar.com,https://www.gyozabar.com/,,,Los Angeles,1,echopark@gyozabar.com,+1 213-265-7015,japanese,echopark@gyozabar.com,osm,,,,
+,,,Woodcat,,woodcatcoffee.com,https://woodcatcoffee.com/,,,Los Angeles,1,,+1 213-537-0147,coffee_shop,wholesale@woodcatcoffee.com,owner_direct,,,,
+,,,Hey Hey,,heyheydrinks.com,https://www.heyheydrinks.com/,,,Los Angeles,1,sayhey@heyheydrinks.com,+1 213-278-0689,bubble_tea,sayhey@heyheydrinks.com,osm,,,,
+,,,Stories Cafe,,storiesla.com,https://www.storiesla.com,,,Los Angeles,1,,+1-213-413-3733,,,none,,,,
+,,,April 90 Something,,april90something.com,https://april90something.com/,,,Los Angeles,1,,+1 213-483-2105,thai,,none,,,,
+,,,Pijja Palace,,pijjapalace.com,https://www.pijjapalace.com/,,,Los Angeles,1,,,pizza;indian,hi@pijjapalace.com,owner_direct,Toast,high,"=""site-nav-link "" href=""https://order.toasttab.com/egiftcards/pijja-pa",Toast|BentoBox
+,,,Ceci's,,cecisoven.com,https://cecisoven.com/,,,Los Angeles,1,info@cecisoven.com,+1 213-277-1690,italian,info@cecisoven.com,osm,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/online/cecis-gastro",Toast|ChowNow
+,,,De Buena Planta,,debuenaplanta.us,https://www.debuenaplanta.us/,,,Los Angeles,1,,+1 323-426-9023,mexican,,none,Toast,high,{ &quot;href&quot;: &quot;https://order.toasttab.com/online/de-buena-pla,Toast
+,,,Same Same Thai,,samesamethai.com,https://www.samesamethai.com/,,,Los Angeles,1,mailto:hello@samesamethai.com,+1 213-273-8424,thai,mailto:hello@samesamethai.com,osm,,,,
+,,,Spoon and Pork,,spoonandpork.com,https://www.spoonandpork.com/,,,Los Angeles,1,,+1 323-922-6061,filipino,,none,,,,
+,,,Playita Mariscos,,playitamariscos.com,https://www.playitamariscos.com/,,,Los Angeles,1,,+1 323-928-2028,mexican;seafood,playitamariscos@gmail.com,freemail,DoorDash,low,"item--external""> <a href=""https://order.online/business/~11246022""",DoorDash
+,,,Dayglow,,dayglow.coffee,https://dayglow.coffee/,,,Los Angeles,1,,+1-323-522-3764,coffee_shop,sales@dayglow.coffee,business,,,,
+,,,Fat Dragon,,fatdragonla.com,https://fatdragonla.com/,,,Los Angeles,1,,+1 323-667-9193,chinese,,none,,,,
+,,,Kreation,,kreationjuice.com,https://www.kreationjuice.com/,,,Los Angeles,1,,+1 323-426-9101,juice;salad;fish;soup;Dehydrated Fruit;Wraps,,none,Square,high,"""> <a href=""https://squareup.com/gift/MLVW7Q4M0CC8F/",Square|ChowNow
+,,,Pizzana,,pizzana.com,https://pizzana.com/,,,Los Angeles,1,,+1 213-410-4400,pizza,001bwfoh@pizzana.com,owner_direct,,,,
+,,,rōk coffee and tea,,rokcoffeeandtea.com,https://rokcoffeeandtea.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Oakberry Acai,,oakberry.com,https://www.oakberry.com/store/Silverlake,,,Los Angeles,1,,+1 213-563-3025,Acai;Smoothies,contactusa@oakberry.com,owner_direct,DoorDash,low,"p;w=256&amp;q=75""/></a><a href=""https://order.online/store/oakberry-acai",DoorDash|Grubhub
+,,,Cafe Kitsune,,maisonkitsune.com,https://maisonkitsune.com/mk/us/find-a-store/cafe-kitsune-silver-lake-3/,,,Los Angeles,1,cafelosangeles@kitsune.fr,+1 323-407-6433,coffee_shop,cafelosangeles@kitsune.fr,osm,,,,
+,,,Tartine,,tartinebakery.com,https://tartinebakery.com/los-angeles/silverlake,,,Los Angeles,1,silverlake@tartinebakery.com,+1 213-952-1588,coffee_shop;sandwich;salad;tea;breakfast,silverlake@tartinebakery.com,osm,,,,
+,,,Kato,,katorestaurant.com,https://www.katorestaurant.com/,,,Los Angeles,1,,+1-213-797-5770,,info@katorestaurant.com,business,,,,
+,,,Hayato,,hayatorestaurant.com,https://hayatorestaurant.com/,,,Los Angeles,1,,,japanese,,none,,,,
+,,,L.A. Rose Cafe,,larosecafehollywood.com,https://www.larosecafehollywood.com,,,Los Angeles,1,,+1 323-662-4024,filipino,,none,DoorDash,low,"ondary"" > <a href=""https://www.doordash.com/store/la-rose-cafe-los-an",DoorDash
+,,,Velo Coffee,,lavelocoffee.com,https://www.lavelocoffee.com/,,,Los Angeles,1,,+1-323-815-7749,coffee_shop,hello@lavelocoffee.com,business,Square,high,"=""linkElement"" href=""https://velocoffee.square.site"" target=""_self"" rel",Square|Wix ordering
+,,,La La Land Kind Cafe,,lalalandkindcafe.com,https://lalalandkindcafe.com/,,,Los Angeles,1,,+1-323-879-9132,,shop@lalalandkindcafe.com\\\,owner_direct,,,,
+,,,King Taco,,kingtaco.com,https://kingtaco.com/,,,Los Angeles,1,,+1-323-264-3940,mexican,,none,,,,
+,,,Shiso Sushi,,shisonoho.com,https://shisonoho.com/,,,Los Angeles,1,,+1-818-579-4677,japanese,,none,,,,
+,,,Alta,,altaadams.com,https://altaadams.com/,,,Los Angeles,1,info@altaadams.com,+1 323-571-4999,american,info@altaadams.com,osm,Toast,high,"external""> <a href=""https://order.toasttab.com/egiftcards/alta-ada",Toast
+,,,Las Ranas Cafe,,lasranascafela.com,https://lasranascafela.com/,,,Los Angeles,1,,+1 323-934-7084,mexican,,none,,,,
+,,,Tartine Bakery,,w,w,,,Los Angeles,1,westadams@tartinebakery.com,+1 323-364-5886,bakery,westadams@tartinebakery.com,osm,,,,
+,,,Shekarchi Bar & Grill,,shekarchirestaurant.com,https://shekarchirestaurant.com/,,,Los Angeles,1,,+1-213-892-8535,mediterranean,shekarchi21@gmail.com,freemail,,,,
+,,,The Art Room,,artroomdtla.com,http://artroomdtla.com,,,Los Angeles,1,,+1-213-669-6100,,,none,,,,
+,,,Totoyama Sushi & Ramen,,totoyamasushi.com,https://www.totoyamasushi.com/,,,Los Angeles,1,,+1-323-791-7791,sushi;japanese,,none,,,,
+,,,The Pizza Press,,thepizzapress.com,https://thepizzapress.com/,,,Los Angeles,1,,+1-818-308-6353,pizza;salad;ice_cream,,none,,,,
+,,,Sabor Nicaragüense Restaurant,,sabornicaraguenserestaurant.com,https://sabornicaraguenserestaurant.com/,,,Los Angeles,1,,+1-323-870-5505,,,none,,,,
+,,,LaaLaaPan,,laalaapan.com,https://www.laalaapan.com,,,Los Angeles,1,,+1 818-805-3357,indonesian,,none,Square,high,"w.laalaapan.com"",""subdomain"":""laalaapan.square.site"",""site_id"":11796284",Square
+,,,The Little Marionette,,thelittlemarionetteusa.com,https://thelittlemarionetteusa.com/,,,Los Angeles,1,info@thelittlemarionetteusa.com,,coffee_shop,info@thelittlemarionetteusa.com,osm,,,,
+,,,Time Out Mediterranean Cuisine,,timeoutcuisine.com,https://timeoutcuisine.com,,,Los Angeles,1,,+1-310-439-1330,mediterranean,,none,,,,
+,,,East Garden Restaurant,,east-garden-restaurant.com,http://www.east-garden-restaurant.com/,,,Los Angeles,1,,+1 213-262-0723,chinese,,none,,,,
+,,,CF Food Kitchen,,cffoodkitchen.com,https://cffoodkitchen.com/,,,Los Angeles,1,cffoodkitchen@yahoo.com,+1 818-363-5781,french,cffoodkitchen@yahoo.com,osm,,,,
+,,,Phil'z Coffee,,philzcoffee.com,https://philzcoffee.com/locations/56,,,Los Angeles,1,,+1 818-386-8506,coffee_shop,info@philzcoffee.com,business,Square,high,"ient""></script><script src=""https://web.squarecdn.com/v1/square.js""></scr",Square|DoorDash
+,,,Mr.Charlie’s,,mrcharlies.co,https://mrcharlies.co/,,,Los Angeles,1,la@mrcharlies.co,,breakfast;burger,la@mrcharlies.co,osm,Toast,high,"font=""font_cqynlr1hx"" href=""https://www.toasttab.com/mr-charlies-la-new-",Toast|DoorDash
+,,,Extra Market,,extramarketinc.com,https://extramarketinc.com/,,,Los Angeles,1,,+1-323-917-5125,burger,contact@extramarketinc.com,business,,,,
+,,,REDWHITE BONELESS RAMEN,,redwhiteusa.com,https://redwhiteusa.com/redwhitebonelessramenstudiocity,,,Los Angeles,1,redwhitevegan@gmail.com,+1-818-579-4190,ramen,redwhitevegan@gmail.com,osm,,,,
+,,,Salaya,,salayala.com,https://salayala.com/,,,Los Angeles,1,,+1-323-741-0074,thai,,none,,,,
+,,,Maciel’s Plant-Based Butcher Shop,,macielsplantbutcher.com,https://www.macielsplantbutcher.com/,,,Los Angeles,1,hello@macielsplantbutcher.com,+1-213-537-5120,breakfast;deli;sandwich,hello@macielsplantbutcher.com,osm,Toast,high,"external""> <a href=""https://order.toasttab.com/online/macielsplant",Toast
+,,,Rahel Ethiopian Vegan Cuisine,,rahelvegancuisine.com,https://rahelvegancuisine.com/,,,Los Angeles,1,,+1-323-937-8401,ethiopian,,none,,,,
+,,,Obet & Del's,,obetanddels.com,https://www.obetanddels.com/,,,Los Angeles,1,,,coffee_shop;Tea,showroom@obetanddels.com,owner_direct,,,,
+,,,Aki Shabu,,akishabu.com,https://akishabu.com,,,Los Angeles,1,,+1 818-985-3777,,,none,,,,
+,,,Perfect Donuts,,perfect-donuts-north-hollywood.edan.io,https://perfect-donuts-north-hollywood.edan.io/,,,Los Angeles,1,,+1 818-985-8368,donut,,none,,,,
+,,,Something Vegan,,somethingveganla.com,https://www.somethingveganla.com/,,,Los Angeles,1,,+1-818-980-3888,burger;pasta;thai,,none,,,,
+,,,Chiba,,chibasushinoho.com,https://chibasushinoho.com/,,,Los Angeles,1,,+1-818-765-9119,,,none,,,,
+,,,El Rey Mexican Grill & Seafood,,elreymexicangrillandseafood.com,https://www.elreymexicangrillandseafood.com/,,,Los Angeles,1,,+1 818-821-3274,,,none,,,,
+,,,Norm's,,norms.com,https://norms.com/,,,Los Angeles,1,,,american;burger;breakfast,catering@norms.com,business,Olo,low,"a-item-id=""6500""><a href=""http://norms.olo.com"" class=""fusion-bar-",Olo
+,,,Boran,,boranthai.com,http://boranthai.com/,,,Los Angeles,1,,+1 323-469-8883,thai,boranthaila@gmail.com,freemail,,,,
+,,,Fourth Wall,,fourthwallcomedy.com,https://fourthwallcomedy.com/?t=SlotsTab_2647,,,Los Angeles,1,,+1 323-426-9505,,,none,,,,
+,,,Roasted Duck by Pa Ord,,ordroastedduck.com,https://www.ordroastedduck.com,,,Los Angeles,1,,+1 323-599-6511,thai,,none,,,,
+,,,The Shrimp Lover by U,,theshrimplover.com,https://www.theshrimplover.com/,,,Los Angeles,1,,+1 323-668-9113,seafood;cajun;thai,info.theshrimplover@gmail.com,freemail,Toast,high,"-testid=""linkElement"" href=""https://www.toasttab.com/local/order/theshri",Toast
+,,,Susuru,,susurula.com,https://www.susurula.com/,,,Los Angeles,1,,+1 323-522-3652,ramen;Umami,,none,,,,
+,,,Sapp Coffee Shop,,sappcoffeeshop.com,https://www.sappcoffeeshop.com/,,,Los Angeles,1,alain@sappcoffeeshop..com?subject=Contact,+1 323-922-1081,thai;coffee_shop,alain@sappcoffeeshop..com?subject=Contact,osm,,,,
+,,,Planta,,plantarestaurants.com,https://www.plantarestaurants.com/location/planta-brentwood/,,,Los Angeles,1,hellobrentwood@plantahq.com,+1-925-515-2984,asian,hellobrentwood@plantahq.com,osm,Toast,high,"<li> <a href=""https://order.toasttab.com/online/planta-nyc""",Toast|BentoBox
+,,,Cheech's Pizza,,cheechs-pizza.squarespace.com,https://cheechs-pizza.squarespace.com/,,,Los Angeles,1,,+1-323-666-7744,pizza,,none,ChowNow,low,&quot;href&quot;: &quot;http://ordering.chownow.com/order/1361/location,ChowNow
+,,,LaZeez Pita Grill,,lazeezpitagrill.com,https://lazeezpitagrill.com/,,,Los Angeles,1,info@lazeezpitagrill.com,+1-310-542-3100,mediterranean,info@lazeezpitagrill.com,osm,,,,
+,,,Woodlands Indian Cuisine,,woodlandsinla.com,http://woodlandsinla.com,,,Los Angeles,1,,+1 818-998-3031,indian,,none,,,,
+,,,Apollonia's Pizzeria,,apolloniaspizzeria.com,http://www.apolloniaspizzeria.com/,,,Los Angeles,1,,+1 323-937-2823,pizza,,none,,,,
+,,,The Pot Thai Cafe,,potthaicafeca.com,https://www.potthaicafeca.com/,,,Los Angeles,1,,+1-323-344-1845,thai,,none,,,,
+,,,Eagle Rock Kabob,,eaglerockkabob.com,https://eaglerockkabob.com/,,,Los Angeles,1,eaglerockkabob@gmail.com,+1-323-274-4306,kebab,eaglerockkabob@gmail.com,osm,ChowNow,low,"""nav-link scrollto"" href=""https://order.chownow.com/order/38323/locatio",ChowNow
+,,,Bee Wali's Vegan AF,,beewalisveganaf.com,https://www.beewalisveganaf.com/,,,Los Angeles,1,,,,,none,MenuFy,low,"rel=""preconnect"" href=""https://checkout.menufy.com"" crossorigin>",MenuFy
+,,,Easy Street Burgers,,easystreetburgers.com,https://easystreetburgers.com/,,,Los Angeles,1,,,burger,,none,Toast,high,"=""site-nav-link "" href=""https://order.toasttab.com/egiftcards/easy-str",Toast|BentoBox
+,,,Holy Basil,,holybasildtla.com,https://www.holybasildtla.com/,,,Los Angeles,1,Holla@holybasildtla.com,,thai,Holla@holybasildtla.com,osm,,,,
+,,,Los Burritos Home Made Mexican Food,,losburritostheoriginal.com,https://www.losburritostheoriginal.com/echo-park,,,Los Angeles,1,,+1 213-977-9102,mexican,,none,,,,
+,,,Lonely Oyster,,thelonelyoyster.com,https://thelonelyoyster.com/,,,Los Angeles,1,,+1 213-221-7615,,,none,Toast,high,"it-interactive=""true"" href=""https://www.toasttab.com/thelonelyoyster/gif",Toast
+,,,Granville,,granvillerestaurants.com,https://www.granvillerestaurants.com,,,Los Angeles,1,StudioCity@GranvilleCafe.com,+1-818-506-7050,american;local,StudioCity@GranvilleCafe.com,osm,,,,
+,,,The Ramp Restaurant & Bar,,tgerampburbank.com,https://www.tgerampburbank.com,,,Los Angeles,1,info@therampburbank.com,+1 818-768-6499,american;italian,info@therampburbank.com,osm,,,,
+,,,Virtu Coffee,,virtucoffee.com,https://www.virtucoffee.com/,,,Los Angeles,1,james@virtucoffee.com,+1-310-208-9351,coffee_shop,james@virtucoffee.com,osm,,,,
+,,,Vicky's,,vickysallday.com,https://www.vickysallday.com/,,,Los Angeles,1,,+1 323-591-0770,,events@vickysallday.com,business,Toast,high,&quot;href&quot;: &quot;https://www.toasttab.com/vicky-s-5410-west-a,Toast|DoorDash
+,,,The Pizzeria Factory,,thepizzeriafactory.la,https://thepizzeriafactory.la/,,,Los Angeles,1,,+1-818-226-5401,pizza,,none,,,,
+,,,Seoul Bistro,,seoulbistrostudiocity.com,http://seoulbistrostudiocity.com/,,,Los Angeles,1,SBSTUDIOCITY@GMAIL.COM,+1 818-821-3377,korean,SBSTUDIOCITY@GMAIL.COM,osm,,,,
+,,,Little Rodeo Mexican Restaurant,,rodeomexicangrill.com,https://www.rodeomexicangrill.com/order-online,,,Los Angeles,1,,+1-323-221-2801,mexican,,none,,,,
+,,,Pho N Mor,,phonmor.com,https://phonmor.com/,,,Los Angeles,1,,+1-213-536-5110,vietnamese,,none,BentoBox,low,etnamese Restaurant in CA</title> <!-- Powered by BentoBox http://getbento.com,BentoBox
+,,,The Village Mart & Deli,,thevillagemartdeli.com,https://thevillagemartdeli.com,,,Los Angeles,1,,+1-323-227-1665,sandwich,,none,Clover,high,"utton=""true"" data-link-url=""https://www.clover.com/online-ordering/the",Clover|DoorDash|UberEats
+,,,El Huarachito,,elhuarachito.com,https://www.elhuarachito.com/,,,Los Angeles,1,,+1-323-223-0476,mexican,,none,,,,
+,,,Maracas Cafe & Catering,,maracascatering.com,https://maracascatering.com/,,,Los Angeles,1,,+1-323-225-0506,mexican,,none,,,,
+,,,Kailey's Restaurant Salvadorean & Mexican Food,,kaileysrestaurant.com,http://kaileysrestaurant.com/,,,Los Angeles,1,,+1-323-343-9320,mexican;salvadorean,,none,,,,
+,,,Viva Tacos La Estrella,,laestrella-243479.square.site,https://laestrella-243479.square.site/,,,Los Angeles,1,tacos_estrella@icloud.com,+1-323-225-1148,mexican,tacos_estrella@icloud.com,osm,Square,high,"main"":"""",""subdomain"":""laestrella-243479.square.site"",""site_id"":13125438",Square
+,,,Della Terra,,dellaterrarestaurant.com,https://dellaterrarestaurant.com/,,,Los Angeles,1,,+1 323-933-7675,italian,contactus@dellaterrarestaurant.com,owner_direct,Toast,high,"4""><a target=""_blank"" href=""https://www.toasttab.com/della-terra-7675-be",Toast
+,,,Groundworks Coffee Co.,,groundworkcoffee.com,https://www.groundworkcoffee.com/pages/north-hollywood-historic-train-depot,,,Los Angeles,1,,,coffee_shop,northhollywood@groundworkcoffee.com,owner_direct,Toast,high,"""> <a href=""https://order.toasttab.com/online/locations/9b",Toast
+,,,Morihiro,,morionodera.com,https://morionodera.com/,,,Los Angeles,1,,,japanese,reservation@morionodera.com,owner_direct,,,,
+,,,Tendergreens,,tendergreens.com,https://www.tendergreens.com/locations/studio-city/,,,Los Angeles,1,,+1 818-432-7800,salad;american,,none,Olo,low,"-lg"" href=""https://tendergreenscatering.olo.com/menu/tender-greens-",Olo
+,,,San Pedro Fish Market,,sanpedrofish.com,https://www.sanpedrofish.com/,,,Los Angeles,1,,,seafood,,none,,,,
+,,,Mirate,,mirate.la,https://www.mirate.la/,,,Los Angeles,1,hola@mirate.la,+1 323-649-7937,mexican,hola@mirate.la,osm,Toast,high,"ondary"" > <a href=""https://www.toasttab.com/mirate-nro-1712-n-v",Toast
+,,,Barlo Kitchen,,hotelerwin.com,https://www.hotelerwin.com/food-drink/barlo-kitchen/,,,Los Angeles,1,hello@hotelerwin.com,+1 310 452 1111,american,hello@hotelerwin.com,osm,,,,
+,,,Yunomi Handroll,,yunomihandroll.com,https://yunomihandroll.com/,,,Los Angeles,1,,+1 818-747-2050,japanese;sushi,dtla@yunomihandroll.com,owner_direct,Toast,high,"elementor-size-sm"" href=""https://order.toasttab.com/online/yunomi-handr",Toast|DoorDash
+,,,All'Antico Vinaio,,allanticovinaiousa.com,https://www.allanticovinaiousa.com/location/koreatown/,,,Los Angeles,1,info@allanticovinaiola.com,+1 213-277-1196,sandwich,info@allanticovinaiola.com,osm,Toast,high,"<li> <a href=""https://www.toasttab.com/antico-vinaio-8th-a",Toast|BentoBox
+,,,Good Intentions Coffee,,goodintentionscoffee.com,https://www.goodintentionscoffee.com,,,Los Angeles,1,,,coffee_shop;pastry,info@goodintentionscoffee.com,business,,,,
+,,,The Win-Dow,,thewin-dow.la,https://www.thewin-dow.la/silver-lake,,,Los Angeles,1,,+1 323-499-3787,burger;ice_cream;chicken;sandwich;breakfast,,none,Toast,high,"rimary"" > <a href=""https://www.toasttab.com/the-win-dow-silverl",Toast
+,,,Four Cafe,,fourcafe.net,https://www.fourcafe.net/,,,Los Angeles,1,,+1-323-550-1988,,,none,Toast,high,"></li> <li><a href=""https://www.toasttab.com/four-cafe/giftcards",Toast
+,,,WaBa Grill,,locations.wabagrill.com,https://locations.wabagrill.com/ll/us/ca/van-nuys/7135-sepulveda-blvd/,,,Los Angeles,1,,+1-818-616-3272,asian,,none,Olo,low,"iew-all-cta""><a href=""https://wabagrill.olo.com/menu/van-nuys-sepul",Olo
+,,,Posto 896,,posto896.com,https://www.posto896.com/,,,Los Angeles,1,,+1 424-415-0611,Hungarian;italian,,none,,,,
+,,,Tacos Super Gallito,,tacossupergallito.com,https://www.tacossupergallito.com,,,Los Angeles,1,,,tacos,catering@tacossupergallito.com,business,DoorDash,low,"s=""cta-wrap""> <a href=""https://order.online/business/tacos-supe",DoorDash
+,,,Trejo‘s Cantina,,trejostacos.com,https://www.trejostacos.com/hollywood,,,Los Angeles,1,,+1-323-461-8226,mexican;tacos;burritos;quesadillas;empanada;taquitos,,none,,,,
+,,,Rosty Peruvian Food,,rosty.restaurants-world.com,https://rosty.restaurants-world.com/,,,Los Angeles,1,,+1 323-568-1220,peruvian,,none,,,,
+,,,Hanoo Kalbi,,hanookalbi.com,https://hanookalbi.com/,,,Los Angeles,1,,+1 818-758-9545,korean,hanookalbi@gmail.com,freemail,,,,
+,,,Borekas Sephardic Pastries,,bo-re-kas.com,https://www.bo-re-kas.com/,,,Los Angeles,1,,+1-818-688-4588,breakfast;brunch,info.borekas@gmail.com,freemail,Toast,high,"href=""https://www.toasttab.com/borekas-van-nuys-55",Toast
+,,,Brooklyn Ave Pizza Co,,brooklynavepizzaco.com,https://brooklynavepizzaco.com/,,,Los Angeles,1,,+1-323-968-1106,pizza,,none,,,,
+,,,Nat's Early Bite,,natsearlybite.com,http://www.natsearlybite.com/,,,Los Angeles,1,,+1-818-781-3040,coffee_shop;breakfast;sandwich,,none,,,,
+,,,Beetle House,,beetlehousela.com,https://beetlehousela.com/,,,Los Angeles,1,,+1-929-291-0337,american,%20info@beetlehousela.com\&quot;&gt;&lt;span,owner_direct,,,,
+,,,Leonor's Vegetarian Mexican Restaurant,,theogleonors.com,https://theogleonors.com/,,,Los Angeles,1,,+1-818-980-9011,,,none,,,,
+,,,Pioneer Chicken,,pioneerchickenla.com,https://pioneerchickenla.com/,,,Los Angeles,1,,+1-323-262-4562,burger,,none,,,,
+,,,RJM Mexican Grill,,rjmmexicangrill.com,https://rjmmexicangrill.com/,,,Los Angeles,1,,+1-818-983-6919,mexican,,none,,,,
+,,,Vegan Exchange,,veganexchangeevents.com,https://veganexchangeevents.com/,,,Los Angeles,1,,+1-310-290-9620,,,none,,,,
+,,,Rosemary Grill,,rosemary-grill.com,https://rosemary-grill.com,,,Los Angeles,1,,+1-855-745-2262,mediterranean,,none,Clover,high,"om menu-item-1966""><a href=""https://www.clover.com/online-ordering/ros",Clover|DoorDash
+,,,Himalayan House,,himalayanhouse.org,https://www.himalayanhouse.org/?location=11eac6eb1e8b1f98ba9d54ab3a322722,,,Los Angeles,1,,+1-323-766-9775,Indian;nepali,,none,,,,
+,,,Manas Indian Cuisine,,manasla.com,https://manasla.com/,,,Los Angeles,1,,,indian,,none,ChowNow,low,"rder-wrap""> <a href=""https://order.chownow.com/order/5071/location",ChowNow
+,,,Ruen Pair,,ruenpairthai.com,https://www.ruenpairthai.com,,,Los Angeles,1,,+1-323-466-0153,thai,,none,,,,
+,,,El Katracho Restaurant,,elkatrachorestaurantca.com,https://elkatrachorestaurantca.com/,,,Los Angeles,1,,,honduran,,none,,,,
+,,,Patxi's Pizza,,patxispizza.com,https://www.patxispizza.com/location/porter-ranch,,,Los Angeles,1,,+1 818-796-5311,pizza,catering@patxispizza.com,business,,,,
+,,,Farm Table,,farmtableco.com,https://www.farmtableco.com/#,,,Los Angeles,1,,+1 818-495-9994,coffee_shop;mexican,,none,DoorDash,low,"!</span></h1><br> <a href=""https://www.doordash.com/store/farm-table-los-ange",DoorDash|Grubhub
+,,,Izakaya Akatsuki,,izakayaakatsuki.com,https://www.izakayaakatsuki.com,,,Los Angeles,1,,+1 310-756-6118,japanese,,none,,,,
+,,,Mood.,,mood-la.com,https://mood-la.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Anju House,,anju-house.com,https://www.anju-house.com/,,,Los Angeles,1,,+1 213-315-5153,korean;grill,,none,,,,
+,,,Oakobing,,oakobing.com,https://www.oakobing.com/,,,Los Angeles,1,,+1-213-387-1002,dessert,,none,DoorDash,low,"(e.target.closest('[href*=""https://www.doordash.com/store/oakobing-los-angele",DoorDash|UberEats
+,,,Valley Grounds Coffee,,valleygroundscoffee.com,https://valleygroundscoffee.com,,,Los Angeles,1,,+1 818 726 8051,,,none,Square,high,"""CTA_BUTTON_RENDERED"" href=""https://app.squareup.com/gift/ML5SAQPE7VGRV/",Square
+,,,Dan Sung Sa,,dansungsala.com,https://dansungsala.com/,,,Los Angeles,1,,+1-213-487-9100,korean,,none,,,,
+,,,Buenos Aires Grill,,buenosairesgrill.la,https://buenosairesgrill.la,,,Los Angeles,1,,+1-818-772-5552,,,none,ChowNow,low,"ORDERING_BUTTON"" href=""https://ordering.chownow.com/order/17188/locatio",ChowNow|Grubhub
+,,,Nat's West,,natswest.cafe,https://www.natswest.cafe,,,Los Angeles,1,,+1 818-340-4500,breakfast,,none,,,,
+,,,Checker Hall,,checkerhall.com,https://www.checkerhall.com,,,Los Angeles,1,info@checkerhall.com,,mediterranean,info@checkerhall.com,osm,Toast,high,"""overlay-nav-link""><a href=""https://www.toasttab.com/checker-hall-104-no",Toast
+,,,Doomie's Home Cookin',,doomiesrestaurants.com,https://www.doomiesrestaurants.com/,,,Los Angeles,1,,+1 323-469-4897,american;burger;cake;chicken;ice_cream,,none,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/online/doomies"" tar",Toast|UberEats|Wix ordering
+,,,Doomie's NextMex,,doomies.com,https://doomies.com/,,,Los Angeles,1,,+1-323-645-7054,mexican;tex-mex;tacos,info@doomies.com,business,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/online/doomies"" tar",Toast|UberEats|Wix ordering
+,,,Open Market,,openmarket.la,https://openmarket.la,,,Los Angeles,1,,+1 212-232-3851,sandwich;breakfast,hello@openmarket.la,business,Square,high,"<a href=""https://open-market-103359.square.site?location=11eb8a1b36",Square
+,,,Steep,,steepla.com,https://steepla.com,,,Los Angeles,1,hello@steepla.com,+1 213-394-5045,tea,hello@steepla.com,osm,Square,high,"la.com"",""subdomain"":""434102402433547142.square.site"",""site_id"":29172621",Square
+,,,The Juice Parlor,,thejuiceparlor.com,http://thejuiceparlor.com,,,Los Angeles,1,,+1 818 579 4545,,,none,,,,
+,,,Town Hof and Thanks Chicken,,thankschicken.com,https://thankschicken.com,,,Los Angeles,1,,+1 323-998-0818,chicken;korean,,none,,,,
+,,,Fanny's,,fannysla.com,https://fannysla.com,,,Los Angeles,1,info@fannysla.com,+1-323-930-3080,,info@fannysla.com,osm,Toast,high,""" data-uw-original-href=\""https://order.toasttab.com/online/academy-muse",Toast
+,,,Ara's Shawarma,,arashawarma.com,https://www.arashawarma.com/,,,Los Angeles,1,,,mediterranean,,none,,,,
+,,,Curry in Hurry,,curryinhurryonline.com,https://curryinhurryonline.com,,,Los Angeles,1,,+1 323-413-2189,indian,,none,,,,
+,,,Bo Daddy's BBQ,,bodaddys.com,https://www.bodaddys.com/,,,Los Angeles,1,,+1-213-536-5210,barbecue,,none,,,,
+,,,Mizlala,,mizlala.com,https://mizlala.com/westadams,,,Los Angeles,1,,+1 323-433-7137,mediterranean,catering@mizlala.com,business,Toast,high,"><a target=""_blank"" href=""https://order.toasttab.com/online/mizlala-west",Toast|DoorDash
+,,,House Coffee Co.,,house-coffee-co.square.site,https://house-coffee-co.square.site/,,,Los Angeles,1,info@housecoffeeco.la,+1 424-955-7273,,info@housecoffeeco.la,osm,Square,high,"g:url"" content=""https://house-coffee-co.square.site"" /> <meta p",Square
+,,,Oo-Kook Korean BBQ,,oo-kook-korean-bbq.restaurants-world.com,https://oo-kook-korean-bbq.restaurants-world.com/,,,Los Angeles,1,,+1-213-385-5665,barbecue;korean,,none,,,,
+,,,For the Win,,forthewinla.com,https://forthewinla.com/,,,Los Angeles,1,,,burger,info@forthewinla.com,business,,,,
+,,,Bamboo Bistro,,bamboobistro.com,https://bamboobistro.com/,,,Los Angeles,1,,+1 818-920-5000,filipino,,none,,,,
+,,,Momed,,atmomed.com,https://www.atmomed.com/,,,Los Angeles,1,maurianna.c@atmomed.com,+1-323-522-3488,mediterranean,maurianna.c@atmomed.com,osm,,,,
+,,,Everytable,,everytable.com,https://www.everytable.com,,,Los Angeles,1,,,,press@everytable.com,owner_direct,,,,
+,,,Canyon Coffee,,canyoncoffee.co,https://canyoncoffee.co/echo-park,,,Los Angeles,1,,,coffee_shop,hello@canyoncoffee.co,business,Toast,high,"a6cf3"" _type=""link"" href=""https://order.toasttab.com/egiftcards/canyon"">",Toast
+,,,Northern Cafe,,northerncafe.us,https://www.northerncafe.us/,,,Los Angeles,1,,+1-213-741-9050,chinese,business@northerncafe.us,owner_direct,,,,
+,,,Sputnuts Donuts,,spudnutshop.com,http://www.spudnutshop.com/,,,Los Angeles,1,,+1-213-749-0678,donut,,none,,,,
+,,,Pot of Cha,,potofcha.com,https://potofcha.com/,,,Los Angeles,1,,+1-213-516-1888,bubble_tea,,none,,,,
+,,,Viztango Cafe,,viztangocafefig.com,http://www.viztangocafefig.com/,,,Los Angeles,1,,+1-213-745-8050,italian,,none,Square,high,"viztango.com"",""subdomain"":""viztangocafe.square.site"",""site_id"":36731191",Square
+,,,Denny's,,locations.dennys.com,https://locations.dennys.com/ca/sylmar/247097,,,Los Angeles,1,,,american;breakfast;burger;diner,,none,,,,
+,,,Tokyo Cube,,tokyocubela.com,https://tokyocubela.com/,,,Los Angeles,1,,+1-323-366-2233,japanese,,none,,,,
+,,,Distrito Coffee,,distritocoffee.com,https://www.distritocoffee.com/,,,Los Angeles,1,,,cafe;coffee_shop;baked_goods,hola@distritocoffee.com,owner_direct,Square,high,"coffee.com"",""subdomain"":""distritocoffee.square.site"",""site_id"":50272027",Square
+,,,Maya Mexican Restaurant,,ordermayamexicanrestaurant.com,https://ordermayamexicanrestaurant.com,,,Los Angeles,1,maya401@outlook.com,+1 310-830-660,mexican,maya401@outlook.com,osm,,,,
+,,,ON + ON Fresh Korean Kitchen,,ononkitchen.com,https://ononkitchen.com,,,Los Angeles,1,,+1 310-618-0606,korean,,none,DoorDash,low,"t=""_blank"" rel=""noopener"" href=""https://order.online/business/-137995?ut",DoorDash
+,,,Lo/Cal Coffee & Market - Fairfax,,local-coffee.com,https://local-coffee.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Her Thai,,herthai.com,https://herthai.com,,,Los Angeles,1,,+1-323-413-2276,thai,hello@herthai.com,business,Toast,high,"ondary"" > <a href=""https://www.toasttab.com/her-thai-new-805-so",Toast
+,,,SKAF's on York,,skafsonyork.com,https://skafsonyork.com/,,,Los Angeles,1,,,lebanese,,none,Clover,high,"<li > <a href=""https://www.clover.com/online-ordering/ska",Clover
+,,,Sonoratown,,sonoratown.com,https://www.sonoratown.com/,,,Los Angeles,1,,+1-213-222-5071,mexican,cateringsv@sonoratown.com,owner_direct,DoorDash,low,"-4339""><a target=""_blank"" href=""https://order.online/store/~34535129/?hi",DoorDash
+,,,Paradise Biryani Pointe,,laparadisebiryani.com,https://laparadisebiryani.com,,,Los Angeles,1,,+1-323-591-0112,indian,,none,,,,
+,,,Kopo Krunch,,kopokrunch.com,https://www.kopokrunch.com/,,,Los Angeles,1,,+1-818-669-3870,corn_dog;korean,info@kopokrunch.com,business,DoorDash,low,"over:bg-cardinal-600"" href=""https://www.doordash.com/store/kopo-krunch-northri",DoorDash
+,,,Happy Taco,,happytaco1.com,https://happytaco1.com,,,Los Angeles,1,,+1 213-352-9313,mexican,,none,,,,
+,,,Untamed Spirits,,untamedspiritsla.com,https://www.untamedspiritsla.com/,,,Los Angeles,1,,+1-323-741-0009,,hello@untamedspiritsla.com,business,,,,
+,,,ABC Seafood,,abcseafoodla.com,https://www.abcseafoodla.com/,,,Los Angeles,1,,+1 213-680-2887,chinese,,none,,,,
+,,,Phoenix Inn Chinese Cuisine,,phoenixfood.us,https://phoenixfood.us/,,,Los Angeles,1,,+1-213-629-2812,chinese,,none,Toast,high,"<a href=""https://www.toasttab.com/phoenix-alhambra-20",Toast
+,,,It's Thai Casual Dining,,itsthaicasual.com,https://itsthaicasual.com/,,,Los Angeles,1,,+1 213-221-4045,thai,,none,,,,
+,,,Original Thai (Noho) Restaurant,,originalthai.com,https://www.originalthai.com,,,Los Angeles,1,,+1 818-763-8767,thai,,none,,,,
+,,,Garcia Bros. Cafe,,garciabroscafe.com,https://garciabroscafe.com/,,,Los Angeles,1,,+1-818-855-1748,burger;coffee_shop;mexican;breakfast;italian,garciabroscafe@gmail.com,freemail,,,,
+,,,Kuya Lord,,kuyalord.com,https://kuyalord.com/,,,Los Angeles,1,hello@kuyalord.com,,filipino,hello@kuyalord.com,osm,Square,high,"ton-left""> <a href=""https://kuyalord.square.site/s/order?location=11",Square
+,,,Onescape Coffee,,onescapecoffee.com,https://onescapecoffee.com/,,,Los Angeles,1,,+1-213-322-2277,,,none,,,,
+,,,KOMAL,,komal.toast.site,https://komal.toast.site/,,,Los Angeles,1,,+1-213-275-1062,mexican,,none,,,,
+,,,Bamboo Cuisine,,bamboocuisine.com,https://bamboocuisine.com/,,,Los Angeles,1,contact@bamboocuisine.com,+1-818-788-0202,,contact@bamboocuisine.com,osm,,,,
+,,,Mexicali Taco,,mexicalitaco.com,https://mexicalitaco.com/,,,Los Angeles,1,info@mexicalitaco.com,+1-213-613-0416,mexican,info@mexicalitaco.com,osm,ChowNow,low,"<p> <a href=""https://direct.chownow.com/order/28763/locatio",ChowNow
+,,,El Rincon Criollo,,bestcubanfood.com,https://bestcubanfood.com,,,Los Angeles,1,,+1-310-391-4478,cuban,bestcubanfood@gmail.com,freemail,Square,high,"ton-link"" href=""https://best-cuban-food.square.site/#VDD36UZQK37COV7LH7",Square
+,,,Yasu Guys,,yasuguys.com,https://yasuguys.com/,,,Los Angeles,1,,+1 818-922-2038,greek,,none,DoorDash,low,"ternal""> <a href=""https://order.online/store/24781244?pick",DoorDash
+,,,Sustainabowl,,eatsustainabowl.com,https://eatsustainabowl.com,,,Los Angeles,1,info@eatsustainabowl.com,+1-909-787-8246,seafood,info@eatsustainabowl.com,osm,,,,
+,,,Chicken Maison,,chickenmaison.com,https://chickenmaison.com/harbor-city/,,,Los Angeles,1,,,mediterranean,feedback@chickenmaison.com,business,,,,
+,,,Hanks Pizza,,hankspizzaofla.com,http://www.hankspizzaofla.com/,,,Los Angeles,1,,+1-424-228-5251,pizza,,none,,,,
+,,,Kanpachi Sushi And Saki,,kanpachigardena.com,https://kanpachigardena.com/,,,Los Angeles,1,,+1 310-817-4581,sushi;japanese,,none,,,,
+,,,Heuk Hwa Dang,,en.heukhwadang.com,https://www.en.heukhwadang.com/STORE/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=13481102&t=board&category=Dy86W4551b,,,Los Angeles,1,,+1-213-448-1888,bubble_tea,,none,,,,
+,,,Moohan KBBQ,,moohankbbq.com,https://www.moohankbbq.com/,,,Los Angeles,1,hello@moohankbbq.com,+1-213-232-1136,korean,hello@moohankbbq.com,osm,,,,
+,,,Good Neighbor,,goodneighborrestaurant.com,https://goodneighborrestaurant.com/,,,Los Angeles,1,,+1 818-761-4627,,,none,ChowNow,low,"ss=""link-order-sh"" href=""https://direct.chownow.com/order/14518/locatio",ChowNow
+,,,Rice,,ricemb.com,https://ricemb.com,,,Los Angeles,1,,+1-213-537-0002,japanese,,none,,,,
+,,,Court Cafe,,courtcafela.com,https://courtcafela.com/,,,Los Angeles,1,,+1-310-431-4969,breakfast;chicken;fried_chicken,,none,Toast,high,"ass=""link-order-sh"" href=""https://order.toasttab.com/online/the-court-ca",Toast
+,,,El Chato Taco Truck,,elchatola.com,https://elchatola.com,,,Los Angeles,1,,+1 626-289-9780,mexican,,none,,,,
+,,,Blu Jam Cafe,,blujamcafe.com,https://www.blujamcafe.com,,,Los Angeles,1,info@blujamcafe.com,+1 818-906-1955,american;breakfast,info@blujamcafe.com,osm,,,,
+,,,BROKEN MOUTH,,eatbrokenmouth.com,https://www.eatbrokenmouth.com,,,Los Angeles,1,hello@eatbrokenmouth.com,+1 213-418-9588,american;asian;korean,hello@eatbrokenmouth.com,osm,Square,high,"<a href=""https://brokenmouth.square.site/"" target=""_blank"">O",Square|DoorDash|UberEats
+,,,milk & sugar time,,milkandsugartime.com,https://www.milkandsugartime.com/,,,Los Angeles,1,,+1-818-914-5200,bubble_tea;boba;gelato;ice_cream;acai,,none,,,,
+,,,Oliver Pepper - Mediterranean Grill,,olivepepper.com,https://olivepepper.com/,,,Los Angeles,1,info@olivepepperllc.com,+1-818-220-2888,mediterranean,info@olivepepperllc.com,osm,,,,
+,,,Sattdown Jamaican Grill,,sattdown.com,https://www.sattdown.com,,,Los Angeles,1,sattdownmgr@gmail.com,+1-818-766-3696,Jamaican,sattdownmgr@gmail.com,osm,Square,high,"www.sattdown.com"",""subdomain"":""sattdown.square.site"",""site_id"":40553460",Square
+,,,Roots Indian Bistro,,rootsindianbistro.com,https://www.rootsindianbistro.com/,,,Los Angeles,1,,+1 323-297-3125,indian,,none,BentoBox,low,Restaurant in Los Angeles</title> <!-- Powered by BentoBox http://getbento.com,BentoBox
+,,,Fika Fika Coffee & Creamery,,fikafikacoffee.com,https://www.fikafikacoffee.com/,,,Los Angeles,1,,+1 323-413-2045,coffee_shop,,none,Square,high,"og:url"" content=""https://fikafikacoffee.square.site"" /> <meta p",Square
+,,,Little Toni’s,,littletonis.com,https://www.littletonis.com/,,,Los Angeles,1,contact@littletonis.com,+1-818-763-0131,italian_pizza,contact@littletonis.com,osm,,,,
+,,,sandcouch cafe,,sandcouchcafe.com,https://www.sandcouchcafe.com,,,Los Angeles,1,jmpark@sandcouchcafe.com,+1 213-721-0800,brunch,jmpark@sandcouchcafe.com,osm,,,,
+,,,Cicada Restaurant and Lounge,,cicadarestaurant.com,https://www.cicadarestaurant.com,,,Los Angeles,1,dulcem@cicadarestaurant.com,+1 213-488-9488,,dulcem@cicadarestaurant.com,osm,,,,
+,,,The Great White Hut,,greatwhitehut.com,https://greatwhitehut.com/,,,Los Angeles,1,,+1-323-378-5047,,,none,,,,
+,,,The Chow Mein Guy - Food Truck,,order.online,https://order.online/store/the-chow-mein-guy-los-angeles-34924717/?hideModal=true&pickup=true&rwg_token=ACgRB3eXzgr1XL9BNefo3hEF5OpRCN0jk8WX3_93m_gMQGlcqHkj6FJjNQYnUmf0_tkcntmAk6T_LSCTGT_oTqQB44zznd7UNw==&utm_source=gfo,,,Los Angeles,1,,+1-424-542-9423,chinese,,none,,,,
+,,,Sunset Hot Chicken - Food Truck,,order.toasttab.com,https://order.toasttab.com/online/sunset-hot-chicken,,,Los Angeles,1,,+1-213-447-7314,chicken,,none,,,,
+,,,Queen's Raw Bar and Grill,,queensrawbar.com,https://queensrawbar.com/,,,Los Angeles,1,,+1-213-521-8878,,shello@queensrawbar.com,owner_direct,Toast,high,"--external""> <a href=""https://www.toasttab.com/queen-st-4701-york-",Toast
+,,,Wildcrust,,wildcrustla.com,https://www.wildcrustla.com/,,,Los Angeles,1,,+1-213-671-4364,pizza,info@wildcrustla.com,business,Toast,high,{ &quot;href&quot;: &quot;https://order.toasttab.com/online/wildcrustla&,Toast
+,,,Kiez Küche & Beer Garden,,kiezla.com,https://www.kiezla.com/,,,Los Angeles,1,,+1-323-274-4250,german,info@kiezla.com,business,Toast,high,":null,""reservation_url"":""https://tables.toasttab.com/restaurants/7aa3f4d",Toast
+,,,Kavat Coffee,,kavatcoffee.com,https://kavatcoffee.com/,,,Los Angeles,1,,+1-747-292-0561,coffee_shop,,none,,,,
+,,,Pablito's Tacos,,pablitostacos.com,https://pablitostacos.com/,,,Los Angeles,1,,+1-747-208-8898,mexican,,none,,,,
+,,,yala,,yalacoffee.com,https://yalacoffee.com/,,,Los Angeles,1,,,coffee_shop;pastry,hiring@yalacoffee.com,owner_direct,,,,
+,,,Midori Sushi,,midorisushiventura.com,https://midorisushiventura.com/,,,Los Angeles,1,,+1-818-789-1188,sushi,,none,,,,
+,,,Zeppin Sushi,,zeppinsushi.com,https://www.zeppinsushi.com/,,,Los Angeles,1,,+1 818-380-0855,sushi,,none,,,,
+,,,Blossom Bites & Eatery,,blossombitesandeatery.com,http://www.blossombitesandeatery.com,,,Los Angeles,1,info@blossombitesandeatery.com,,japanese;korean,info@blossombitesandeatery.com,osm,Square,high,"com"",""subdomain"":""blossombitesandeatery.square.site"",""site_id"":40920377",Square
+,,,Boichik Bagels,,boichikbagels.com,https://boichikbagels.com/,,,Los Angeles,1,losfeliz@boichikbagels.com,+1-323-407-6287,bagel,losfeliz@boichikbagels.com,osm,Toast,high,"verlay__image-link"" href=""https://order.toasttab.com/online/locations/70",Toast
+,,,Colossus,,colossusbread.com,https://www.colossusbread.com/,,,Los Angeles,1,hello@colossusbread.com,,pizza;coffee_shop;pastry,hello@colossusbread.com,osm,Toast,high,"al""> <a href=""https://www.toasttab.com/colossus-bread-long",Toast
+,,,Vostok Grill (food truck),,vostokgrill.com,https://vostokgrill.com/,,,Los Angeles,1,,,georgian;regional;uzbeki,,none,,,,
+,,,Tetsuya Sushi Bar,,sushibartetsuya.com,https://sushibartetsuya.com/,,,Los Angeles,1,,+1-818-747-2055,japanese;sushi,,none,,,,
+,,,Joe’s Falafel,,joesfalafel.com,https://joesfalafel.com,,,Los Angeles,1,,+1 323-512-4447,mediterranean,,none,,,,
+,,,Noun,,noun.coffee,https://noun.coffee,,,Los Angeles,1,,+1-323-677-9632,,drew@noun.coffee,owner_direct,,,,
+,,,Osteria Mamma,,osteriamamma.com,https://www.osteriamamma.com,,,Los Angeles,1,osteriamamma@me.com,+1-323-284-7060,italian,osteriamamma@me.com,osm,,,,
+,,,Vees Cafe,,veescafe.net,https://veescafe.net,,,Los Angeles,1,veescafedowntown@gmail.com,+1-213-528-8337,,veescafedowntown@gmail.com,osm,Square,high,"nkElement"" href=""https://vees-cafe-dtla.square.site/"" target=""_blank"" r",Square
+,,,Sun Cafe Organics,,suncafe.com,https://suncafe.com,,,Los Angeles,1,,+1 8189274100,american;asian;breakfast;burger;cake;chicken;coffee_shop,suncafeorganic@gmail.com,freemail,,,,
+,,,Thank You Coffee,,thankyoucoffee.com,https://thankyoucoffee.com/,,,Los Angeles,1,,,coffee_shop,,none,,,,
+,,,La Esperanza Restaurant and Bakery,,laesperanzarestaurants.com,https://www.laesperanzarestaurants.com,,,Los Angeles,1,,+1 310-626-6578,mexican,,none,ChowNow,low,"S</a></nav></div><a href=""https://order.chownow.com/order/2988/location",ChowNow
+,,,Cafe Boheme,,cafebohemepdr.com,https://www.cafebohemepdr.com,,,Los Angeles,1,,+1-310-439-2242,french,,none,,,,
+,,,Suehiro Mini,,suehirocafe.com,https://www.suehirocafe.com/china-town,,,Los Angeles,1,,+1 213-947-3106,japanese,,none,,,,
+,,,Qin West Noodle,,qinwestnoodle.com,https://www.qinwestnoodle.com/,,,Los Angeles,1,,+1 213-687-1063,chinese,,none,DoorDash,low,"data-testid=""linkElement"" href=""https://order.online/business/qin-west-n",DoorDash
+,,,Hop Li Seafood Restaurant,,hopliseafoodlosangeles.com,https://hopliseafoodlosangeles.com/,,,Los Angeles,1,,+1 213-680-3939,chinese,,none,,,,
+,,,Jade Wok,,jadewokchinese.com,https://www.jadewokchinese.com/,,,Los Angeles,1,,+1 213-628-8288,chinese,,none,,,,
+,,,Mayflower Seafood Restaurant,,mayflower-seafood-restaurant.com,http://www.mayflower-seafood-restaurant.com/,,,Los Angeles,1,,+1 213-628-0116,chinese,,none,,,,
+,,,The Nook Breakfast Spot,,nookbkfspot.com,https://www.nookbkfspot.com/,,,Los Angeles,1,,+1-424-227-6809,,,none,,,,
+,,,Hiro Nori Craft Ramen,,hironori.com,https://hironori.com/westchester,,,Los Angeles,1,,+1-424-541-7009,ramen,job-irvine@hironori.com,owner_direct,Toast,high,"iary"" > <a href=""https://order.toasttab.com/online/hironori-wes",Toast
+,,,K's Bistro by Kanpai,,kanpai-sushi.net,https://kanpai-sushi.net,,,Los Angeles,1,,+1-310-338-7223,sushi,,none,Toast,high,"e"">View Menu</a><a href=""https://tables.toasttab.com/restaurants/2746c11",Toast
+,,,Alejo's Presto Trattoria Italian Restaurant,,alejosrestaurant.com,https://www.alejosrestaurant.com,,,Los Angeles,1,,+1-310-670-6677,italian,,none,,,,
+,,,Placita Cafe,,order.grubtools.com,https://order.grubtools.com/r/placitacafe.html,,,Los Angeles,1,,+1 213-620-0774,mexican,,none,,,,
+,,,Pho Saigon Republic,,phosaigonrepublic.square.site,https://phosaigonrepublic.square.site/s/order?location=L1X1M1S7RBJG7,,,Los Angeles,1,,+1 213-485-0074,vietnamese,,none,Square,high,"url"" content=""https://phosaigonrepublic.square.site/s/order"" />",Square
+,,,Aloha Cafe,,eatatalohacafe.com,https://www.eatatalohacafe.com/,,,Los Angeles,1,,+1-213-346-9930,hawaiian,alohacafe@gmail.com,freemail,,,,
+,,,Kim Chuy Restaurant,,kimchuy.com,http://kimchuy.com/,,,Los Angeles,1,,+1 213-687-7215,chinese,,none,Grubhub,low,"m""><a target=""_blank"" href=""https://www.grubhub.com/restaurant/kim-chuy-restaurant",Grubhub
+,,,Golden Dragon Restaurant,,goldendragontg.com,https://goldendragontg.com/,,,Los Angeles,1,,+1 213-626-2039,chinese;cantonese;dim_sum,,none,,,,
+,,,Yeems Coffee,,yeemscoffee.com,https://www.yeemscoffee.com,,,Los Angeles,1,,,coffee_shop,,none,Square,high,"emscoffee.com"",""subdomain"":""yeemscoffee.square.site"",""site_id"":30942950",Square
+,,,Soban,,sobanla.com,https://www.sobanla.com,,,Los Angeles,1,,+1 323-936-9106,korean,,none,,,,
+,,,Onigiri Sun,,onigirisun.com,https://onigirisun.com/,,,Los Angeles,1,,,japanese,,none,Toast,high,"elementor-size-sm"" href=""https://order.toasttab.com/online/daikokuya-an",Toast|DoorDash|UberEats|Grubhub
+,,,6XS Studio,,6ixthsensela.com,https://6ixthsensela.com/pages/copy-of-6xs-coffee-v1,,,Los Angeles,1,,+1-213-783-0400,,support@6ixthsensela.com,business,Square,high,"td><a href=""https://6xs-los-angeles-inc.square.site/""><img src=""https:/",Square
+,,,Starbird,,starbirdchicken.com,https://starbirdchicken.com/,,,Los Angeles,1,,,chicken,,none,Toast,high,"s=""right-border""><a href=""https://order.toasttab.com/order-and-pay/taste",Toast
+,,,Angel's Tijuana Tacos,,angelstijuanatacos.net,https://www.angelstijuanatacos.net/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,Lingua Franca,,linguafrancaco.com,https://www.linguafrancaco.com/,,,Los Angeles,1,,+1-323-522-3725,local,lauren@linguafrancaco.com,owner_direct,Toast,high,"dary"" > <a href=""https://order.toasttab.com/online/linguafranca",Toast
+,,,Mona Pasta Bar,,monapastabar.com,https://monapastabar.com/,,,Los Angeles,1,,+1-213-814-0094,italian,,none,,,,
+,,,El Tijuanense,,tacoseltijuanense.com,https://www.tacoseltijuanense.com/,,,Los Angeles,1,eltijuanense19@gmail.com,+1 818 626-8186,mexican,eltijuanense19@gmail.com,osm,Square,high,"seltijuanense.com"",""subdomain"":""tjtacos.square.site"",""site_id"":94860129",Square
+,,,Chios Peruvian Grill,,chiosperuviangrills.com,https://chiosperuviangrills.com/,,,Los Angeles,1,,+1-818-616-3373,peruvian,,none,,,,
+,,,Vitelo’s Restaurant,,vitellosrestaurant.com,https://vitellosrestaurant.com/,,,Los Angeles,1,,+1-818-769-0905,ice_cream;italian;pizza,,none,Toast,high,"d=""linkElement-2-3"" href=""https://order.toasttab.com/online/vitellos-res",Toast|DoorDash|UberEats|Grubhub
+,,,Beans And Limes,,beansandlimes.com,https://www.beansandlimes.com,,,Los Angeles,1,beansandlimes@gmail.com,+1-818-802-3297,mexican,beansandlimes@gmail.com,osm,Square,high,"es.com"",""subdomain"":""890457474225691047.square.site"",""site_id"":49659645",Square
+,,,Coffee Signal,,coffeesignal.twupro.com,https://coffeesignal.twupro.com,,,Los Angeles,1,support@coffeesignal.site,+1-323-672-8600,,support@coffeesignal.site,osm,,,,
+,,,Kreung LA,,kreungkitchen.com,https://www.kreungkitchen.com/,,,Los Angeles,1,kreungkitchen@gmail.com,+1-562-726-5072,cambodian,kreungkitchen@gmail.com,osm,Square,high,"la.com"",""subdomain"":""771735521462754129.square.site"",""site_id"":43306365",Square
+,,,M Spoon,,mspoon-la.com,https://mspoon-la.com/,,,Los Angeles,1,,+1-213-460-3535,korean,,none,,,,
+,,,Philipos Pizza & Pasta,,philipospizzapasta.com,https://www.philipospizzapasta.com,,,Los Angeles,1,,+1-316-844-6766,italian,,none,Slice,low,"Order online for delivery or pickup on Slicelife.com""/><meta data-react-",Slice
+,,,El Guero Food Truck,,elguerosfoodtruck.com,https://www.elguerosfoodtruck.com/,,,Los Angeles,1,info@elguerosfoodtruck.com,+1-213-238-8454,mexican,info@elguerosfoodtruck.com,osm,,,,
+,,,Thai Coconut,,thaicoconuteaglerock.com,https://thaicoconuteaglerock.com/,,,Los Angeles,1,,+1 323 344 3796,thai,,none,,,,
+,,,Sissy’s Cafe,,sissyscafe.com,https://sissyscafe.com,,,Los Angeles,1,hello@sissyscafe.com,+1-424-273-2029,,hello@sissyscafe.com,osm,,,,
+,,,Tifa Chocolate & Gelato,,tifachocolateandgelato.com,https://www.tifachocolateandgelato.com/location-detail/porter-ranch-ca,,,Los Angeles,1,porterranchca@tifafoods.com,+1 818-477-2400,,porterranchca@tifafoods.com,osm,DoorDash,low,"ass=""socialorder-btn"" href=""https://www.doordash.com/store/24775158?utm_source",DoorDash
+,,,Tabu Shabu Tarzana,,tabushabu.com,https://tabushabu.com/,,,Los Angeles,1,,+1-818-654-4888,japanese;barbecue,franchise@tabushabu.com,owner_direct,ChowNow,low,-button-wrap'><a href='https://ordering.chownow.com/order/20861/locatio,ChowNow
+,,,Kushiyu,,kushiyu.com,https://www.kushiyu.com/,,,Los Angeles,1,,+1-818-609-9050,japanese,kushiyu@hotmail.com,freemail,,,,
+,,,Boondocks,,boondocksroasters.com,https://boondocksroasters.com/,,,Los Angeles,1,hello@boondocksroasters.com,,coffee_shop,hello@boondocksroasters.com,osm,,,,
+,,,Liu's Cafe,,liuscafe.com,https://www.liuscafe.com/,,,Los Angeles,1,hello@liuscafe.com,,taiwanese,hello@liuscafe.com,osm,,,,
+,,,Victory Caffe,,victory-caffe.square.site,https://victory-caffe.square.site/?source=qr-code&location=4FXZSC66ZWGM6,,,Los Angeles,1,victorycaffevn@gmail.com,+1-747-264-0929,,victorycaffevn@gmail.com,osm,Square,high,"m_domain"":"""",""subdomain"":""victory-caffe.square.site"",""site_id"":94705999",Square
+,,,El Rinconcito Centro Americano,,elrinoncentroamericano.com,https://www.elrinoncentroamericano.com/,,,Los Angeles,1,,,salvadoran,,none,MenuFy,low,"rel=""preconnect"" href=""https://checkout.menufy.com"" crossorigin>",MenuFy
+,,,Buna Ethiopian Restaurant,,bunaethiopianmarket.com,https://bunaethiopianmarket.com,,,Los Angeles,1,,+1-323-964-9731,ethiopian,ehwzta@gmail.com,freemail,,,,
+,,,Alibi Coffee,,alibicoffeecompany.com,https://alibicoffeecompany.com,,,Los Angeles,1,info@alibicoffee.com,+1 310-951-9929,coffee_shop;tea,info@alibicoffee.com,osm,,,,
+,,,Tigawok,,tigawok.com,https://www.tigawok.com,,,Los Angeles,1,team@tigawok.com,+1 424-208-3308,asian;chinese,team@tigawok.com,osm,Toast,high,"=""/redirect/?redirect=https%3A%2F%2Fwww.toasttab.com%2Fcatering%2Flocati",Toast
+,,,Little Siam,,littlesiamwesthills.com,https://littlesiamwesthills.com/,,,Los Angeles,1,,,thai,,none,,,,
+,,,505 La Fogat,,505lafogata.com,https://505lafogata.com,,,Los Angeles,1,,+1-213-318-5078,mexican,,none,,,,
+,,,Portobanco's,,portobancosrestaurant.com,https://www.portobancosrestaurant.com,,,Los Angeles,1,,+1-213-908-5565,nicaraguan,,none,,,,
+,,,Jurassic Magic Coffee,,jurassicmagic.xyz,https://www.jurassicmagic.xyz/locations/jurassic-magic-mid-city,,,Los Angeles,1,rawr@jurassicmagic.xyz,,coffee_shop,rawr@jurassicmagic.xyz,osm,Square,high,"f*=""order.jurassicmagic.xyz""], a[href*=""squareup.com""]').forEach(functio",Square
+,,,Colori Kitchen,,colorikitchen.com,https://colorikitchen.com/,,,Los Angeles,1,,+1 213 6225950,italian,,none,Toast,high,"data-close=""true"" href=""https://tables.toasttab.com/restaurants/2ea003a",Toast
+,,,Burritos La Palma,,burritoslapalma.com,https://www.burritoslapalma.com/,,,Los Angeles,1,orders@burritoslapalma.com,,mexican,orders@burritoslapalma.com,osm,,,,
+,,,Bar Uerukamu,,baruerukamu.com,https://www.baruerukamu.com,,,Los Angeles,1,baruerukamu@gmail.com,+1 818-578-3999,japanese,baruerukamu@gmail.com,osm,,,,
+,,,Wirtshaus,,wirtshausla.com,https://www.wirtshausla.com/,,,Los Angeles,1,,+1-323-931-9291,german;grill,info@wirtshausla.com,business,Toast,high,"stid=""linkElement"" href=""https://tables.toasttab.com/restaurants/17fa47e",Toast
+,,,Modu Cafe,,moducafe.com,https://www.moducafe.com,,,Los Angeles,1,hello@moducafe.com,+1-323-259-1000,,hello@moducafe.com,osm,Square,high,"fe.com"",""subdomain"":""163913091834394986.square.site"",""site_id"":22371200",Square
+,,,Ritual Açai,,ritualacai.com,https://www.ritualacai.com/,,,Los Angeles,1,hello@ritualacai.com,+1-323-426-9340,brazilian;açai,hello@ritualacai.com,osm,Square,high,"=""og:image"" content=""https://ritualacai.square.site/uploads/b/5682d320-",Square
+,,,Ritual Açai Xpress,,ritualacai.square.site,https://ritualacai.square.site/,,,Los Angeles,1,hello@ritualacai.com,+1-323-204-1091,brazilian;açai,hello@ritualacai.com,osm,Square,high,"=""og:image"" content=""https://ritualacai.square.site/uploads/b/5682d320-",Square
+,,,Warin Thai by JoJo & Mom's Thai Kitchen,,warinth.com,https://www.warinth.com,,,Los Angeles,1,hello@warinth.com,+1-424-263-4872,thai,hello@warinth.com,osm,,,,
+,,,Soledad's Sopes,,soledads-sopes.square.site,https://soledads-sopes.square.site/,,,Los Angeles,1,,+1-323-205-5290,mexican,,none,Square,high,"og:url"" content=""https://soledads-sopes.square.site"" /> <meta p",Square
+,,,Creature's Plants & Coffee,,creatures-plants-coffee.com,https://creatures-plants-coffee.com/,,,Los Angeles,1,,+1-213-291-9145,coffee_shop,hello@creatures-plants-coffee.com,business,Square,high,"com"",""subdomain"":""creatures---main-site.square.site"",""site_id"":77106647",Square
+,,,Mendocino Farms,,mendocinofarms.com,https://www.mendocinofarms.com/locations/sherman-oaks,,,Los Angeles,1,,+1 8182059744,sandwich,,none,,,,
+,,,Studio Sushi,,studiosushila.com,http://studiosushila.com/,,,Los Angeles,1,,+18187600313,sushi,,none,ChowNow,low,"teractive=""true"" href=""https://ordering.chownow.com/order/16730/locatio",ChowNow
+,,,Tuning Fork LA,,tuningforkla.com,https://tuningforkla.com/,,,Los Angeles,1,,+18186230734,american,,none,,,,
+,,,Damian,,damiandtla.com,https://damiandtla.com,,,Los Angeles,1,info@damiandtla.com,+1 213-270-0178,mexican,info@damiandtla.com,osm,Toast,high,"separately.</p> <p><a href=""https://www.toasttab.com/damian-2132-east-7t",Toast
+,,,Gourmet City Seafood Buffet,,gourmetcityseafoodbuffet.com,https://gourmetcityseafoodbuffet.com/,,,Los Angeles,1,,+1-818-821-3158,asian;oriental;sushi,raisingcanemenux@gmail.com,freemail,,,,
+,,,My Sushi Van Nuys,,mysushila.com,https://www.mysushila.com,,,Los Angeles,1,,+1-747-310-6001,sushi;japanese,,none,Square,high,"mysushila.com"",""subdomain"":""my-sushi-la.square.site"",""site_id"":54046480",Square
+,,,ABL Hollywood,,abeautifullifejamaican.com,https://www.abeautifullifejamaican.com,,,Los Angeles,1,info@abeautifullifejamaican.com,+1-213-972-9900,jamaican;chinese;fusion;american,info@abeautifullifejamaican.com,osm,,,,
+,,,Tel Aviv Grill,,telavivkoshergrill.com,https://www.telavivkoshergrill.com,,,Los Angeles,1,,+1-818-774-9400x1,mediterranean,,none,,,,
+,,,India Sweets & Spices,,issnorthridge.com,http://issnorthridge.com,,,Los Angeles,1,,+1-818-407-1498,indian,,none,,,,
+,,,Hot Tongue,,hottonguepizza.com,http://hottonguepizza.com,,,Los Angeles,1,,+1-323-741-0180,pizza,,none,Toast,high,"ewards"">Rewards</a><a href=""https://www.toasttab.com/catering/hot-tongue",Toast
+,,,Men & Beasts,,menandbeasts.com,https://menandbeasts.com/,,,Los Angeles,1,,+1-213-262-1781,chinese,,none,Toast,high,": 18px !important;"" href=""https://order.toasttab.com/online/men-and-beas",Toast|UberEats
+,,,Woon,,woonkitchen.com,https://www.woonkitchen.com/,,,Los Angeles,1,hello@woonkitchen.com,+1-213-674-7434,chinese,hello@woonkitchen.com,osm,Square,high,"al""> <a href=""https://woonkitchen.square.site/"" data-animation-r",Square
+,,,H.O.P.E. Organic Kitchen,,eatwithhope.com,https://eatwithhope.com/,,,Los Angeles,1,,+1-818-506-9015,,,none,,,,
+,,,Mazal,,mazal.la,https://mazal.la/,,,Los Angeles,1,info@mazal.la,+1-323-576-2138,mediterranean,info@mazal.la,osm,,,,
+,,,IKI Nori,,ikiramen.com,https://ikiramen.com/iki-nori,,,Los Angeles,1,,,japanese;sushi,info@ikiramen.com,business,Toast,high,"ine-order-links""><a href=""https://order.toasttab.com/online/iki-nori-646",Toast
+,,,Superba Food + Bread,,lifesuperba.com,https://www.lifesuperba.com/,,,Los Angeles,1,,,american;breakfast;coffee_shop;regional,,none,Toast,high,"<li> <a href=""https://www.toasttab.com/superba-food-bread-",Toast|BentoBox
+,,,Woo Hyang Woo,,hyungroupusa.com,https://www.hyungroupusa.com/woohyangwoo-about,,,Los Angeles,1,,+1 213-315-5080,korean,,none,,,,
+,,,BHC Chicken,,bhcchickenusa.com,https://bhcchickenusa.com/,,,Los Angeles,1,,+1 213-915-0091,chicken,,none,Toast,high,"""order-modal-store"" href=""https://order.toasttab.com/online/bhckoreatown",Toast
+,,,Danbi,,danbi-la.com,https://danbi-la.com/,,,Los Angeles,1,reservations@danbi-la.com,+1 818-527-2213,korean,reservations@danbi-la.com,osm,,,,
+,,,Yeogiyo,,yeogiyo.net,https://yeogiyo.net/,,,Los Angeles,1,,,korean,,none,,,,
+,,,Nandarang,,nandarangla.com,https://nandarangla.com/,,,Los Angeles,1,nandarang@gmail.com,+1 213-388-8513,korean,nandarang@gmail.com,osm,DoorDash,low,"e__cJzEcG__actionArea""><a href=""https://order.online/store/cafe-nandaran",DoorDash
+,,,Jaws Topokki,,jawstopokki.com,https://www.jawstopokki.com/,,,Los Angeles,1,,+1-562-677-4259,korean,,none,,,,
+,,,Katsu Bar,,ilovekatsubar.com,https://www.ilovekatsubar.com/locations/koreatown,,,Los Angeles,1,,+1 213-352-4060,japanese,,none,Toast,high,"s=""div-block-77""><a href=""https://order.toasttab.com/online/katsubar.kto",Toast|DoorDash
+,,,La Sorted's Pizza,,lasorteds.com,https://www.lasorteds.com/,,,Los Angeles,1,,+1-213-537-0475,pizza,,none,Toast,high,"tion"">LOCATIONS</a><a href=""https://www.toasttab.com/invoice/lead?rx=9ad",Toast
+,,,firstborn,,firstborn.la,https://firstborn.la/,,,Los Angeles,1,info@firstborn.la,,chinese,info@firstborn.la,osm,Toast,high,"\u003cbr />\n\u003ca href=\""https://www.toasttab.com/firstborn/giftcards",Toast|UberEats
+,,,… And Destroy Coffee,,anddestroy.coffee,https://www.anddestroy.coffee/,,,Los Angeles,1,info@anddestroycoffee.com,+1-323-274-4664,coffee_shop,info@anddestroycoffee.com,osm,Square,high,&quot;href&quot;: &quot;https://app.squareup.com/appointments/book/c,Square
+,,,Lady Byrd Cafe,,ladybyrdcafe.com,https://ladybyrdcafe.com/,,,Los Angeles,1,nesting@ladybyrdcafe.com,+1-323-922-1006,brunch,nesting@ladybyrdcafe.com,osm,,,,
+,,,The Great Greek,,greatgreek.com,https://greatgreek.com,,,Los Angeles,1,,+1-818-905-5250,greek,,none,,,,
+,,,Tane Vegan Izakaya - Highland Park,,tanevegan.com,https://tanevegan.com/locations/highland-park,,,Los Angeles,1,,+13234746140,,,none,,,,
+,,,Paik's Noodle,,paiksnoodleus.com,https://www.paiksnoodleus.com/,,,Los Angeles,1,,+1-213-915-0224,noodle;chinese;korean,,none,,,,
+,,,Slurp and Sip,,slurpsip.com,https://slurpsip.com/,,,Los Angeles,1,,,juice,admin@slurpsip.com,business,Clover,high,"tom menu-item-404""><a href=""https://www.clover.com/online-ordering/slu",Clover
+,,,Eagle Rock Green Dragon,,ergreendragon.com,https://www.ergreendragon.com/,,,Los Angeles,1,,+1-323-255-8889,chinese,,none,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Hard Times Pizza Co.,,hardtimespizza.com,https://www.hardtimespizza.com/,,,Los Angeles,1,emailhardtimes@gmail.com,+1 213-413-1900,pizza,emailhardtimes@gmail.com,osm,,,,
+,,,Full Arepas,,fullarepasca.com,https://fullarepasca.com/,,,Los Angeles,1,,+1-213-266-8364,,,none,,,,
+,,,Señor Fish,,señorfish.com,http://www.señorfish.com,,,Los Angeles,1,,+1-626-403-0145,mexican,,none,,,,
+,,,Pizza Man,,pizzamanpizzeria.com,https://www.pizzamanpizzeria.com,,,Los Angeles,1,https://www.pizzamanpizzeria.com,+1-818-659-6599,pizza,https://www.pizzamanpizzeria.com,osm,BentoBox,low,us Pizza in LA Since 1964</title> <!-- Powered by BentoBox http://getbento.com,BentoBox
+,,,Le Coupe,,lecoupefriedchicken.com,https://www.lecoupefriedchicken.com/,,,Los Angeles,1,,+1-323-380-7019,chicken,,none,,,,
+,,,Kinjiro,,kinjiro-la.com,http://www.kinjiro-la.com/,,,Los Angeles,1,,+1-213-229-8200,japanese,info@kinjiro-la.com,business,,,,
+,,,Chubby Cattle,,chubbycattle.com,https://www.chubbycattle.com/project/chubby-cattle-little-tokyo/,,,Los Angeles,1,,,japanese,,none,,,,
+,,,Partea NYC,,partea-nyc.com,https://www.partea-nyc.com/locations/little-tokyo-los-angeles-ca,,,Los Angeles,1,,,bubble_tea,losangeles@partea-nyc.com,owner_direct,,,,
+,,,Yonder Coffee,,yondercoffee.com,https://yondercoffee.com/,,,Los Angeles,1,info@yondercoffee.com,+1-747-238-4198,,info@yondercoffee.com,osm,Square,high,"<a href=""https://yondercoffee.square.site"" target=""_blank"" cl",Square
+,,,Kitchen Mouse,,kitchenmousela.com,https://kitchenmousela.com/,,,Los Angeles,1,hello@kitchenmousela.com,+1 844-590-4344,brunch,hello@kitchenmousela.com,osm,,,,
+,,,Matcha Ren,,matcharen.com,https://www.matcharen.com/,,,Los Angeles,1,,,coffee_shop;tea,,none,,,,
+,,,Fuegos,,fuegosla.com,https://fuegosla.com,,,Los Angeles,1,hello@fuegosla.com,+1 323-403-2133,argentinian,hello@fuegosla.com,osm,ChowNow,low,"id=""linkElement"" href=""https://ordering.chownow.com/order/40704/locatio",ChowNow
+,,,Little Mexico,,littlemexicorestaurantla.com,https://littlemexicorestaurantla.com/,,,Los Angeles,1,,+1-747-247-2234,mexican,littlemexicorestaurantca@gmail.com,freemail,DoorDash,low,"-block-kadence-singlebtn"" href=""https://order.online/store/-41493683""><s",DoorDash|Grubhub
+,,,Thai Spirit,,thaispiritrestaurant.net,https://thaispiritrestaurant.net/,,,Los Angeles,1,,+1-323-256-1644,thai,,none,,,,
+,,,Restaurante Tierra Caliente,,facebook.com,https://www.facebook.com/TierraCalienteLA/,,,Los Angeles,1,Tierracalientela@gmail.com,+1-323-987-0311,mexican,Tierracalientela@gmail.com,osm,,,,
+,,,Comet over Delphi,,cometoverdelphi.co,https://www.cometoverdelphi.co,,,Los Angeles,1,hello@cometoverdelphi.co,,coffee_shop,hello@cometoverdelphi.co,osm,,,,
+,,,Nagila Pizza,,nagilarestaurant.com,https://nagilarestaurant.com/,,,Los Angeles,1,,+1-310-788-0111,pizza,,none,Toast,high,"-interactive=""true"" href=""https://order.toasttab.com/online/nagila-pizza",Toast
+,,,Viva La Mamma,,vivalamamma.us,https://www.vivalamamma.us/,,,Los Angeles,1,,,,,none,,,,
+,,,Spoke Bicycle Cafe,,spokebicyclecafe.com,https://www.spokebicyclecafe.com/,,,Los Angeles,1,info@spokebicyclecafe.com,+1-323-622-4686,american,info@spokebicyclecafe.com,osm,Clover,high,"<a href=""https://www.clover.com/online-ordering/spo",Clover
+,,,Caffeinicide,,caffeineicide.com,http://caffeineicide.com/,,,Los Angeles,1,,,coffee_shop,,none,,,,
+,,,Park Pizza,,parkpizza.la,https://www.parkpizza.la/,,,Los Angeles,1,,+1-323-332-2052,pizza,,none,Toast,high,"6 location left""><a href=""https://order.toasttab.com/online/glass-hill-g",Toast
+,,,Good Friend Coffee,,goodfriendcoffee.com,https://www.goodfriendcoffee.com/,,,Los Angeles,1,,,coffee_shop,hello@goodfriendcoffee.com,business,,,,
+,,,La Sandunga Oaxacan Cuisine,,la-sandunga-oaxacan-cuisine.square.site,https://la-sandunga-oaxacan-cuisine.square.site/,,,Los Angeles,1,,+1-213-982-4939,mexican,,none,Square,high,"subdomain"":""la-sandunga-oaxacan-cuisine.square.site"",""site_id"":67055114",Square
+,,,Bub and Grandma's Restaurant,,bubandgrandmas.com,https://bubandgrandmas.com/,,,Los Angeles,1,shop@bubandgrandmas.com,,,shop@bubandgrandmas.com,osm,Toast,high,"5""><a target=""_blank"" href=""https://www.toasttab.com/bub-and-grandmas-35",Toast|Square|UberEats
+,,,Dumbstruck Coffee,,dumbstruck.coffee,https://www.dumbstruck.coffee/,,,Los Angeles,1,,+1-213-518-4992,,,none,,,,
+,,,Heavy Water Coffee Shop,,heavywatercoffee.com,https://www.heavywatercoffee.com/,,,Los Angeles,1,,,,info@heavywatercoffee.com,business,,,,
+,,,Seedy,,seedyla.com,https://seedyla.com/,,,Los Angeles,1,,,,hello@seedyla.com,business,,,,
+,,,Earle’s on Crenshaw,,earlesrestaurant.com,https://www.earlesrestaurant.com/,,,Los Angeles,1,,+1-323-299-2867,american;hotdog,,none,DoorDash,low,""" href=""https://order.online/business/earles-on-",DoorDash
+,,,Daniele's Wood-Fired Pizza,,danielepizza.com,https://www.danielepizza.com/,,,Los Angeles,1,info@danielepizza.com,+18189808555,pizza,info@danielepizza.com,osm,Toast,high,"<a href=""https://order.toasttab.com/online/daniele"" cla",Toast|DoorDash|UberEats|Grubhub
+,,,Döner Haus,,doner.haus,https://doner.haus/,,,Los Angeles,1,,+13235773043,kebab;german;sandwich;turkish,,none,,,,
+,,,Bitcoin Chicken,,gnvcoin.io,https://gnvcoin.io/bitcoinchicken,,,Los Angeles,1,,+1-702-781-6628,chicken,,none,,,,
+,,,Palm Sugar,,palmsugarthaitogo.com,https://www.palmsugarthaitogo.com/,,,Los Angeles,1,,+1 310-728-5536,thai,,none,MenuFy,low,"rel=""preconnect"" href=""https://checkout.menufy.com"" crossorigin>",MenuFy
+,,,Mandi House,,mandihousela.com,https://mandihousela.com/,,,Los Angeles,1,Houseofmandiucla@gmail.com,+1 323-639-5904,yemeni,Houseofmandiucla@gmail.com,osm,,,,
+,,,One Piece Cafe,,onepiececafe.com,https://www.onepiececafe.com/,,,Los Angeles,1,,+1 213-278-0162,,,none,,,,
+,,,Ootoro,,ootorosushi.com,https://www.ootorosushi.com/online_order.php?store=3,,,Los Angeles,1,,+1 213-278-0056,sushi,,none,,,,
+,,,Tokyo Haus,,tokyohausushi.com,https://www.tokyohausushi.com/,,,Los Angeles,1,,+1 213-799-1652,japanese,,none,,,,
+,,,Aikan Sushi,,aikanpayce.com,https://www.aikanpayce.com/,,,Los Angeles,1,,,sushi,,none,,,,
+,,,Bhan Kanom Cafe,,bhankanomthai.com,https://www.bhankanomthai.com,,,Los Angeles,1,,+1-323-871-8030,thai,,none,,,,
+,,,goodboybob Coffee Roasters,,goodboybob.com,https://goodboybob.com/,,,Los Angeles,1,,+1-310-699-8838,coffee_shop,roastery@goodboybob.com\,owner_direct,,,,
+,,,Kumquat Coffee DTLA,,kumquatcoffee.com,https://www.kumquatcoffee.com/,,,Los Angeles,1,,,coffee_shop,,none,Square,high,"ee.com"",""subdomain"":""848354777422888553.square.site"",""site_id"":54587206",Square
+,,,The Arepa Stand,,thearepastand.co,http://www.thearepastand.co/,,,Los Angeles,1,,,international,info@thearepastand.co,business,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Flavor of India,,flavorofindia.com,https://flavorofindia.com/store-location/studio-city/,,,Los Angeles,1,,+1 818-761-8140,indian,,none,DoorDash,low,"n-link elementor-size-sm"" href=""https://order.online/business/flavor-of-",DoorDash|Grubhub
+,,,Great Indian Kitchen,,greatindiankitchen.com,https://greatindiankitchen.com/studiocity,,,Los Angeles,1,greatindiankitchen26@gmail.com,+1-818-358-2146,indian,greatindiankitchen26@gmail.com,osm,,,,
+,,,La Pupusa Urban Eatery,,lapupusaurbana.com,https://www.lapupusaurbana.com,,,Los Angeles,1,lapupusadtla@gmail.com,+1-213-749-4573,salvadoran,lapupusadtla@gmail.com,osm,Square,high,"om"",""subdomain"":""la-pupusa-urban-eatery.square.site"",""site_id"":57659511",Square
+,,,Wayhome Coffee,,wayhomecoffee.com,https://www.wayhomecoffee.com/,,,Los Angeles,1,wayhomecoffeeco@gmail.com,+1 310-486-4682,coffee_shop,wayhomecoffeeco@gmail.com,osm,Square,high,"ee.com"",""subdomain"":""813242998615865518.square.site"",""site_id"":97712758",Square
+,,,Flame International,,flameinternational.com,https://www.flameinternational.com/,,,Los Angeles,1,,+1 310 444 0045,mediterranean,jimtab200@yahoo.com,freemail,,,,
+,,,Tenkatori,,tenkatoriwla.com,https://www.tenkatoriwla.com/,,,Los Angeles,1,tenkatoriwestla@gmail.com,+1 310-606-1002,chicken;japanese,tenkatoriwestla@gmail.com,osm,ChowNow,low,&quot;href&quot;: &quot;https://direct.chownow.com/order/40184/locatio,ChowNow
+,,,Islands,,islandsrestaurants.com,https://www.islandsrestaurants.com/,,,Los Angeles,1,,+1-818-368-2305,burger,,none,BentoBox,low,can Restaurant in AZ & CA</title> <!-- Powered by BentoBox http://getbento.com,BentoBox
+,,,Café Matcha,,cafe-matcha.com,https://cafe-matcha.com/,,,Los Angeles,1,,+1-818-308-6952,,shop@cafe-matcha.com,owner_direct,UberEats,low,"<a href=""https://www.ubereats.com/store/cafe-matcha-ventura",UberEats
+,,,Detroit Vesey's,,detroitveseys.com,https://www.detroitveseys.com/,,,Los Angeles,1,,+1 213-278-0098,coffee_shop;burger;sandwich;chicken;ice_cream,,none,,,,
+,,,Tacos Mexico,,tacosmexico.com,https://www.tacosmexico.com/,,,Los Angeles,1,,,mexican,tony@tacosmexico.com,owner_direct,DoorDash,low,"custom menu-item-1774""><a href=""https://order.online/business/tacos-mexi",DoorDash
+,,,Bike Shed Moto Co.,,bikeshedmoto.com,https://bikeshedmoto.com/,,,Los Angeles,1,shop@bikeshedmoto.com,+1-213-465-7661,american,shop@bikeshedmoto.com,osm,Toast,high,"> <a href=""https://order.toasttab.com/online/bikeshedmoto",Toast
+,,,Guisado's,,guisados.co,http://www.guisados.co/,,,Los Angeles,1,,,mexican,,none,,,,
+,,,Lokal Sandwich Shop,,lokalsandwichshop.com,https://www.lokalsandwichshop.com,,,Los Angeles,1,lokalonlineorder@gmail.com,+1-310-836-5333,coffee_shop;sandwich;vietnamese,lokalonlineorder@gmail.com,osm,,,,
+,,,Simpang Asia,,simpangasia.com,https://www.simpangasia.com/,,,Los Angeles,1,,+1-310-815-9075,indonesian,info@simpangasia.com,business,Toast,high,"i-rich-text__text""><a href=""https://pos.toasttab.com/privacy"" target=""_b",Toast
+,,,Hayaty Cafe & Hookah Lounge,,hayatycafe.com,https://www.hayatycafe.com/,,,Los Angeles,1,,+1-818-762-1900,mediterranean,,none,,,,
+,,,Literati Cafe,,literaticafe.com,https://www.literaticafe.com/,,,Los Angeles,1,,+1-310-231-7484,,,none,Toast,high,&quot;href&quot;: &quot;https://order.toasttab.com/online/literati-caf,Toast
+,,,Downtown Johnny's,,downtownjohnnys.com,http://www.downtownjohnnys.com/,,,Los Angeles,1,,+1 818 205 1616,bar,,none,,,,
+,,,Asakuma Rice,,asakumariceshermanoaks.com,http://asakumariceshermanoaks.com/,,,Los Angeles,1,,+1 818 461 9220,japanese,,none,,,,
+,,,Tamashii Ramen House,,tamashiiramen.com,https://www.tamashiiramen.com/,,,Los Angeles,1,,+1 818 990 1268,japanese,,none,,,,
+,,,Mel's Drive In,,melsdrive-in.com,https://melsdrive-in.com/,,,Los Angeles,1,,+1 818 990 6357,american,,none,Toast,high,"7""><a target=""_blank"" href=""https://www.toasttab.com/mels-drive-in/rewar",Toast
+,,,Karma Sushi & Bar,,karmasushibar.com,https://www.karmasushibar.com/,,,Los Angeles,1,,+1-818-303-3339,sushi,,none,,,,
+,,,Spumoni,,spumonirestaurants.com,https://www.spumonirestaurants.com/,,,Los Angeles,1,,+1 818 981 7218,italian,,none,,,,
+,,,On The Thirty,,onthethirty.com,https://www.onthethirty.com/,,,Los Angeles,1,,+1 818 788 0330,pizza,,none,,,,
+,,,Los Toros Mexican Restaurant,,lostoros.com,https://www.lostoros.com/,,,Los Angeles,1,,+1 818 882 3080,mexican,,none,Clover,high,"tton=""false"" data-link-url=""https://www.clover.com/online-ordering/los",Clover
+,,,Chosun Galbee,,chosungalbee.com,https://chosungalbee.com/,,,Los Angeles,1,,+1-332-734-3330,korean,,none,,,,
+,,,Casalena,,casalena.la,https://www.casalena.la/,,,Los Angeles,1,,+1 818-704-1185,,info@casalena.la,business,Toast,high,"al""> <a href=""https://www.toasttab.com/catering/casalena?m",Toast|DoorDash
+,,,Spotlight Café,,patinagroup.com,https://www.patinagroup.com/restaurant.php?restaurants_id=35,,,Los Angeles,1,,,,,none,,,,
+,,,Astro Family Restaurant,,astrofamilyrestaurant.com,https://www.astrofamilyrestaurant.com/,,,Los Angeles,1,,+1 323-663-9241,burger;breakfast;american;coffee_shop;sandwich;salad;mexican,,none,DoorDash,low,"options""> <a href=""https://www.doordash.com/store/astro-family-los-an",DoorDash|UberEats
+,,,Slavko's Harbor Poultry,,slavkos.com,http://www.slavkos.com,,,Los Angeles,1,slavkos@sbcglobal.net,+1-310-832-5723,chicken,slavkos@sbcglobal.net,osm,,,,
+,,,Kalaveras,,kalaveras.com,https://kalaveras.com/,,,Los Angeles,1,,+1-424-264-5454,mexican,,none,Toast,high,(/order online|order now|order\.online|toasttab|chownow|clover|door,Toast|DoorDash
+,,,Niko's Pizzeria,,nikospizzeria.com,https://www.nikospizzeria.com,,,Los Angeles,1,info@nikospizzeria.com,+1-310-241-1400,pizza;italian,info@nikospizzeria.com,osm,DoorDash,low,": ""OrderAction"", ""target"": ""https://order.online/business/nikos-pizz",DoorDash
+,,,El Antojito Taco's y Mariscos,,elantojitotacosymariscos.com,http://elantojitotacosymariscos.com/,,,Los Angeles,1,,+1 310-769-6951,mexican,,none,,,,
+,,,Sushi 21,,sushi21sanpedro.com,https://www.sushi21sanpedro.com/,,,Los Angeles,1,,+1-310-833-9999,sushi;japanese,,none,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",Wix ordering
+,,,Los Feliz Cafe,,losfelizcafe.com,http://losfelizcafe.com/,,,Los Angeles,1,,+1-323-661-2355,american;breakfast,,none,,,,
+,,,Hinano Cafe,,hinanocafevenice.com,https://www.hinanocafevenice.com/,,,Los Angeles,1,,,burger,info@hinanocafevenice.com,business,,,,
+,,,The Venice Whaler,,venicewhaler.com,https://www.venicewhaler.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Baby Blues BBQ,,babybluesbbq.com,https://babybluesbbq.com/,,,Los Angeles,1,,+1-310-396-7675,,,none,Toast,high,"on=""false"" data-link-url=""https://order.toasttab.com/online/baby-blues-b",Toast
+,,,Playa Provisions,,playaprovisions.com,https://www.playaprovisions.com,,,Los Angeles,1,info@playaprovisions.com,+1-310-683-5019,,info@playaprovisions.com,osm,,,,
+,,,T.C. Organic,,tcorganic.com,https://tcorganic.com/,,,Los Angeles,1,,+13104392700,,,none,,,,
+,,,The Proud Bird,,theproudbird.com,https://www.theproudbird.com,,,Los Angeles,1,,,,,none,,,,
+,,,Barrique,,barriquevenice.com,https://www.barriquevenice.com/,,,Los Angeles,1,,+1 310 399 9010,italian,info@barriquevenice.com,business,UberEats,low,"s"" href=""https://www.ubereats.com/store/barrique/_3YvLGIbQ9",UberEats
+,,,La Cabana,,lacabanavenice.com,https://www.lacabanavenice.com/,,,Los Angeles,1,,+1 310 392 7973,mexican,,none,,,,
+,,,Hama sushi,,hamasushi.com,https://www.hamasushi.com/,,,Los Angeles,1,,+1 310 396 8783,japanese,,none,,,,
+,,,Michelangelo Ristorante,,michelangelo-silverlake.com,https://www.michelangelo-silverlake.com/,,,Los Angeles,1,info@michelangelo-silverlake.com,+1-323-660-4843,italian_pizza;sandwich;brunch;salad;pasta;italian;seafood,info@michelangelo-silverlake.com,osm,,,,
+,,,ข้าวต้ม ฮอลลีวูด (Hollywood Thai),,hollywoodthai.net,https://hollywoodthai.net/,,,Los Angeles,1,,+1 323-467-0926,thai,,none,,,,
+,,,Bowery Bungalow,,bowerybungalow.com,https://www.bowerybungalow.com/,,,Los Angeles,1,,+1 323-663-1500,lebanese,,none,Toast,high,"2 w-dropdown-list""><a href=""https://www.toasttab.com/bowery-bungalow-415",Toast
+,,,Bulan Thai Vegetarian Kitchen,,bulanthaikitchen.com by,http://bulanthaikitchen.com by,,,Los Angeles,1,,+1-323-913-1488,thai,,none,,,,
+,,,Ocha Classic Restaurant,,ochaclassicrestaurant.com,https://ochaclassicrestaurant.com/,,,Los Angeles,1,,+1-323-465-6782,thai,,none,,,,
+,,,Cinco,,cincola.com,https://www.cincola.com,,,Los Angeles,1,info@cincola.com,+1-310-910-0895,mexican,info@cincola.com,osm,BentoBox,low,staurant and bar near LAX</title> <!-- Powered by BentoBox http://getbento.com,BentoBox
+,,,Pann's Coffee Shop,,panns.com,https://panns.com,,,Los Angeles,1,,+1 323-776-3770,,,none,,,,
+,,,Tallula's,,tallulasrestaurant.com,https://www.tallulasrestaurant.com/,,,Los Angeles,1,,+1-310-526-0027,mexican,,none,Toast,high,"ds</h2> <a href=""https://www.toasttab.com/tallula-s/giftcards",Toast
+,,,Guatemalteca Bakery & Restaurant,,guatemaltecabakeryinc.com,https://guatemaltecabakeryinc.com/,,,Los Angeles,1,,+1-323-663-8307,guatemalan,,none,,,,
+,,,ตำหนัก ไทย (Tumnak Thai),,redcornerasia.com,http://www.redcornerasia.com,,,Los Angeles,1,,+1 323-466-6722,thai,,none,,,,
+,,,Kurrypinch,,kurrypinch.com,https://kurrypinch.com/,,,Los Angeles,1,,+1 323 407 6176,sri_lankan,,none,Toast,high,"-interactive=""true"" href=""https://order.toasttab.com/egiftcards/kurrypin",Toast
+,,,Best Fckn Hot Chicken,,bestfcknhotchicken.com,https://www.bestfcknhotchicken.com/,,,Los Angeles,1,,+1 323-866-0285,wings,besthotchickenla@gmail.com,freemail,,,,
+,,,Rutt's Hawaiian Cafe,,ruttscafe.com,https://www.ruttscafe.com/,,,Los Angeles,1,,+1-310-398-6326,hawaiian,,none,,,,
+,,,The Apple Pan,,theapplepan.com,https://theapplepan.com,,,Los Angeles,1,eat@theapplepan.com,+1 310-475-3585,burger,eat@theapplepan.com,osm,Toast,high,"--external""> <a href=""https://www.toasttab.com/the-apple-pan-10801",Toast|DoorDash
+,,,Koo Koo Roo,,locations.chipotle.com,https://locations.chipotle.com/ca/los-angeles/301-n-larchmont-blvd,,,Los Angeles,1,,+1-323-978-2047,mexican,,none,,,,
+,,,Liaison Restaurant + Lounge,,liaisonla.com,http://www.liaisonla.com/,,,Los Angeles,1,info@liaisonla.com,+1 310-984-6666,,info@liaisonla.com,osm,,,,
+,,,Papaya King,,papayaking.com,https://www.papayaking.com/index.php/hollywood,,,Los Angeles,1,,+1-323-871-8799,,,none,,,,
+,,,Spitz,,eatatspitz.com,https://eatatspitz.com/,,,Los Angeles,1,,+1-323-522-3309,mediterranean,,none,,,,
+,,,El Coyote Cafe,,elcoyotecafe.com,https://elcoyotecafe.com/,,,Los Angeles,1,,+1 323-939-2255,mexican,,none,Toast,high,"tton=""false"" data-link-url=""https://www.toasttab.com/el-coyote-7312-beve",Toast
+,,,Tesla Diner,,tesla.com,https://www.tesla.com/tesla-diner,,,Los Angeles,1,,,burger;american;diner;coffee_shop,,none,,,,
+,,,Tacos el Gavilan,,tacoselgavilan.com,http://www.tacoselgavilan.com,,,Los Angeles,1,,,,,none,DoorDash,low,"-custom menu-item-614""><a href=""https://order.online/business/~137616"">O",DoorDash
+,,,Hide Sushi,,hidesushi.com,https://hidesushi.com/,,,Los Angeles,1,,+1-310-477-7242,sushi,information@hidesushi.com,owner_direct,,,,
+,,,Colony Cooks,,ordercolony.com,https://www.ordercolony.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Beer Belly - Koreatown,,beerbellyla.com,https://www.beerbellyla.com/,,,Los Angeles,1,,+1-213-387-2337,american,,none,,,,
+,,,Puertos Del Pacifico,,puertosdelpacifico.net,http://www.puertosdelpacifico.net,,,Los Angeles,1,,+1-323-262-0203,mexican,,none,,,,
+,,,La Poubelle Bistro & Bar,,lapoubellebistro.com,http://www.lapoubellebistro.com/,,,Los Angeles,1,info@lapoubellebistro.com,+1 323 465 0807,french,info@lapoubellebistro.com,osm,,,,
+,,,Maccheroni Republic,,maccheronirepublic.com,https://www.maccheronirepublic.com/,,,Los Angeles,1,,,pasta,,none,,,,
+,,,Hill Grill,,hillgrilldtla.com,http://hillgrilldtla.com/,,,Los Angeles,1,,+1-213-536-5779,american;burger;mexican;sandwich;breakfast;lunch;fast_food;salad,,none,,,,
+,,,Baracoa Cuban Cafe,,baracoacubancafe.net,https://baracoacubancafe.net,,,Los Angeles,1,,+1-323-665-9590,chicken;spanish;steak_house,,none,DoorDash,low,"ss=""image_wrapper""><a href=""https://www.doordash.com/store/baracoa-cuban-cafe-",DoorDash|Grubhub
+,,,Habitat Coffee,,habitatcoffeela.com,https://www.habitatcoffeela.com/,,,Los Angeles,1,,+1-323-739-0222,coffee_shop,info@habitatcoffeela.com,business,ChowNow,low,"> <a href=""https://ordering.chownow.com/order/22669/locatio",ChowNow
+,,,Highly Likely,,itshighlylikely.com,https://www.itshighlylikely.com,,,Los Angeles,1,,+1-310-622-4550,coffee_shop;international;sandwich;tea,hello@itshighlylikely.com,business,Toast,high,"iv></div></div></a><a href=""https://www.toasttab.com/highleylikelyhp/gif",Toast|DoorDash
+,,,Somos Oaxaca,,somosoaxaca.com,https://somosoaxaca.com/,,,Los Angeles,1,somosoaxacala@gmail.com,+1 323-998-0339,mexican,somosoaxacala@gmail.com,osm,,,,
+,,,Collins Fish Market,,collinsfishmarket.com,https://collinsfishmarket.com,,,Los Angeles,1,,+1-323-732-6155,fish_and_chips,,none,ChowNow,low,"teractive=""true"" href=""https://ordering.chownow.com/order/11449/locatio",ChowNow
+,,,CaCao Mexicatessen,,cacaodeli.com,https://www.cacaodeli.com/,,,Los Angeles,1,,+1-323-478-2791,mexican,,none,ChowNow,low,"stid=""linkElement"" href=""https://direct.chownow.com/order/27458/locatio",ChowNow
+,,,The Den On Sunset,,thedenonsunset.com,https://www.thedenonsunset.com/,,,Los Angeles,1,Info@thedenonsunset.com,+1-323-656-0336,american,Info@thedenonsunset.com,osm,BentoBox,low,"=""og:image"" content=""https://assets-cdn.getbento.com/static/bento_fronte",BentoBox
+,,,Saddle Ranch,,thesaddleranch.com,http://www.thesaddleranch.com/sunset.html,,,Los Angeles,1,,+1-323-656-2007,american,,none,,,,
+,,,Edmondson Faculty Center,,theedmondson.com,https://www.theedmondson.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Pink Taco,,pinktaco.com,https://www.pinktaco.com/,,,Los Angeles,1,,+1-323-380-7474,mexican,,none,Olo,low,"> <a href=""https://pinktaco.olo.com/"" class=""border bor",Olo
+,,,Cemitas Poblanas Juquilita,,cemitaspoblanasjuquilita.com,https://www.cemitaspoblanasjuquilita.com/,,,Los Angeles,1,,+1-323-261-0390,mexican,,none,,,,
+,,,The Witch's Cottage,,witchscottage.com,https://www.witchscottage.com/,,,Los Angeles,1,friends@witchscottage.com,+1-818-233-0366,coffee_shop;american,friends@witchscottage.com,osm,,,,
+,,,Tip Top,,tiptophamburgers.com,https://www.tiptophamburgers.com/,,,Los Angeles,1,henrik@tiptophamburgers.com,+1-818-894-3835,breakfast;burger;sandwich,henrik@tiptophamburgers.com,osm,,,,
+,,,The Odyssey,,theodysseyrestaurant.com,https://www.theodysseyrestaurant.com,,,Los Angeles,1,,+1-818-366-6444,,,none,,,,
+,,,King's Burgers / Got Sushi,,kingsgotsushi.com,https://www.kingsgotsushi.com,,,Los Angeles,1,,+1 818-885-6456,sushi;burger,kingsgotsushi@gmail.com,freemail,ChowNow,low,"-cta-mobile-btn"" href=""https://ordering.chownow.com/order/18958/locatio",ChowNow
+,,,The Bear Pit,,bearpitbbq.com,https://bearpitbbq.com/,,,Los Angeles,1,info@bearpitbbq.com,+1-818-365-2500,barbecue,info@bearpitbbq.com,osm,Grubhub,low,"ll_banner_section""><a href=""https://www.grubhub.com/restaurant/the-bear-pit-10825-",Grubhub
+,,,BURGER 3000 | SMASH BURGER,,burger3000.com,https://burger3000.com,,,Los Angeles,1,,,burger,,none,,,,
+,,,Prose Kitchen & Bar,,eatatprose.com,https://eatatprose.com/,,,Los Angeles,1,,+1-747-300-3152,,www.eatatprose.com,owner_direct,Toast,high,<link rel='dns-prefetch' href='//order.toasttab.com' /> <link rel='dns-,Toast
+,,,Lal Mirch,,lalmirch.com,http://www.lalmirch.com/,,,Los Angeles,1,,+1-818-980-2273,indian,,none,UberEats,low,"padding: 10px 40px;"" href=""https://www.ubereats.com/store/lal-mirch-indian-re",UberEats
+,,,El Mestizo,,eatmestizo.com,https://www.eatmestizo.com/,,,Los Angeles,1,,+1-818-893-8896,salvadoran;mexican,info@eatmestizo.com,business,,,,
+,,,El Tejano,,eltejanotexmex.com,https://www.eltejanotexmex.com/,,,Los Angeles,1,,,mexican,info@eltejanotexmex.com,business,Grubhub,low,"al""> <a href=""https://www.grubhub.com/restaurant/el-tejano-11122-w-m",Grubhub
+,,,Casa Vega,,casavega.com,https://www.casavega.com,,,Los Angeles,1,,+1 818 788 4868,mexican,1956@casavega.com,owner_direct,Toast,high,"</a><a href=""https://www.toasttab.com/local/order/casa-ve",Toast|UberEats
+,,,Yellow House,,yellowhousela.com,https://www.yellowhousela.com/,,,Los Angeles,1,sip@yellowhousela.com,+1-818-421-9856,dessert,sip@yellowhousela.com,osm,,,,
+,,,Falafel Palace,,falafel-palace.square.site,https://falafel-palace.square.site/,,,Los Angeles,1,,+1-818-993-0734,mediterranean,,none,Square,high,"og:url"" content=""https://falafel-palace.square.site"" /> <meta p",Square|ChowNow
+,,,Makenna Koffee Company,,makennakoffee.com,https://www.makennakoffee.com/,,,Los Angeles,1,,,coffee_shop,community@makennakoffee.com,owner_direct,,,,
+,,,Mucho Mas,,muchomas.us,https://muchomas.us/,,,Los Angeles,1,,+1-818-980-0300,mexican,,none,,,,
+,,,Blue Dog Beer Tavern,,bluedogbeertavern.com,http://www.bluedogbeertavern.com/,,,Los Angeles,1,,+1-818-990-2583,american;gastropub,,none,,,,
+,,,Panzanella Ristorante,,panzanellaristorantebar.com,https://www.panzanellaristorantebar.com/,,,Los Angeles,1,,+1-818-784-4400,italian,events@panzanellaristorantebar.com,business,,,,
+,,,Tipple & Brine;Dalton's Salon;Tipple & Brine,,tippleandbrine.com,https://www.tippleandbrine.com/,,,Los Angeles,1,,+1-818-528-2550; +1-818-995-4029,seafood,,none,,,,
+,,,Anajak Thai,,anajakthai.com,https://www.anajakthai.com/,,,Los Angeles,1,,+1 818 501 4201,thai,res@anajakthai.com,owner_direct,Square,high,"-2341""><a target=""_blank"" href=""https://squareup.com/gift/ML1AKYJZ93M2E/",Square
+,,,Fish Dish,,fishdishgrill.com,https://www.fishdishgrill.com/,,,Los Angeles,1,,+1 818 986 2799,seafood,,none,,,,
+,,,MidiCi Neapolitan Pizza,,mymidici.com,https://mymidici.com/stores/california/sherman-oaks/sherman-oaks/,,,Los Angeles,1,,+1-818-788-2178,pizza,,none,DoorDash,low,"<a href=""https://order.online/store/MidiCiTheNeap",DoorDash
+,,,RockSugar Southeast Asian Kitchen,,locations.rocksugarkitchen.com,http://locations.rocksugarkitchen.com/ca/los-angeles/1/,,,Los Angeles,1,,+1-310-552-9988,asian,,none,,,,
+,,,Toscanova Century City,,toscanova.com,https://www.toscanova.com/centurycity/index.html,,,Los Angeles,1,toscanovarestaurant@gmail.com,+1-310-551-0499,italian,toscanovarestaurant@gmail.com,osm,DoorDash,low,"a class=""custom-temp-btn"" href=""https://order.online/business/toscanova-",DoorDash
+,,,Javier's Finest Foods,,javiers-cantina.com,http://javiers-cantina.com/#!/page_CENTURYCITY,,,Los Angeles,1,,+1-424-313-8143,mexican,,none,,,,
+,,,Dragon King,,canogaparkdragonking.com,https://www.canogaparkdragonking.com/,,,Los Angeles,1,,+1-818-887-7682,chinese,,none,,,,
+,,,El Zarape Kitchen,,elzarapekitchen.com,https://elzarapekitchen.com/,,,Los Angeles,1,onecimomendez@gmail.com,+1-323-741-0465,mexican,onecimomendez@gmail.com,osm,,,,
+,,,Buono's Pizzeria,,buonospizza.com,https://buonospizza.com/,,,Los Angeles,1,,+1-310-547-0655,pizza;italian,,none,Toast,high,"om menu-item-84""><a href=""https://order.toasttab.com/online/buono-s-auth",Toast
+,,,The Red Chickz,,theredchickz.com,https://theredchickz.com/,,,Los Angeles,1,,+1 213-800-1835,chicken,,none,,,,
+,,,Dave's Hot Chichen,,daveshotchicken.com,https://www.daveshotchicken.com/,,,Los Angeles,1,,+1-323-413-2322,chicken,,none,,,,
+,,,Panadería El Carbonero,,el-carbonero-bakery.edan.io,https://el-carbonero-bakery.edan.io/,,,Los Angeles,1,,+1-818-830-1386,salvadoran,,none,,,,
+,,,Joyce's,,joycescoffeeshop.com,https://joycescoffeeshop.com/,,,Los Angeles,1,,+1-818-885-8818,american;waffle;pie;coffee_shop;breakfast;pancake,joycecoffeeshop@gmail.com,freemail,,,,
+,,,Aromas Coffee,,aromascoffeeco.com,https://www.aromascoffeeco.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Zaatar N' More,,zaatarnmore.com,https://www.zaatarnmore.com,,,Los Angeles,1,info@zaatarnmore.com,+1 818-280-3358,lebanese;pizza,info@zaatarnmore.com,osm,Clover,high,"-testid=""linkElement"" href=""https://www.clover.com/online-ordering/zaa",Clover|DoorDash|UberEats|Grubhub|Wix ordering
+,,,Natalie Peruvian Seafood,,natalieperuvianla.com,https://natalieperuvianla.com/,,,Los Angeles,1,,+1 323-463-8340,seafood,,none,,,,
+,,,Torung,,torungrestaurant.com,http://www.torungrestaurant.com/,,,Los Angeles,1,,+1-323-464-2750,thai,,none,DoorDash,low,"ecoration: underline"" href=""https://www.doordash.com/store/torung-los-angeles-",DoorDash|Grubhub
+,,,Chuan Chim,,chuanchim.eat24hour.com,https://chuanchim.eat24hour.com/,,,Los Angeles,1,,+1 323-462-6221,thai,,none,,,,
+,,,USA Donuts,,usadonuts1988.square.site,https://usadonuts1988.square.site/,,,Los Angeles,1,,+1-818-786-4252,donut,usadonuts2021@gmail.com,freemail,Square,high,"""og:url"" content=""https://usadonuts1988.square.site"" /> <meta p",Square
+,,,Lure Fish House,,lurefishhouse.com,https://www.lurefishhouse.com/location/lure-fish-house-porter-ranch/,,,Los Angeles,1,,+1-818-649-9523,seafood,,none,Toast,high,"<li> <a href=""https://order.toasttab.com/online/lush-fish-ho",Toast|BentoBox
+,,,California Donuts,,cadonuts.com,https://cadonuts.com/,,,Los Angeles,1,hello@cadonuts.com,+1 213 385-3318,donut,hello@cadonuts.com,osm,,,,
+,,,Cabinet Espresso Bar,,cabinet-espresso.com,https://cabinet-espresso.com/,,,Los Angeles,1,,,,,none,,,,
+,,,Casa de Nati,,casadenati.com,https://www.casadenati.com/,,,Los Angeles,1,,+1-818-810-6440,mexican;american;breakfast;pancake;waffle;burger;salad;sandwich;dessert;coffee_shop,,none,Clover,high,"--external""> <a href=""https://www.clover.com/online-ordering/cas",Clover
+,,,Furn Saj Bakery & Restaurant,,furnsaj.com,https://www.furnsaj.com/,,,Los Angeles,1,,+1 818 368 4000,mediterranean;lebanese,,none,,,,
+,,,Juice Barrel,,rawjuicebarrel.com,https://rawjuicebarrel.com/,,,Los Angeles,1,,,juice,,none,,,,
+,,,Colburn Café,,colburnschool.edu,https://colburnschool.edu/on-campus/colburn-cafe/,,,Los Angeles,1,,,,hr@colburnschool.edu,business,DoorDash,low,"black spacing-margin"" href=""https://www.doordash.com/store/the-colburn-school-",DoorDash
+,,,Panini Kabob Grill,,paninikabobgrill.com,https://paninikabobgrill.com/locations/northridge/,,,Los Angeles,1,,+1-818-788-1620,mediterranean,info@paninikabobgrill.com,business,Olo,low,"m-58""><a href=""https://paninikabobgrill.olo.com/"">Order Now</a> <ul",Olo
+,,,House Roots Coffee,,houserootscoffee.com,https://houserootscoffee.com/,,,Los Angeles,1,,+1-323-487-1276,coffee_shop,,none,,,,

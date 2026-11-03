@@ -1,0 +1,1356 @@
+state,lat,lon,name,brand,brand_wikidata,amenity,website,housenumber,street,city,postcode
+DE,39.7873185,-75.6928933,Quinn's Cafe,,,cafe,https://quinnscafe.com,7288,Lancaster Pike,,
+DE,39.7872566,-75.6929523,Mexican Table Restaurant,,,restaurant,https://www.mexicantablerestaurant.com/,7288,Lancaster Pike,Hockessin,19707
+DE,39.6011377,-75.7463491,McGlynn's,,,restaurant,https://www.mcglynnspub.com,108,Peoples Plaza,Newark,19702
+DE,39.6563256,-75.6136287,Hooters,Hooters,Q1025921,restaurant,,194,South Dupont Highway,New Castle,19720
+DE,39.6917331,-75.581366,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_82286,1511,North Dupont Highway,New Castle,19720
+DE,39.6918913,-75.5811855,Pizza & Pasta Italian Restaurant,,,restaurant,,1505,North Dupont Highway,New Castle,19720
+DE,38.7162299,-75.0773411,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,,,,
+DE,38.7158688,-75.0761041,Gus & Gus,,,restaurant,,,,,
+DE,38.7155457,-75.0760408,Thrasher's French Fries,,,fast_food,,,,,
+DE,38.715979,-75.0774352,Cafe Papillon,,,restaurant,,,,,
+DE,38.7162718,-75.076995,Thrasher's French Fries,,,fast_food,,,,,
+DE,39.4423889,-75.7405475,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/middletown/802-kohl-ave/8709,802,Kohl Avenue,Middletown,19709-4703
+DE,39.7921646,-75.5460483,Le Shio,,,restaurant,https://www.leshio.com,2303,Concord Pike,Wilmington,19803
+DE,39.7924974,-75.5460908,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/de/wilmington/2311-concord-pike.html,2311,Concord Pike,Wilmington,19803
+DE,39.7910793,-75.5458818,Five Guys,Five Guys,Q1131810,fast_food,https://www.fiveguys.com/,2217,Concord Pike,Wilmington,19803
+DE,39.7909193,-75.5458541,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/wilmington/2209-concord-pike,2209,Concord Pike,Wilmington,19803
+DE,39.6867846,-75.6508844,Nan Xiang Soup Dumplings,,,restaurant,,,,,
+DE,39.7881674,-75.5453696,IHOP,IHOP,Q1185675,restaurant,https://restaurants.ihop.com/en-us/de/wilmington/breakfast-2001-concord-pike-3295,2001,Concord Pike,Wilmington,19803
+DE,39.6830037,-75.7340207,Bonchon Chicken,Bonchon Chicken,Q4941248,restaurant,,,,,
+DE,39.5481776,-75.7057889,Grain H2O,,,restaurant,https://h2o.grainathome.com,,,,
+DE,39.5550429,-75.6501522,The Country Store,,,pub,,,,,
+DE,39.5960865,-75.6764182,The Red Lion Inn,,,pub,,,,,
+DE,39.6326358,-75.6652476,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/3685/,1013,Governor's Place,Bear,19701
+DE,38.541082,-75.0719527,Grotto Pizza,Grotto Pizza,,restaurant,https://www.grottopizza.com/locations/bethany-beach/,793,Garfield Parkway,,
+DE,38.5386071,-75.0559986,Baja Beach House Grille,,,restaurant,https://www.bajabeachhouse.com/,109,Garfield Parkway,,
+DE,38.5380529,-75.0580597,Blue Crab,,,restaurant,https://bethanybluecrab.com/,210,Garfield Parkway,,19930
+DE,39.2804229,-75.5904709,Endzone Bar and Grill,,,pub,https://endzonebarandgrill.com/,235,Stadium Street,Smyrna,19977
+DE,39.6353031,-75.6608942,Teppanyaki Grill,,,restaurant,,209,Governor's Place,Bear,19701
+DE,39.6004812,-75.7493875,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/13120/safeway-newark-4030-2400-peoples-plaza-newark-de-197025700-us,2400,Peoples Plaza,Newark,
+DE,39.1187434,-75.5107916,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/dover/1151-east-lebanon-road,1151,East Lebanon Road,Dover,19901
+DE,39.6318978,-75.6546708,El Tapatio,,,restaurant,,,,,
+DE,39.6320059,-75.6544763,Marino's Pizzeria,,,restaurant,,515,Eden Circle,Bear,19701
+DE,39.6414994,-75.6247011,Asian House,,,restaurant,,,,,
+DE,39.6198203,-75.6417193,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/new-castle/906-s.-dupont-highway(bp)/343185,906,South Dupont Highway,New Castle,19720
+DE,39.690831,-75.6603276,La Tonalteca,,,restaurant,https://latonalteca.com/restaurant/christiana,1237,Churchmans Road,Newark,19713
+DE,39.6909,-75.6607429,Potstickers,,,restaurant,https://potstickersasiangrill.com,1247,New Churchmans Road,Newark,19713
+DE,38.612844,-75.071959,Hammerhead's Dockside,,,restaurant,,39415,Inlet Road,,
+DE,38.4628618,-75.0524248,Jimmy's Kitchen,,,restaurant,,1300,Coastal Highway,Fenwick Island,
+DE,38.4525725,-75.0525569,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/fenwick-island/40055-lighthouse-rd/343921,40055,Lighthouse Road,Fenwick Island,19944
+DE,38.4699039,-75.1140109,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/6354/harris-teeter-selbyville-327-31221-americana-parkway-selbyville-de-199753785-us,31221,Americana Parkway,Selbyville,19975
+DE,38.7163594,-75.0762771,The Ice Cream Store,,,ice_cream,http://www.rehobothbeachicecream.com/,6,Rehoboth Avenue,,19971
+DE,38.71694,-75.0763746,Kohr Brothers,,,restaurant,,5,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7169429,-75.0764276,Thrasher's French Fries,,,fast_food,,,,,
+DE,38.7173247,-75.0763056,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,15,North Boardwalk,Rehoboth Beach,19971
+DE,38.7161588,-75.0761875,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,17,North Boardwalk,Rehoboth Beach,19971
+DE,39.7464075,-75.547536,Le Cavalier,,,restaurant,https://www.lecavalierde.com,42,West 11th Street,,
+DE,39.6098168,-75.7090905,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/bear/1923-pulaski-hwy/339893,1923,Pulaski Highway,Bear,19701
+DE,38.7160216,-75.0862642,The Cultured Pearl,,,bar,,,,,
+DE,39.6893261,-75.7480074,Timothy's,,,restaurant,,,,,
+DE,39.6899526,-75.6588113,McLaren's Irish Pub,,,pub,,1119,Churchmans Road,Newark,19713
+DE,39.6901232,-75.6586066,Hot Spot Pizza & Restaurant,,,restaurant,,,,,
+DE,39.7429424,-75.5486601,Kampo Garden,,,fast_food,https://mykampogarden.com/,723,North King Street,,19801
+DE,39.7440823,-75.5489836,Chelsea Tavern,,,bar,chelseatavern.com,821,North Market Street,,
+DE,39.7470049,-75.6114553,Dunkin' Donuts,Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/1702-faulkland-rd/335478,1702,Faulkland Road,Wilmington,19805
+DE,39.1827593,-75.5306954,Yukon Korean Barbecue & Sushi,,,restaurant,,,,,
+DE,39.1865348,-75.5343915,Chinatown Buffet,,,restaurant,,,,,
+DE,39.1867802,-75.5365427,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/dover/1141-n-dupont-hwy,1141,North Dupont Highway,Dover,19901
+DE,39.1892228,-75.5393834,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,https://www.jerseymikes.com/35002/dover-de,1211,North Dupont Highway,Dover,19901
+DE,39.1901246,-75.5401405,Savory Wings,,,restaurant,,,,,
+DE,39.1908895,-75.5390892,Chuck E. Cheese's,Chuck E. Cheese's,Q2438391,restaurant,,,,,
+DE,39.1976508,-75.5537814,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/dover/1710-n-dupont-highway,1710,North Dupont Highway,Dover,19901
+DE,39.1878701,-75.5414399,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/delaware-state-university,1200,North Dupont Highway,Dover,19901
+DE,38.5289383,-75.0573229,Bethany Boathouse,,,restaurant,https://bethanyboathouse.com/,39817,Hickman Plaza Road,,
+DE,38.5458275,-75.1065338,Hunan Royale Restaurant,,,restaurant,,,,,
+DE,38.5458165,-75.106591,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/millville/216-atlantic-avenue,216,Atlantic Avenue,Millville,19970
+DE,38.5454029,-75.1086617,Hooked Up Ale House & Raw Bar,,,pub,,,Town Center Drive,Millville,19967
+DE,38.5467119,-75.1083157,Fox's Pizza Restaurant Bar,,,restaurant,,,,,
+DE,38.5458495,-75.1064193,Fractured Prune,,,fast_food,,,,,
+DE,38.5403615,-75.0724355,Bethany Diner,,,restaurant,https://bethanydiner.com/,792,Garfield Parkway,Bethany Beach,19930
+DE,38.5400113,-75.0710543,CoCoLo Sushi,,,restaurant,https://cocolosushi.com,776,Garfield Parkway,Bethany Beach,19930
+DE,38.5229042,-75.0559058,Moe's Deli,,,fast_food,https://www.moesdeli.net/,33260,Coastal Highway,Bethany Beach,19930
+DE,38.523007,-75.0559085,China Express,,,restaurant,,33260,Coastal Highway,Bethany Beach,19930
+DE,38.540262,-75.057283,Sedona,,,restaurant,,,,,
+DE,38.5104651,-75.0552373,Grotto Pizza,,,restaurant,,,,,
+DE,38.5400038,-75.0572595,Pie,,,restaurant,https://bethanypie.com,120,Central Boulevard,Bethany Beach,19930
+DE,38.5489962,-75.1206724,Al Casapulla's,,,restaurant,,,,,
+DE,38.5407768,-75.0713144,Off the Hook,,,restaurant,https://www.offthehookbethany.com/,769,Garfield Parkway,,19930
+DE,38.5407496,-75.071156,Rita's,,,ice_cream,https://www.ritasfranchises.com/stores/store.cfm/Bethany%20Beach-19930/store/4166,765,Garfield Parkway,,
+DE,38.710759,-75.0988897,Big Fish Grill,,,restaurant,https://bigfishgrill.com/,20298,Coastal Highway,Rehoboth Beach,19971
+DE,38.733405,-75.1373218,Pickled Pig Pub,,,restaurant,,,,,
+DE,38.7479207,-75.1683252,Bangkok Thai Cuisine,,,restaurant,,,,,
+DE,38.5381783,-75.0550365,Zoca,,,restaurant,https://zoca.restaurant,98,Garfield Parkway,Bethany Beach,19930
+DE,38.5381988,-75.0555808,Surf's Up Pizza,,,restaurant,,100,Garfield Parkway,Bethany Beach,19930
+DE,38.5387361,-75.0545191,Mango's,,,restaurant,https://mangosbethany.com,97,Garfield Parkway,Bethany Beach,19930
+DE,38.5386399,-75.055397,Kohr Bros.,,,ice_cream,http://www.kohrbros.com/,101,Garfield Parkway,Bethany Beach,19930
+DE,38.5382133,-75.0553397,D.B.'s Fries,,,fast_food,https://dbfries.com/,100,Garfield Parkway,,19930
+DE,39.6019665,-75.7478152,La Piazza Di Caruso,,,restaurant,,830,Peoples Plaza,,
+DE,39.4653581,-75.7221668,Middletown Family Restaurant and Diner,,,restaurant,http://middletowndiner.com/,5240,Summit Bridge Road,Middletown,19709
+DE,39.5795521,-75.5878104,Dolly Spanker's,,,restaurant,https://www.dollyspankers.com/,30,Clinton Street,Delaware City,
+DE,38.7105767,-75.0983989,Arena's Cafe,,,restaurant,,20212,Coastal Highway,Rehoboth Beach,19971
+DE,38.5386015,-75.0561976,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/111-garfield-parkway,111,Garfield Parkway,Bethany Beach,19930
+DE,39.6830186,-75.7518869,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,https://www.grottopizza.com/locations/newark,45,East Main Street,Newark,19711
+DE,38.7159805,-75.076105,Starkey's,,,ice_cream,,,,,
+DE,39.3047144,-75.6085374,Trevi Restaurant,,,restaurant,,53,East Glenwood Avenue,Smyrna,19977
+DE,39.3038759,-75.6093452,Bridgeway Restaurant,,,restaurant,,,,,
+DE,39.6837566,-75.745725,Sante Fe,,,restaurant,https://www.santafemexicangrill.com,190,East Main Street,Newark,19711
+DE,39.6837365,-75.7459183,Freddy's,Freddy's,Q5496837,fast_food,,,,,
+DE,39.4489935,-75.7236176,Manhattan Bagel,Manhattan Bagel,Q64517333,fast_food,https://www.manhattanbagel.com/locations/middletown/,400,West Main Street,Middletown,19709
+DE,39.4496687,-75.7257044,Bruster's Ice Cream,Bruster's Ice Cream,Q4979810,ice_cream,https://brusters.com/locations/middletown/211,465,West Main Street,Middletown,19709
+DE,39.6682847,-75.6955265,Oasis Shawarma,,,restaurant,,,,,
+DE,39.6681441,-75.6954961,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/newark/20-salem-village-square,20,Salem Village Square,Newark,19713
+DE,39.6787585,-75.6510501,The Cheesecake Factory,The Cheesecake Factory,Q1045842,restaurant,https://locations.thecheesecakefactory.com/de/newark-151/,350,Christiana Mall,Newark,19702
+DE,39.7747183,-75.7106413,La Tonalteca,,,restaurant,https://latonalteca.com/restaurant/hockessin/,700,Lantana Drive,Hockessin,19707
+DE,39.7761768,-75.7110852,Redfire Grill Steakhouse,,,restaurant,https://www.redfiregrill.net,400,Lantana Drive,Hockessin,19707
+DE,39.7727405,-75.7102922,Capriotti's,Capriotti's,Q5036283,fast_food,https://capriottis.com/location/lantana-drive-390888,120,Lantana Drive,Hockessin,19707
+DE,39.772957,-75.7097399,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/136-lantana-dr,136,Lantana Drive,Hockessin,19707
+DE,39.7473801,-75.6985334,Tyler's,,,restaurant,,,,,
+DE,39.7468675,-75.6989618,Brew HaHa!,,,cafe,,,,,
+DE,39.746841,-75.6990278,"El Diablo Burritos, Pike Creek",,,restaurant,https://www.eldiabloburritos.com/,5329A,Limestone Road,Wilmington,19808
+DE,39.747088,-75.6986435,Piree's Piri Piri Grill,,,restaurant,,,,,
+DE,39.7428472,-75.6923114,Purebread Deli,,,restaurant,https://purebreaddeli.com,4801,Limestone Road,,
+DE,39.742888,-75.6923887,Anthony's Coal Fired Pizza,,,restaurant,,,,,
+DE,39.7430018,-75.692603,Famous Mike's Tavern,,,bar,,,,,
+DE,38.7154959,-75.076023,Baja Bob's,,,restaurant,,,,,
+DE,38.7154478,-75.076019,Above The Dunes,,,restaurant,,,,,
+DE,38.7154059,-75.0760136,Kohr Bros Frozen Custard,,,fast_food,,,,,
+DE,38.7158496,-75.0763046,Zogg's Raw Bar & Grill,,,bar,,,,,
+DE,38.7169211,-75.0765273,Louie's Pizza,,,fast_food,,,,,
+DE,38.7004201,-75.4027761,Pizza King,,,restaurant,,401,College Park Lane,Georgetown,19947
+DE,38.6790847,-75.3953383,Pizza Palace,,,restaurant,,3,Georgetown Plaza,Georgetown,19947
+DE,39.8166043,-75.50717,Stanley's Tavern,,,bar,https://stanleys-tavern.com,2038,Foulk Road,Wilmington,19810
+DE,39.7184436,-75.7104403,CPs Pub,,,bar,https://www.instagram.com/cpspubde/,5,Polly Drummond Shopping Center,Newark,19711
+DE,39.7188336,-75.7108064,McGlynn's Pub,,,pub,,,,,
+DE,39.7189935,-75.7108292,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/newark/266-polly-drummond-hill-road,266,Polly Drummond Hill Road,Newark,19711
+DE,39.7190636,-75.7108386,Mee Garden,,,restaurant,,,,,
+DE,39.7195369,-75.7108319,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/16-b-polly-drummond-hill-rd/342145,16,Polly Drummond Hill Road,Newark,19711
+DE,39.6680691,-75.6665811,Red Robin,Red Robin,Q7304886,restaurant,https://locations.redrobin.com/de/newark/657/,101,West Main Street,Newark,19702
+DE,39.7400234,-75.5508171,DH4 Restaurant,,,restaurant,http://dh4restaurant.com,10,East 4th Street,Wilmington,19801
+DE,38.7165086,-75.1121448,Fork + Flask at Nage,,,restaurant,,19730,Coastal Highway,Rehoboth Beach,19971
+DE,38.7160198,-75.0797499,Cilantro Cocina de Mexico,,,restaurant,,,,,
+DE,38.7479381,-75.1680929,Pats Pizzeria,,,restaurant,https://patspizzeria.com/,,,,
+DE,38.7476075,-75.1605707,Domino's,Domino's,Q839466,fast_food,https://www.dominos.com/en/,17884,Coastal Highway,Lewes,19958
+DE,38.7400263,-75.1470089,Go Brit! Fish and Chips,,,restaurant,https://gobrit.com/,18388,Coastal Highway,Lewes,19958
+DE,39.7727846,-75.713857,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1006764/hockessin-6280-limestone-rd-unite-1-hockessin-de-197079738-u,6280,Limestone Road,Hockessin,19707
+DE,38.7173735,-75.0802431,Lori's Cafe,,,restaurant,,39,Baltimore Avenue,,
+DE,38.5100483,-75.0552464,Milk & Honey,,,restaurant,,,,,
+DE,38.5100168,-75.0552423,Misaki Sushi,,,restaurant,,,,,
+DE,38.7758277,-75.1400252,Olive & Oats by Azafran,,,cafe,,113,Market Street,Lewes,
+DE,38.5764265,-75.289254,Pizza King Millsboro,,,restaurant,,28632,Dupont Boulevard,Millsboro,19966
+DE,38.458448,-75.2319396,Murphy's Bar & Grill,,,bar,,38223,Dupont Boulevard,Selbyville,19975
+DE,38.4595253,-75.2320158,Chinatown Express,,,restaurant,,38223,Dupont Boulevard,Selbyville,19975
+DE,38.4545727,-75.0517371,Matteo's Salsa Loco,,,restaurant,,305,Coastal Highway,Fenwick Island,19944
+DE,38.4539088,-75.051779,Ocean Side Sub Shop & Pizzeria,,,restaurant,,205,Coastal Highway,Fenwick Island,19944
+DE,38.4523426,-75.0518205,Kohr Bros,,,ice_cream,,37077,Coastal Highway,Fenwick Island,19944
+DE,38.4518364,-75.0518666,Fishers Popcorn,,,restaurant,,37081,Coastal Highway,Fenwick Island,19944
+DE,38.4517241,-75.0518774,Grab & Go Taco,,,restaurant,,37081,Coastal Highway,Fenwick Island,19944
+DE,38.4524251,-75.0597281,High Stakes Bar & Grill,,,restaurant,,38993,Beacon Drive,Fenwick Island,19944
+DE,38.4649142,-75.086099,Fins Ale House & Raw Bar,,,restaurant,,37234,Lighthouse Road,Selbyville,19975
+DE,38.4529872,-75.0526728,Fenwick Crab House,,,restaurant,,100,Coastal Highway,Fenwick Island,19944
+DE,38.4533392,-75.0526604,Dirty Harry's,,,restaurant,,100,Coastal Highway,Fenwick Island,19944
+DE,38.4531923,-75.0526675,Surf's Edge Deli & Pizzeria,,,restaurant,,100,Coastal Highway,Fenwick Island,19944
+DE,38.4647557,-75.0854162,Countryside Cafe,,,restaurant,,37242,Lighthouse Road,Selbyville,19975
+DE,38.4647547,-75.0858322,Ken's Bayside Pizza & Subs,,,restaurant,,37236,Lighthouse Road,Selbyville,19975
+DE,39.618698,-75.6953345,Route 40 Diner,,,restaurant,http://www.route40diner.com,1705,Pulaski Highway,,19701
+DE,38.5752666,-75.5667849,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/laurel/30182-sussex-hwy-unit-3,30182,Sussex Highway,Laurel,19956
+DE,38.5751988,-75.5667389,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/laurel/30182-sussex-hwy,30182,Sussex Highway,Laurel,19956
+DE,38.573066,-75.5661376,Panda & Tokyo,,,restaurant,,30214,Sussex Highway,Laurel,19956
+DE,38.5737512,-75.5665754,Brothers Pizza,,,restaurant,,30214,Sussex Highway,Laurel,19956
+DE,38.6643935,-75.5955877,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,,22850,Sussex Highway,Seaford,19973
+DE,38.6646635,-75.5955613,Gordy's Pub,,,pub,,22844,Sussex Highway,Seaford,19973
+DE,38.6651729,-75.5941589,Little Caesars,Little Caesars,Q1393809,fast_food,,22802,Sussex Highway,Seaford,19973
+DE,38.7003493,-75.403159,China Wok,China Wok,Q5766542,fast_food,,401,College Park Lane,Georgetown,19947
+DE,38.7038252,-75.403589,Bella Capri Restaurant & Grill,,,restaurant,,6,College Park Lane,Georgetown,19947
+DE,38.7039209,-75.4030278,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/georgetown/6-college-park-lane,6,College Park Lane,Georgetown,19947
+DE,38.4568993,-75.555841,Gordys Pub,,,pub,,38627,Benro Drive,Delmar,19940
+DE,39.1620956,-75.512827,Where Pigs Fly BBQ,,,restaurant,,,,,
+DE,38.6259078,-75.1946054,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/millsboro/26396-bay-farm-rd,26396,Bay Farm Road,Millsboro,19966
+DE,38.6243278,-75.1966281,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/millsboro/26506-victoria's-landing-road,26506,Victorias Landing Road,Millsboro,19966
+DE,38.624133,-75.1967288,Plaza Mexico Restaurant,,,restaurant,,26506,Victorias Landing Road,Millsboro,19966
+DE,39.6386812,-75.6514408,Romas Pizza,,,fast_food,,,,,
+DE,39.7370756,-75.5548569,Bank’s Seafood Kitchen,,,restaurant,https://www.banksseafoodkitchen.com,101,South Market Street,Wilmington,19801
+DE,39.7371045,-75.5572226,Docklands Riverfront,,,restaurant,https://docklandsriverfront.com,110,South West Street,Wilmington,19801
+DE,39.7426206,-75.5500102,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1015974/n-market-st-w-7th-st-627-market-st-wilmington-de-19801-us,627,Market Street,Wilmington,19801
+DE,39.74062,-75.5513567,Dragon Cuisine,,,restaurant,https://www.dragoncuisinewilmington.com,401,North Market Street,Wilmington,19801
+DE,39.7397899,-75.5519226,Milk & Honey,,,cafe,https://milkandhoneycoffeehouses.com/,239,North Market Street,Wilmington,19801
+DE,39.6831134,-75.7462265,Ramen Kumamoto,,,restaurant,https://ramenkumamoto.com,165,East Main Street,Newark,19711
+DE,39.6833475,-75.7478758,The Original Hot Bagels,,,restaurant,https://www.theoriginalhotbagels.com,131,East Main Street,Newark,19711
+DE,39.7403248,-75.6915282,Tropical Smoothie Cafe,,,cafe,https://locations.tropicalsmoothiecafe.com/de/wilmington/4742-limestone-road,4742,Limestone Road,,
+DE,39.7405351,-75.6918084,Valle Cucina Italian Steakhouse,,,restaurant,https://vallecucina.com,4752,Limestone Road,,
+DE,38.4589374,-75.2340858,Doyles Family Diner,,,restaurant,,,,,
+DE,39.1020788,-75.5433997,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/camden/4080-dupont-hwy/339437,4080,South Dupont Highway,Camden,19934
+DE,39.1026574,-75.5431207,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/camden-town-center,4044,South Dupont Highway,Camden,19934
+DE,39.1016458,-75.5435767,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/camden/4110-s.-dupont-hwy.-98044,4110,South Dupont Highway,Camden,19934
+DE,39.1008819,-75.543861,KFC/Taco Bell,,,fast_food,https://locations.tacobell.com/de/camden/344-walmart-drive.html,344,Walmart Drive,Camden,19934
+DE,39.1002179,-75.5441936,Bob Evans,Bob Evans,Q4932386,restaurant,,4574,South Dupont Highway,Camden,19934
+DE,39.4156856,-75.6407904,Odessa National Club House,,,restaurant,,1131,Fieldsboro Road,Townsend,19734
+DE,39.6846606,-75.7433811,Friendship BBQ,,,restaurant,,230,East Main Street,Newark,19711
+DE,39.6845571,-75.7442545,Rita's Italian Ice,Rita's Italian Ice,Q7336456,ice_cream,https://www.ritasice.com/location/ritas-of-newark-de,600,Newark Shopping Center,Newark,19711
+DE,39.6849692,-75.7443397,Poke Bros.,Poke Bros.,Q113640421,fast_food,,,,Newark,19711
+DE,39.6848502,-75.7442921,No. 1 Chinese Takeout,,,restaurant,,616,Newark Shopping Center,Newark,19711
+DE,39.6853274,-75.7444958,Big Z Pizza,,,restaurant,https://bigzpizzanewarkde.com,230,East Main Street,Newark,19711
+DE,39.6852629,-75.7444646,Longbao Noodles Express,,,restaurant,,626,Newark Shopping Center,Newark,19711
+DE,39.6847503,-75.7433949,Kung Fu Hot Pot,,,restaurant,,230,East Main Street,Newark,19711
+DE,39.6851066,-75.7434197,Cafe 67,,,restaurant,https://www.newark.coop,209,Newark Shopping Center,Newark,
+DE,39.6836132,-75.7445902,PoBu,,,restaurant,https://www.pobunewark.com,215,East Main Street,Newark,19711
+DE,39.683563,-75.7451259,Banh Mi Boy,,,restaurant,https://banhmiboyde.com,209,East Main Street,Newark,19711
+DE,39.6841681,-75.7459277,Hot Bagels Cafe,,,restaurant,,17,North Chapel Street,Newark,19711
+DE,39.6835097,-75.7457731,Sinclair's Cafe,,,restaurant,,177,East Main Street,Newark,19711
+DE,39.6837346,-75.7461553,Oishii Ocean,,,restaurant,https://www.oishiiocean.com,170,East Main Street,Newark,19711
+DE,39.6837093,-75.7462925,2SPizza,,,restaurant,https://2spizza.com,168,East Main Street,Newark,19711
+DE,39.683522,-75.7455948,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19711-7900/newark/181-e-main-st,181,East Main Street,Newark,19711-7900
+DE,39.6835009,-75.7459098,Ali Baba,,,restaurant,,175,East Main Street,Newark,19711
+DE,39.6834454,-75.7465077,Yogurt City,,,ice_cream,,157,East Main Street,Newark,19711
+DE,39.6834363,-75.7466048,Red Bowl,,,restaurant,https://www.redbowlnewark.com,153,East Main Street,Newark,19711
+DE,39.6833753,-75.7473696,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/15753/university-of-delaware-141-east-main-street-newark-de-197117559-us,141,East Main Street,Newark,19711
+DE,39.6833737,-75.7475655,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/137-e-main-st,137,East Main Street,Newark,19711
+DE,39.6833676,-75.7477946,Mochinut,Mochinut,Q112757409,fast_food,,133,East Main Street,Newark,19711
+DE,39.6835907,-75.747674,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/newark/136-e-main-st,136,East Main Street,Newark,19711
+DE,39.6836003,-75.7480375,Home Grown Cafe,,,restaurant,https://www.homegrowncafe.com/,126,East Main Street,Newark,19711
+DE,39.6833436,-75.7479761,Roots Natural Kitchen,,,restaurant,https://www.rootsnaturalkitchen.com/address/newark-delaware,129,East Main Street,Newark,19711
+DE,39.6833183,-75.7481794,El Diablo Burritos,,,restaurant,https://www.eldiabloburritos.com,127,East Main Street,Newark,19711
+DE,39.6832882,-75.7482771,Taverna Rustic Italian,,,restaurant,https://www.tavernapdg.com/location/taverna-main-street,121,East Main Street,Newark,19711
+DE,39.6832557,-75.7485376,322 BBQ,,,restaurant,https://322bbq.com/,115,East Main Street,Newark,19711
+DE,39.6832036,-75.7495186,Kung Fu Tea,Kung Fu Tea,Q66023886,cafe,https://www.kungfutea.com,93,East Main Street,Newark,19711
+DE,39.683388,-75.7499126,Caffe Gelato,,,restaurant,https://www.caffegelato.net,90,East Main Street,Newark,19711
+DE,39.6833802,-75.7503009,Peach Blossom Eatery,,,cafe,https://www.peachblossomeatery.com,76,East Main Street,Newark,19711
+DE,39.6833577,-75.7504433,Comma Cafe,,,cafe,https://comma-cafe.square.site/,74,East Main Street,Newark,19711
+DE,39.6833476,-75.7505917,Indian Sizzler,,,restaurant,https://www.indiansizzlernewark.com/location.aspx,72,East Main Street,Newark,19711
+DE,39.6833168,-75.7511185,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/de/newark/58-e-main-st.html,58,East Main Street,Newark,19711
+DE,39.6830883,-75.7509794,Colorful Yun Nan,,,restaurant,https://newarkcolorfulyunnan.com,59,East Main Street,Newark,19711
+DE,39.6833072,-75.7512264,honeygrow,,,restaurant,https://www.honeygrow.com/location/newark/,58,East Main Street,Newark,19711
+DE,39.6830664,-75.7512845,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/51-e-main-st/339681,51,East Main Street,Newark,19711
+DE,39.6832551,-75.7517053,SNAP Custom Pizza,,,restaurant,https://www.snapcustompizza.com/location/newark/,44,East Main Street,Newark,19711
+DE,39.6832425,-75.7518207,M2O Burgers & Salads,,,restaurant,https://www.m2oburgers.com/location/m2o-burgers-and-salads-neward-de/,42,East Main Street,Newark,19711
+DE,39.6832228,-75.7520675,Newark Deli & Bagels,,,restaurant,https://www.newarkdeliandbagels.com,36,East Main Street,Newark,19711
+DE,39.6811244,-75.7576809,Bing's Bake & Brew,,,cafe,https://www.bingsbakeandbrew.com,57,South Main Street,Newark,19711
+DE,39.6812422,-75.7579709,Claymont Steak Shop,,,restaurant,https://claymontsteakshop.com,57,South Main Street,Newark,19711-4637
+DE,39.680626,-75.7591302,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,https://www.buffalowildwings.com/locations/us/de/newark/100-south-main-street/sports-bar-649,100,South Main Street,Newark,19711
+DE,39.6795287,-75.7604256,Little Teriyaki,,,restaurant,,136,South Main Street,Newark,19711
+DE,39.6764522,-75.7639394,Jake's Wayback Burgers,,,restaurant,https://waybackburgers.com/locations/delaware/newark-south-main-street,250,South Main Street,Newark,19711
+DE,39.6833356,-75.7480645,Oishii Sushi & Ramen,,,restaurant,,129,East Main Street,Newark,19711
+DE,39.6827529,-75.7475824,Little Goat Coffee Roasting Co.,,,cafe,https://www.littlegoatcoffeeroasting.com,16,Haines Street,Newark,19711
+DE,39.8253531,-75.4990788,Two Stones Pub,,,pub,https://twostonespub.com/wilmington,2502,Foulk Road,Wilmington,
+DE,39.7293903,-75.5617404,Timothy's,,,restaurant,https://riverfrontde.mytimothysrestaurants.com/,930,Justison Street,Wilmington,19801
+DE,39.7294847,-75.5617154,Drop Squad Kitchen,,,restaurant,https://dropsquadkitchen.com/,928,Justison Street,Wilmington,19801
+DE,39.7290865,-75.5618007,The Riverfront Asian Cuisine & Bar,,,restaurant,https://www.riverfrontde.com/,936,Justison Street,Wilmington,19801
+DE,39.7338737,-75.5602452,Taco Grande,,Q6208210,restaurant,https://tacogrande.com,600,South Justison Street,Wilmington,19801
+DE,39.7334166,-75.5605205,Iron Hill Brewery and Restaurant,,,pub,https://ironhillbrewery.us/our-locations/wilmington/,620,Justison Street,Wilmington,19801
+DE,39.7326684,-75.561062,Big Fish Grill,,,restaurant,https://bigfishriverfront.com/,720,Justison Street,Wilmington,19801
+DE,39.7364336,-75.5601552,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1010023/justison-st-harlan-blvd-329-justison-st-wilmington-de-19801-us,329,South Justison Street,Wilmington,19801
+DE,38.715892,-75.0790382,Freddie's Beach Bar and Restaurant,,,restaurant,,,,,
+DE,38.7156112,-75.0789813,Goolee's Grille,,,restaurant,,,,,
+DE,39.7119124,-75.5611242,Casablanca Moroccan Restaurant,,,restaurant,https://casablancade.com/,4010,North Dupont Highway,New Castle,19720
+DE,38.7160343,-75.0847548,Fins Fish House & Raw Bar,,,restaurant,https://www.finsrawbar.com/,243,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7152995,-75.111282,Yummy Tummy,,,fast_food,,,,,
+DE,38.7222058,-75.1203627,Wu’s Kitchen,,,restaurant,https://wuskitchendetogo.com/,19324,Lighthouse Plaza Boulevard,Rehoboth Beach,19971
+DE,38.7214942,-75.1196297,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19971/rehoboth/19330-lighthouse-plaza-blvd,19930,Lighthouse Plaza Boulevard,Rehoboth Beach,19971
+DE,38.7156643,-75.0834028,Summer House,,,restaurant,,,,,
+DE,38.7168801,-75.076832,Semra's Mediterranean Grill,,,restaurant,https://www.semrasmediterranean.com,,,,
+DE,39.7612837,-75.5217705,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/2313.html,4111,North Market Street,Wilmington,19802-2221
+DE,39.6330589,-75.6654462,Chinese Food,,,fast_food,,,,,
+DE,39.096038,-75.5462026,Cheddar's,Cheddar's,Q5089187,restaurant,,4590,South Dupont Highway,Dover,19901
+DE,39.0988207,-75.544953,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,,4568,South Dupont Highway,Camden,19934
+DE,39.4484673,-75.7305154,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,https://www.jerseymikes.com/35005/middletown-de,1004,Bunker Hill Road,Middletown,19709
+DE,39.4484098,-75.7305821,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1019191/westown-town-centre-1004-e-bunker-hill-road-middletown-de-197094702-us,1004,Bunker Hill Road,Middletown,19709
+DE,39.4485654,-75.7322271,The Green Turtle,,,restaurant,https://www.thegreeneturtle.com/location/middletown-de/,416,South Ridge Avenue,Middletown,19709
+DE,39.4510287,-75.7011393,Roma Pizza,,,restaurant,https://myromapizza.net/store/middletown/,401,East Main Street,Middletown,19709
+DE,39.4501657,-75.6979721,Salad Works,,,restaurant,https://restaurants.saladworks.com/de/middletown/494-e-main-st/,494,East Main Street,Middletown,19709
+DE,38.5385856,-75.0569724,Beach Break Bakrie & Cafe,,,cafe,https://beachbreakbakriecafe.t2-food.com,123,Garfield Parkway,Bethany Beach,19930
+DE,38.694935,-75.0748348,Woody’s Dewey Beach,,,bar,,,Coastal Highway,Dewey Beach,
+DE,38.5387482,-75.0543432,Boardwalk Fries,,,fast_food,,97,Garfield Parkway,Bethany Beach,19930
+DE,38.5387434,-75.0544065,Dickey's Frozen Custard,,,ice_cream,,97,Garfield Parkway,Bethany Beach,19930
+DE,38.7603166,-75.145065,Big Oyster Brewery,,,restaurant,https://www.bigoysterbrewery.com/,1007,Kings Highway,Lewes,19958
+DE,39.7153467,-75.7387469,Tony's Cafe,,,cafe,,,,,
+DE,39.3073553,-75.6085465,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/smyrna/349-n.-dupont-blvd/337583,349,North Dupont Boulevard,Smyrna,19977
+DE,39.3073503,-75.6083892,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/smyrna/349-n-dupont-highway,349,North Dupont Highway,Smyrna,19977
+DE,38.9160653,-75.4416076,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1020173/milford-n-dupont-blvd-616-n-dupont-blvd-milford-de-199631002-us,628,North Dupont Boulevard,Milford,19963
+DE,39.7390984,-75.5978744,Dunkin' Donuts,Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/elsmere/1112-kirkwood-hwy/363652,1112,Kirkwood Highway,Elsmere,19805
+DE,39.7809165,-75.543477,The Melting Pot,The Melting Pot,Q7750948,restaurant,https://www.meltingpot.com/wilmington-de,1601,Concord Pike,Wilmington,19803
+DE,39.6765383,-75.762465,D.P. Dough,,,restaurant,https://dpdough.com/locations/,257,South Main Street,Newark,19711
+DE,39.6765312,-75.7625698,Sapporo Soul,,,restaurant,,259,South Main Street,Newark,19711
+DE,39.7393317,-75.6924387,soybean asian grille,,,restaurant,,,,,
+DE,39.739557,-75.6928133,tierra mexi-cali grill,,,fast_food,,,,,
+DE,39.739492,-75.6927231,Sushi Xtreme,,,restaurant,,,,,
+DE,39.8283374,-75.5430318,King Garden Restaurant,,,restaurant,,,,,
+DE,39.8283654,-75.5426431,India Grille,,,restaurant,https://indiagrillede.com,3456,Naamans Road,,
+DE,39.8215453,-75.617075,Centreville Place Cafe & Market,,,cafe,https://centrevilleplace.com,5800,Kennett Pike,Centreville,19807
+DE,39.7758438,-75.596184,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/,3828,Kennett Pike,Greenville,19807
+DE,39.7440832,-75.5486274,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/de/wilmington/sandwiches-2005.html,824,North Market Street,Wilmington,19801
+DE,39.743632,-75.5679931,China House,,,restaurant,,,,,
+DE,39.814705,-75.5485955,No 1 Sushi,,,restaurant,https://www.no1sushide.com/,4435,Concord Pike,Wilmington,19803
+DE,39.8128435,-75.5473425,Pat’s Pizza and Bistro,,,fast_food,https://concordpike.patspizzeria.com/ordering/home,4231,Concord Pike,Wilmington,19803
+DE,39.7606631,-75.5600191,Gallucio's,,,restaurant,,,,,
+DE,39.7322188,-75.6665029,Cafe Valentina,,,restaurant,https://cafevalentina.com/,1323,McKennans Church Road,Wilmington,
+DE,39.7319754,-75.6672172,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/1327-mckennans-church-rd/338816,1327,McKennans Church Road,Wilmington,19808
+DE,39.7324663,-75.6663424,Tree Garden,,,restaurant,,,,,
+DE,39.7325284,-75.6663203,Milltown Tavern,,,bar,,1313,McKennans Church Road,Wilmington,
+DE,39.8036918,-75.5497387,Jasmine Asian Cuisine,,,restaurant,,3618,Concord Pike,Wilmington,19803
+DE,39.8048794,-75.5498013,First Watch,First Watch,Q5454064,restaurant,https://www.firstwatch.com/locations/concord-pike/,3660,Concord Pike,Wilmington,19803
+DE,39.7248361,-75.6574675,Poke Bros.,,,restaurant,https://eatpokebros.com/location/wilmington-pike-creek/,4571,Kirkwood Highway,,
+DE,39.7252063,-75.6567181,Cuzino's Family Kitchen,,,fast_food,https://cuzinos.com/store/kirkwood-wilmington,4553,Kirkwood Highway,,
+DE,39.728627,-75.653221,Pho Cali,,,restaurant,https://www.phocalide.com/,4373,Kirkwood Highway,Wilmington,19808
+DE,39.7285122,-75.6541638,Hibachi Grill,,,restaurant,https://hibachigrillsupremesushibuffet.shop/,4403,Kirkwood Highway,Wilmington,19808
+DE,39.7248931,-75.6573606,Saladworks,Saladworks,Q7403411,fast_food,https://restaurants.saladworks.com/de/wilmington/4565-4567-kirkwood-highway,4565-4567,Kirkwood Highway,,
+DE,39.7285747,-75.6536482,Cafe Napoli,,,restaurant,https://www.cafenapolidelaware.com,4391,Kirkwood Highway,Wilmington,19808
+DE,39.7388296,-75.6245125,Kampo Garden,,,fast_food,,,,,
+DE,39.7388041,-75.6245699,Pizza Pro!,,,fast_food,https://www.pizzaprowilmington.com,119,Greenbank Road,,
+DE,39.7351092,-75.6253432,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/3234-b-kirkwood-highway,3234,Kirkwood Highway,Wilmington,19808
+DE,39.7332617,-75.638644,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/de/wilmington/3650-kirkwood-highway.html,3650,Kirkwood Highway,Wilmington,19808
+DE,39.6905306,-75.6598339,Firebirds Wood Fired Grill,,,restaurant,https://firebirdsrestaurants.com/wilmington,1225,Churchmans Road,Newark,19713
+DE,39.685425,-75.6802092,Morelia Mexican Restaurant & Bar,,,restaurant,http://www.mrnde.com,4617,Ogletown Stanton Road,Newark,19713
+DE,39.6854981,-75.6801015,Little Spice,,,restaurant,https://littlespiceusa.com/index.php,4621,Ogletown Stanton Road,Newark,19713
+DE,39.6914686,-75.6616162,Indian Hut,,,restaurant,https://indianhut.com/,1253,Churchmans Road,Newark,19713
+DE,39.6855929,-75.6798742,Dragon City,,,restaurant,https://www.dragoncitynewark.com,4623,Ogletown Stanton Road,Newark,19713
+DE,39.6858377,-75.6793633,Dunkin' Donuts,Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/4639-ogletown-stanton-rd/340803,4639,Ogletown Stanton Road,Newark,19702
+DE,39.7519727,-75.5418018,China King Restaurant,,,restaurant,https://www.chinakingwilmington.com/,2003,North Market Street,Wilmington,19802
+DE,39.7519403,-75.5412138,Village Sub Shop,,,fast_food,,,,,
+DE,39.7518512,-75.5414257,Top Choice Caribbean Restaurant,,,restaurant,,2102,North Market Street,Wilmington,19802
+DE,39.7532224,-75.5383752,Grapes Real Jamaican Cuisine,,,restaurant,,2302,North Market Street,Wilmington,19802
+DE,39.7528348,-75.5398731,China Gourmet,,,restaurant,,2201,North Market Street,Wilmington,19802
+DE,39.7535142,-75.5377396,Square Garden,,,restaurant,,2320,North Market Street,Wilmington,19802
+DE,39.7528896,-75.5397411,"Quality Subs, Steaks & Grocery",,,fast_food,,2205,North Market Street,Wilmington,19802
+DE,39.7522796,-75.5405046,Bally’s Chinese Restaurant,,,restaurant,https://www.ballyrestaurant.com/,2116,North Market Street,Wilmington,19802
+DE,39.1703036,-75.5409584,China King,,,fast_food,,,,,
+DE,39.1702881,-75.5410279,Romano’s Italian Restaurant & Pizzeria,,,restaurant,,,,,
+DE,39.1573966,-75.5447213,Chaiyo Sushi & Thai Cuisine,,,restaurant,,,,,
+DE,39.1557281,-75.5135306,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/dover/470-s.-dupont-hwy/310349,470,South Dupont Highway,Dover,19901
+DE,39.1590308,-75.5132887,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/10052/,,,,
+DE,39.1609281,-75.5137352,Friday's,TGI Friday's,Q1524184,restaurant,https://locations.tgifridays.com/de/dover/222-s-dupont-hwy.html,222,South Dupont Highway,Dover,19901
+DE,39.4495522,-75.7164088,Delaware Chicken & Gyro,,,restaurant,https://dcg302.com/,2,East Main Street,Middletown,19709
+DE,39.4597719,-75.7176473,Capriotti’s Sandwich Shop,,,fast_food,https://capriottis.com/location/n-broad-st-578662,743,North Broad Street,Middletown,
+DE,39.605195,-75.7470809,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/newark/2425-pulaski-highway,2425,Pulaski Highway,Newark,19702
+DE,39.6041492,-75.7477595,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/12690/glasgow-2470-pulaski-highway-newark-de-197023971-us,2470,Pulaski Highway,Newark,19702
+DE,39.6773819,-75.6993382,Hibachi Express,,,restaurant,,,,,
+DE,39.677445,-75.6993028,Mike’s Famous Steaks & Subs,,,fast_food,https://mikes-famous-steaks-subs.business.site,754,East Chestnut Hill Road,Newark,19713
+DE,39.3946244,-75.6937953,Elentrio’s Little Italy Pizzeria,,,restaurant,https://littleitalypizzashop-lips.com/,325,Main Street,Townsend,19734
+DE,39.6275787,-75.7461516,Rudy’s,,,restaurant,,,,,
+DE,39.6249358,-75.7451237,La Casa Pasta,,,restaurant,,,,,
+DE,39.624915,-75.7447696,Dunkin' Donuts,Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/100-four-seasons-pkwy/352745,100,Four Seasons Parkway,Newark,19702
+DE,39.7060776,-75.686796,Hooters,Hooters,Q1025921,restaurant,https://www.hooters.com/locations/32716-newark,2601,Capitol Trail,Newark,19711
+DE,39.174853,-75.5223689,LongHorn Steakhouse,LongHorn Steakhouse,Q3259007,restaurant,https://www.longhornsteakhouse.com/locations/de/dover/dover/5549,505,North Dupont Highway,Dover,19901
+DE,39.1716397,-75.5159578,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/dover/261-n-dupont-hwy-3b,261,North Dupont Highway,Dover,19901
+DE,39.1624268,-75.5140062,Panda Garden,,,fast_food,,,,,
+DE,39.1713144,-75.5199733,Flavor of India,,,restaurant,http://flavorofindiade.com/,348,North Dupont Highway,Dover,19901-3935
+DE,39.1586404,-75.55749,Dairy Queen,Dairy Queen,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/dover/kent-eight-plaza/148,,,Dover,19904-3398
+DE,39.8005334,-75.5476083,Sweet Lucy’s Ice Cream and Treats,,,ice_cream,https://sweetlucysicecreamandtreats.com,3201,Concord Pike,Wilmington,19803
+DE,39.7973284,-75.5471937,Casapulla’s North Subs & Steaks,,,fast_food,https://casapullasnorth.com,2707,Concord Pike,,
+DE,39.8007871,-75.5476387,Manhattan Bagel,Manhattan Bagel,Q64517333,fast_food,https://locations.manhattanbagel.com/us/de/wilmington/3209b-concord-pike,3209,Concord Pike,Wilmington,19803
+DE,39.7932734,-75.547303,China Inn,,,fast_food,,2308,Concord Pike,,
+DE,39.8007271,-75.5476291,Bubble Shack,,,cafe,,3205,Concord Pike,Wilmington,19803
+DE,39.8008985,-75.547656,McLaren’s Irish Pub,,,pub,,3211,Concord Pike,Wilmington,
+DE,39.696651,-75.710778,The Chicken House,,,restaurant,,1224,Capitol Trail,,
+DE,39.6962624,-75.7127249,Olé Tapas Lounge,,,fast_food,https://oletapaslounge.com,1126,Capitol Trail,,
+DE,39.6967621,-75.7104782,El Maguey,,,restaurant,,,,,
+DE,39.6966718,-75.7107268,Taste of China,,,restaurant,,,,,
+DE,39.6965982,-75.7109179,Casapulla’s Subs,,,fast_food,,,,,
+DE,39.6966717,-75.7106217,Rackers Bar & Billiards,,,bar,,1232,Capitol Trail,,
+DE,39.6941103,-75.7182658,Outback Steakhouse,Outback Steakhouse,Q1064893,restaurant,https://locations.outback.com/delaware/newark/27-possum-park,27,Possum Park,Newark,19711
+DE,39.6982037,-75.70676,Golden Palace,,,restaurant,,,,,
+DE,39.7559487,-75.5323064,China Wok,,,fast_food,https://www.chinawokwilmingtonde.com/,2922,North Market Street,Wilmington,19802
+DE,39.7562925,-75.5310349,Kennedy Fried Chicken,,,fast_food,,,,,
+DE,39.7561924,-75.5313457,Star Pizza,,,fast_food,https://www.starpizzawilmington.com/,3000,North Market Street,Wilmington,19802
+DE,39.7563283,-75.5320725,New York Fried Chicken,,,fast_food,https://www.ordernfcde.com,2931,North Market Street,Wilmington,19802
+DE,39.7562571,-75.5311149,Hot & Spices,,,fast_food,,3010,North Market Street,Wilmington,
+DE,39.7554508,-75.534032,Kitchen Express,,,fast_food,,2801,North Market Street,Wilmington,19802
+DE,39.7554938,-75.5339342,Ice Cream & Water Ice Factory,,,ice_cream,,,,,
+DE,39.7554721,-75.533985,G & P Pizza,,,fast_food,,,,,
+DE,39.7502063,-75.5833233,Dragon City Chinese Restaurant,,,restaurant,,,,,
+DE,39.7560201,-75.5671235,Dunkin' Donuts,Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/1901-pennsylvania-ave/340090,1901,Pennsylvania Avenue,Wilmington,19806
+DE,39.5694466,-75.5912939,Wiso's,,,restaurant,https://wisoscrabs.com/wordpress/,101,5th Street,Delaware City,19706
+DE,39.570559,-75.5918598,Kathy's Crab House & Family Restaurant,,,restaurant,https://dineatkathys.com/,107,5th Street,Delaware City,
+DE,38.9202125,-75.449346,Romano's,,,restaurant,,,,,
+DE,38.5524188,-75.0813327,Salt Pond Snack Bar,,,fast_food,,,,,
+DE,39.4486698,-75.7244739,Cuzino's Family Kitchen,,,restaurant,https://cuzinos.com/store/middletown/,464,West Main Street,Middletown,19709
+DE,39.6065549,-75.7112688,Nasi Malay Thai Sushi,,,restaurant,,,,,
+DE,38.540076,-75.0713434,No. 1 Chinese Restaurant,,,restaurant,,784,Garfield Parkway,Bethany Beach,19930
+DE,38.7753541,-75.1391607,Nectar Café & Juice Bar,,,cafe,https://www.cafenectar.com/,111,Neils Alley,Lewes,19958
+DE,38.5388325,-75.0546216,Heidaway,,,restaurant,https://heidawaybethany.com,97,Garfield Parkway,Bethany Beach,19930
+DE,38.6308526,-75.1822182,Long Neck Deli,,,restaurant,,,,,
+DE,38.6328632,-75.1812142,Nana & Pops Ice Cream & Italian Waterice,,,ice_cream,,32369,Long Neck Road,Millsboro,19966
+DE,38.6302372,-75.1754584,Ocean Grill 2,,,restaurant,,26089,Shoppes at Long Neck Boulevard,Millsboro,19966
+DE,38.6304097,-75.1725815,Delizia's Pizza,,,restaurant,,98,Rudder Road,Millsboro,19966
+DE,38.621984,-75.1343591,Paradise Pub,,,pub,,34814,Long Neck Road,Millsboro,19966
+DE,38.6349091,-75.1961414,Yellowfins Bar & Grill,,,restaurant,,36908,Silicato Drive,Millsboro,19966
+DE,38.6336792,-75.1964403,Brick Works Brewing and Eats,,,pub,,36932,Silicato Drive,Millsboro,19966
+DE,38.6341678,-75.196314,Two Meatballs,,,restaurant,,36932,Silicato Drive,Millsboro,19966
+DE,38.6145205,-75.2013035,Los Mayas,,,restaurant,https://losmayasrestaurantde.com/,31507,Oak Orchard Road,Millsboro,19966
+DE,38.6146237,-75.2014682,Luv Thai,,,restaurant,https://luvthaide.com/,31507,Oak Orchard Road,Millsboro,19966
+DE,39.7950894,-75.4675266,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/claymont/2719-philadelphia-pike/store-5022/,2719,Philadelphia Pike,Claymont,19703
+DE,39.6113854,-75.7070456,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/de/bear/1837-pulaski-hwy-40,1837,Pulaski Highway 40,Bear,19701
+DE,39.6112988,-75.7071395,China One,,,fast_food,,,,,
+DE,39.6114289,-75.7069994,Capriotti’s,,,fast_food,,,,,
+DE,39.8225096,-75.488631,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/1720-naamans-rd/310281,1720,Naamans Road,Wilmington,19810
+DE,38.92492,-75.5650808,China King,,,restaurant,,,,,
+DE,38.9252579,-75.5650394,Pizza King,,,restaurant,https://www.pizzakingde.com/harrington,1000,Midway Drive,Harrington,19952
+DE,38.9245307,-75.5649841,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/harrington/1000-midway-dr,1000,midway Drive,Harrington,19952
+DE,39.0727003,-75.5539198,Luigi’s Pizza,,,restaurant,,,,,
+DE,39.072425,-75.5539661,China Kitchen,,,restaurant,,,,,
+DE,39.0725477,-75.5539418,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/dover/5502-s-dupont-hwy,5502,South Dupont Highway,Dover,19901
+DE,39.0708017,-75.5543692,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/woodside/6928-south-dupont-hwy/store-6545/,6928,South Dupont Highway,Woodside,19980
+DE,38.6366338,-75.1951756,Captain's Pizza,,,restaurant,,24832,John J Williams Highway,Millsboro,19966
+DE,38.6365698,-75.1952092,First Wok,,,restaurant,,24832,John J Williams Highway,Millsboro,19966
+DE,38.7175043,-75.0784534,Jam Bistro,,,restaurant,https://www.jambistro.com/,21,Baltimore Avenue,Rehoboth Beach,19971
+DE,38.7174688,-75.0786117,Eden,,,restaurant,https://edenrestaurant.com/,23,Baltimore Avenue,Rehoboth Beach,19971
+DE,38.6997511,-75.1704479,Amore Pizza,,,restaurant,,20750,John J Williams Highway,Lewes,19958
+DE,38.7001583,-75.1697956,J D Shuckers,,,restaurant,,20750,,,
+DE,38.7006474,-75.1689012,Greenman On 24,,,cafe,,33247,Fairfield Road,Lewes,19958
+DE,38.7220812,-75.1234964,Pete's Steak Shop,,,restaurant,,19287,Miller Road,Rehoboth Beach,19971
+DE,38.722121,-75.1239457,Hunan Chinese Restaurant,,,restaurant,,19287,Miller Road,Rehoboth Beach,19971
+DE,38.7227247,-75.1251983,Michy's Relaxed Dining,,,restaurant,,19287,Miller Road,Rehoboth Beach,19971
+DE,38.693079,-75.0746426,Dawn Patrol Cafe,,,cafe,,1700,Coastal Highway,Dewey Beach,19971
+DE,38.6939519,-75.0745119,Nicks Philadelphia Cheese Steaks & Gyros,,,restaurant,https://www.nicksphilly.com,1800,Coastal Highway,Dewey Beach,19971
+DE,38.6941298,-75.074536,Hungry Shark Coffee & Juice Bar,,,restaurant,,,,,
+DE,38.6941644,-75.0746031,Franco's Pizza & Pasta,,,restaurant,,,,,
+DE,38.6941654,-75.0746701,Hopkins Farm Dairy Farm Made Ice Cream,,,ice_cream,,,,,
+DE,38.6941644,-75.0747425,Wings To Go,,,fast_food,,,,,
+DE,38.6946426,-75.0748363,Vanderwendes at Dewey,,,ice_cream,,23,Bellevue Street,Dewey Beach,19971
+DE,38.6954993,-75.0749606,Baked Coffee Bar,,,cafe,,2000,Coastal Highway,Dewey Beach,19971
+DE,38.6953752,-75.0749317,Gary's Dewey Beach Grill,,,restaurant,,2000,Coastal Highway,Dewey Beach,19971
+DE,38.695427,-75.0749485,The Starboard Raw,,,restaurant,,2000,Coastal Highway,Dewey Beach,19971
+DE,38.7028856,-75.0825186,Forgotten Mile Ale House,,,pub,,20859,Coastal Highway,Rehoboth Beach,19971
+DE,38.7214255,-75.1194308,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,https://www.buffalowildwings.com/locations/us/de/rehoboth-beach/19930-lighthouse-plaza-blvd/sports-bar-1047/,19930,Lighthouse Plaza Boulevard,Rehoboth Beach,19971
+DE,38.7249383,-75.124313,Fins Ale House & Raw Bar,,,restaurant,,19269,Coastal Highway,Rehoboth Beach,19971
+DE,38.7349601,-75.137347,Crust & Craft,,,restaurant,https://www.crustandcraftrehoboth.com/,18701,Coastal Highway,Rehoboth Beach,19971
+DE,38.7351284,-75.1376505,Rita's Italian Ice,Rita's Italian Ice,Q7336456,ice_cream,https://www.ritasice.com/location/ritas-of-rehoboth-beach-de/,18701,Coastal Highway,Rehoboth Beach,19971
+DE,38.7353783,-75.1380279,Chinatown Grill and Buffet,,,restaurant,https://chinatownbuffetgrill.shop/,18701,Coastal Highway,Rehoboth Beach,19971
+DE,38.7352978,-75.1378862,Philly Pretzel Factory,Philly Pretzel Factory,Q60097339,fast_food,https://phillypretzelfactory.com/locations/rehoboth-beach/,18701,Coastal Highway,Rehoboth Beach,19971
+DE,38.7372762,-75.1409331,Preshy's Restaurant,,,restaurant,,18585,Coastal Highway,Rehoboth Beach,19971
+DE,38.7377782,-75.1417264,1776 Steakhouse,,,restaurant,https://1776steakhouse.com/,18585,Coastal Highway,Rehoboth Beach,19971
+DE,38.7376677,-75.1415446,Pizza Villa,,,restaurant,https://www.pizzavillade.com/,18585,Coastal Highway,Rehoboth Beach,19971
+DE,38.7372802,-75.1399608,Shrimpy's Bar & Grill,,,restaurant,,18585,Coastal Highway,Rehoboth Beach,19971
+DE,38.7386075,-75.1420265,Baskin-Robbins,Baskin-Robbins,Q584601,ice_cream,https://locations.baskinrobbins.com/de/rehoboth-beach/1-midway-shopping-ctr-340943-br,1,Midway Shopping Center,Rehoboth Beach,19971
+DE,38.7364201,-75.1416194,sweetFrog,sweetFrog,Q16952110,ice_cream,https://www.sweetfrog.com/stores/frozen-yogurt-rehoboth-beach/35267,18598,Coastal Highway,Rehoboth Beach,19971
+DE,38.7363598,-75.1414893,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,https://www.jerseymikes.com/35001/rehoboth-beach-de,18598,Coastal Highway,Rehoboth Beach,19971
+DE,38.7333536,-75.1407658,Auntie Anne's,Auntie Anne's,Q4822010,fast_food,,35000,Midway Outlet Drive,Rehoboth Beach,19971
+DE,38.7335492,-75.1375332,Grandpa Mac,,,restaurant,,18756,Coastal Highway,Rehoboth Beach,19971
+DE,38.7303492,-75.1359007,Gray Hare Tavern,,,bar,,18766,John J Williams Highway,Rehoboth Beach,19971
+DE,38.6411567,-75.6120164,C and C Country Kitchen,,,restaurant,,304,High Street,Seaford,19973
+DE,38.6507657,-75.6036107,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/de/seaford/820-norman-eskridge-hwy,820,Norman Eskridge Highway,Seaford,19973
+DE,39.7830037,-75.4813659,Unique Restaurant,,,restaurant,,,,,
+DE,39.7845875,-75.4778595,Seasons Pizza,,,fast_food,,,,,
+DE,39.7749684,-75.7096019,Two Stones Pub,,,pub,https://www.twostonespub.com/,300,Lantana Drive,Hockessin,19707
+DE,38.6797873,-75.396132,Thai Bistro,,,restaurant,,,,,
+DE,39.6647701,-75.5798825,Dunkin' Donuts,Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/new-castle/905-e-basin-rd/340724,905,East Basin Road,New Castle,19720
+DE,39.6734469,-75.5863591,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19720/new-castle/529-basin-rd,529,East Basin Road,New Castle,19720
+DE,39.8336352,-75.5405924,Panera Bread,Panera Bread,Q7130852,fast_food,https://www.panerabread.com/en-us/cafe/locations/de/wilmington/5619-concord-pike,5619,Concord Pike,Wilmington,19803
+DE,38.6530755,-75.5965299,Rita's Italian Ice,Rita's Italian Ice,Q7336456,ice_cream,,1250,Norman Eskridge Highway,Seaford,19973
+DE,38.6530858,-75.5964609,Hungry Howie's,Hungry Howie's,Q16985303,fast_food,,1252,Norman Eskridge Highway,Seaford,19973
+DE,39.6721538,-75.6508559,Turning Point,,,restaurant,http://www.theturningpoint.biz,3204,Fashion Center Boulevard,Newark,19702
+DE,38.5914097,-75.2912601,Great Wall Chinese Restaurant,,,restaurant,,234,Main Street,Millsboro,19966
+DE,38.5750772,-75.2869761,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1026448/28662-dupont-blvd-dupont-plaz-28662-dupont-blvd-4-millsboro-de-199664892-us,28662,Dupont Boulevard,Millsboro,19966
+DE,39.7425019,-75.5497418,bardea food & drink,,,restaurant,https://bardeawilmington.com/,620,North Market Street,,19801
+DE,39.7869471,-75.6970932,The Back Burner Restaurant,,,restaurant,https://www.backburner.com/,425,Hockessin Corner,Hockessin,19707
+DE,39.3056812,-75.610705,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/smyrna/230-e-glenwood-ave,230,East Glenwood Avenue,Smyrna,19977
+DE,38.5405048,-75.0707637,Clove & Cedar,,,cafe,https://cloveandcedarcoffeebar.com,759,Garfield Parkway,,
+DE,38.5613851,-75.0824909,The Sweet Shoppe,,,ice_cream,,,,,
+DE,38.7157725,-75.0779078,Breakfast Guru,,,restaurant,,19,Wilmington Avenue,,
+DE,39.1643461,-75.5168592,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1025005/us-13-rt-8-capital-station-30-dupont-highway-4-dover-de-199014291-us,30,"Dupont Highway, 4",Dover,19901
+DE,38.5889345,-75.2999803,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19966/millsboro/28417-dupont-blvd,28417,Dupont Boulevard,Millsboro,19966
+DE,38.7014725,-75.4023644,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1021750/us-113-college-park-lane-201-college-park-lane-1-georgetown-de-199472147-us,201,College Park Lane,Georgetown,19947
+DE,38.4711218,-75.1129883,Luna's Cactus Cafe,,,restaurant,https://cactuscafedelaware.com/,,,,
+DE,39.8239201,-75.5438634,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/concord-mall,4737,Concord Pike,Wilmington,19803
+DE,39.8241903,-75.5437048,Piazza,Sbarro,Q2589409,fast_food,,4737,Concord Pike,Wilmington,19803
+DE,39.824235,-75.5436829,Auntie Anne's,Auntie Anne's,Q4822010,fast_food,https://locations.auntieannes.com/de/wilmington/4737-concord-pike,4737,Concord Pike,Wilmington,19803
+DE,39.8219705,-75.5440888,Cafe Riviera,,,restaurant,https://caferivierade.com/,4737,Concord Pike,Wilmington,19803
+DE,39.7337331,-75.6373325,Bruster's Ice Cream,Bruster's Ice Cream,Q4979810,ice_cream,,3616,Kirkwood Highway,,
+DE,39.733904,-75.6367626,Primo Hoagies,,,restaurant,,3616,Kirkwood Highway,,
+DE,39.6620109,-75.6912333,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/530-john-f.-kennedy-memorial-highway/363766,530,John F. Kennedy Memorial Highway,Newark,19702
+DE,39.6616791,-75.6915193,Carvel,Carvel,Q5047520,ice_cream,,,,,
+DE,39.6616343,-75.6915723,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_11236,530,JFK Memorial Highway,Newark,19702-5427
+DE,39.6617054,-75.6914697,Cinnabon,Cinnabon,Q1092539,fast_food,https://locations.cinnabon.com/de/newark/530-jfk-memorial-hwy,,,,
+DE,39.6616216,-75.6916869,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_84325,530,JFK Memorial Highway,Newark,19702
+DE,39.6617394,-75.6914212,Auntie Anne's,Auntie Anne's,Q4822010,fast_food,,,,,
+DE,39.6617658,-75.6918743,Panda Express,Panda Express,Q1358690,fast_food,https://www.pandaexpress.com/locations/de/newark/3552,530,Jfk Memorial Highway,Newark,19702
+DE,39.7571884,-75.5618148,Gianni's Pizza,,,restaurant,https://www.giannispizzatrolleysquare.com,1600,Delaware Avenue,,
+DE,39.6713255,-75.6488586,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,https://www.jerseymikes.com/35004/christiana-de,3250,Fashion Center Boulevard,Newark,19702
+DE,39.671431,-75.6490809,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1019088/christiana-fashion-center-3240-fashion-center-blvd-newark-de-19702-us,3240,Fashion Center Boulevard,Newark,19702
+DE,39.6722321,-75.6510416,Honeygrow,,,restaurant,https://www.honeygrow.com/location/christiana/,3200,Fashion Center Boulevard,Christiana,19702
+DE,39.6717519,-75.6481948,CAVA,CAVA,Q85751038,restaurant,https://cava.com/locations/christiana-de,2150,Fashion Center Boulevard,Newark,19702
+DE,39.6718169,-75.6483558,Z!eats,Zoup!,Q108606713,fast_food,https://restaurants.eatzeats.com/de/newark/2136-fashion-center-blvd/,2136,Fashion Center Boulevard,Newark,19702
+DE,39.6712604,-75.6487241,Tropical Smoothie Cafe,Tropical Smoothie Cafe,Q7845817,fast_food,https://locations.tropicalsmoothiecafe.com/de/newark/3252-fashion-center-blvd,3252,Fashion Center Boulevard,Newark,19702
+DE,39.6715178,-75.6492733,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/de/newark/3230-fashion-center-blvd.html,3230,Fashion Center Boulevard,Newark,19702
+DE,39.6714777,-75.6516281,Ted's Montana Grill,Ted's Montana Grill,Q16953170,restaurant,https://www.tedsmontanagrill.com/tmg067.html,3194,Fashion Center Boulevard,Newark,19702
+DE,39.6708596,-75.6458984,Main Event,,,restaurant,https://www.mainevent.com/locations/delaware/newark/,2900,Fashion Center Boulevard,Newark,19702
+DE,39.6712012,-75.6485949,MiDiCi,,,restaurant,,,,,
+DE,39.6923209,-75.5808066,Ever Green,,,restaurant,,1511,North Dupont Highway,New Castle,19720
+DE,39.6616419,-75.7239505,Great Wall Restaurant,,,restaurant,https://www.greatwallnewarkde.com,21,Chestnut Hill Plaza,Newark,19713
+DE,39.4493871,-75.716949,Marlena's Mediterranean Kitchen,,,restaurant,,10,West Main Street,Middletown,19709
+DE,39.6615711,-75.7243134,Shah’s Halal Food,,,fast_food,,13,Chestnut Hill Plaza,Newark,19713
+DE,39.1597445,-75.513203,Bangkok Thai Cuisine,,,restaurant,https://bangkokthaicuisine.menufy.com,,,,
+DE,39.1212111,-75.5331705,Pizzadili Delicatessen,,,restaurant,https://www.pizzadili.com,2089,South Dupont Highway,Dover,19901
+DE,39.1380603,-75.4962679,Tropical Delight Cafe,,,restaurant,https://www.tropicaldelightde.com,,,,
+DE,38.9307686,-75.4329995,Mt. Fuji Japanese Steak House,,,restaurant,https://www.mtfujimilford.com,,,,
+DE,38.5846106,-75.2937902,Country Kitchen Family Restaurant,,,restaurant,https://www.ordercountrykitchende.com,28521,Dupont Boulevard,Millsboro,19966
+DE,39.7534,-75.5901238,Omka Grill & Sushi,,,restaurant,https://www.omkagrillandsushi.com,,,,
+DE,38.5818439,-75.2936308,China One,,,restaurant,https://www.chinaonede.com,,,,
+DE,39.8028155,-75.5049236,Happy Fortune Restaurant,,,restaurant,https://www.happyfortunerestaurant.com,1808,Marsh Road,Wilmington,19810
+DE,39.8097226,-75.5484367,Royal Garden Restaurant,,,restaurant,https://www.orderroyalgarden.com,3629,Silverside Road,,
+DE,39.7358893,-75.5601416,Del Pez Mexican Gastropub,,,restaurant,https://www.orderdelpezonline.com,400,South Justison Street,,
+DE,39.6500545,-75.6214269,L&G Southern Soul Food,,,restaurant,https://l-gsoulfood.com/,317,South Dupont Highway,New Castle,19720
+DE,39.6827824,-75.5889219,Cafe Pizzeria,,,restaurant,https://www.ordercafepizzeria.com,,,,
+DE,39.7473577,-75.5679584,Unique,,,restaurant,https://www.uniquechinesejapanese.com,,,,
+DE,39.7373896,-75.554653,La Taqueria Santa Fe,,,restaurant,https://www.orderlataqueriaonline.com,3,South Orange Street,Wilmington,19801
+DE,38.7362836,-75.1385908,Surf Bagel,,,restaurant,https://surfbagel.com/,18675,Coastal Highway,Rehoboth Beach,19971
+DE,38.7744714,-75.1392559,Heirloom,,,restaurant,http://www.heirloomdelaware.com/,212,Savannah Road,Lewes,19958
+DE,38.9125595,-75.4293569,My Sister’s Fault,,,restaurant,,,,,
+DE,38.9169964,-75.4425899,Taco Bell/KFC,,,fast_food,https://locations.tacobell.com/de/milford/649-n--dupont-blvd-.html,649,North DuPont Boulevard,Milford,19963
+DE,38.7749846,-75.1386247,Touch of Italy,,,restaurant,https://touchofitalylewes.com/,101,Second Street,Lewes,19958
+DE,38.4726452,-75.1042403,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/selbyville/36656-lighthouse-road,36656,Lighthouse Road,Selbyville,19975
+DE,38.4724993,-75.1047471,Rippons Seafood West Fenwick,,,restaurant,,36644,Lighthouse Road,Selbyville,19975
+DE,38.7753422,-75.1403381,Rose & Crown,,,pub,https://www.roseandcrownlewes.com/,142,2nd Street,Lewes,19958
+DE,38.4667754,-75.0889928,Mio Fratello,,,restaurant,https://www.miofratellos.com/,38016,Fenwick Shoals Boulevard,Selbyville,19975
+DE,38.5386303,-75.0558762,Ropewalk,,,restaurant,https://bethany.ropewalk.com/,107,Garfield Parkway,Bethany Beach,19930
+DE,38.5386751,-75.0564119,Sandy Pony Donuts,,,fast_food,https://sandyponydonuts.com/bethany-beach/,115,Garfield Parkway,,19930
+DE,38.5379467,-75.0557646,Sunshine Crepes,,,restaurant,https://www.sunshinecrepes.com/,100,Garfield Parkway,,19930
+DE,38.5379239,-75.0558735,DBs Seafood Co,,,restaurant,https://dbfries.com/dbs-seafood-co,,,,
+DE,38.5386792,-75.0547664,Maureen’s Ice Cream & Desserts,,,ice_cream,https://maureensicecream.com/,99,Garfield Parkway,,19930
+DE,38.5381709,-75.0558234,Sugar Shack,,,ice_cream,,,,,
+DE,38.5380346,-75.0558168,3BB Cafe,,,cafe,https://3bbcafe.com/,108,Garfield Parkway,,19930
+DE,39.7003865,-75.5516025,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/7312.html,3010,New Castle Avenue,New Castle,19720
+DE,39.7091257,-75.5636635,New York Fried Chicken,,,restaurant,,3900,North Dupont Highway,New Castle,19720
+DE,38.5810603,-75.2930588,Pizza Palace,,,restaurant,,28544,Dupont Boulevard,Millsboro,19966
+DE,39.6637759,-75.6068417,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/new-castle/115a-s-dupont-hwy,115A,South Dupont Highway,New Castle,19720
+DE,39.668185,-75.600736,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/de/new-castle/112-n-dupont-hwy,112,North Dupont Highway,New Castle,19720
+DE,39.6678836,-75.6010284,Krispy Kreme,Krispy Kreme,Q1192805,fast_food,https://site.krispykreme.com/de/new-castle/114-n-dupont-hwy,114,North Dupont Highway,New Castle,19720
+DE,39.4451316,-75.7320554,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,https://www.grottopizza.com/,309,Autopark Drive,Middletown,19709
+DE,39.4503982,-75.7241422,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/middletown/582-middletown-warwick-rd.html,582,Middletown Warwick Road,Middletown,19709
+DE,38.545667,-75.1073509,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/7269/giant-millville-389-38069-town-center-dr-unit-9-millville-de-199676968,38069,Town Center Drive,Millville,19967
+DE,38.5460763,-75.0999678,Drifting Grounds,,,cafe,http://www.driftinggrounds.com/,117,Atlantic Avenue,Ocean View,19970
+DE,39.2999369,-75.6044094,The Skyline Café,,,cafe,https://www.theskylinecafe.com,100,South Main Street,Smyrna,
+DE,38.7519988,-75.1645277,Villa Sorrento,,,restaurant,,,,,
+DE,39.6618071,-75.7234413,Tony's Bistro,,,restaurant,https://tonysbistronewark.com/,29,Chestnut Hill Plaza,Newark,19713
+DE,39.7217869,-75.5553436,Karibbean Delight 2,,,restaurant,http://www.karibbeandelight2.com/,,,,
+DE,39.7253456,-75.5441441,El Tripleton De Alex,,,restaurant,,,,,
+DE,38.7482022,-75.1779502,Surf Bagel,,,cafe,,17382,Coastal Highway,Lewes,19958
+DE,38.7522375,-75.1676886,Fit Body Boot Camp,,,restaurant,,17252,North Village Main Boulevard,Lewes,19958
+DE,38.7520438,-75.1673151,Ocean Grill & Bar,,,restaurant,https://oceangrilllewes.com/,17252,North Village Main Boulevard,Lewes,19958
+DE,38.752115,-75.1672104,China Garden,,,restaurant,,17232,North Village Main Boulevard,Lewes,19958
+DE,39.6878993,-75.6535988,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/48-geoffrey-dr/344042,48,Geoffrey Drive,Newark,19713
+DE,39.6877846,-75.6527337,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/newark/60-geoffrey-dr,60,Geoffrey Drive,Newark,19713
+DE,39.6876926,-75.6521763,First Watch,First Watch,Q5454064,restaurant,https://www.firstwatch.com/locations/christiana,74,Geoffrey Drive,Newark,19713
+DE,39.8178368,-75.4658326,Taj Mahal Indian Restaurant,,,restaurant,https://tajmahalde.com,2314,Carpenter Station Road,Wilmington,19810
+DE,39.8064634,-75.5484033,Seasons Pizza,,,fast_food,https://www.seasonspizza.com/stores/rt202/,3901,Concord Pike,Wilmington,19803-9997
+DE,39.8061904,-75.54828,Sweet Nel's,,,ice_cream,https://www.sweetnels.com/,3901,Concord Pike,Wilmington,19803-9997
+DE,39.8048626,-75.506459,Famous Joe's,,,bar,,1812,Marsh Road,Wilmington,19810
+DE,39.8049772,-75.5063219,Fresco Pizzeria,,,restaurant,https://www.frescopizzeriade.com/,1812,Marsh Road,Wilmington,19810
+DE,39.8045667,-75.5067579,Brew HaHa!,,,cafe,https://www.brewhaha.com/,1812,Marsh Road,Wilmington,19810
+DE,38.5388355,-75.0554148,Dickey's Frozen Custard,,,ice_cream,,,,,
+DE,38.5387411,-75.0554116,Pomodoro Pizzeria,,,restaurant,https://pomodoropizzeriabethanybeach.com,101,Garfield Parkway,,19930
+DE,38.5381642,-75.0563376,The Parkway Restaurant,,,restaurant,https://www.theparkwaybb.com,114,Garfield Parkway,,19930
+DE,39.6773868,-75.6477923,Costco Food Court,Costco,Q715583,fast_food,https://www.costco.com/warehouse-locations/christiana-newark-de-246.html,900,Center Boulevard South,Newark,19702-3221
+DE,39.7804388,-75.5434839,Takumi,,,restaurant,https://takumidelaware.com,1601,Concord Pike,Wilmington,19803
+DE,38.7158957,-75.0804185,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/rehoboth-beach/146-rehoboth-ave/342165,146,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7167846,-75.0815355,The Pines Rehoboth Beach,,,restaurant,https://thepinesrb.com,56,Baltimore Avenue,Rehoboth Beach,19971
+DE,38.7173724,-75.07977,Blue Moon,,,restaurant,https://bluemoonrehoboth.com,35,Baltimore Avenue,Rehoboth Beach,19971
+DE,38.7170833,-75.0815781,Aqua Bar & Grill,,,restaurant,https://aquarehoboth.com,57,Baltimore Avenue,Rehoboth Beach,19971
+DE,38.7166875,-75.0785104,Mason's Lobster Rolls,,,restaurant,https://www.masonslobster.com/,67,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7167514,-75.0782857,The Back Porch Cafe Restaurant,,,restaurant,,59,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7167022,-75.0784135,Dairy Queen,Dairy Queen,Q1141226,fast_food,https://www.dairyqueen.com,67,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7168826,-75.0788846,Doggie Style,,,fast_food,,4,North First Street,Rehoboth Beach,19971
+DE,39.6853987,-75.7432882,Capriotti's,Capriotti's,Q5036283,fast_food,https://capriottis.com/location/newark-390890,250,East Main Street,Newark,19711
+DE,39.6854315,-75.7431647,Lulu’s Tacos,,,restaurant,,,,,
+DE,39.8337105,-75.5412651,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/de/wilmington/5609-concord-pike.html,5609,Concord Pike,Wilmington,19803
+DE,39.833692,-75.5411632,honeygrow,,,restaurant,https://www.honeygrow.com/location/wilmington/,5609,Concord Pike,Wilmington,19803
+DE,39.8336775,-75.5410639,Anthony's Coal Fired Pizza,Anthony's Coal Fired Pizza,Q117536208,restaurant,https://acfp.com/locations/wilmington,5611,Concord Pike,DE,19803
+DE,39.8336631,-75.5409754,Auntie Anne's,Auntie Anne's,Q4822010,fast_food,https://locations.auntieannes.com/de/wilmington/5613-concord-pike,5613,Concord Pike,Wilmington,19803
+DE,39.8336487,-75.5408815,Jamba,Jamba,Q3088784,fast_food,https://locations.jamba.com/de/wilmington/5613-concord-pike,5613,Concord Pike,Wilmington,19803
+DE,38.5311618,-75.058265,Sandy Pony,,,fast_food,https://sandyponydonuts.com/bethany-beach/,32919,Coastal Highway,,
+DE,38.5440408,-75.0864478,Northeast Seafood Restaurant,,,restaurant,https://www.northeastseafoodkitchen.com,29,Atlantic Avenue,,19970
+DE,38.5846783,-75.2938474,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/millsboro/123-e-us-113,28521,Dupont Boulevard,Millsboro,19966
+DE,38.5438179,-75.0864998,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19970/ocean-view/29-c-atlantic-ave,29,Atlantic Avenue,Ocean View,19970
+DE,38.5450952,-75.0942285,Ocean View Brewing Compaby,,,pub,https://www.oceanviewbrewingde.com/,85,Atlantic Avenue,Ocean View,19970
+DE,39.6959944,-75.653063,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+DE,39.6686961,-75.7771085,Joy Garden,,,restaurant,,,,,
+DE,39.6682321,-75.7764522,Amalfi Pizza,,,restaurant,,208,Suburban Drive,Newark,19711
+DE,39.6675541,-75.7777126,Bagelmania,,,fast_food,https://bagelmaniade.com/,416,Suburban Drive,Newark,19711
+DE,39.6682735,-75.7777609,Blue Crab Grill,,,restaurant,https://www.bluecrabgrill.com/,322,Suburban Drive,Newark,19711
+DE,39.6683244,-75.7777006,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/newark/320-suburban-drive,320,Suburban Drive,Newark,19711
+DE,38.7194623,-75.5850969,Pizza King,,,restaurant,,9537,Bridgeville Center Road,Bridgeville,19933
+DE,38.7187219,-75.5863786,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/bridgeville/9577-bridgeville-park-ctr,9577,Bridgeville Center Road,Bridgeville,19933
+DE,38.7187171,-75.5864695,China Wok,China Wok,Q5766542,fast_food,,9577,Bridgeville Center Road,Bridgeville,19933
+DE,39.6309964,-75.6667019,sweetFrog,sweetFrog,Q16952110,ice_cream,https://www.sweetfrog.com/stores/frozen-yogurt-bear/35243,1225,Quintilio Drive,Bear,19701
+DE,39.6304466,-75.666136,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/bear,1101,Quintilio Drive,Bear,19701
+DE,39.6781891,-75.7526335,Library Commons: The Nest,,,cafe,,,,,
+DE,38.9313912,-75.4313053,Mama Maria,,,restaurant,,945,North Dupont Boulevard,Milford,19963
+DE,38.7159741,-75.0850845,Lupo Italian Kitchen,,,restaurant,,,,,
+DE,38.7159543,-75.0854064,Crushers,,,restaurant,,,,,
+DE,38.7778452,-75.1359853,The Pig and the Publican,,,restaurant,https://www.pigandpublican.com/,516,East Savannah Road,Lewes,19958
+DE,39.6853108,-75.7542086,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/newark/60-n-college-ave,60,North College Avenue,Newark,19711
+DE,39.6831971,-75.7495946,Surreal Creamery,,,ice_cream,https://www.surrealcreamery.com,93,East Main Street,Newark,19711
+DE,38.9616604,-75.4293851,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/milford/1606-bay-rd-ste-1/8485,1606,Bay Road,Milford,19963-6106
+DE,39.677109,-75.7619195,Tiger Sugar,,,cafe,https://www.tigersugerde.com,211,South Main Street,Newark,19711
+DE,38.5386732,-75.054713,Lili’s Place,,,restaurant,https://lilisplacebethany.com/,99,Garfield Parkway,,19930
+DE,38.5382003,-75.05462,Topsail Steamer,,,restaurant,,98,Garfield Parkway,Bethany Beach,19930
+DE,39.6772579,-75.7621509,The Greene Turtle Sports Bar,,,bar,https://thegreeneturtle.com/location/newark-de,211,South Main Street,Newark,19711
+DE,38.5386258,-75.0557378,The Penguin,,,restaurant,https://thepenguinbethany.com/,105,Garfield Parkway,Bethany Beach,19930
+DE,38.5394625,-75.0571177,14 Global,,,restaurant,https://www.14global.com/,14,North Pennsylvania Avenue,Bethany Beach,19930
+DE,38.4694962,-75.1138271,Fox's Pizza Restaurant Bar,,,restaurant,https://www.foxspizza.com/store/delaware/selbyville-de/,31225,Americana Parkway,Selbyville,
+DE,38.469539,-75.1138437,Hometown Creamery,,,ice_cream,,31225,Americana Parkway,Selbyville,19975
+DE,38.4705884,-75.115932,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/selbyville/36450-tidal-rd/363292,36450,Tidal Road,Selbyville,19975
+DE,38.7166289,-75.1087364,Famous Chaps Pit Beef,,,restaurant,https://chapspitbeef.com/,19819,Coastal Highway,Rehoboth Beach,19971
+DE,39.4932566,-75.648291,Domino's,Domino's,Q839466,fast_food,,2478,N Dupont Pkwy,,19709
+DE,39.6556287,-75.7876344,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/1142-elkton-rd/342065,1142,Elkton Road,Newark,19711
+DE,38.6416225,-75.6108929,Sabor con Amor,,,restaurant,https://saborconamorde.com/,,,,
+DE,39.6341283,-75.6564058,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1031804/eden-square-bear-200-eden-circle-bear-de-197014302-us,200,Eden Circle,Bear,19701
+DE,39.0651339,-75.5552056,Lo Scoop Ice Cream Shop,,,ice_cream,,,,,
+DE,39.0705337,-75.5525899,The Green Stinger Restaurant,,,restaurant,,,,,
+DE,39.1759646,-75.5234996,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/de/dover/545-n-dupont-highway.html,545,North Dupont Highway,Dover,19901
+DE,39.7884637,-75.6932906,Rita's Italian Ice,Rita's Italian Ice,Q7336456,ice_cream,,,,,
+DE,39.7366008,-75.626466,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/kirkwood-hwy,3260,Kirkwood Highway,Wilmington,19808
+DE,39.6650071,-75.7507896,UDairy Creamery,,,ice_cream,https://udel.edu,535,South College Avenue,,
+DE,39.6765058,-75.7629704,Margherita’s Pizza & Pasta,,,fast_food,,,,,
+DE,39.6834949,-75.7490096,Tbaar,,,cafe,,108,East Main Street,Newark,19711
+DE,39.8345989,-75.5434282,Metro Diner,,,restaurant,https://metrodiner.com/locations/delaware/concord-pike,5600,Concord Pike,Wilmington,19803
+DE,39.8240437,-75.5440088,Omy Smoked BBQ,,,fast_food,,4737,Concord Pike,Wilmington,19803
+DE,38.7151564,-75.081346,Salt Air,,,restaurant,https://saltairrestaurant.com/,50,Wilmington Avenue,,
+DE,38.7783584,-75.3102421,The Doughbar,,,restaurant,https://www.themiltondoughbar.com,109,Union Street,,19968-2236
+DE,39.7884163,-75.6931709,Stone Mill Pizza,,,restaurant,https://www.stonemillpizza.com/,7313,Lancaster Pike,Hockessin,19707
+DE,39.7418908,-75.550533,The Quoin Restaurant,,,restaurant,https://www.thequoinhotel.com/,519,North Market Street,Wilmington,19801
+DE,39.7422069,-75.5498826,Bardea Steak,,,restaurant,https://www.bardeasteak.com/,608,North Market Street,Wilmington,19801
+DE,39.7575311,-75.5613933,El Diablo Burritos Trolley Square,,,restaurant,https://www.eldiabloburritos.com/,13,Trolley Square,Wilmington,19806
+DE,39.7349249,-75.6291077,Nick's Pizza,,,restaurant,https://nickspizza302.com/,1903,Newport Gap Pike,Wilmington,19808
+DE,38.4541548,-75.0524876,Bjuiced,,,cafe,https://www.bjuiced.com,300,Coastal Highway,Fenwick Island,19944
+DE,39.684187,-75.7433596,Wingstop,Wingstop,Q8025339,fast_food,https://www.wingstop.com/delaware/newark/wingstop-1539-newark-de-19711,230,East Main Street,Newark,19711
+DE,39.6850554,-75.744376,Just Doner Kebab,,,fast_food,,,,,
+DE,39.6851869,-75.7444273,Tropical Smoothie Cafe,Tropical Smoothie Cafe,Q7845817,fast_food,https://locations.tropicalsmoothiecafe.com/de/newark/230-e-main-street,230,East Main Street,Newark,19711
+DE,39.1891527,-75.5395058,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/de/dover/1211-n-dupont-hwy.html,1211,North Dupont Highway,Dover,19901
+DE,39.1172105,-75.5594666,Tre Sorelle Dolce Ice Cream & Italian Ice,,,ice_cream,https://www.tresorelledolcedelaware.com,27,South Railroad Avenue,Wyoming,19934
+DE,39.685911,-75.6835753,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19713/newark/4140-ogletown-stanton-rd,4140,Ogletown Stanton Road,Newark,19713
+DE,39.8049433,-75.5496392,Mission BBQ,Mission BBQ,Q85785905,restaurant,https://mission-bbq.com/locations-and-menu/concord-pike/,3662,Concord Pike,Wilmington,19803
+DE,39.7898341,-75.545734,Crab du Jour,,,restaurant,https://crabdujourwilmingtonde.com/,2107,Concord Pike,Wilmington,19803
+DE,38.7786241,-75.1352169,Lemon Tree,,,restaurant,,416,East Savannah Road,Lewes,19958
+DE,39.8037544,-75.5041155,Kid Shelleen's,,,restaurant,https://www.harryshospitalitygroup.com/kid-shelleens/branmar-plaza/,1812,Marsh Road,Wilmington,19810
+DE,39.8038062,-75.504234,Culinaria,,,restaurant,http://www.culinariarestaurant.com,1812,Marsh Road,Wilmington,19810
+DE,38.6416536,-75.6107269,Lina's Caribbean Kitchen,,,restaurant,,,,,
+DE,39.7286239,-75.6506968,China King Restaurant,,,restaurant,,4307,,,
+DE,39.6677506,-75.6699337,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/newark/90-university-plaza,90,University Plaza,Newark,19702
+DE,39.6670965,-75.6678577,Boston Market,Boston Market,Q603617,fast_food,,,,,
+DE,38.6580942,-75.1901488,Holly Lake Grill,,,restaurant,https://www.hollylakecampsites.com/camp-store-and-grill/,,,,
+DE,39.8340038,-75.5436513,Capriotti's,Capriotti's,Q5036283,fast_food,https://order.capriottis.com/store/9173,5600,Concord Pike,Wilmington,19803
+DE,39.6773436,-75.5923968,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/new-castle/194-n-dupont-highway/358626,194,North Dupont Highway,New Castle,19720
+DE,39.8283882,-75.5423152,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/3446-naamans-rd/357707,3446,Naamans Road,Wilmington,19810
+DE,39.7108391,-75.7428527,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/102-louviers-dr/339679,102,Louviers Drive,Newark,19711
+DE,39.66731,-75.6955906,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/30-salem-church-rd/340059,30,Salem Church Road,Newark,19713
+DE,39.6755563,-75.6821078,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_242062,80,McIntosh Plaza,Newark,19713
+DE,39.6898242,-75.659031,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/de/newark/sandwiches-2790.html,1111,Churchmans Road,Newark,19713
+DE,39.6787097,-75.6514029,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/newark/132-christiana-mall,132,Christiana Mall,Newark,19702
+DE,39.6785708,-75.6515544,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_241049,132,Christiana Mall,Newark,19702
+DE,39.6788425,-75.6514716,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/christiana-mall,204,Christiana Mall,Newark,19702
+DE,39.6786407,-75.6513707,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/132-christiana-mall,132,Christiana Mall,Newark,19702
+DE,39.6780108,-75.6509814,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/132-christiana-mall/358740,132,Christiana Mall,Newark,19702
+DE,39.6422536,-75.6447771,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/bear/797-pulaski-highway,797,Pulaski Highway,Bear,19701
+DE,39.6311902,-75.6615182,Panda Express,Panda Express,Q1358690,fast_food,https://www.pandaexpress.com/locations/de/bear/2634,1120,Pulaski Highway,Bear,19701
+DE,39.630121,-75.6623227,Wingstop,Wingstop,Q8025339,fast_food,https://www.wingstop.com/delaware/bear/wingstop-1496-bear-de-19701,1132,Pulaski Highway,Bear,19701
+DE,39.629389,-75.6660426,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/bear/1200-pulaski-hwy,1200,Pulaski Highway,Bear,19701
+DE,39.6291605,-75.6665119,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/bear/1200-pulaski-hwy/335173,1200,Pulaski Highway,Bear,19701
+DE,39.630658,-75.6675707,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/1249-quintilio-dr,1249,Quintilio Drive,Bear,19701
+DE,39.609197,-75.711152,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_85143,1951,Pulaski Highway,Bear,19701
+DE,39.6019128,-75.745089,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19702/newark/480-peoples-plaza,480,People's Plaza,Newark,19702
+DE,39.6045487,-75.7547191,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/newark/2675-pulaski-highway.html,2675,Pulaski Highway,Newark,19702
+DE,39.6824535,-75.7543749,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/university-of-delaware,17,West Main Street,Newark,19716
+DE,39.6974389,-75.7089665,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/1400-kirkwood-hwy/356989,1400,Kirkwood Highway,Newark,19711
+DE,39.7345433,-75.6904861,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/4557-new-linden-hill-rd/307850,4557,New Linden Hill Road,Wilmington,19808
+DE,39.7224167,-75.6625156,Wingstop,Wingstop,Q8025339,fast_food,,4723,Kirkwood Highway,Wilmington,19808
+DE,39.7222714,-75.6601614,Panda Express,Panda Express,Q1358690,fast_food,https://www.pandaexpress.com/locations/de/wilmington/2783,4704,Kirkwood Highway,Wilmington,19808
+DE,39.7240061,-75.6566378,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/wilmington/4528-kirkwood-highway,4528,Kirkwood Highway,Wilmington,19808
+DE,39.7153569,-75.6303173,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/11892.html,1790,West Newport,Stanton,19804
+DE,39.7469589,-75.5741865,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/de/wilmington/1925-lancaster-ave/,1925,Lancaster Avenue,Wilmington,19805
+DE,39.7469929,-75.5742097,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/wilmington/1925-lancaster-ave.html,1925,Lancaster Avenue,Wilmington,19805
+DE,39.7385643,-75.590868,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/elsmere/504-kirkwood-highway,504,Kirkwood Highway,Elsmere,19805
+DE,39.7258279,-75.5890034,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_2904,300,South Maryland Avenue,Wilmington,19804-1345
+DE,39.731366,-75.582224,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/301-n-maryland-ave/300433,301,North Maryland Avenue,Wilmington,19804
+DE,39.7027827,-75.5530186,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/new-castle/3031-new-castle-ave/345091,3031,New Castle Avenue,New Castle,19720
+DE,39.7207387,-75.5561908,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/wilmington/1059-s-market-st-.html,1059,South Market Street,Wilmington,19801
+DE,39.7314918,-75.5546082,Wingstop,Wingstop,Q8025339,fast_food,,501,South Walnut Street,Wilmington,19801
+DE,39.732775,-75.555835,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/wilmington/401-s-market-st,401,South Market Street,Wilmington,19801
+DE,39.749308,-75.528375,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_84425,2511,Northeast Boulevard,Wilmington,19802
+DE,39.8021298,-75.5058521,Einstein Bros. Bagels,Einstein Bros. Bagels,Q5349788,fast_food,https://locations.einsteinbros.com/us/de/wilmington/1732-marsh-rd,1732,Marsh Road,Wilmington,19810
+DE,39.8019664,-75.5059371,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/wilmington/1728-marsh-road,1728,Marsh Road,Wilmington,19810
+DE,39.800303,-75.505687,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/1700-marsh-rd/363215,1700,Marsh Road,Wilmington,19810
+DE,39.7993763,-75.4615202,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/claymont/3224-philadelphia-pike/339678,3224,Philadelphia Pike,Claymont,19703
+DE,39.8171932,-75.457208,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/claymont/609-naamans-rd.html,609,Naamans Road,Claymont,19703
+DE,39.449801,-75.704352,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/middletown/362-main-st/340434,362,Main Street,Middletown,19709
+DE,39.46555,-75.722246,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/middletown/5234-summit-bridge-rd/303334,5234,Summit Bridge Road,Middletown,19709
+DE,39.4429573,-75.742235,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/middletown/755-middletown-warwick-rd/357211,755,Middletown Warwick Road,Middletown,19709
+DE,39.445756,-75.7349003,Panda Express,Panda Express,Q1358690,fast_food,https://www.pandaexpress.com/locations/de/middletown/2653,663,Middletown Warwick Road,Middletown,19709
+DE,39.4458063,-75.7346735,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/middletown/657-middletown-warwick-rd,657,Middletown Warwick Road,Middletown,19709
+DE,38.7169163,-75.0791583,Café A Go-Go,,,cafe,,,,,
+DE,38.7161576,-75.0782686,Federal Fritter,,,restaurant,,,,,
+DE,38.7162418,-75.077109,Dreamer Coffee & Juice Bar,,,cafe,,,,,
+DE,38.7188036,-75.0765252,Victoria's Restaurant,,,restaurant,,,,,
+DE,38.718221,-75.0763836,Kiwi's Kove,,,restaurant,,,,,
+DE,38.7182007,-75.1118336,Mission BBQ,,,restaurant,,,,,
+DE,38.7238422,-75.1254842,Hammy's Burgers & Shakes,,,restaurant,https://hammyburgers.com/,,,,
+DE,38.7239402,-75.125335,Moe's Southwest Grill,,,restaurant,,,,,
+DE,39.7359969,-75.6325397,The Opulent Restaurant & Lounge,,,restaurant,https://theopulent.us/,3421,Kirkwood Highway,Wilmington,19808
+DE,39.6834797,-75.7492113,The Green House Gastropub,,,pub,,102,East Main Street,Newark,19711
+DE,39.6834455,-75.7495606,The Green Mansion Bar,,,bar,https://www.hyatt.com/info/hyatt-place-newark-main-street-menu,94,East Main Street,Newark,19711
+DE,38.9243037,-75.5778035,Stone's Bar & Grill,,,restaurant,,,,,
+DE,38.9235222,-75.5683201,Main Street Cafe,,,restaurant,,101,Clark Street,Harrington,
+DE,38.9287664,-75.4190521,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+DE,39.6830892,-75.7336489,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,,,,,
+DE,39.679112,-75.7352919,First Watch,First Watch,Q5454064,restaurant,,,,,
+DE,38.9140927,-75.4261127,Arenas Deli and Bar,,,restaurant,https://www.arenasdeliandbar.com,200,Northeast Front Street,Milford,19963
+DE,39.6619041,-75.6918003,Pret A Manger,Pret A Manger,Q2109109,fast_food,,,,,
+DE,39.8077876,-75.5159517,Pickles & Chip's,,,fast_food,https://picklesandchipsde.com/,1707,Foulk Road,Wilmington,19803
+DE,38.5554692,-75.0834136,Ledo Pizza,Ledo Pizza,Q6512734,restaurant,,,,,
+DE,38.7168693,-75.0769241,Subway,Subway,Q244457,fast_food,,,,,
+DE,38.7168531,-75.0770438,Archie’s Homemade,,,ice_cream,,,,,
+DE,38.5265922,-75.0576522,Summer Salts,,,restaurant,,,,,
+DE,38.5269559,-75.0578632,Armand's Bistro & Pizza,,,restaurant,https://armandsbythesea.com/,,,,19930
+DE,38.5272965,-75.057856,Fins Ale House,,,restaurant,,33544,Market Place,,
+DE,38.7212748,-75.1187891,Atlantic Social,,,restaurant,,4374,Coastal Highway,,
+DE,39.5125027,-75.7122203,Domino's,Domino's,Q839466,fast_food,,,,,
+DE,39.3052172,-75.6075376,Select Pizza l Grill,,,restaurant,https://www.patsselect.com/,41,East Glenwood Avenue,Smyrna,19977
+DE,39.4527097,-75.7171786,Select PIzza l Grill,,,restaurant,https://www.patsselect.com/middletown-12,311,North Broad Street,Middletown,19709
+DE,39.4498599,-75.7168945,Pithari,,,restaurant,https://www.pitharimc.com/,1,West Main Street,Middletown,19709
+DE,39.1584328,-75.5509974,Select Pizza l Grill,,,restaurant,https://www.patsselect.com/,1224,Forrest Avenue,dover,19904
+DE,39.6859505,-75.6834512,Tokyo Express,,,restaurant,,4146,Ogleton-Stanton Road,Newark,19713
+DE,38.4725468,-75.1141058,Luca's Pizza,,,restaurant,https://www.lucaspizzade.com/,,,,
+DE,39.6836218,-75.7475352,Ugly Dumpling,,,restaurant,https://www.uglydumpling.us,,,,
+DE,39.1293542,-75.4941345,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/dover/1704-east-lebanon-rd/11185.html,1704,East Lebanon Road,,19901-5845
+DE,38.7158587,-75.081089,Jamba,Jamba,Q3088784,fast_food,https://locations.jamba.com/de/rehoboth-beach/160-rehoboth-ave,160,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.9308396,-75.4331996,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19963/milford/941-north-dupont-blvd,941,North Dupont Boulevard,Milford,19963
+DE,38.9198696,-75.4399441,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/milford/675a-n-dupont-blvd/356967,675,North Dupont Boulevard,Milford,19963
+DE,38.7888196,-75.3139915,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/milton/132-broadkill-rd,132,Broadkill Road,Milton,19968
+DE,38.6584245,-75.5933387,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19973/seaford/22933-sussex-hwy,22933,Sussex Highway,Seaford,19973
+DE,38.5626545,-75.5573555,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/laurel/205-n-dual-hwy/330700,205,North Dual Highway,Laurel,19956
+DE,39.6588574,-75.7368399,Three Brothers Pizza,,,restaurant,https://www.threebrotherspizzanewark.com/,150,Pencader Plaza,Newark,19713
+DE,39.6591752,-75.7369133,Fiesta Maya Mexican Grill,,,restaurant,,200,Pencader Plaza,Newark,19713
+DE,39.0268911,-75.5637477,The Green Stinger,,,restaurant,,,,,
+DE,39.6307682,-75.667303,Moe's Southwest Grill,Moe's Southwest Grill,Q6889938,fast_food,https://locations.moes.com/de/bear/1241-quintillio-dr,1241,Quintilio Drive,Bear,19701
+DE,38.7167712,-75.0777787,Rita's Italian Ice,Rita's Italian Ice,Q7336456,ice_cream,,47,Rehoboth Avenue,Rehoboth Beach,19971
+DE,39.6951593,-75.556777,Starbucks,Starbucks,Q37158,cafe,,,,,
+DE,39.1067304,-75.5412382,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,,32,East Street,Camden,19934
+DE,39.3057796,-75.608826,Canton House Chinese Food,,,restaurant,,,,,
+DE,39.305856,-75.6087692,Bella Villa Italian Pizzeria,,,restaurant,,,,,
+DE,39.3062828,-75.6082518,Wayback Burgers,Wayback Burgers,Q16997570,fast_food,,,,,
+DE,39.6757221,-75.6827347,Smiley’s Diner,,,restaurant,http://www.SmileysDiner.com,1025,Christiana Road,,19713
+DE,38.4668441,-75.1137676,Juicebox,,,restaurant,https://www.facebook.com/juiceboxbayside/,,,,
+DE,39.671374,-75.5834277,Ioannonis Specialty Sandwiches,,,fast_food,https://ioannonis.com,624,East Basin Road,New Castle,19720
+DE,39.6869262,-75.6543909,Tiger Sugar,Tiger Sugar,Q76099070,cafe,,,,,
+DE,39.687939,-75.6538935,KPOT,,,restaurant,,,,,
+DE,38.5390727,-75.0570642,Juice Box,,,fast_food,,8,North Pennsylvania Avenue,,
+DE,38.7793823,-75.3147056,Milton Home Coffee Roastery,,,cafe,https://www.miltonhomecoffee.com/,105,Lavinia Street,,
+DE,39.4542263,-75.6873884,Los Portales,,,restaurant,,250,Dove Run Centre Drive,Middletown,
+DE,39.4511671,-75.7006752,Fiesta Tapatia,,,restaurant,https://fiestatapatiadelaware.com/,431,East Main Street,Middletown,19709
+DE,39.4498268,-75.7034429,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19709/middletown/386-east-main-street,386,East Main Street,Middletown,19709
+DE,39.6787507,-75.6520569,Ruby Thai,,,fast_food,,,,,
+DE,39.6788275,-75.652188,Häagen-Dazs,Häagen-Dazs,Q1143333,ice_cream,,,,,
+DE,39.6785718,-75.6514536,Master Wok,,,fast_food,,,,,
+DE,39.6779602,-75.6508103,Auntie Anne's,Auntie Anne's,Q4822010,fast_food,,,,,
+DE,39.6786687,-75.6520501,Cinnabon,Cinnabon,Q1092539,fast_food,https://locations.cinnabon.com/de/newark/715-christiana-mall-8997253679053175702,715,Christiana Mall,,19702
+DE,39.6782407,-75.6505522,Real Fruit,,,cafe,,,,,
+DE,39.6787131,-75.6520516,Auntie Anne's,Auntie Anne's,Q4822010,fast_food,,,,,
+DE,39.6785735,-75.6517618,Sbarro,Sbarro,Q2589409,fast_food,https://sbarro.com/locations/DE/NEWARK/Christiana-Mall/,132,Christiana Mall,Newark,19702
+DE,39.6779726,-75.6527144,Starbucks,Starbucks,Q37158,cafe,,,,,
+DE,39.6778344,-75.6523636,Cinnabon,Cinnabon,Q1092539,fast_food,,,,,
+DE,39.6785678,-75.65205,TCBY,TCBY,Q7669631,ice_cream,https://store.tcby.com/home/christianamall,1531,Christiana Mall,Newark,19702
+DE,39.6787792,-75.6514348,Suki Hana,Suki Hana,Q108413837,fast_food,,,,,
+DE,39.6785707,-75.651668,Saladworks,Saladworks,Q7403411,fast_food,https://restaurants.saladworks.com/de/newark/232-christiana-mall-road/,Christiana Mall Road,Christiana Mall Road,Newark,19702
+DE,39.6785706,-75.6513619,Charleys Philly Steaks,Charleys Philly Steaks,Q1066777,fast_food,https://www.charleys.com/locations/christiana-mall/,220,Christiana Mall,Newark,19702
+DE,39.6786464,-75.6520508,Carvel,Carvel,Q5047520,ice_cream,https://locations.carvel.com/de/newark/715-christiana-mall-unit-1536,715,Christiana Mall,Newark,19702
+DE,39.6743406,-75.7033453,La Favorita,,,restaurant,,,,,
+DE,39.6740911,-75.703891,Philly Style Express,,,fast_food,,,,,
+DE,39.6743019,-75.7034291,The Original Hot Bagels,,,fast_food,,,,,
+DE,39.6795708,-75.651807,Chiwa Bistro,,,restaurant,,,,,
+DE,39.8214652,-75.4649073,The Reef Seafood & Steak,,,restaurant,https://thereefde.com/,18,Carpenter Plaza,Wilmington,19810
+DE,39.8216,-75.4647075,Prospero's Pizza II,,,restaurant,https://prosperospizzade.com/store/wilmington/,14,Carpenter Plaza,Wilmington,19810
+DE,39.7746779,-75.7092787,Harper's Asian Bistro,,,restaurant,https://harpersbistro.com/,228,Lantana Drive,Hockessin,19707
+DE,39.7745768,-75.709168,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19707/hockessin/222-lantana-dr,222,Lantana Drive,Hockessin,19707
+DE,39.7730803,-75.7094147,Drip Cafe,,,cafe,https://dripcafede.com/pages/hockessin,144,Lantana Drive,Hockessin,19707
+DE,39.6771642,-75.6519754,Auntie Anne's,Auntie Anne's,Q4822010,fast_food,,,,,
+DE,39.6523385,-75.7494201,China Garden,,,restaurant,https://www.newarkchinagarden.com/,1015,South College Avenue,Newark,19713
+DE,39.6624143,-75.6409295,New York Fried Chicken,,,restaurant,,,,,
+DE,39.6624577,-75.6403287,Rita's,,,ice_cream,,,,,
+DE,39.6646801,-75.6666734,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/university-plaza,954,Christiana Bypass,Newark,19702
+DE,39.6669094,-75.6679325,Biryani City,,,restaurant,,270,University Plaza,Newark,19702
+DE,39.6670045,-75.667905,J & C Cuisine,,,restaurant,,290,University Plaza,Newark,19702
+DE,38.7391947,-75.1462725,Starbucks,Starbucks,Q37158,cafe,,,,,
+DE,38.7308854,-75.1319234,Rosenfeld's Jewish Deli,,,restaurant,https://www.rosenfeldsjewishdeli.com/,18949,Coastal Highway,,19971
+DE,39.6642633,-75.6169155,Lestardo's Crabhouse & Restaurant,,,restaurant,,135,Christiana Road,New Castle,19720
+DE,39.6644819,-75.6167551,Rambleton Country Maid,,,restaurant,,135,Christiana Road,New Castle,19720
+DE,38.7133253,-75.0994762,Conch Island Key West Bar And Grill,,,restaurant,https://www.conchislandbar.com/,37169,Rehoboth Avenue Extended,Rehoboth Beach,19971
+DE,38.7299421,-75.1307676,Seedbol Kitchen,,,fast_food,https://www.seedbol.com,18979,Coastal Highway,Rehoboth Beach,19971
+DE,38.7887302,-75.3102744,Po' Boys Cajon Restaurant,,,restaurant,https://www.poboyscreole.com/,,,,
+DE,38.7889512,-75.3140059,China Wok,China Wok,Q5766542,fast_food,https://www.chinawok19968.com/,128,Broadkill Road,Milton,19968
+DE,38.7890256,-75.3140156,Subway,Subway,Q244457,fast_food,,126,Broadkill Road,Milton,19968
+DE,39.1068151,-75.5412033,Five Guys,Five Guys,Q1131810,fast_food,,34,East Street,Camden,19934
+DE,39.1066458,-75.5412731,Chipotle,,,fast_food,,30,East Street,Camden,19934
+DE,39.775228,-75.5971667,Brew Haha!,,,cafe,https://www.brewhaha.com/,3838,Kennett Pike,Greenville,19807
+DE,39.7759202,-75.5967847,The Juice Pod,,,fast_food,https://www.thejuicepod.com/greenville,3842,Kennett Pike,Greenville,19807
+DE,39.7803155,-75.598777,Bar Reverie,,,bar,https://www.barreverie.com/,4017,Kennett Pike,Greenville,19807
+DE,39.7804206,-75.5988804,BBC Tavern & Grill,,,pub,https://www.bbctavernandgrill.com/,4019,Kennett Pike,Greenville,
+DE,39.7796639,-75.5984152,Pizzeria Maki,,,fast_food,https://pizzeriamaki.com/,4007,Kennett Pike,Greenville,
+DE,38.7202172,-75.1163463,La Pinkeria,,,restaurant,,19563,Coastal Highway,Rehoboth Beach,19971
+DE,39.8341374,-75.5435638,The Simple Greek,,,restaurant,https://restaurants.thesimplegreek.com/de/wilmington/5604-concord-pike/,5604,Concord Pike,Wilmington,19803
+DE,39.1418655,-75.5210871,Pizza Time,,,restaurant,https://pizzatimeusa.com,1255,South State Street,,19901
+DE,39.1548446,-75.5123943,Pizza Hut,,,restaurant,https://pizzahut.com,515,South Dupont Highway,,19901
+DE,39.162209,-75.51306,El Nopal,,,restaurant,https://www.elnopalmexicanrestaurant.com/,617,East Loockerman Street,,19901
+DE,39.1634409,-75.5171485,Barrio Burrito Bar,,,restaurant,https://www.barrioburritobar.com/,20,North Dupont Highway,,19901
+DE,39.1638034,-75.5175032,Delicious Fusion,,,restaurant,,50,North Dupont Highway,,19901
+DE,39.1638954,-75.5175757,Veronica's Pizzaria,,,restaurant,,50,North Dupont Highway,,19901
+DE,39.1641112,-75.5177209,Hangry Joes Hot Chicken & Wings,,,restaurant,,50,North Dupont Highway,,19901
+DE,39.1672547,-75.5164891,Pho Viet,,,restaurant,,155,North Dupont Highway,,19901
+DE,39.1764701,-75.5237294,Rancho Azteca,,,restaurant,https://www.ranchoazteca.com/,561,North Dupont Highway,,19901
+DE,39.1797196,-75.5273342,Tasty Crab House,,,restaurant,https://www.tastycrabhouse.com/,705,North Dupont Highway,,19901
+DE,39.7116883,-75.5612895,Chick-fil-a,,,fast_food,https://www.chick-fil-a.com/locations/de/north-dupont-highway,4008,North Dupont Highway,New Castle,19720
+DE,39.765998,-75.5001328,The Bellefonte Cafe,,,restaurant,https://www.thebellefontecafe.com/,804,Brandywine Boulevard,Wilmington,19809-2962
+DE,39.1377393,-75.4948783,La Hacienda,,,restaurant,http://eatlahacienda.com/,1171,South Bay Road,,19904
+DE,39.1417038,-75.4967398,My Roma Pizza,,,restaurant,https://romapizzadover.com/,1008,Lafferty Lane,,19901
+DE,39.1433756,-75.4991899,Roma Italian Ristorante,,,restaurant,http://www.romadover.com/,3,President Drive,,19901
+DE,39.15757,-75.5312552,Taqueria El Cabrito,,,restaurant,https://taqueriaelcabritode.com/,585,Forest Street,,19904
+DE,39.1618676,-75.5341239,Rail Haus,,,restaurant,https://railhaus.com/,92,North West Street,,19904
+DE,39.1597527,-75.5349993,El Nopal,,,restaurant,https://www.elnopalmexicanrestaurant.com/,627,West Division Street,,19904
+DE,39.1579519,-75.5472237,Clean Eatz,,,restaurant,https://cleaneatz.com,1128,Forrest Avenue,,19904
+DE,39.1581174,-75.5472259,Bubbakoo's Burritos,,,restaurant,https://bubbakoos.com/,1128,Forrest Avenue,,19901
+DE,39.6782947,-75.566308,3D's Pizza,,,restaurant,,488,Moores Lane,,19720
+DE,39.4481708,-75.7328874,Kiku Japanese Steakhouse & Sushi,,,restaurant,https://kikujapanesesteakhouseandsushi.com/,41,South Ridge Avenue,,19709
+DE,39.1893847,-75.5391764,Saladworks,Saladworks,Q7403411,fast_food,,1211,North Dupont Highway,Dover,19901
+DE,39.1892906,-75.5392759,Seasons Pizza,,,restaurant,https://www.seasonspizza.com/,1211,North Dupont Highway,Dover,19901
+DE,39.1895574,-75.5403192,Panda Express,Panda Express,Q1358690,fast_food,,1225,North Dupont Highway,,19901
+DE,39.1895992,-75.5402158,Nazs Halal Food,,,restaurant,https://nazshalal.com/stores/nazs-halal-food-dover/,1225,North Dupont Highway,Dover,19901
+DE,39.1594669,-75.52029,9 East Taphouse,,,bar,,9,East Loockerman Street,,19901
+DE,39.1546162,-75.5266608,The Great Wall Kitchen,,,restaurant,,435,South New Street,,19904
+DE,39.1393046,-75.5256005,US 13 Grill,,,restaurant,http://www.us13grill.com/,1115,South Governors Avenue,,19901
+DE,39.1078118,-75.540959,Grotto Pizza,,,restaurant,,110,East Street,,19934
+DE,39.7115386,-75.7427378,Skipjack,,,restaurant,https://skipjacknewark.com/,401,Louviers Drive,Newark,19711
+DE,39.8019869,-75.4587243,PrimoHoagies,PrimoHoagies,Q54953929,fast_food,https://www.primohoagies.com/location/Claymont-DE,3501,Philadelphia Pike,Claymont,19703
+DE,39.8029437,-75.4575545,Java Bean Cafe,,,cafe,https://www.javabeanclaymont.com/,3533,Philadelphia Pike,Claymont,19703
+DE,39.189714,-75.5399818,Wingstop,Wingstop,Q8025339,fast_food,https://wingstop.com,1225,North Dupont Highway,Dover,19901
+DE,39.1896882,-75.539564,Tropical Smoothie Cafe,,,cafe,https://tropicalsmoothiecafe.com,1225,North Dupont Highway,,19901
+DE,38.6552575,-75.5938844,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/seaford/234737-sussex-hwy,234737,Sussex Highway,Seaford,19973
+DE,39.6799128,-75.735506,Raising Cane's,Raising Cane's,Q7285144,fast_food,,,,,
+DE,39.6435158,-75.7233351,On the Rocks Bar & Billiards,,,bar,,776,Old Baltimore Pike,Newark,
+DE,39.7298793,-75.5844924,Doña Maco,,,restaurant,https://www.donamacorestaurant.com,201,North Dupont Road,Wilmington,19804-4202
+DE,39.5759044,-75.5984492,Sunday's Cafe 64,,,restaurant,https://www.sundayscafe64.com/,900,5th Street,Delaware City,
+DE,38.7520707,-75.1644212,Kick n' Chicken,,,restaurant,https://kicknchickende.com/,1551,Savannah Road,Lewes,19958
+DE,38.5900688,-75.2923033,Nossa Casa Brazilian Steakhouse,,,restaurant,,109,Main Street,Millsboro,19966
+DE,39.7353535,-75.6243121,Urban Kitchen,,,restaurant,https://urbankitchende.com/,3228,Kirkwood Highway,,19808
+DE,39.7353535,-75.6243121,Urban Kitchen,,,restaurant,https://urbankitchende.com/,3228,Kirkwood Highway,,19808
+DE,38.7167058,-75.112245,302 Açaí,,,fast_food,https://www.302acai.com/,19730,Coastal Highway,Rehoboth Beach,19971
+DE,39.7421961,-75.5506312,Books Coffee,,,cafe,,,,,
+DE,39.789056,-75.5454537,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,https://www.grottopizza.com/locations/concord,2015,Concord Pike,Wilmington,19803
+DE,39.8080466,-75.5494336,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/wilmington/4000-concord-pike-n/store-59/,4000,Concord Pike,Wilmington,19803
+DE,39.8069941,-75.5491435,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/wilmington/3902-concord-pke.html,3902,Concord Pike,Wilmington,19803
+DE,39.7983057,-75.5481025,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_75,2802,Concord Pike,Wilmington,19803
+DE,39.7971161,-75.5478915,Claymont Steak Shop,,,restaurant,https://claymontsteakshop.com,2720,Concord Pike,,
+DE,39.6305988,-75.6630232,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_7019,1170,Pulaski Highway,Bear,19701
+DE,39.7968756,-75.5478527,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/2706-concord-pike/300762,2706,Concord Pike,Wilmington,19803
+DE,39.8021859,-75.5479307,Johnnie’s Dog House & Chicken Shack,,,fast_food,https://www.johnniesdoghousenchickenshack.com/location/johnnies-hot-dog,3401,Concord Pike,Wilmington,19803
+DE,39.7888313,-75.6984552,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/hockessin/7454-lancaster-pike/345467,7454,Lancaster Pike,Hockessin,19707
+DE,38.9187043,-75.4411899,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/milford/653-north-dupont-highway/5309.html,653,North Dupont Highway,Milford,19963-1001
+DE,38.9210676,-75.4388951,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_84458,697,North Dupont Boulevard,Milford,19963
+DE,39.6884158,-75.5824332,The Dog House,,,restaurant,,1200,North Dupont Highway,,
+DE,39.603946,-75.7490054,Red Robin,Red Robin,Q7304886,restaurant,https://locations.redrobin.com/de/glasgow/656/,2496,Pulaski Highway,Glasgow,19702
+DE,39.4527971,-75.6879057,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/middletown/320-dove-run-centre-blvd.-98088,320,Dove Run Centre Drive,Middletown,19709
+DE,39.450786,-75.7274628,Bob Evans,Bob Evans,Q4932386,restaurant,https://www.bobevans.com/locations/middletown-2,200,Casa Drive,Middletown,19709
+DE,39.4522619,-75.6905679,Surf Bagel,,,fast_food,https://surfbagel.com/,350,Dove Run Centre Drive,Middletown,19709
+DE,39.450627,-75.7257523,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/de/middletown/584-middletown-warwick-rd.html,584,Middletown Warwick Road,Middletown,19709
+DE,39.4510408,-75.7253031,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/20274.html,580,Middletown Warwick Road,Middletown,19709
+DE,39.4487872,-75.7264656,Ruby Tuesday,Ruby Tuesday,Q7376400,restaurant,https://www.rubytuesday.com/locations/middletown/,474,West Main Street,Middletown,19709
+DE,38.4550546,-75.2339104,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/selbyville/38452-dupont-blvd/store-7154/,38452,Dupont Boulevard,Selbyville,19975
+DE,39.6501924,-75.6209278,Pockets,,,pub,,,,,
+DE,39.6650566,-75.6055583,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/4566.html,101,South Dupont Highway,New Castle,19720
+DE,39.6658403,-75.6047661,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_1109,101,North Dupont Parkway,New Castle,19720-3101
+DE,39.6903875,-75.6619848,Olive Garden,Olive Garden,Q3045312,restaurant,https://www.olivegarden.com/locations/de/newark/christiana/1668,1279,New Churchmans Road,Newark,19713
+DE,39.689407,-75.657749,Crab Du Jour,,,restaurant,https://crabdujournewark.com,1000,Churchmans Road,Newark,19713
+DE,39.690504,-75.6547603,The Greene Turtle,,,restaurant,,,,,
+DE,39.6515739,-75.6225013,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/new-castle/105-wilton-blvd.-96085,105,Wilton Boulevard,New Castle,19720
+DE,38.9297805,-75.5661456,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/harrington/16758-s-dupont-hwy/12681.html,16758,South Dupont Highway,Harrington,
+DE,38.925465,-75.5681948,Rudy's Diner,,,restaurant,https://rudysdiner.com/,17064,South Dupont Highway,Harrington,
+DE,38.9236634,-75.5672082,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/harrington/7237-milford-harrington-hwy,7237,Milford Harrington Highway,Harrington,19952
+DE,39.7897415,-75.6978929,Six Paupers Tavern & Restaurant,,,pub,https://www.sixpaupers.com/,7465,Lancaster Pike,Hockessin,19707
+DE,39.6082655,-75.7102622,IHOP,IHOP,Q1185675,restaurant,,240,Fox Hunt Drive,Bear,19701
+DE,39.6081069,-75.7116443,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/de/bear/220-fox-hunt-dr,220,Fox Hunt Drive,Bear,19701
+DE,39.6105828,-75.7074421,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+DE,39.6330379,-75.6610718,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/12682.html,1401,Governor's Place,Bear,19701
+DE,39.6329072,-75.6616459,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/bear/1501-governors-place.html,1501,Governor's Place,Bear,19701
+DE,39.6386491,-75.6487848,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/bear/200-buckley-blvd/448,200,Buckley Boulevard,Bear,19701-1299
+DE,39.6381614,-75.6494158,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,https://www.texasroadhouse.com/locations/90-bearde,250,Buckley Boulevard,Bear,19701
+DE,38.6058521,-75.0613337,Big Chill Beach Club,,,restaurant,,,,,
+DE,39.6913137,-75.6645826,Miller's Ale House,Miller's Ale House,Q6858987,restaurant,https://millersalehouse.com/locations/christiana,1323,Churchmans Road,Newark,
+DE,39.6918579,-75.6654379,Cheddar's,Cheddar's,Q5089187,restaurant,https://www.cheddars.com/locations/de/newark/christiana-center-pointe-plaza/2217,1325,Churchmans Road,Newark,19713
+DE,39.6893034,-75.6557501,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/newark/900-churchmans-road-94047,900,Churchmans Road,Newark,19713
+DE,39.7229349,-75.6608027,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/10394.html,4625,Kirkwood Highway,Wilmington,19808-5005
+DE,39.694643,-75.6533,Border Cafe,,,restaurant,,483,Stanton Christiana Road,Newark,
+DE,39.6902708,-75.6611145,Red Lobster,Red Lobster,Q846301,restaurant,https://www.redlobster.com/seafood-restaurants/locations/de/newark/1249-new-churchmans-rd,1249,New Churchmans Road,Newark,19713
+DE,39.7428039,-75.5581607,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/10019.html,700,West 4th Street,Wilmington,19801-2004
+DE,39.6311138,-75.6606346,Ruby Tuesday,Ruby Tuesday,Q7376400,restaurant,,,,,
+DE,39.6033662,-75.7453005,Casapulla's,,,restaurant,https://www.cassapullassubs.com,2480,Glasgow Avenue,Newark,19702
+DE,39.687865,-75.5843529,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/new-castle/1001-n-dupont-hwy/302323,1001,North Dupont Highway,New Castle,19720
+DE,39.2414999,-75.5150656,Sambo's Tavern,,,restaurant,,283,Front Street,Leipsic,19901
+DE,39.3001174,-75.6077157,Sheridan's Irish Pub,,,pub,http://www.sheridansirishpub-smyrna.com,42-44,West Commerce Street,Smyrna,19977
+DE,39.7954009,-75.5469064,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/1122.html,2507,Concord Pike,Wilmington,19803-5002
+DE,39.6591334,-75.7531017,TGI Fridays,TGI Fridays,Q1524184,restaurant,https://locations.tgifridays.com/de/newark/650-s-college-ave.html,650,South College Avenue,,
+DE,39.6549638,-75.7506143,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/4735.html,815,South College Avenue,Newark,19713-4001
+DE,39.6554926,-75.7507927,Mad Macs,,,restaurant,https://www.mad-macs.com,801,South College Avenue,Newark,19713
+DE,38.451813,-75.06408,Harpoon Hanna's,,,restaurant,https://www.harpoonhannasrestaurant.com/,39064,Harpoon Road,Fenwick Island,19944
+DE,38.5279503,-75.0563988,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/bethany-beach/33364-s-pennsylvania-ave/355320,33364,South Pennsylvania Avenue,Bethany Beach,19930
+DE,38.521003,-75.0557842,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/bethany-beach/1-addy-rd/7959.html,,,,
+DE,39.6754809,-75.6502038,Bahama Breeze,,,restaurant,https://www.bahamabreeze.com/locations/de/newark/newark-christiana-mall/3049,500,Center Boulevard South,Newark,19702
+DE,38.7757524,-75.1400906,King's Homemade Ice Cream Shop,,,ice_cream,https://www.kingshomemadeicecream.com/,201,2nd Street,Lewes,19958
+DE,39.6851643,-75.680947,Metro Diner,,,restaurant,https://metrodiner.com/locations/delaware/newark,4601,Ogletown Stanton Road,Newark,19713
+DE,38.6467289,-75.5945767,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_1554,24456,Sussex Highway,seaford,19973-8469
+DE,38.5776206,-75.2891052,Wayback Burgers,Wayback Burgers,Q16997570,fast_food,,28606,Dupont Boulevard,Millsboro,19966
+DE,38.5841641,-75.2930527,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/millsboro/200-e.-dupont-hwy/344325,28523,Dupont Boulevard,Millsboro,19966
+DE,38.7755038,-75.1393209,Kindle,,,restaurant,https://www.kindlerestaurant.com/,111,Bank Street,Lewes,19958
+DE,38.5756371,-75.2855684,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/millsboro/28669-e-dupont-hwy/store-1918/,28669,Dupont Boulevard,Millsboro,19966
+DE,38.719229,-75.1146888,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/rehoboth-beach/36501-seaside-outlet-dr-80057,1270S,Seaside Outlet Drive,Rehoboth Beach,19971
+DE,39.7600211,-75.56423,SouthEast Kitchen,,,restaurant,http://www.southeastkitchen.net,1901,Delaware Avenue,Wilmington,19806
+DE,39.6037351,-75.7513285,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_7147,1300,Peoples Plaza,Newark,19702
+DE,39.6036058,-75.7517862,Friendly's,Friendly's,Q1464513,restaurant,https://locations.friendlysrestaurants.com/ll/US/DE/Newark/1500-peoples-plaza/,1500,Peoples Plaza,Newark,19702
+DE,38.7124725,-75.1005056,The Point,,,cafe,,37140,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7194396,-75.076716,Obie's By The Sea,,,restaurant,,1,Olive Avenue,Rehoboth Beach,19971
+DE,38.7282305,-75.1302635,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/rehoboth-beach/4493-coastal-highway,19054,Coastal Highway,Rehoboth Beach,19971
+DE,38.7285084,-75.1306172,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_82077,19040,Coastal Highway,Rehoboth Beach,19971
+DE,38.7288332,-75.1310394,Friendly's,Friendly's,Q1464513,restaurant,,19022,Coastal Highway,Rehoboth Beach,19971
+DE,38.7290932,-75.1313494,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/rehoboth-beach/19010-coastal-hwy.html,19010,Coastal Highway,Rehoboth Beach,19971
+DE,39.6832286,-75.7560334,Deer Park Tavern,,,restaurant,https://www.deerparktavern.com,108,West Main Street,Newark,19711
+DE,38.6921365,-75.0750921,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,,,,
+DE,38.7167516,-75.0786325,Tiki Jac's Street Eats & Brews,,,restaurant,https://www.tikijacs.com/,71,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7160798,-75.0779486,Robin Hood Restaurant,,,restaurant,https://robinhoodrehobothde.com,54,Rehoboth Avenue,Rehoboth Beach,19771
+DE,39.4524589,-75.6896402,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/middletown/340-dove-run-dr,340,Dove Run Centre Drive,Middletown,19709
+DE,39.7889225,-75.7000772,The House of William and Merry,,,restaurant,https://williamandmerry.com/Home.html,1336,Old Lancaster Pike,Hockessin,19707
+DE,39.1457678,-75.5159045,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/1429.html,915,South Dupont Highway,Dover,19901-4419
+DE,39.1463751,-75.5157122,Romano's Family,,,restaurant,https://www.romanosfamily.com/,913,South Dupont Highway,Dover,19901
+DE,39.1232698,-75.4991924,Dunkin',Dunkin',Q847743,fast_food,,,,,
+DE,38.6917991,-75.3840124,No. 1 Chinese,,,restaurant,,139,East Market Street,Georgetown,19947
+DE,38.4638157,-75.0523856,The Station,,,restaurant,,1406,Coastal Highway,Fenwick Island,19944
+DE,39.7702783,-75.5020208,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/701-philadelphia-pike/300501,701,Philadelphia Pike,Wilmington,19809
+DE,39.7285377,-75.6500878,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/wilmington/4301-kirkwood-highway-76020,4301,Kirkwood Highway,Wilmington,19808
+DE,39.1824769,-75.5304571,La Tolteca Authentic Mexican,,,restaurant,,,,,
+DE,39.1830019,-75.5310378,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/3822.html,879,North Dupont Highway,Dover,19901-2000
+DE,39.1833524,-75.5313158,Shucker's Pier 13,,,restaurant,,,,,
+DE,39.1838104,-75.5320191,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/dover/909-n.-dupont-highway-92054,,,,
+DE,39.187284,-75.5369822,Boston Market,Boston Market,Q603617,fast_food,,,,,
+DE,39.1878308,-75.5374368,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,,,,
+DE,39.1941243,-75.5465367,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1012535/dover-1481-north-dupont-highway-dover-de-199012212-us,1481,North Dupont Highway,Dover,19901
+DE,39.1988205,-75.5551567,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/16850.html,,Dupont Highway,Dover,19901
+DE,39.1971305,-75.5526504,Bob Evans,Bob Evans,Q4932386,restaurant,,,,,
+DE,39.1929532,-75.5465468,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/north-dover,1440,North Dupont Highway,Dover,19901
+DE,39.1850567,-75.538665,University Village Cafe,,,fast_food,,,,,
+DE,38.5446644,-75.0945879,Cafe on 26th,,,restaurant,https://www.thecafeon26.com/,,Atlantic Avenue,Millville,19967
+DE,38.5434885,-75.0877751,Ocean View Deli and Restaurant,,,restaurant,https://www.oceanviewfamilyrestaurantde.com,42,Atlantic Avenue,,19970
+DE,38.5279935,-75.0580126,The Cottage Cafe,,,restaurant,,33034,Coastal Highway,Bethany Beach,19930
+DE,38.5865049,-75.0610956,Matt's Fish Camp,,,restaurant,,28635,Coastal Highway,Bethany Beach,19930
+DE,38.5526007,-75.060299,Bluecoast Seafood Grill & Fish Market,,,restaurant,http://www.bluecoastseafoodgrill.com,1111,Highway One,North Bethany Beach,19971
+DE,38.5437091,-75.0859989,Honey's Farm Fresh Gourmet Kitchen,,,restaurant,https://jmaps.net/honey-s-farm-fresh-gourmet-kitchen-2,27,Atlantic Avenue,Ocean View,19970
+DE,38.5476337,-75.1124179,Perucci's,,,restaurant,,,,,
+DE,38.5301808,-75.058292,Mickey's Family Crab House,,,restaurant,https://www.mickeysfamilycrabhouse.com/,39610,Jefferson Bridge Road,,19930
+DE,38.5408478,-75.0714803,Di Febo's,,,restaurant,https://www.difebos.com/location/bethany-beach-difebos-restaurant/,789,Garfield Parkway,,
+DE,38.7144538,-75.0909726,Rise Up Coffee Roasters,,,cafe,,502,Rehoboth Avenue,Rehoboth Beach,19971
+DE,38.7160306,-75.1079599,Outback Steakhouse,Outback Steakhouse,Q1064893,restaurant,https://locations.outback.com/delaware/rehoboth-beach/19917-sea-blossom-boulevard,19917,Sea Blossom Boulevard,Rehoboth Beach,19971
+DE,39.6565255,-75.6152546,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/new-castle/201-s-dupont-hwy/303324,201,South Dupont Highway,New Castle,19720
+DE,39.6637082,-75.5761563,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/new-castle/1202-delaware-st,1202,Delaware Street,New Castle,19720
+DE,39.7428554,-75.5500191,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/701-n-market-st/357571,701,North Market Street,Wilmington,19801
+DE,39.7429075,-75.5499846,Cavanaugh's Restaurant,,,restaurant,https://www.cavanaughswilmington.com,703,North Market Street,Wilmington,19801
+DE,39.7582874,-75.5623884,Kelly's Logan House,,,pub,https://www.loganhouse.com/,1701,Delaware Avenue,Wilmington,19806
+DE,39.5077189,-75.5794719,Augustine Tavern,,,pub,,,,,
+DE,39.6837471,-75.7469263,Klondike Kate's,,,restaurant,https://www.klondikekates.com,158,East Main Street,Newark,
+DE,39.7414621,-75.5834466,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/571.html,101,New Road,Wilmington,19805-4117
+DE,39.6627943,-75.6895815,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1011374/de-biden-welcome-center-drive-530-jfk-memorial-highway-newark-de-19702-us,530,Delaware Turnpike,Newark,19702
+DE,39.1680494,-75.5165875,Rita's Italian Ice,Rita's Italian Ice,Q7336456,ice_cream,,,,,
+DE,38.7154029,-75.0770327,Shorebreak Lodge,,,restaurant,https://shorebreaklodge.com,10,Wilmington Avenue,Rehoboth Beach,
+DE,38.7154326,-75.0771928,Green Man,,,restaurant,,12,Wilmington Avenue,Rehoboth Beach,19971
+DE,38.7153361,-75.0773645,Mariachi,,,restaurant,,14,Wilmington Avenue,Rehoboth Beach,
+DE,39.68342,-75.7452726,Seasons Pizza,Seasons Pizza,,restaurant,https://www.seasonspizza.com/stores/mainst,203,East Main Street,Newark,19711
+DE,38.7799421,-75.3123502,King's Homemade Ice Cream Shops,,,restaurant,https://www.kingshomemadeicecream.com/,302,Union Street,Milton,19968
+DE,39.7728763,-75.7115109,Friendly's,Friendly's,Q1464513,restaurant,https://locations.friendlysrestaurants.com/ll/us/de/hockessin/80-lantana-drive/,80,Lantana Drive,Hockessin,19707
+DE,39.7401897,-75.6910348,Ruby Tuesday,Ruby Tuesday,Q7376400,restaurant,https://www.rubytuesday.com/locations/pike-creek/,4732,Limestone Road,,
+DE,38.6110525,-75.1490404,Paradise Grill,,,bar,,27344,Bay Road,Millsboro,19966
+DE,39.4541971,-75.6563941,Cantwell's Tavern,,,restaurant,https://www.cantwells-tavern.com/,109,Main Street,Odessa,19730
+DE,38.4595034,-75.2328976,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/selbyville/38215-dupont-blvd/16119.html,38215,Dupont Boulevard,Selbyville,19975
+DE,38.5899152,-75.2927009,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/millsboro/129-main-st/8496,107,Main Street,Millsboro,19966
+DE,38.6801621,-75.3951816,KFC / Taco Bell,Taco Bell;KFC,Q752941;Q524757,fast_food,,1,Georgetown Plaza,Georgetown,19947
+DE,38.6805847,-75.3956704,La Quetzalteca Mexican Restaurant,,,restaurant,,21,Georgetown Plaza,Georgetown,19947
+DE,38.6914024,-75.3845589,Georgetown Family Restaurant,,,restaurant,,115,East Market Street,Georgetown,19947
+DE,38.6622832,-75.5929555,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/seaford/22873-sussex-highway-80056,22873,Sussex Highway,Seaford,19973
+DE,38.6598183,-75.593294,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,22925,Sussex Highway,Seaford,
+DE,38.6642251,-75.5942072,IHOP,IHOP,Q1185675,restaurant,,22812,Sussex Highway,Seaford,19973
+DE,38.6531046,-75.5953069,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/seaford/300-n-dual-hwy/5635.html,23500,Sussex Highway,Seaford,19973
+DE,38.6533718,-75.5937295,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/seaford/23475-sussex-hwy-.html,23475,Sussex Highway,Seaford,19973
+DE,38.6523056,-75.5936227,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/seaford/24043-sussex-hwy/store-5608/,24043,Sussex Highway,Seaford,19973
+DE,38.6491087,-75.5935123,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_84212,9085,Middleford Road,Seaford,19973
+DE,38.5782702,-75.2878926,La Tonalteca,,,restaurant,,28305,Dupont Boulevard,Millsboro,19966
+DE,38.5911867,-75.2912296,Blue Water Grill,,,restaurant,,226,Main Street,Millsboro,19966
+DE,38.5909389,-75.2914299,Rocky Pizza,,,restaurant,,212,Main Street,Millsboro,19966
+DE,38.5608148,-75.5562529,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/laurel/30759-sussex-hwy,30759,Sussex Highway,Laurel,19956
+DE,38.6338217,-75.1940877,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/millsboro/24943-john-j-williams-hwy/31570.html,25910,Plaza Drive,Millsboro,19966
+DE,38.5497977,-75.2456687,Porto Pizza,,,restaurant,,33168,Main Street,Dagsboro,19939
+DE,38.6595611,-75.5948269,Plaza Tapatia,,,restaurant,,22928,Sussex Highway,Seaford,19973
+DE,38.6486603,-75.6088396,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/seaford/500-bridgeville-hwy/306816,500,Bridgeville Highway,Seaford,19973
+DE,38.6466039,-75.6213966,Pizza King,,,restaurant,,300,Stein Highway,Seaford,19973
+DE,38.6466126,-75.6224796,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/seaford/328-w-stein-hwy,328,Stein Highway,Seaford,19973
+DE,38.6297785,-75.346866,Stockley Tavern,,,bar,,,,,
+DE,38.5919076,-75.2913506,Plate & Palette Gastropub,,,restaurant,,303,Main Street,Millsboro,19966
+DE,38.6569148,-75.5950737,Golden Eagle Diner,,,restaurant,https://goldeneagledinerde.com/,23412,Sussex Highway,Seaford,19973
+DE,38.7257639,-75.1272115,Agave Mexican Restaurant,,,restaurant,,19178,Coastal Highway,Rehoboth Beach,19971
+DE,39.6619222,-75.7266491,Istanbul Grill,,,restaurant,https://istanbulgrillde.com,1,Chesmar Plaza,Newark,19713
+DE,39.6624779,-75.7253984,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/newark/379-e-chestnut-hill-plaza-rd.html,379,East Chestnut Hill Plaza Road,Newark,19713
+DE,39.6629717,-75.7243366,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/newark/30-chestnut-hill-plaza,30,Chestnut Hill Plaza,Newark,19713
+DE,38.7178848,-75.1112347,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/rehoboth-beach/36453-seaside-outlet-dr,36453,Seaside Outlet Drive,Rehoboth Beach,19971
+DE,38.7172178,-75.0780175,Café Azafrán,,,restaurant,https://cafeazafran.com,18,Baltimore Avenue,Rehoboth Beach,
+DE,38.8067303,-75.42881,Southern Grill,,,restaurant,,13239,South Old State Road,Ellendale,19941
+DE,38.7879444,-75.3121256,The Backyard,,,restaurant,https://www.backyardmilton.com/,211,Broadkill Road,Milton,19968
+DE,38.7474147,-75.159967,Tokyo Steak House and Sushi Bar,,,restaurant,,17906,Coastal Highway,Lewes,19958
+DE,38.7427658,-75.1512096,Cafe Pink Blossom,,,restaurant,https://cafepinkblossom.com/,18226,Coastal Highway,Lewes,19958
+DE,38.7421257,-75.150086,Matt's Fish Camp,,,restaurant,https://www.mattsfishcamplewes.com/,34401,Tenley Court,Lewes,19958
+DE,38.5389146,-75.0569753,Bethany Blues BBQ,,,restaurant,https://bethanyblues.com/bethany-beach/?y_source=1_OTMxMzg3MzAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D,6,North Pennsylvania Avenue,Bethany Beach,19930
+DE,38.5986384,-75.288459,Vinny's Pizza & Restaurant,,,restaurant,,29887,John J Williams Highway,Millsboro,19966
+DE,38.7169316,-75.0787593,Nicola Pizza,,,restaurant,https://www.nicolapizza.com/,8,North First Street,Rehoboth Beach,19971
+DE,38.7152095,-75.0868877,Chesapeake & Maine,,,restaurant,https://www.dogfish.com/restaurants/chesapeake-maine,316,Rehoboth Avenue,,19971
+DE,38.7151758,-75.0872319,Dogfish Head Brewing and Eats,,,restaurant,,320,Rehoboth Avenue,Rehoboth Beach,
+DE,38.7386255,-75.1420561,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/rehoboth-beach/1-midway-shopping-ctr/340943,1,Midway Shopping Center,Rehoboth Beach,19971
+DE,38.7407019,-75.1460967,Bethany Blues BBQ,,,restaurant,https://bethanyblues.com/lewes/,18385,Coastal Highway,Lewes,19958
+DE,38.6925882,-75.3984311,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/georgetown/20817-dupont-blvd/4959.html,20817,Dupont Boulevard,Georgetown,19947
+DE,38.693826,-75.3989541,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/georgetown/20775-dupont-blvd,20775,Dupont Boulevard,Georgetown,19947
+DE,38.6907548,-75.3979571,Harvest Diner,,,restaurant,,,,,
+DE,38.5741793,-75.2864469,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_13577,30123,Commerce Drive,Millsboro,19966
+DE,38.5710998,-75.2837475,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/millsboro/30255-commerce-dr/34154.html,30255,Commerce Drive,Millsboro,19966
+DE,38.9262867,-75.5668414,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/harrington/16994-s-dupont-hwy/store-6134/,16994,South Dupont Highway,Harrington,19952
+DE,38.5204202,-75.2416121,Frankford Family Diner,,,restaurant,,34067,Dupont Boulevard,Frankford,19945
+DE,38.4611687,-75.0525014,Our Harvest,,,restaurant,,1106,Coastal Highway,Fenwick Island,19944
+DE,38.4602994,-75.0516114,Dairy Queen,,,fast_food,,1007,Coastal Highway,Fenwick Island,19944
+DE,38.4590319,-75.051494,Mancini's Brick Oven Pizzeria and Restaurant,,,restaurant,,907,Coastal Highway,Fenwick Island,19944
+DE,38.4578106,-75.0515257,Subway,Subway,Q244457,fast_food,,801,Coastal Highway,Fenwick Island,19944
+DE,38.4561778,-75.0517782,Nantuckets Restaurant,,,restaurant,,601,Coastal Highway,Fenwick Island,19944
+DE,39.7586344,-75.5629207,The Post,,,restaurant,,1715,Delaware Avenue,Wilmington,19806
+DE,39.7585518,-75.5628083,Crow Bar,,,pub,https://www.crowbarwilmington.com/,1711,Delaware Avenue,Wilmington,19806
+DE,38.4515878,-75.0518833,Bahama’s Crabshack Carryout & Seafood Market,,,restaurant,,37085,Coastal Highway,Fenwick Island,19944
+DE,38.4607893,-75.0787811,The Lobster Shanty,,,restaurant,,37310,Lighthouse Road,Selbyville,19975
+DE,38.46057,-75.0784869,Crabcake Factory Bayside,,,restaurant,,37314,Lighthouse Road,Selbyville,19975
+DE,38.4603365,-75.0780227,Captain Mac's Fish House & Seafood Market,,,restaurant,,37320,Lighthouse Road,Selbyville,19975
+DE,38.5707591,-75.2833689,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_85113,30261,Commerce Drive,Millsboro,19966
+DE,38.6303422,-75.1765355,Grottos Pizza,,,restaurant,,26090,Shoppes at Long Neck Boulevard,Millsboro,19966
+DE,38.6035382,-75.234229,Rust's Sandwich Station,,,restaurant,,28280,John J Williams Highway,Millsboro,19966
+DE,38.5596624,-75.5714363,Pizza King,,,restaurant,,307,North Central Avenue,Laurel,19956
+DE,38.7167418,-75.1131187,Jimmy's Grill,,,restaurant,,19724,Coastal Highway,Rehoboth Beach,19971
+DE,38.7164499,-75.1125806,Touch of Italy,,,restaurant,https://touchofitalyrehoboth.com/,19724,Coastal Highway,Rehoboth Beach,19971
+DE,38.7165226,-75.1123521,Root,,,restaurant,,19724,Coastal Highway,Rehoboth Beach,19971
+DE,38.7164445,-75.1124086,Pantry at Nage,,,restaurant,,19724,Oceanview Avenue,Rehoboth Beach,
+DE,38.7163667,-75.1113893,IHOP,IHOP,Q1185675,restaurant,,36670,Coastal Highway,Rehoboth Beach,19971
+DE,38.7216412,-75.5894921,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/bridgeville/18733-sussex-hwy/11072.html,18733,Sussex Highway,Bridgeville,19933
+DE,38.721033,-75.5891649,Sonic,Sonic,Q7561808,fast_food,https://locations.sonicdrivein.com/de/bridgeville/18757-u.s.-highway-13.html,18757,Sussex Highway,Bridgeville,19933
+DE,38.6976479,-75.3997896,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_3448,20633,Dupont Boulevard,Georgetown,19947
+DE,38.6988462,-75.4040582,J.D. Shuckers,,,restaurant,,21710,Roth Avenue,Georgetown,19947
+DE,38.6993764,-75.4017881,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/georgetown/20550-dupont-blvd/350465,20550,Dupont Boulevard,Georgetown,19947
+DE,39.8251134,-75.5462261,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/wilmington/1600-rocky-run-pkwy.-98072,1600,Rocky Run Parkway,,
+DE,38.4569388,-75.5573944,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/32987.html,38667,Sussex Highway,Delmar,19940
+DE,39.443773,-75.7400884,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,https://www.texasroadhouse.com/locations/499-middletownde,741,Middletown Warwick Road,Middetown,19709
+DE,38.7425897,-75.6056114,Jeff's Taproom & Grille,,,bar,,416,Market Street,Bridgeville,19933
+DE,38.7758451,-75.1397561,Eggcellent,,,cafe,,109,West Market Street,Lewes,19958
+DE,38.4767519,-75.3675478,The Store in Gumboro,,,restaurant,,37100,Millsboro Highway,Millsboro,19966
+DE,39.8331236,-75.5425997,Sullivan's Steakhouse,,,restaurant,https://www.sullivanssteakhouse.com/wilmington/,5525,Concord Pike,Wilmington,19803
+DE,39.6593584,-75.5638748,The Mercury Cafe & Teahouse,,,cafe,https://www.themercurynewcastle.com/,206,Delaware Street,New Castle,19720
+DE,39.8017465,-75.5047805,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/15163/marsh-silverside-1737-marsh-road-wilmington-de-198104607-us,1737,Marsh Road,Wilmington,19810
+DE,39.8011244,-75.5046859,Ice Cream Delight,,,ice_cream,https://icecreamdelightde.com/welcome/,1,Ice Cream Drive,Wilmington,19810
+DE,38.4684177,-75.1175102,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/selbyville/36218-lighthouse-rd/34611.html,36218,Lighthouse Road,Selbyville,19975
+DE,38.7315802,-75.134685,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/rehoboth-beach/18878-coastal-hwy/24322.html,18878,Coastal Highway,Rehoboth Beach,19971
+DE,39.7278069,-75.6494713,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/marshallton/4300-kirkwood-hwy,4300,Kirkwood Highway,Marshallton,19808
+DE,39.7275308,-75.6497816,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/wilmington/4302-kirkwood-hwy.html,4302,Kirkwood Highway,Wilmington,19808
+DE,39.7329319,-75.6395663,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/wilmington/3700-kirkwood-hwy,3700,Kirkwood Highway,Wilmington,19808
+DE,39.7377205,-75.6250559,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/wilmington/3211-kirkwood-hwy/store-631/,3211,Kirkwood Highway,Wilmington,19808
+DE,39.6833622,-75.7517216,SNAP Custom Pizza and Salads,,,restaurant,,44,East Main Street,Newark,19711
+DE,39.6842543,-75.7422293,Grain Craft Bar & Kitchen,,,restaurant,https://meetatgrain.com/newark,270,East Main Street,Newark,19711
+DE,39.6855732,-75.73749,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/225.html,374,East Main Street,Newark,19711-7149
+DE,39.7314091,-75.6422608,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/3804-kirkwood-hwy/303322,3804,Kirkwood Highway,Wilmington,19808
+DE,39.7245039,-75.6581638,Crossroads Restaurant,,,restaurant,https://www.crossroadsdelaware.com,4579,Kirkwood Highway,Wilmington,19808
+DE,39.7322572,-75.6255367,El Maguey,,,restaurant,,3320,Old Capitol Trail,Wilmington,19808
+DE,39.7350014,-75.6365783,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_238,3607,Kirkwood Highway,Wilmington,19808-5103
+DE,38.7208337,-75.1205346,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1017149/coastal-hwy-rehoboth-19946-coastal-highway-rehoboth-beach-de-19971-us,19946,Coastal Highway,Rehoboth Beach,19971
+DE,38.6459089,-75.6201286,Davellis Bagel Cafe,,,cafe,,201,West Stein Highway,Seaford,19973
+DE,38.6459284,-75.6214327,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/seaford/301-w-stein-hwy,301,West Stein Highway,Seaford,19973
+DE,38.6399809,-75.6140673,Doña Maria's Pupuseria,,,restaurant,,117,High Street,Seaford,19973
+DE,39.7078063,-75.6826482,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_1451,2690,Kirkwood Highway,Newark,19711
+DE,39.7064215,-75.684115,IHOP,,,fast_food,https://restaurants.ihop.com/en-us/de/newark/breakfast-2644-kirkwood-hwy-2127,2644,Kirkwood Highway,Newark,19711
+DE,39.6999156,-75.7012084,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_81999,1700,Capitol Trail,Newark,19711
+DE,39.6855909,-75.5849052,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/2491.html,700,North Dupont Parkway,Wilmington Manor,19720
+DE,39.696379,-75.7122976,Ichiban Hibachi & Sushi,,,restaurant,,1130,Capitol Trail,Newark,19711
+DE,39.6952498,-75.7195026,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/newark/10-possum-park,10,Possum Park,Newark,19711
+DE,39.6940749,-75.7200831,Perkins,Perkins,Q7169056,restaurant,https://www.perkinsrestaurants.com/locations/us/de/newark/700-capital-trail/,700,Capitol Trail,Newark,19711
+DE,39.6948193,-75.7177828,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/newark/700-capitol-trail/store-6066/,13,Possum Park Mall,Newark,19711
+DE,39.6954443,-75.7150379,The Meadows Frozen Custard,,,ice_cream,,,,,
+DE,39.731828,-75.6418529,Rita's Italian Ice,Rita's Italian Ice,Q7336456,ice_cream,https://www.ritasice.com/location/ritas-of-kirkwood-de/,3730,Kirkwood Highway,,
+DE,39.7359052,-75.6293329,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/12024.html,3318,Kirkwood Highway,Wilmington,19808-6132
+DE,39.8335749,-75.5222007,Hideaway Bar & Grill,,,bar,,2619,Ebright Road,Wilmington,
+DE,39.8236917,-75.4970456,Harry's Savoy Grill & Ballroom,,,restaurant,https://www.harryshospitalitygroup.com/harrys-savoy-grill,2020,Naamans Road,Wilmington,19810
+DE,39.8125201,-75.4941524,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/de/19810/wilmington/2114-marsh-rd,2114,Marsh Road,Wilmington,19810
+DE,39.8039383,-75.4563324,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/de/claymont/3603-philadelphia-pike,3603,Philadelphia Pike,Claymont,19703
+DE,39.6588921,-75.5633429,Jessop's Tavern,,,restaurant,,114,Delaware Street,New Castle,19720
+DE,39.1585326,-75.5581313,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/11303.html,1424,Forrest Avenue,Dover,19901-3315
+DE,39.1827395,-75.586268,Tony's Sausage House,,,restaurant,,,,,
+DE,39.7996307,-75.5048639,Route 3 Diner,,,restaurant,https://route3diners.com/,1300,Veale Road,Wilmington,19810
+DE,38.7132695,-75.1054673,Blue Coast,,,restaurant,https://www.bluecoastrehoboth.com/,30115,Veterans Way,Rehoboth Beach,19971
+DE,38.7781578,-75.3104004,Irish Eyes Pub & Restaurant,,,restaurant,,105,Union Street,Milton,19968
+DE,39.5117103,-75.7107458,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/middletown/4495-summit-bridge-rd/353102,4495,Summit Bridge Road,Middletown,19709
+DE,39.1514866,-75.5058177,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+DE,39.4502082,-75.699156,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/17801/middletown-crossing-de-454-east-main-street-middletown-de-197091462-us,454,East Main Street,Middletown,19709
+DE,39.7675308,-75.7211436,Woodside Farm Creamery,,,ice_cream,,,,,
+DE,38.9290928,-75.4196294,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,102,Silicato Parkway,Milford,19963
+DE,39.3067788,-75.6079889,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/smyrna/333-n-dupont-hwy/2774.html,333,North Dupont Boulevard,,
+DE,38.9167203,-75.4411258,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/milford-plaza,698,North Dupont Boulevard,Milford,19963
+DE,38.9176016,-75.4404242,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/milford/698-b.-north-dupont-boulevard-80058,698,North Dupont Boulevard,Milford,19963
+DE,38.9181921,-75.4398455,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/milford/698-n-dupont-blvd,698,North Dupont Boulevard,Milford,19963
+DE,38.5738519,-75.2862415,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/millsboro,30141,Commerce Drive,Millsboro,19966
+DE,39.1811946,-75.5289232,Pizza Hut,Pizza Hut,Q191615,restaurant,,,,,
+DE,38.780746,-75.1319902,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/lewes/107-e-savannah-rd/443,107,East Savannah Road,Lewes,19958
+DE,39.1615735,-75.5129791,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_1776,1600,South Dupont Highway,Dover,19901
+DE,39.6791129,-75.7610518,Pat's Pizza Family Restaurant and MVP Sports Bar,,,restaurant,http://www.patspizzeriapizza.com,160,South Main Street,Newark,19711
+DE,39.6669738,-75.7753197,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/newark/630-suburban-drive-96025,630,Suburban Drive,Newark,
+DE,38.7885192,-75.3130594,Gilignas,,,restaurant,,,,,
+DE,38.5814509,-75.2923477,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/millsboro/28552-dupont-blvd,28552,Dupont Boulevard,Millsboro,19966
+DE,39.6590748,-75.5635149,Nora Lee's French Quarter Bistro,,,restaurant,http://www.noralees.com/,124,Delaware Street,New Castle,19720
+DE,38.9320433,-75.4311239,Surf & Turf Bar & Grill,,,restaurant,,947,North Dupont Boulevard,Milford,19963
+DE,39.8121848,-75.5489764,La Tolteca,,,restaurant,https://latolteca.com/restaurant/wilmington,4147,Concord Pike,Wilmington,19803
+DE,39.8108958,-75.549065,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1022183/concord-pike-north-wilmington-4125-concord-pike-wilmington-de-198031401-us,4125,Concord Pike,Wilmington,19803
+DE,39.8112227,-75.5491291,Saladworks,Saladworks,Q7403411,fast_food,https://restaurants.saladworks.com/de/wilmington/4127-concord-pike,4127,Concord Pike,Wilmington,19803
+DE,38.9307727,-75.4316556,Ruby Tuesday,Ruby Tuesday,Q7376400,restaurant,,,,,
+DE,38.9302909,-75.4321916,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_8591,943,North Dupont Boulevard,Milford,19963
+DE,38.9293837,-75.4304666,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/delaware/milford/105-aerenson-drive,105,Aerenson Drive,Milford,19963
+DE,38.9278035,-75.4294622,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/milford/1000-n-walnut-st/445,1000,North Walnut Street,Milford,19963
+DE,38.9321943,-75.4300221,Shang Hai Chinese Restaurant,,,restaurant,,1113,North Walnut Street,Milford,19963
+DE,38.9316144,-75.4299592,Milford Diner,,,restaurant,,1042,North Walnut Street,Milford,19963
+DE,39.7323353,-75.6409176,Bull’s Eye,,,restaurant,https://www.bullseyewilmington.com,3734,Kirkwood Highway,,
+DE,39.6863985,-75.681279,Seasons Pizza,,,fast_food,,,,,
+DE,39.6858889,-75.6826151,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/21140.html,4160,Ogletown Stanton Road,Newark,19713
+DE,38.7192821,-75.1176439,Cracker Barrel,Cracker Barrel,Q4492609,restaurant,,19550,Coastal Highway,Rehoboth Beach,19971
+DE,38.7207334,-75.1179976,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/rehoboth-beach,19531,Coastal Highway,Rehoboth Beach,19971
+DE,38.7223126,-75.119273,Casapulla’s Subs,,,fast_food,,19931,Lighthouse Plaza Boulevard,Rehoboth Beach,19971
+DE,39.7492801,-75.5445632,Evelyn’s Soul Food,,,restaurant,,6,East 15th Street,,
+DE,39.7527359,-75.5393015,New York Fried Chicken & Pizza,,,fast_food,,2210,North Market Street,Wilmington,19802
+DE,39.1593062,-75.5425566,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/de/dover/991-forest-ave,991,Forest Avenue,Dover,19904
+DE,39.1584561,-75.5512938,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/dover/1128-forrest-ave/355893,1128,Forrest Avenue,Dover,19901
+DE,39.1583965,-75.5510643,Pat's Select Pizza L Grill,,,restaurant,https://www.patsselect.com/,1224,Forrest Avenue,Dover,19904
+DE,39.1583758,-75.5502752,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/dover/1200-forrest-ave/store-7170/,1200,Forrest Avenue,Dover,19904
+DE,39.1791145,-75.5266084,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_83120,677,North Dupont Highway,Dover,19901
+DE,39.1793472,-75.5269495,Hibatchi,,,restaurant,,,,,
+DE,39.157756,-75.508641,IHOP,IHOP,Q1185675,restaurant,,21,South Little Creek Road,Dover,19901
+DE,39.1566012,-75.5086224,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/dover/519-s-bay-rd,519,South Bay Road,Dover,19901
+DE,39.1607894,-75.5123787,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/dover/241-s--dupont-hwy.html,241,South Dupont Highway,Dover,19901
+DE,39.160455,-75.5118931,La Tonalteca,,,restaurant,https://latonalteca.com/restaurant/dover/,245,South Dupont Highway,Dover,19901
+DE,39.150715,-75.503319,Wayback Burgers,,,fast_food,,,,,
+DE,39.6053458,-75.7445311,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/10492.html,2351,South College Avenue,Glasgow,19702
+DE,39.6047934,-75.7443878,Bruster's Ice Cream,Bruster's Ice Cream,Q4979810,ice_cream,https://brusters.com/locations/glasgow/185,2394,Pulaski Highway,Newark,19702
+DE,39.6052409,-75.7455869,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/glasgow/2409-pulaski-hwy/store-6704/,2409,Pulaski Highway,Glasgow,19702
+DE,39.6048987,-75.7478354,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/2462-pulaski-hwy/303333,2462,Pulaski Highway,Newark,19702
+DE,39.6039481,-75.7483077,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/de/newark/2480-pulaski-hwy.-97071,2480,Pulaski Highway,Newark,19702
+DE,39.6050283,-75.7464844,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/newark/2423-pulaski-hwy,2423,Pulaski Highway,Newark,19702
+DE,39.7205991,-75.663365,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/4902-kirkwood-hwy/300506,4902,Kirkwood Highway,Wilmington,19808
+DE,39.7385861,-75.6111595,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/wilmington/2151-kirkwood-hwy,2151,Kirkwood Highway,Wilmington,19805
+DE,39.1718342,-75.5191124,King Buffet,,,restaurant,,293,North Dupont Highway,Dover,
+DE,39.1710523,-75.5195819,Dave's Hot Chicken,Dave's Hot Chicken,Q108292298,fast_food,https://daveshotchicken.com/,318,North Dupont Highway,Dover,19901
+DE,39.1705287,-75.5176367,Olive Garden,Olive Garden,Q3045312,restaurant,https://olivegarden.com/locations/de/dover/dover/1381,263,North Dupont Highway,Dover,19901
+DE,39.1710212,-75.5183124,Red Lobster,Red Lobster,Q846301,restaurant,https://www.redlobster.com/seafood-restaurants/locations/de/dover/271-n-dupont-highway,271,North Dupont Highway,Dover,19901
+DE,39.1724291,-75.5198046,Mission BBQ,,,restaurant,https://mission-bbq.com/locations-and-menu/dover-de/,365,North Dupont Highway,Dover,19901
+DE,39.1681263,-75.5176512,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/dover/206-n-dupont-hwy/300820,206,North Dupont Highway,Dover,19901
+DE,39.1668863,-75.5163067,Hollywood Diner,,,restaurant,,,,,
+DE,39.1729698,-75.5202206,The Greene Turtle,,,restaurant,https://www.thegreeneturtle.com/location/dover/,391,North Dupont Highway,Dover,19901
+DE,39.1585367,-75.5536967,Betsy Ross Pizza & Restaurant,,,restaurant,,,,,
+DE,39.1595188,-75.5546978,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/dover/50-greentree-dr,50,Greentree Drive,Dover,19904
+DE,39.7960038,-75.5477998,La Fete,,,restaurant,https://www.lafetedelaware.com/,2530,Concord Pike,Wilmington,19803
+DE,39.7964003,-75.5478265,Charcoal Pit,,,restaurant,https://www.charcoalpit.net,2600,Concord Pike,Wilmington,19803
+DE,39.7989207,-75.547416,Rita's Italian Ice,Rita's Italian Ice,Q7336456,ice_cream,https://www.ritasice.com/location/ritas-of-concord-pike-de,2909,Concord Pike,Wilmington,19803
+DE,39.7549792,-75.5352308,Pete’s Pizza,,,restaurant,https://www.peteswilmington.com/,2625,North Market Street,Wilmington,19802
+DE,39.7513082,-75.5848801,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/3001-lancaster-ave/340232,3001,Lancaster Avenue,Wilmington,19805
+DE,39.7548706,-75.5643802,Boston Market,Boston Market,Q603617,fast_food,https://www.bostonmarket.com/location/de/wilmington/1611-pennsylvania-ave,1611,Pennsylvania Avenue,Wilmington,19806
+DE,39.7559455,-75.5664912,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,https://grottopizza.com/locations/pennsylvania-avenue/,1819,Pennsylvania Avenue,Wilmington,19806
+DE,39.8171763,-75.4572373,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/de/claymont/609-naamans-rd,609,Naamans Road,Claymont,19703
+DE,38.5395058,-75.0569726,Patsy's Restaurant,,,restaurant,http://www.patsysgourmet.com/,121,Campbell Place,Bethany Beach,19930
+DE,38.6319137,-75.1811497,Mike's Crab Trap,,,restaurant,,32368,Long Neck Road,Millsboro,19966
+DE,38.6299338,-75.1735349,Bona Pizza,,,restaurant,,32612,Long Neck Road,Millsboro,19966
+DE,38.6196534,-75.0990154,Seaside Bar & Grill,,,bar,,37254,Sandpiper Road,Millsboro,19966
+DE,38.628779,-75.1962798,Kick n' Chicken,,,fast_food,,26098,John J Williams Highway,Millsboro,19966
+DE,38.6441679,-75.1875881,Baywood Greens Clubhouse,,,restaurant,,32267,Clubhouse Way,Millsboro,19966
+DE,39.6108597,-75.7062094,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/bear/1801-pulaski-hwy,1801,Pulaski Highway,Bear,19701
+DE,38.9266996,-75.565689,Derby's Bar & Restaurant,,,restaurant,https://derbysrestaurantbar.com/,16967,South Dupont Highway,Harrington,19952
+DE,38.6109785,-75.1494611,Ice Cream Shack,,,ice_cream,,,,,
+DE,38.5943965,-75.1989076,The Riverside Grill,,,bar,,31457,River Road,Millsboro,19966
+DE,39.6910212,-75.58155,Checkers,Checkers,Q63919315,fast_food,https://checkersandrallys.com/location/checkers-3404-n-dupont-hwy-414925,,,,
+DE,38.7215114,-75.1211122,Big Chill Surf Cantina,,,restaurant,https://www.bigchillsurfcantina.com/,19406,Coastal Highway,Rehoboth Beach,19971
+DE,38.7187125,-75.116079,Crab House,,,restaurant,,19598,Coastal Highway,Rehoboth Beach,19971
+DE,38.7118416,-75.1014993,Fractured Prune,,,fast_food,,20214,Coastal Highway,Rehoboth Beach,19971
+DE,38.7115012,-75.1006465,Rehoboth Fishhouse,,,restaurant,,20238,Coastal Highway,Rehoboth Beach,19971
+DE,38.7056015,-75.0880884,El Azteca,,,restaurant,,20672,Coastal Highway,Rehoboth Beach,19971
+DE,38.6955539,-75.0755633,The Starboard,,,bar,,2009,Coastal Highway,Dewey Beach,19971
+DE,38.6953209,-75.0754511,Mama Celeste's Pizzeria,,,restaurant,,2001,Coastal Highway,Dewey Beach,19971
+DE,38.6947511,-75.0754142,Jimmy's Grille Dewey,,,restaurant,,1907,Coastal Highway,Dewey Beach,19971
+DE,38.6885343,-75.0745567,MezCali Taquería Y Mezcal Bar,,,restaurant,,1205,Coastal Highway,Dewey Beach,19971
+DE,38.6896799,-75.0741244,Nalu,,,bar,,1306,Coastal Highway,Dewey Beach,19971
+DE,38.6916321,-75.0743873,Sharky's Grill & BBQ,,,restaurant,,1508,Coastal Highway,Dewey Beach,19971
+DE,38.6925279,-75.074461,Mama Maria,,,restaurant,,1608,Coastal Highway,Dewey Beach,19971
+DE,38.6943774,-75.0747683,Hammerheads,,,bar,,1816,Coastal Highway,Dewey Beach,19971
+DE,38.6529845,-75.5935979,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1025498/13-n-20-e-seaford-de-23481-sussex-highway-seaford-de-199735875-us,23481,Sussex Highway,Seaford,19973
+DE,38.6974186,-75.0751837,Sunrise Restaurant,,,restaurant,,2300,Coastal Highway,Dewey Beach,19971
+DE,38.7047473,-75.0852215,Just In Thyme Restaurant,,,restaurant,,38163,Robinsons Drive,Rehoboth Beach,19971
+DE,38.7258203,-75.1254682,Rehoboth Diner,,,restaurant,,19219,Coastal Highway,Rehoboth Beach,19971
+DE,38.7331863,-75.134743,Crabby Dick's Restaurant,,,restaurant,,18831,Coastal Highway,Rehoboth Beach,19971
+DE,38.7346026,-75.1367056,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/de/rehoboth-beach/18423-bryan-drive.html,18423,Bryan Drive,Rehoboth Beach,19971
+DE,38.7359333,-75.1392179,La Tonalteca Mexican Restaurant,,,restaurant,https://latonalteca.com/restaurant/rehoboth/,18659,Coastal Highway,Rehoboth Beach,19971
+DE,38.7424817,-75.1486436,Lazy Susans,,,restaurant,,18289,Coastal Highway,Lewes,19958
+DE,38.7462287,-75.1508192,Crooked Hammock Brewery,,,pub,,36707,Crooked Hammock Way,Lewes,19958
+DE,38.7490876,-75.1666933,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/lewes/17719-costal-hwy/store-5018/,17719,Coastal Highway,Lewes,19958
+DE,38.7480079,-75.1650277,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,17467,Coastal Highway,Lewes,19958
+DE,39.7352828,-75.5735789,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/10833/,1401,Latimer Circle,,
+DE,39.7350303,-75.5738625,No 1. China,,,restaurant,,,,,
+DE,38.7325382,-75.1361879,Saketumi,,,restaurant,,18814,Coastal Highway,Rehoboth Beach,19971
+DE,38.757202,-75.1961613,The Surfing Crab Restaurant and Bar,,,restaurant,,16723,Coastal Highway,Lewes,19958
+DE,38.6062844,-75.0613546,Big Chill Beach Club,,,restaurant,https://bigchillbeachclub.com/,27099,Coastal Highway,Rehoboth Beach,19971
+DE,39.1122733,-75.5384107,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/camden/3014-s-dupont-hwy/437,3014,South Dupont Highway,Camden,19934
+DE,39.1321169,-75.5294859,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_8166,1600,South Dupont Highway,Dover,19901
+DE,39.1325815,-75.5290217,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/dover/1596-s-dupont-hwy,1596,South Dupont Highway,Dover,19901
+DE,39.1302234,-75.5302301,Touchdown Restaurant,,,restaurant,https://www.touchdownrestaurantde.com/,1666,South Dupont Highway,Dover,19901
+DE,38.9133786,-75.4277686,The Well CoffeeHouse,,,cafe,,7,Park Avenue,Milford,19963
+DE,39.1129553,-75.5145807,Valerie's,Valerie's Bar & Grill,,pub,,2271,South State Street,Dover,19901
+DE,39.1031196,-75.5134628,Cool Springs Fish Bar & Restaurant,,,restaurant,,2463,South State Street,Dover,19901
+DE,39.1032576,-75.5134937,Meryem's Four Seasons Pizza,,,fast_food,,2459,South State Street,Dover,19901
+DE,39.1034726,-75.5134654,Restaurant 55,,,restaurant,,2461,South State Street,Dover,19901
+DE,38.6412937,-75.6102543,The Brimming Horn Meadery,,,bar,,106,Spring Street,Seaford,19973
+DE,38.6413242,-75.6117314,Bon Appetit Restaurant,,,restaurant,https://bonappetitseaford.net,312,High Street,Seaford,19973
+DE,38.6496481,-75.6057386,Whispers,,,bar,,704,Norman Eskridge Highway,Seaford,19973
+DE,39.7941242,-75.4673623,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/5243.html,2702,Philadelphia Pike,Claymont,19703-2512
+DE,39.3008488,-75.6066436,Eats & Sweets,,,restaurant,,1,North Main Street,Smyrna,
+DE,39.301064,-75.606406,Lemon Leaf Cafe,,,restaurant,,,,,
+DE,38.7886024,-75.6844308,Vanderwende Creamery,,,ice_cream,https://www.vanderwendefarmcreamery.com/,,,,
+DE,39.0082184,-75.5770564,Owl's Nest,,,bar,,11,Lombard Street,Felton,19943
+DE,39.1587212,-75.5249797,Grey Fox Grille,,,pub,,140,South State Street,Dover,19901
+DE,39.6670847,-75.6018544,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/new-castle/116-north-dupont-highway.html,116,North Dupont Highway,New Castle,19720
+DE,39.6699944,-75.5992011,TGI Fridays,TGI Fridays,Q1524184,restaurant,https://locations.tgifridays.com/de/new-castle/128-n-dupont-hwy.html,128,North Dupont Highway,New Castle,19720
+DE,39.6707877,-75.5984031,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/de/new-castle/134-n-dupont-hwy/store-5683/,134,North Dupont Highway,New Castle,19720
+DE,39.6713845,-75.5978454,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/new-castle/140-n-dupont-hwy,140,North Dupont Highway,New Castle,19720
+DE,39.672307,-75.5970433,IHOP,IHOP,Q1185675,restaurant,https://restaurants.ihop.com/en-us/de/new-castle/breakfast-148-n-dupont-hwy-560,148,North Dupont Highway,New Castle,19720
+DE,39.6961337,-75.6715706,At The Rail,,,restaurant,,,,,
+DE,38.6192809,-75.4832676,Nothing Better,,,restaurant,https://www.facebook.com/NothingBetter302/,14882,Hardscrabble Road,Seaford,19973
+DE,38.6592706,-75.5949145,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/seaford,22932,Sussex Highway,Seaford,19973
+DE,38.6481206,-75.5934093,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/seaford/9072-middleford-rd/8244,9072,Middleford Road,Seaford,19973
+DE,39.6725495,-75.5843471,Pat's Pizza & Pasta,,,restaurant,https://www.patspizzapasta.com/,606,East Basin Road,New Castle,19720
+DE,39.6631755,-75.5669407,Zach's Grill,,,restaurant,https://zachs-grill.business.site/?m=true,739,Ferry Cut Off Street,New Castle,19720
+DE,39.195865,-75.5510283,Outback Steakhouse,Outback Steakhouse,Q1064893,restaurant,https://locations.outback.com/delaware/dover/1574-n.-dupont-hwy,1574,North Dupont Highway,Dover,19901
+DE,39.119982,-75.4724378,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_4017,,,Dover Air Force Base,19902
+DE,39.2805188,-75.5923524,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/smyrna/150-stadium-st/343840,150,Stadium Street,Smyrna,19977
+DE,39.3046765,-75.6051019,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/smyrna/134-n-dupont-blvd.html,134,North Dupont Boulevard,Smyrna,19977
+DE,38.57331,-75.2855916,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/millsboro/26688-centerview-dr-.html,30155,Commerce Drive,Millsboro,19966
+DE,38.5433082,-75.0818205,Shipwrecked Ice Cream,,,ice_cream,,3,Atlantic Avenue,Ocean View,19970
+DE,38.451754,-75.0896764,38 Degrees,,,restaurant,https://www.livebayside.com/38degrees,26490,Crosswinds Landing,Selbyville,19975
+DE,39.8080765,-75.5486574,Lucky's Coffee Shop and Restaurant,,,restaurant,https://luckyscoffeeshop.com,4003,Concord Pike,Wilmington,19803
+DE,39.7996342,-75.5474458,Stoney's British Pub,,,pub,http://www.stoneyspub.com/,3007,Concord Pike,Wilmington,19803
+DE,39.1647167,-75.5170469,First Watch,Red Robin,Q7304886,restaurant,https://firstwatch.com/locations/dover,40,North Dupont Highway,Dover,19901
+DE,39.6690192,-75.664126,Bertucci's,Bertucci's,Q4895917,restaurant,https://locations.bertuccis.com/us/de/newark/201-west-main-street,201,West Main Street,Newark,
+DE,39.6696428,-75.6703892,Bob Evans,Bob Evans,Q4932386,restaurant,https://www.bobevans.com/locations/newark-de,402,Eagle Run Road,Newark,19702
+DE,39.6868214,-75.6781324,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/christiana,4657,Ogletown Stanton Road,Newark,19713
+DE,38.570838,-75.561387,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_76591,10930,County Seat Highway,Laurel,19956
+DE,39.7565106,-75.5631308,Brew Ha ha,,,restaurant,https://www.toasttab.com/brewhahatrolley/v3,1400,North Dupont Street,Wilmington,19806
+DE,38.6565705,-75.593675,Stargate Diner,,,restaurant,,23415,Sussex Highway,Seaford,19973
+DE,38.6510563,-75.6064948,Cinnamons CC 22,,,bar,,606,Bridgeville Highway,Seaford,19973
+DE,39.7599906,-75.5641911,Holden's Speakeasy,,,restaurant,,1903,Delaware Avenue,Wilmington,19806
+DE,39.6724354,-75.6495098,Shake Shack,Shake Shack,Q1058722,fast_food,https://shakeshack.com/location/christiana-de#/,2120,Fashion Center Boulevard,,19702
+DE,39.6716406,-75.6497464,Chili's,Chili's,Q1072948,restaurant,https://www.chilis.com/locations/us/delaware/newark/christiana,3220,Fashion Center Boulevard,Newark,19702
+DE,39.6908907,-75.5800363,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_2115,1530,North Du Pont Highway,New Castle,19720-1902
+DE,39.2232605,-75.5767806,Momma G’s Soul Food,,,restaurant,https://www.mommagsdover.com,,,,
+DE,38.4533826,-75.0647637,Catch 54,,,restaurant,,38931,Madison Avenue,Selbyville,19975
+DE,38.4664079,-75.0881958,Billy's Sub Shop & Pizza,,,restaurant,http://billyssubs.com/,38015,Fenwick Shoals Boulevard,Selbyville,19975
+DE,38.4564384,-75.5842227,Old Mill,,,restaurant,,8829,Waller Road,Delmar,19940
+DE,38.8076357,-75.592761,Cafe Tamburelli's,,,restaurant,https://tamburellisde.com/,3,West Market Street,Greenwood,19950
+DE,38.8075021,-75.6045352,Vanderwende Ice Cream,,,ice_cream,,8374,Hickman Road,Greenwood,19950
+DE,39.6800322,-75.591682,The Legend Restaurant and Bakery,,,restaurant,https://thelegendnc.com/,201,North Dupont Highway,New Castle,19720
+DE,38.735885,-75.5956623,Tony's Pizza & Pasta,,,restaurant,,613,South Main Street,Bridgeville,19933
+DE,38.7416954,-75.6077552,Snappy's Bar & Grille,,,restaurant,,7511,Federalsburg Road,Bridgeville,19933
+DE,39.6635191,-75.7262568,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/en-us/locations/de/newark/374-e-chestnut-hill-rd/449/,374,East Chestnut Hill Road,Newark,19713-2759
+DE,39.6644378,-75.727338,Pat's Family Restaurant,,,restaurant,https://www.patsfamilyrestaurant.com,,,,
+DE,39.7142648,-75.6169694,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/wilmington/705-w-newport-pike/359677,705,West Newport Pike,Wilmington,19804
+DE,38.7129914,-75.1048915,Thompson Island Brewing Company,,,restaurant,https://thompsonislandbrewing.com/,30133,Veterans Way,Rehoboth Beach,19971
+DE,39.4420249,-75.7413492,Dickey's Barbecue Pit,Dickey's Barbecue Pit,Q19880747,restaurant,https://www.dickeys.com/locations/delaware/middletown/middletown,810,Kohl Avenue,Middletown,19709
+DE,39.4476917,-75.7297742,Waffle House,Waffle House,Q1701206,restaurant,https://locations.wafflehouse.com/middletown-de-1512/,598,West Main Street,Middletown,19709
+DE,39.4441923,-75.7389458,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/de/middletown/735-middletown-warwick-rd,735,Middletown Warwick Road,Middletown,19709
+DE,39.4459006,-75.740691,Red Robin,Red Robin,Q7304886,restaurant,https://www.redrobin.com/locations/de/middletown/middletown-751,140,Commerce Drive,Middletown,19709
+DE,39.629308,-75.6684225,LongHorn Steakhouse,LongHorn Steakhouse,Q3259007,restaurant,https://longhornsteakhouse.com/locations/de/bear/bear/5243,1299,Quintilio Drive,Bear,19701
+DE,39.66636,-75.6681325,Ciao's Italian Grill & Pizzeria,,,restaurant,,200,University Plaza,Newark,19702
+DE,39.659812,-75.5644064,Booth House Tavern,,,restaurant,https://www.boothhousetavern.com/booth-house-tavern/,222,Delaware Street,New Castle,19720
+DE,39.6599236,-75.564396,David Finney Inn Cafe,,,cafe,https://www.boothhousetavern.com/dfi-cafe/,222,Delaware Street,New Castle,19720
+DE,39.660736,-75.5655201,Zollie's Jazz Cucina,,,restaurant,https://zolliesjazzcucina.com/,414,Delaware Street,New Castle,19720
+DE,39.66383,-75.5680287,Porto-Fino Pizza & Restaurant,,,restaurant,https://porto-finopizza.com/,730,Ferry Cut Off Street,New Castle,19720
+DE,39.663975,-75.5678908,China East,,,restaurant,,726,Ferry Cut Off Street,New Castle,19720
+DE,38.5722202,-75.2853531,Grotto Pizza,Grotto Pizza,Q20709024,restaurant,,30201,Commerce Drive,Millsboro,19966
+DE,39.6529045,-75.750914,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/1002-s-college-ave/331295,1002,South College Avenue,Newark,19713
+DE,38.4681781,-75.1106927,Signatures,,,restaurant,https://www.livebayside.com/dining,12021,North Haven Drive,Selbyville,19975
+DE,39.7785363,-75.5763937,Belin House,,,restaurant,,450,Blacksmith Hill Road,Wilmington,
+DE,39.6753859,-75.682992,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/newark/4-macintosh-plaza/303331,4,Macintosh Plaza,Newark,19713
+DE,39.6647421,-75.5639896,3 Countries Pizzaria,,,fast_food,,,,,
+DE,38.765282,-75.1439357,The Station On Kings,,,cafe,https://thestationlewes.com/,720,Kings Highway,Lewes,19958
+DE,39.7452835,-75.5502786,Faire Cafe,,,cafe,https://www.fairecafe.com/,216,West 9th Street,,
+DE,38.5480365,-75.1107734,The Salted Rim Margarita Bar & Grille,,,restaurant,https://www.saltedrimde.com,35553,Atlantic Avenue,,19967
+DE,38.5432363,-75.0879099,Fin & Claw Seafood & Provisions,,,restaurant,,42,Atlantic Avenue,,19970
+DE,38.5426672,-75.0878241,Bonkey's Ice Cream & Snoballs,,,ice_cream,https://www.bonkeys.com/,44,Atlantic Avenue,Ocean View,19970
+DE,38.5443851,-75.0924648,Amato's Pizza,,,restaurant,https://amatospizzashop.com/,68,Atlantic Avenue,,19970
+DE,38.5453504,-75.0962642,Charlie K's BBQ,,,restaurant,https://www.charlieksbbq.com/,95,Atlantic Avenue,Ocean View,19970
+DE,38.7019568,-75.5044027,Fat Daddy's BBQ,,,restaurant,,13203,Seashore Highway,Bridgeville,19947
+DE,39.0711651,-75.4760893,Magnolia Restaurant,,,restaurant,,,,,
+DE,38.7491694,-75.1662318,Nicola Pizza,,,restaurant,,17323,Ocean One Plaza,Lewes,19958
+DE,38.8071948,-75.5929895,Amity Coffee Roasters & Cafe,,,cafe,,8,West Market Street,Greenwood,19950
+DE,39.6946959,-75.7652496,New #1 Chinese Food,,,restaurant,,,,,
+DE,39.6945536,-75.7651661,Nick & Joe's Pizza,,,restaurant,,,,,
+DE,39.1045111,-75.5406143,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1039432/camden-4009-s-dupont-highway-4009-s-dupont-highway-dover-de-199016005-us,4009,South Dupont Highway,Dover,19901
+DE,39.1047315,-75.5405718,Waffle House,Waffle House,Q1701206,restaurant,https://locations.wafflehouse.com/dover-de-1753/,4003,South Dupont Highway,Dover,19901
+DE,39.2844903,-75.5936041,Waffle House,Waffle House,Q1701206,restaurant,https://locations.wafflehouse.com/smyrna-de-1550,37,Corey Lane,Smyrna,19977
+DE,39.2826122,-75.5926856,Smyrna Diner,,,restaurant,https://smyrnadiner.com/,99,South Corey Lane,Smyrna,19977
+DE,39.4474077,-75.7321977,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/middletown-de,701,South Ridge Avenue,Middletown,19709
+DE,39.4588064,-75.7230476,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_6675,600,Ash Boulevard,Middletown,19709
+DE,39.1071848,-75.5410474,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/de/camden/60-east-street/39048.html,60,East Street,,19934
+DE,39.755077,-75.5483465,Snack Bar,,,fast_food,,,,,
+DE,38.5727563,-75.285288,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,,30181,Commerce Drive,Millsboro,19966
+DE,38.6798259,-75.3949299,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/georgetown/2-georgetown-plz/16001,2,Georgetown Plaza,Georgetown,19947
+DE,38.9253269,-75.5659986,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/harrington/17065-s-dupont-hwy/335704,1051,Midway Drive,Harrington,19952
+DE,38.9257531,-75.5669543,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/de/harrington/17040-s-dupont-hwy/15673,17040,South Dupont Highway,Harrington,19952-2477
+DE,38.9308446,-75.5659457,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/de/harrington/16680-s--dupont-hwy.html,16680,South Dupont Highway,Harrington,19952
+DE,39.0268936,-75.5638316,The Green Stinger,,,restaurant,,9996,South Dupont Highway,Felton,19943
+DE,38.7764858,-75.1376741,Wheelhouse,,,restaurant,https://www.wheelhousede.com/,7,Anglers Road,Lewes,19958
+DE,38.7784215,-75.1398623,Irish Eyes,,,restaurant,https://www.irisheyespub.com/lewes-location.html,213,Anglers Road,Lewes,19958
+DE,39.1619065,-75.4465182,Little Creek Grill,,,restaurant,,,,,
+DE,39.0577084,-75.3988829,JP's on the Wharf,,,restaurant,,,,,
+DE,39.8225944,-75.617607,Buckley's Tavern,,,restaurant,https://buckleystavern.com,5812,Kennett Pike,Centerville,19807
+DE,38.5585626,-75.569845,Abbott's on Broad Creek,,,restaurant,,111,Delaware Avenue,Laurel,19956
+DE,38.7136517,-75.0951544,Crystal,,,restaurant,,37300,Rehoboth Avenue Extended,Rehoboth Beach,19971
+DE,39.7869608,-75.6955227,George & Sons Seafood Market,,,restaurant,,1216,Old Lancaster Pike,Hockessin,
+DE,38.5622467,-75.5704896,Laurel Pizzeria,,,restaurant,,417,North Central Avenue,Laurel,19956
+DE,39.7103696,-75.5623905,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/de/new-castle/4004-n.-dupont-hwy/303321,4004,North Dupont Highway,New Castle,19720
+DE,39.0094058,-75.4649903,Frederica Pizza & Pasta House,,,restaurant,,,,,
+DE,38.9132491,-75.4281891,North Pole Creamery,,,ice_cream,,,,,
+DE,39.4569467,-75.7233989,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_239052,305,Middletown Warwick Road,Middletown,19709
+DE,39.4523972,-75.7253731,Taco Reho,,,restaurant,https://www.tacoreho.com/,100,Sandhill Drive,Middletown,19709
+DE,39.8311755,-75.5374815,Red Robin,Red Robin,Q7304886,restaurant,https://locations.redrobin.com/de/wilmington/658/,6100,Brandywine Parkway,,
+DE,38.7166495,-75.0844925,Sazio,,,restaurant,https://saziorehoboth.com/,32,Lake Avenue,Rehoboth Beach,19971
+DE,39.6513736,-75.7489242,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,https://www.jerseymikes.com/35003/newark-de,1107,South College Avenue,Newark,19713
+DE,38.6541238,-75.5951745,Smash N' Dash Burgery,,,restaurant,,23458,Sussex Highway,Seaford,19973
+DE,39.1243842,-75.5008006,Pho Viet,,,fast_food,,,,,
+DE,39.0800497,-75.5511154,Piazza Mia,,,restaurant,,,,,
+DE,39.1186474,-75.5103247,Pizza Hut,Pizza Hut,Q191615,restaurant,,,,,
+DE,39.2850656,-75.5949712,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/de/smyrna/100-jimmy-dr/,100,Jimmy Drive,Smyrna,19977
+DE,39.2844454,-75.5945882,Starbucks,Starbucks,Q37158,cafe,,200,Jimmy Drive,Smyrna,19977
+DE,38.7135094,-75.0976591,Stop N Go Taco,,,restaurant,,37229,Rehoboth Avenue,,
+DE,39.796547,-75.465706,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_352,2911,Philadelphia Pike,Claymont,19703
+DE,39.7280882,-75.6488384,Starbucks,Starbucks,Q37158,cafe,,,,,
+DE,38.775654,-75.1399203,Agave,,,fast_food,https://www.agaverestaurants.com/mexican-restaurant-lewes,137,2nd Street,Lewes,19958
+DE,39.6647157,-75.6060425,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/de/new-castle,107,South Dupont Highway,New Castle,19720
+DE,39.6642333,-75.6066215,Panda Express,Panda Express,Q1358690,fast_food,https://www.pandaexpress.com/userlocation/2882/de/new-castle/113-south-dupont-highway,113,South Dupont Highway,New Castle,19720
+DE,39.8185474,-75.5498453,TGI Fridays,TGI Fridays,Q1524184,restaurant,https://locations.tgifridays.com/de/wilmington/301-rocky-run-pkwy.html,301,Rocky Run Parkway,Wilmington,19803
+DE,39.8187567,-75.5496946,Brandywine Diner,,,restaurant,https://brandywinediner.com,303,Rocky Run Parkway,,
+DE,39.8190063,-75.5495588,Olive Garden,Olive Garden,Q3045312,restaurant,https://olivegarden.com/locations/de/talleyville/talleyville/1239,305,Rocky Run Parkway,,
+DE,39.8192813,-75.5494891,The Greene Turtle,,,restaurant,https://thegreeneturtle.com/location/wilmington-de/,307,Rocky Run Parkway,,
+DE,39.8195749,-75.549476,Red Lobster,Red Lobster,Q846301,restaurant,https://www.redlobster.com/seafood-restaurants/locations/de/talleyville/309-rocky-run-parkway,309,Rocky Run Parkway,Talleyville,19803
+DE,39.4519517,-75.7234495,IHOP,IHOP,Q1185675,restaurant,,496,Middletown Warwick Road,Middletown,19709
+DE,39.4509883,-75.7234976,Seasons Pizza,,,restaurant,https://www.seasonspizza.com/stores/middletown/,528,Middletown Warwick Road,Middletown,19709
+DE,39.4523526,-75.7235285,Poke Bros.,Poke Bros.,Q113640421,fast_food,https://eatpokebros.com/location/middletown/,476,Middletown Warwick Road,Middletown,19709
+DE,39.664168,-75.6271009,Scoops Ice Cream,,,ice_cream,,204,Christiana Road,New Castle,19720
+DE,39.6643667,-75.6256224,Pleasantville Country Maid,,,restaurant,,192,Christiana Road,New Castle,19720
+DE,39.6651898,-75.6066523,Starbucks,Starbucks,Q37158,cafe,,27,Christiana Road,New Castle,19720
+DE,38.7884612,-75.3152137,McDonald's,McDonald's,Q38076,fast_food,,102,Broadkill Road,Milton,19968
+DE,39.2848298,-75.5937471,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/restaurants/restaurant_878989,33,South Corey Lane,Smyrna,19977
+DE,39.2857434,-75.5951147,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_76979,1290,South Dupont Boulevard,Smyrna,19977
+DE,39.2691096,-75.5879444,Pizzeria DiMeo,,,restaurant,https://www.pizzeriadimeo.com/,2499,South Dupont Boulevard,Smyrna,19977
+DE,38.7754223,-75.1394949,Half Full,,,restaurant,https://halffulllewes.com,125,2nd Street,Lewes,19958
+DE,39.7927288,-75.4700896,Uncle John's BBQ Stand,,,restaurant,https://unclejohnsbbqstand.net/,2509,Philadelphia Pike,Claymont,19703
+DE,38.7158007,-75.0779646,Breakfast Guru,,,restaurant,,19,Wilmington Avenue,Rehoboth Beach,19971
+DE,39.8125184,-75.5490046,LongHorn Steakhouse,LongHorn Steakhouse,Q3259007,restaurant,https://longhornsteakhouse.com/locations/de/wilmington/wilmington-de/5619,4157,Concord Pike,Wilmington,19803
+DE,38.7143997,-75.0918544,Egg,,,restaurant,https://www.eggrehoboth.com/,510,Rehoboth Avenue,Rehoboth Beach,19971

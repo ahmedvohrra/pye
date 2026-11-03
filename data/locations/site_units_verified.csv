@@ -1,0 +1,439 @@
+website,claimed,found,method,evidence,outcome
+https://acapulcomn.com,3,,,,unreachable
+https://aroogas.com,7,,,,unreachable
+https://agaveandrye.com,5,18,sitemap,agave-rye-centerville | agave-rye-chattanooga | agave-rye-cleveland | agave-rye-covington | agave-rye-grandview | agave-rye-hamilton | agave-rye-huntsville | agave-rye-indianapolis | agave-rye-lexington-fayette | agave-rye-lexington-square | agave-rye-liberty | agave-rye-louisville,counted
+https://barrioqueen.com,3,,,,unreachable
+https://balancegrille.com,3,4,sitemap,cleveland-downtown | downtown-toledo | perrysburg | sylvania,counted
+https://2brospizza.com,8,,,,unreachable
+https://bartolottas.com,4,,,,"reachable, nothing countable"
+https://bellagiospizza.com,11,9,address,10115 SW Nimbus Ave | 12050 SE Sunnyside Rd | 16265 NW Cornell Rd | 1742 SW Jefferson St | 1880 Willamette Falls Dr | 19735 Trails End Hwy | 22741 NE Park Lane | 8835 SW Tualatin-Sherwood Rd | 9059 SW Barbur Blvd,counted
+https://angieslobster.com,5,,,,"reachable, nothing countable"
+https://eatbigbuns.com,4,8,zip,VA 20147 | VA 20171 | VA 20190 | VA 22030 | VA 22101 | VA 22180 | VA 22203 | VA 22206,counted
+https://annashouseus.com,8,12,zip,MI 48108 | MI 48185 | MI 48381 | MI 48864 | MI 48917 | MI 49008 | MI 49315 | MI 49417 | MI 49418 | MI 49424 | MI 49525 | MI 49546,counted
+https://azzippizza.com,8,13,sitemap,bloomington | bowling-green | evansville-east | evansville-north | evansville-west | indianapolis-greenwood | indianapolis-michigan-road | lafayette | newburgh | owensboro | terre-haute | terre-haute-east,counted
+https://apolloburgers.com,4,14,zip,UT 84003 | UT 84020 | UT 84043 | UT 84045 | UT 84054 | UT 84057 | UT 84074 | UT 84084 | UT 84096 | UT 84104 | UT 84111 | UT 84115,counted
+https://arcadecoffeeroasters.com,3,,,,"reachable, nothing countable"
+https://becksprime.com,5,,,,"reachable, nothing countable"
+https://bohemianbull.com,3,,,,unreachable
+https://blazingonion.com,3,,,,unreachable
+https://bittyandbeauscoffee.com,3,,,,unreachable
+https://boonboonacoffee.com,3,,,,unreachable
+https://dailyprovisionsnyc.com,4,,,,unreachable
+https://coupacafe.com,5,,,,unreachable
+https://buddhabruddah.com,3,4,sitemap,food-truck | kenmore | kirkland | seattle-beacon-hill,counted
+https://buddyspizza.com,10,20,sitemap,ann-arbor | auburn-hills | bloomfield-hills | canton | clarkston | dearborn | detroit | downtown-detroit | farmington-hills | gross-pointe | livonia | novi,counted
+https://ddir.com,10,12,sitemap,broadway | crossroads | edmonds | everett | federal-way | holman-road | kent | lake-city | queen-anne | tulalip | tulalip-old | wallingford,counted
+https://elfenix.com,3,,,,unreachable
+https://fadoirishpub.com,4,,,,unreachable
+https://davannis.com,14,20,sitemap,arden-hills | bloomington | brooklyn-center | burnsville | coon-rapids | corporate-office | eagan | eastside | eden-prairie | edina | golden-valley | minnetonka,counted
+https://caffeumbria.com,8,,,,"reachable, nothing countable"
+https://copperdoorcoffee.com,5,,,,"reachable, nothing countable"
+https://fiveonblack.com,3,,,,unreachable
+https://cousinsbbq.com,3,3,zip,TX 75261 | TX 76132 | TX 76133,counted
+https://blindbarber.com,3,3,jsonld,Los Angeles | Nashville | Philadelphia,counted
+https://bigshoulderscoffee.com,6,,,,"reachable, nothing countable"
+https://flatbreadcompany.com,4,16,sitemap,amesbury-ma | bedford-ma | brighton-ma | canton-ct | dallas-tx | georgetown-ma | north-conway-nh | paia-maui-hi | portland-me | portsmouth-nh | providence-ri | rockport-me,counted
+https://coyoteuglysaloon.com,4,56,sitemap,archived | atlanta | austin | birmingham | bishkek | blackpool | boston | bristol | camden | cardiff | charlotte | chicago,counted
+https://bricktops.com,3,,,,"reachable, nothing countable"
+https://eatfreshkitchen.com,3,20,sitemap,boca-raton | davie | flagship | fort-myers | gainesville | lake-mary | lakeland | lakewood-ranch | lutz | miami | new-tampa | orlando-sodo,counted
+https://casestudycoffee.com,5,,,,"reachable, nothing countable"
+https://corvuscoffee.com,6,,,,"reachable, nothing countable"
+https://farrellispizza.com,8,,,,"reachable, nothing countable"
+https://greenmill.com,5,,,,unreachable
+https://georgehowellcoffee.com,3,,,,"reachable, nothing countable"
+https://gimmecoffee.com,5,2,zip,NY 14850 | YT 12345,counted
+https://gringostexmex.com,6,,,,unreachable
+https://highpointcreamery.com,3,5,sitemap,ballpark | berkeley | central-park | fort-collins | hilltop,counted
+https://ianspizza.com,4,,,,unreachable
+https://goodwith.us,4,,,,"reachable, nothing countable"
+https://flatstickpub.com,4,,,,"reachable, nothing countable"
+https://glorydayspizza.com,4,,,,"reachable, nothing countable"
+https://idahopizzacompany.com,6,,,,unreachable
+https://hamburgerstand.com,4,8,sitemap,886-10185-east-old-vail-road-tucson-az-85747 | dartmouth-broadway-englewood-3100-south-broadway-co-80110 | federal-12th-denver-1205-federal-blvd-co-80204 | south-pacific-east-palo-verde-yuma | south-walsh-east-2nd-casper-3930-east-2nd-street-wy-82609 | washington-sheldon-thornton-8680-north-washingt,counted
+https://illegalpetes.com,10,13,sitemap,broadway | co-springs | colfax | dtc | foco | lodo | northside | park-hill | pearl | table-mesa | the-hill | tucson,counted
+https://gordotaqueria.com,3,,,,"reachable, nothing countable"
+https://billscafe.com,10,10,zip,CA 94306 | CA 94538 | CA 94588 | CA 95118 | CA 95123 | CA 95125 | CA 95126 | CA 95128 | CA 95129 | CA 95133,counted
+https://joeyrestaurants.com,7,37,sitemap,joey-aventura | joey-barlow | joey-bell-tower | joey-bellevue | joey-bentall-one | joey-burnaby | joey-burrard | joey-chinook | joey-coquitlam | joey-crowfoot | joey-dallas | joey-don-mills,counted
+https://keyscafe.com,5,,,,unreachable
+https://gochickengo.com,3,6,zip,KS 66061 | KS 66101 | KS 66106 | KS 66112 | MO 64110 | MO 64118,counted
+https://kanelachicago.com,4,,,,unreachable
+https://blackwoodbbq.com,4,,,,"reachable, nothing countable"
+https://cholitalinda.com,4,4,zip,CA 94111 | CA 94501 | CA 94596 | CA 94941,counted
+https://mariaempanada.com,3,,,,unreachable
+https://dollopcoffee.com,5,10,zip,IL 60202 | IL 60601 | IL 60603 | IL 60605 | IL 60606 | IL 60610 | IL 60611 | IL 60613 | IL 60614 | IL 60640,counted
+https://kobesteakhouse.com,4,14,sitemap,alafaya | altamonte-springs | brandon | clearwater | i-drive-convention | kirkman-universal | kissimmee | kissimmee-192-west | lake-buena-vista | longwood | multi-locations-landing-page | new-tampa,counted
+https://cantina76.com,4,4,zip,SC 29201 | SC 29205 | SC 29464 | SC 29601,counted
+https://doubletdiner.com,6,6,zip,MD 20707 | MD 21122 | MD 21162 | MD 21228 | MD 21236 | MD 21401,counted
+https://chichospizza.com,3,,,,"reachable, nothing countable"
+https://jitteryjoes.com,7,,,,"reachable, nothing countable"
+https://flippinpizza.com,4,9,zip,CA 92009 | CA 92024 | CA 92081 | CA 92127 | CA 92130 | CA 92629 | GA 30004 | MD 20814 | VA 22046,counted
+https://billgrays.com,13,15,jsonld,1 Manhattan Square Rochester 14607 | 1000 N River St Rochester 14612 | 1177 North Greece Rd Rochester 14626 | 1225 Jefferson Rd Rochester 14623 | 1650 Penfield Rd Rochester 14625 | 2050 Latta Rd Rochester 14612 | 2700 Brighton-Henrietta TL Rd Rochester 14623 | 2987 Buffalo Rd Rochester 14624 | 3240 ,counted
+https://highwirecoffee.com,9,,,,"reachable, nothing countable"
+https://brigs.com,3,,,,"reachable, nothing countable"
+https://joevangogh.com,3,,,,"reachable, nothing countable"
+https://intelligentsiacoffee.com,7,12,address,116 Christopher St | 1331 Abbot Kinney Blvd | 225 Franklin St | 300 Olympic Road | 3010 Pico Blvd | 3922 West Sunset Blvd | 53 East Randolph St | 53 West Jackson Blvd | 55 East Colorado Blvd | 6401 Hollywood Blvd | 7300 South Central Avenue | 810 Mount Auburn St,counted
+https://lurefishhouse.com,8,,,,unreachable
+https://kuppajoy.com,5,,,,"reachable, nothing countable"
+https://farmburger.com,4,8,zip,AL 35801 | GA 30030 | GA 30309 | GA 30313 | GA 30338 | GA 30601 | NC 28801 | NC 28803,counted
+https://plntburger.com,3,12,sitemap,columbia | coolidge-corner | florida-avenue | jenkintown | nomad | old-town | rockville | silver-spring | south-capitol | south-end | tysons-corner | wynnewood,counted
+https://onyxcoffeelab.com,5,,,,"reachable, nothing countable"
+https://paisanspizza.com,7,8,sitemap,belmont-cragin | berwyn | brookfield | cicero | lisle | morton-college | oak-lawn | west-lawn,counted
+https://olympiacoffee.com,4,,,,unreachable
+https://parkavenuecoffee.com,3,2,address,2026 Park Avenue | 5105 Columbia Avenue,counted
+https://darkmattercoffee.com,6,,,,"reachable, nothing countable"
+https://nekterjuicebar.com,8,,,,"reachable, nothing countable"
+https://theproteinbar.com,7,,,,unreachable
+https://kincaidshamburgers.com,4,4,address,100 North Kimball Avenue | 3900 Arlington Highlands Blvd | 4825 Overton Ridge Blvd | 4901 Camp Bowie Blvd,counted
+https://pizzaluce.com,9,,,,"reachable, nothing countable"
+https://partnerscoffee.com,3,,,,"reachable, nothing countable"
+https://rroysters.com,4,,,,"reachable, nothing countable"
+https://riseupcoffee.com,3,,,,"reachable, nothing countable"
+https://minskys.com,4,,,,"reachable, nothing countable"
+https://roccostacos.com,5,,,,unreachable
+https://novocoffee.com,4,4,zip,CO 80202 | CO 80205 | CO 80206 | CO 80218,counted
+https://mightytaco.com,9,16,zip,NY 14042 | NY 14043 | NY 14051 | NY 14052 | NY 14075 | NY 14094 | NY 14120 | NY 14127 | NY 14150 | NY 14216 | NY 14220 | NY 14221,counted
+https://serranos.com,3,,,,unreachable
+https://jacksurbaneats.com,3,14,zip,CA 93704 | CA 94598 | CA 95608 | CA 95616 | CA 95630 | CA 95661 | CA 95670 | CA 95678 | CA 95758 | CA 95765 | CA 95811 | CA 95825,counted
+https://eathawkers.com,8,,,,"reachable, nothing countable"
+https://simmzys.com,3,3,sitemap,el-segundo | huntington-beach | long-beach,counted
+https://reanimatorcoffee.com,4,4,address,310 W. Master St | 3118 Richmond St | 4705 Pine St | 6509 Germantown Ave,counted
+https://roti.com,12,,,,"reachable, nothing countable"
+https://rira.com,3,,,,"reachable, nothing countable"
+https://ilikelick.com,3,,,,"reachable, nothing countable"
+https://oswegogrill.com,4,,,,"reachable, nothing countable"
+https://stansdonutschicago.com,13,,,,unreachable
+https://saintfrankcoffee.com,3,,,,"reachable, nothing countable"
+https://stonefiregrill.com,3,12,sitemap,brea | chatsworth | fountain-valley | irvine | lakewood | pasadena-hastings-ranch | rancho-cucamonga | thousand-oaks | torrance | valencia | ventura | west-hills,counted
+https://sombreromex.com,7,,,,"reachable, nothing countable"
+https://pizzaantica.com,3,2,zip,CA 94549 | CA 95128,counted
+https://tedscafe.com,3,,,,unreachable
+https://spinpizza.com,6,10,address,114 W. South St | 17520 Wright Street | 1808 NW Chipman Rd | 2450 Grand Blvd | 248 Olson Drive | 4387 Main Street | 4950 Main Street | 525 Wakarusa Dr | 8224 Mission Road | 9474 Renner Blvd,counted
+https://portlandpie.com,5,2,zip,ME 04106 | ME 04401,counted
+https://tacovilla.net,6,17,sitemap,amarillo-1826-georgia-st | amarillo-3301-s-coulter-st | amarillo-3500-east-i-40 | amarillo-5770-w-amarillo-blvd | amarillo-6601-bell-st | andrews-1107-n-main-st | big-spring-1501-s-gregg-st | canyon-101-n-23rd-st | hobbs-1315-n-turner-st | midland-201-andrews-hwy | midland-3215-courtyard-dr | midlan,counted
+https://thefriendlytoast.com,4,,,,unreachable
+https://razzoos.com,5,11,zip,NC 28027 | TX 75070 | TX 75104 | TX 75150 | TX 76015 | TX 76102 | TX 76132 | TX 76177 | TX 76548 | TX 77477 | TX 78665,counted
+https://quahogrepublic.com,3,2,zip,MA 02540 | MA 02558,counted
+https://theunionkitchen.com,4,,,,unreachable
+https://thirstymoosetaphouse.com,5,,,,unreachable
+https://stonecreekcoffee.com,4,,,,"reachable, nothing countable"
+https://tastyburger.com,3,,,,unreachable
+https://seoulspice.com,7,10,zip,DC 20002 | DC 20003 | DC 20004 | DC 20016 | IL 60602 | IL 60622 | IL 60654 | MD 20740 | MD 20817 | VA 22209,counted
+https://thekatirollcompany.com,4,,,,unreachable
+https://vivachicken.com,5,,,,unreachable
+https://wetwillies.com,3,,,,unreachable
+https://rollinfreshnw.com,3,4,zip,OR 97202 | OR 97204 | OR 97214 | OR 97232,counted
+https://theallamericansteakhouse.com,4,10,sitemap,aberdeen | ashburn | edgewater | ellicott-city | manassas | manassas-park | odenton | perry-hall | springdale | waldorf,counted
+https://winkinglizard.com,3,,,,unreachable
+https://sauceontheside.com,5,10,zip,IL 62025 | IN 46032 | MO 63017 | MO 63021 | MO 63101 | MO 63105 | MO 63110 | MO 63141 | MO 63303 | MO 63385,counted
+https://salonikigreek.com,3,7,zip,MA 02108 | MA 02115 | MA 02134 | MA 02135 | MA 02138 | MA 02139 | MA 02215,counted
+https://stumptowncoffee.com,6,,,,"reachable, nothing countable"
+https://williamsburgpizza.com,3,,,,unreachable
+https://rumiskitchen.com,3,5,address,10250 Santa Monica Blvd | 1175 Peachtree St | 1801 Post Oak Blvd | 6112 Roswell Rd | 7105 Avalon Blvd,counted
+https://zorbaz.com,3,,,,unreachable
+https://venezias.com,3,7,sitemap,asu-campus-pizza-presto | chandler | east-mesa | gilbert | north-east-mesa | north-phoenix | tempe,counted
+https://thevarsity.com,5,,,,"reachable, nothing countable"
+https://riceboxed.com,3,7,sitemap,austin | greenway-plaza | hedwig-village | heights | rice-village | river-oaks | space-center,counted
+https://yogurtmill.com,3,4,sitemap,oakdale-road | pelandale-avenue | roseburg-square | turlock,counted
+https://jimmyjohns.com,15,,,,"reachable, nothing countable"
+https://wholehogcafe.com,3,13,sitemap,albuquerque-montgomery-blvd-ne | bentonville | bryant | cherry-hill | conway | fayetteville | little-rock-cantrell-rd-downtown | little-rock-w-markham-st | medford | north-little-rock | santa-fe | springfield-n-glenstone-ave,counted
+https://acairepublic.com,4,39,sitemap,acai-republic---anaheim | acai-republic---costa-mesa | acai-republic---lake-forest | acai-republic-burbank | acai-republic-chino | acai-republic-eagle-glen | acai-republic-fullerton | acai-republic-geneva | acai-republic-goodyear | acai-republic-huntington-beach | acai-republic-la-habra | acai-repub,counted
+https://tartinebakery.com,3,,,,"reachable, nothing countable"
+https://sophiescuban.com,4,2,address,630 Flushing Avenue | 76 Fulton Street,counted
+https://tacombi.com,10,17,jsonld,1226 Old Country Rd Westbury 11590 | 126 N Peoria St Chicago 60607 | 1550 Crystal Dr Arlington 22202 | 202 East 70th Street New York 10021 | 23 West 33rd Street New York 10118 | 242 Metropolitan Avenue Brooklyn 11211 | 25 Lafayette Avenue Brooklyn 11217 | 255 Bleecker Street New York 10014 | 267 Eli,counted
+https://wonderstate.com,3,,,,"reachable, nothing countable"
+https://vervecoffee.com,12,,,,"reachable, nothing countable"
+https://southerngrounds.com,3,,,,"reachable, nothing countable"
+https://tacodelsol.com,5,,,,"reachable, nothing countable"
+https://wolfgangssteakhouse.net,3,6,zip,NJ 07071 | NJ 08876 | NY 10013 | NY 10016 | NY 10018 | NY 10036,counted
+https://anchorheadcoffee.com,3,,,,"reachable, nothing countable"
+https://baristaparlor.com,3,,,,"reachable, nothing countable"
+https://alchemistcoffee.com,3,3,zip,ID 83702 | ID 83709 | ID 83714,counted
+https://eatatbento.com,4,13,sitemap,boca-raton | dania-beach | davie | gainesville-newberry | jacksonville-town-center | kissimmee | orlando-downtown | orlando-dr-phillips | orlando-lake-nona | orlando-waterford-lakes | pembroke-pines | plant-street-market,counted
+https://akihi.us,3,7,zip,NJ 07030 | NJ 07102 | NJ 08816 | NJ 08840 | NJ 08854 | NJ 08901 | NJ 08904,counted
+https://therockwfp.com,3,,,,"reachable, nothing countable"
+https://babboitalian.com,3,7,zip,AZ 85016 | AZ 85142 | AZ 85209 | AZ 85250 | AZ 85308 | AZ 85374 | AZ 85395,counted
+https://yogurtbeach.com,3,,,,"reachable, nothing countable"
+https://bigdaddyspizza.com,4,,,,"reachable, nothing countable"
+https://bigacaibowl.com,3,,,,"reachable, nothing countable"
+https://amici-cafe.com,3,8,address,1116 College Ave | 132 East Church St | 13500 Town Center Dr | 1510 Mercer University Dr | 174 West Washington St | 355 Trilith Pkwy | 396 Perry Pkwy | 8851 Macon Hwy,counted
+https://abelardosmexicanfood.com,12,,,,"reachable, nothing countable"
+https://acropolistaverna.com,5,6,jsonld,14947 Bruce B Downs Blvd Tampa 33613 | 1833 E 7th Ave Tampa 33605 | 3023 W Kennedy Blvd Tampa | 390 N Orange Ave Suite 110 Orlando 32801 | 514 Dodecanese Blvd Tarpon Springs | 6108 Winthrop Town Centre Ave Riverview 33578,counted
+https://787coffee.com,7,34,jsonld,100 Lexington Ave New York 10016 | 1001 Ave. Juan Ponce de Leon San Juan 00907 | 101 2nd Ave New York 10003 | 122 Campos Eliseos Ciudad de Mexico 11560 | 12708 Montana Ave El Paso 79938 | 131 East 7th St New York 10009 | 159 2nd Ave New York 10003 | 1669 Ave. Ponce de Leon San Juan 00909 | 1811 Wash,counted
+https://baddaddysburgerbar.com,13,31,zip,AL 35758 | AL 35801 | AL 36117 | CO 80002 | CO 80016 | CO 80111 | CO 80122 | CO 80123 | CO 80233 | CO 80525 | CO 80534 | CO 80920,counted
+https://bloccoffeecompany.com,3,2,address,801 Mount Hope Avenue | 801 Mt Hope Ave,counted
+https://telefericbarcelona.com,4,8,jsonld,1190 Roseville Pkwy Roseville 95678 | 11930 San Vicente Blvd Los Angeles 90049 | 1500 Mt Diablo Blvd FL 2 Walnut Creek 94596 | 4489 La Jolla Village Dr Suite 2550 San Diego 92122 | 50 University Ave Ste B270 Los Gatos 95030 | 6420 Pacific Coast Hwy Ste 160 Long Beach 90803 | 7014 E Camelback Rd Scot,counted
+https://bouttimepub.com,5,11,sitemap,arvada-colorado | bluffdale-utah | draper-utah | lehi-utah | ogden-utah | sandy-utah | sheridan-colorado | tooele-ut | vineyard-utah | west-jordan-utah | west-valley-utah-2,counted
+https://151coffee.com,4,16,zip,KS 66046 | KS 66212 | KS 66502 | TX 15865 | TX 75019 | TX 75022 | TX 75065 | TX 75067 | TX 75088 | TX 75093 | TX 76028 | TX 76114,counted
+https://ampersandicecream.com,3,,,,"reachable, nothing countable"
+https://bodhileafcoffee.com,9,4,zip,CA 18659 | CA 20025 | CA 22913 | CA 92807,counted
+https://caje.coffee,3,,,,"reachable, nothing countable"
+https://biryanipotusa.com,3,2,address,6509 Westheimer Rd | 9386 Huebner Rd,counted
+https://amicis.com,3,12,zip,CA 94025 | CA 94040 | CA 94065 | CA 94102 | CA 94133 | CA 94401 | CA 94526 | CA 94541 | CA 94608 | CA 94901 | CA 95110 | CA 95688,counted
+https://bennucoffee.com,3,,,,"reachable, nothing countable"
+https://bellagoosecoffee.com,3,,,,"reachable, nothing countable"
+https://ynotitalian.com,3,,,,"reachable, nothing countable"
+https://biscuitbelly.com,5,21,zip,AL 35244 | AL 35802 | GA 30101 | GA 30269 | GA 30809 | KY 40206 | KY 40207 | KY 40223 | KY 40502 | KY 41042 | NC 27587 | NC 27604,counted
+https://carbones.com,8,35,sitemap,billings | bloomington | burkhardt | burnsville | centerville | coon-rapids | cottage-grove | delano | eagan | edina | faribault | forest-lake,counted
+https://drinkblenders.com,8,,,,"reachable, nothing countable"
+https://stlballparkvillage.com,3,7,address,00 PM PBR St | 25 St. Louis Street | 30 AM PBR St | 601 Clark Avenue | 601 Clark Avenue St | 651 Clark Ave | 651 Clark Ave. St,counted
+https://burgermaster.com,3,5,zip,WA 98004 | WA 98012 | WA 98027 | WA 98103 | WA 98273,counted
+https://cosmospizza.com,4,,,,unreachable
+https://booksnbrews.com,4,,,,"reachable, nothing countable"
+https://cadariorestaurants.com,4,,,,"reachable, nothing countable"
+https://commonplacecoffee.com,4,,,,"reachable, nothing countable"
+https://cajunkitchencafe.com,4,3,zip,CA 93001 | CA 93101 | CA 93117,counted
+https://rnrresortmd.com,3,,,,"reachable, nothing countable"
+https://dailydote.com,4,,,,"reachable, nothing countable"
+https://casaramos.net,3,10,zip,CA 95648 | CA 95661 | CA 95670 | CA 95926 | CA 95988 | CA 96003 | CA 96021 | CA 96049 | CA 96067 | CA 96097,counted
+https://breadalone.com,3,4,zip,NY 12412 | NY 12449 | NY 12498 | NY 12572,counted
+https://cantinalaredo.com,6,12,zip,AR 72205 | FL 10282 | FL 32246 | FL 32550 | FL 33907 | GA 30320 | MN 55425 | MO 65616 | TX 75034 | TX 75235 | TX 75261 | VA 23462,counted
+https://colectivocoffee.com,14,,,,"reachable, nothing countable"
+https://cuzinos.com,4,6,jsonld,1663 Pulaski Hwy Bear 19701 | 2070 Naamans Rd Wilmington 19810 | 211 Stadium St Smyrna 19977 | 2554 Pulaski Hwy North East 21901 | 464 W Main St Middletown 19709 | 801 E Pulaski Hwy Elkton 21921,counted
+https://frostgelato.com,3,18,sitemap,abq-uptown | aventura-mall | blajat-beach-seasonal | casas-adobes-plaza | kierland-commons | la-encantada | paradise-valley-mall | san-tan-village | sultan-center-kazma-club | tanque-verde-place | the-assima-mall | the-assima-mall-national-geographic-experience,counted
+https://usu.edu,3,,,,"reachable, nothing countable"
+https://cafecorazonkc.com,3,3,zip,MO 64108 | MO 64111 | MO 64113,counted
+https://halfandhalfteaexpress.com,3,,,,unreachable
+https://gtlc.com,3,,,,"reachable, nothing countable"
+https://coffeerush.com,3,2,zip,AZ 85224 | AZ 85234,counted
+https://glorydaysgrill.com,13,34,sitemap,fl-brandon | fl-brooksville | fl-carrollwood | fl-ft-myers | fl-lakeland | fl-lecanto | fl-new-tampa | fl-odessa | fl-riverview | fl-sarasota | fl-st-petersburg-4th-street | fl-tallahassee,counted
+https://cibellis.com,3,12,jsonld,1950 SW Badger Ave #108 Redmond 97756 | 1950 SW Badger Ave Bend 97756 | 2095 NE Highway 20 Bend 97701 | 2095 NE Hwy 20 Bend 97701 | 442 E Hood Ave Bend 97759 | 442 E Hood Ave Sisters 97759 | 61292 S Hwy 97 #125 Bend 97702 | 61292 S Hwy 97 Suite 125 Bend 97702 | 738 NW Columbia St Bend 97703 | 738 NW,counted
+https://chachachapdx.com,4,7,zip,OR 97203 | OR 97210 | OR 97220 | OR 97222 | OR 97227 | OR 97232 | OR 97239,counted
+https://cutterspoint.com,9,,,,"reachable, nothing countable"
+https://cheeseburgerbobbys.com,4,12,address,125 Barrett Parkway | 2060 Cumming Highway | 2295 Towne Lake Parkway | 2770 Cobb Parkway | 3630 Peachtree Parkway | 459 East Main Street | 5077 Jimmy Lee Smith Parkway | 5855 Spout Springs Road | 5975 Roswell Road | 6050 Peachtree Parkway | 725 Beltline Road | 882 Buford Highway,counted
+https://divaespresso.com,6,,,,"reachable, nothing countable"
+https://davien.com,4,,,,"reachable, nothing countable"
+https://fruttabowls.com,3,,,,"reachable, nothing countable"
+https://dions.com,8,,,,"reachable, nothing countable"
+https://harvestpizzeria.com,4,,,,"reachable, nothing countable"
+https://georgiosofp.com,3,13,zip,OH 44024 | OH 44026 | OH 44062 | OH 44102 | OH 44105 | OH 44109 | OH 44110 | OH 44111 | OH 44118 | OH 44124 | OH 44128 | OH 44137,counted
+https://hipointedrivein.com,3,6,zip,MO 63005 | MO 63101 | MO 63104 | MO 63117 | MO 63122 | MO 63304,counted
+https://dakgood.com,4,,,,"reachable, nothing countable"
+https://elrodeopa.com,4,8,zip,PA 17013 | PA 17033 | PA 17043 | PA 17050 | PA 17109 | PA 17331 | PA 17404 | PA 17601,counted
+https://jeffersons.com,7,,,,"reachable, nothing countable"
+https://thelostisland.com,5,2,address,2225 E. Shaulis Road | 2600 E. Shaulis Road,counted
+https://irvingfarm.com,3,,,,"reachable, nothing countable"
+https://justpoke.com,12,,,,"reachable, nothing countable"
+https://joecoffeecompany.com,10,,,,"reachable, nothing countable"
+https://greenlinecafe.com,5,4,address,1650 Arch St | 3649 Lancaster Ave | 4239 Baltimore Ave | 4426 Locust St,counted
+https://hfs.uw.edu,11,,,,"reachable, nothing countable"
+https://kaicoffeehawaii.com,4,,,,"reachable, nothing countable"
+https://kahwacoffee.com,11,2,jsonld,6601 4th Street N St. Petersburg 33702 | St. Petersburg,counted
+https://findlay.edu,3,3,address,1000 N. Main St | 301 Davis Street | 950 N. Main St,counted
+https://hokkaidoramen.life,5,2,jsonld,825 Great Northern Blvd Suite #101 Helena POST | Street addy POST,counted
+https://kaldiscoffee.com,5,,,,"reachable, nothing countable"
+https://kaffeemeister.com,3,3,zip,CA 92021 | CA 92071 | ID 83835,counted
+https://juicestoplincoln.com,3,5,zip,NE 68508 | NE 68510 | NE 68512 | NE 68516 | NE 68521,counted
+https://howlatthemoon.com,4,,,,"reachable, nothing countable"
+https://elways.com,5,,,,"reachable, nothing countable"
+https://island-cool.com,4,4,address,11250 NE State Hwy | 139 Madrone Lane | 18801 Front Street | 4642 Lynwood Center Rd,counted
+https://jgumbos.com,3,9,zip,IN 47807 | KY 40204 | KY 40206 | KY 40243 | OH 45220 | OH 45231 | OH 45242 | TN 37219 | TN 37343,counted
+https://ladybugbikiniespresso.com,6,,,,"reachable, nothing countable"
+https://ucf.campusdish.com,3,24,sitemap,63-south | barnies-coffee-and-tea-company | bento-sushi-student-union | cafe-bustelo-tech-commons | chick-fil-a | chick-fil-a-rwc | einsteins-bros-bagels-business-administration-building | food-lab | halal-shack | huey-magoos | jimmy-johns | knightcade,counted
+https://landofathousandhills.com,4,,,,"reachable, nothing countable"
+https://island-root.com,3,13,zip,FL 32901 | FL 32935 | FL 32937 | FL 32940 | FL 32958 | FL 33071 | FL 33411 | FL 33458 | FL 34957 | FL 34984 | FL 34986 | FL 34990,counted
+https://joebeans.coffee,8,9,address,1290 Main Street | 14044 Wards Road | 15173 Forest Road | 1706 Forest Road | 203 Old Courthouse Road | 20642 Timberlake Rd | 20668 Timberlake Road | 2123 Lakeside Drive | 2820 Linkhorne Drive,counted
+https://kwalityfoods.com,3,,,,"reachable, nothing countable"
+https://littlemanicecream.com,5,,,,"reachable, nothing countable"
+https://kohrbros.com,4,,,,"reachable, nothing countable"
+https://inkagrill.pe,3,6,zip,FL 33948 | NC 27601 | VA 22902 | VA 24011 | VA 24015 | VA 24504,counted
+https://luckyssteakhouse.com,4,15,sitemap,blindfish-grill-lapeer | luckys-blindfish-grill | luckys-primetime | luckys-primetime-petoskey | luckys-primetime-rochester-hills | luckys-steakhouse | luckys-steakhouse-bay-city | luckys-steakhouse-clio | luckys-steakhouse-davison | luckys-steakhouse-fenton | luckys-steakhouse-gaylord | luckys-stea,counted
+https://burdickchocolate.com,4,,,,"reachable, nothing countable"
+https://jitterbeancoffee.com,3,,,,"reachable, nothing countable"
+https://eiu.edu,3,,,,"reachable, nothing countable"
+https://luciles.com,5,,,,"reachable, nothing countable"
+https://meddys.com,5,14,sitemap,lenexa-meddys | liberty-meddys | meddys-broken-arrow | meddys-brookside | meddys-intrust-arena | meddys-lees-summit | meddys-maize | meddys-moore | meddys-oklahoma-city | meddys-omaha | meddys-salina | meddys-tulsa,counted
+https://eatkairos.com,3,2,zip,OH 43085 | OH 43213,counted
+https://lilyscafe.com,3,,,,"reachable, nothing countable"
+https://kyotomatcha.us,3,,,,"reachable, nothing countable"
+https://lilihabakery.com,3,9,address,1000 Kamehameha Hwy | 1440 Kapiolani Blvd | 1450 Ala Moana Blvd | 226 Lewers St | 226 Lewers Street | 2330 Kalakaua Ave | 4588 Submit Waikiki International Market Place | 515 N. Kuakini St | 580 N. Nimitz Hwy,counted
+https://knoxvillebrew.com,4,,,,"reachable, nothing countable"
+https://meritcoffee.com,9,,,,"reachable, nothing countable"
+https://nancyspizza.com,8,22,sitemap,alsip-il | atlanta-midtown-ga | aurora-il | bolingbrook-il | bourbonnais-il | chicago-west-loop-il | crystal-lake-il | douglasville-ga | homer-glen-il | island-lake-il | lawrenceville-ga | litchfield-il,counted
+https://mistero1.com,8,,,,"reachable, nothing countable"
+https://lostpizza.com,6,24,jsonld,10859 Emerald Coast Pkwy Suite 301 Miramar Beach 32550 | 1128 E John Sims Pkwy Niceville 32578 | 1200 Barrancas Ave Pensacola 32502 | 1203 North Gloster St. Suite J Tupelo 38804 | 1208 US-231 Troy 36081 | 1315 S Pine St Cabot 72023 | 1392 West Government Brandon 39042 | 14 Court Square Andalusia 364,counted
+https://mtnmudd.com,3,9,sitemap,airport-kiosk | bench-kiosk | laurel | metrapark-rimrock-auto-arena-events | montana-kiosk | mountain-mudd-espresso-miles-city | rapid-city | rimrock-mall | shiloh-kiosk,counted
+https://martinsrestaurants.com,3,19,address,1214 West Ave | 1215 Powder Springs Rd | 1460 Chattahoochee Dr | 2005 Cobb Pkwy | 2185 Veterans Memorial Hwy | 3101 Canton Rd | 3494 Marietta Hwy | 3721 Floyd Rd | 3866 Atlanta Hwy | 3918 Charles Hardy Pkwy | 4088 Austell-Powder Springs Rd | 5222 Floyd Road,counted
+https://nazshalal.com,6,,,,"reachable, nothing countable"
+https://medievaltimes.com,5,9,address,10 Dufferin St | 149 Polito Avenue | 2001 North Roselle Rd | 2904 Fantasy Way | 4510 W. Vine St | 5020 Riverside Drive | 5900 Sugarloaf Parkway | 7000 Arundel Mills Circle | 7662 Beach Blvd,counted
+https://oreganos.com,6,20,sitemap,cave-creek | chandler | flagstaff-country-club | flagstaff-university | fort-collins | gilbert | glendale | goodyear | mesa | north-tucson | old-town-scottsdale | paradise-valley,counted
+https://provencepdx.com,7,8,address,15151 SW Barrows Road | 16350 Boones Ferry Road | 17719 SE Mill Plain Blvd | 1824 NE Alberta Street | 2855 SW Cedar Hills Blvd | 3420 NE Sandy Blvd | 4834 SE Division Street | 7424 SW Beaverton-Hillsdale Hwy,counted
+https://nightswimcoffee.com,4,6,zip,NC 28202 | NC 28203 | NC 28205 | NC 28206 | NC 28216 | NC 28217,counted
+https://mypanna.com,3,7,sitemap,aventura | doral | fountain-square | marlins-park | orlando | weston-road | weston-town-center,counted
+https://lighthousecoffeesb.com,5,4,zip,CA 93101 | CA 93109 | CA 93111 | CA 93117,counted
+https://mochiatsu.com,3,12,zip,AL 36830 | FL 32084 | MO 14248 | MO 63011 | MS 38672 | NJ 08028 | NJ 08034 | NJ 08054 | PA 19053 | PA 19103 | PA 19107 | PA 19603,counted
+https://moxierestaurantgroup.com,4,,,,"reachable, nothing countable"
+https://yatscajuncreole.com,4,,,,"reachable, nothing countable"
+https://pinsbar.com,3,12,sitemap,austin | charlotte | cincinnati | cleveland | columbus | dayton | dublin | easton | indianapolis | mason | nashville | pittsburgh,counted
+https://macondocoffee.com,3,3,zip,FL 33135 | FL 33172 | FL 33544,counted
+https://meconissubs.com,3,4,address,1018 Capitol Way | 111 Tumwater Blvd | 2527 Marvin Rd | 5221 Lacey Blvd,counted
+https://makersunionpub.com,3,7,zip,DC 20024 | VA 20148 | VA 20152 | VA 20190 | VA 22202 | VA 25360 | VA 42841,counted
+https://taogroup.com,3,,,,"reachable, nothing countable"
+https://pickybarista.com,3,,,,"reachable, nothing countable"
+https://newyorkgyro.com,4,7,zip,MN 55408 | MN 55421 | MN 55454 | MN 56201 | MN 56301 | MN 56303 | MN 56387,counted
+https://pitaway.com,3,60,sitemap,adrian | ann-arbor-jackson | ann-arbor-williams | battle-creek | bay-city | berkley | birch-run | bloomfield-hills | brighton | canton | chesterfield | clarkston,counted
+https://noodlestusa.com,3,9,zip,CA 90024 | CA 91007 | CA 91016 | CA 91105 | CA 91423 | CA 91710 | CA 91752 | CA 92602 | CA 92831,counted
+https://latenightslice.com,4,10,zip,OH 43017 | OH 43201 | OH 43212 | OH 43215 | OH 43219 | OH 43228 | OH 43240 | OH 44113 | OH 45202 | OH 45402,counted
+https://monkandmongoose.com,3,2,address,5370 Greenwood Plaza Blvd | 9580 RidgeGate Pkwy,counted
+https://punchbowlsocial.com,7,11,sitemap,arlington | atlanta | austin-domain-texas | chicago | dallas | denver | indianapolis | minneapolis | portland | rancho-cucamonga | san-diego,counted
+https://phoenixcoffee.com,4,6,address,12501 Madison Ave | 1793 Coventry Rd | 2211 Hamilton Ave | 2287 Lee Rd | 3000 Bridge Ave | 776 Euclid Ave,counted
+https://piolausa.com,7,8,zip,FL 15641 | FL 33009 | FL 33021 | FL 33140 | FL 33172 | FL 33331 | TX 77006 | TX 77057,counted
+https://pignpancake.com,6,,,,"reachable, nothing countable"
+https://theperfectpita.com,4,2,zip,VA 22153 | VA 22314,counted
+https://puravidamiami.com,8,6,sitemap,california | florida | maryland | newjersey | newyork | virginia,counted
+https://ronismacbar.com,3,18,sitemap,albuquerque-nm | ames-ia | auburn-al | bloomington-mn-mall-of-america | cape-girardeau-mo | college-station-tx | harker-heights-tx | knoxville-tn | las-cruces-nm | little-rock-ar | lubbock-tx | midland-tx,counted
+https://redhawkcoffee.com,4,3,zip,PA 15213 | PA 15215 | PA 15219,counted
+https://shanesribshack.com,5,28,sitemap,brunswick-ga | carrollton-ga | chattanooga-tn | cleveland-towne-center-tn | columbus-ga | douglasville-ga | edgewood-atlanta-ga | ellijay-ga | enterprise-al | evans-ga | fairburn-ga | flowery-branch-ga,counted
+https://packhousecoffeecompany.com,3,,,,"reachable, nothing countable"
+https://scoutcoffeeco.com,3,3,address,1130 Garden St | 390 Morro Bay Blvd | 880 Foothill Blvd,counted
+https://piopio.com,6,,,,"reachable, nothing countable"
+https://qahwahhouse.com,9,27,jsonld,"13 Carmine Street, New York, NY, USA | 1318 Pecan Avenue suite 101, Charlotte, NC, USA | 14300 Ronald Reagan Blvd, Leander, TX 78641, USA | 162 Bedford Ave, Brooklyn, NY 11211 | 1851 Central Ave NE, Minneapolis, MN 55418 | 189 E Main St, Columbus, OH, USA | 2107 E Beltline Ave NE, Grand Rapids, MI 4",counted
+https://rotolos.com,3,33,address,100 E. Bayou Rd | 102 Woodland Hwy | 112 Versailles Blvd | 1311 St. Charles St | 1314 Maxwell Blvd | 1337 West Poplar Ave | 13433 Langston Dr | 140 Ida Belle Dr | 1701 Chemin Metairie Pkwy | 17530 Airline Hwy | 200 Hector Connoly Rd | 21101 Gosling Rd,counted
+https://nrh2o.com,3,,,,"reachable, nothing countable"
+https://snoopys.com,3,4,sitemap,1931-wake-forest-rd | 2431-spring-forest-rd | 3600-hillsborough-st | 82-101-glen-rd,counted
+https://grandcountry.com,3,,,,"reachable, nothing countable"
+https://papachevos.com,3,,,,"reachable, nothing countable"
+https://peppersmexicancantina.com,4,13,zip,FL 32176 | FL 32301 | FL 32312 | FL 32405 | FL 32407 | FL 32456 | FL 32536 | FL 32548 | FL 32578 | FL 32579 | FL 32580 | FL 32606,counted
+https://pitastreetfood.com,9,66,zip,AL 35040 | AL 35045 | AL 35051 | AL 35758 | AL 35803 | AL 36054 | AL 36076 | AL 36117 | AL 36801 | FL 32266 | FL 32405 | FL 32569,counted
+https://padrinos.com,3,5,zip,FL 33004 | FL 33009 | FL 33304 | FL 33324 | FL 33490,counted
+https://pizzaplusinc.com,11,,,,"reachable, nothing countable"
+https://rubybrunch.com,6,2,jsonld,2802 Magazine St New Orleans 70130 | 315 S Broad St. New Orleans 70119,counted
+https://pinotspalette.com,3,,,,"reachable, nothing countable"
+https://steviesfamous.com,3,3,sitemap,beacon-hill | burien | phinney-ridge,counted
+https://stemistry.com,3,2,sitemap,downtown-phoenix | south-scottsdale,counted
+https://mylesrestaurantgroup.com,4,,,,"reachable, nothing countable"
+https://broadmoor.com,5,2,address,1 Lake Ave | 1 Lake Avenue,counted
+https://ohkdog.com,3,30,zip,AR 72701 | CA 94568 | CT 06510 | FL 32818 | FL 32953 | GA 30274 | GA 30360 | GA 30519 | IL 60173 | IL 60714 | KS 67207 | LA 70808,counted
+https://eatatstate.msu.edu,3,,,,"reachable, nothing countable"
+https://rapidfiredpizza.com,4,9,address,1008 Miamisburg-Centerville Rd | 1645 Veterans Parkway | 2023 Augusta Street | 3583 Dixie Highway | 4100 Pelham Rd | 4730 Taft Blvd | 720 Eastgate South Drive | 7555 Mall Road | 850 Central Ave,counted
+https://sardellaspizza.com,4,3,zip,AZ 85027 | AZ 85029 | AZ 85382,counted
+https://songteapoke.com,3,5,zip,MN 55378 | MN 55416 | MN 55447 | MN 55449 | MN 55902,counted
+https://swensonsdriveins.com,7,22,sitemap,avon-in | boardman | brooklyn | dublin | hilliard-oh | jackson | montrose | new-albany | north-akron | north-canton | north-olmsted | oakley,counted
+https://sunergoscoffee.com,4,2,zip,KY 40207 | KY 40210,counted
+https://slodoco.com,3,3,zip,CA 93117 | CA 93405 | CA 93446,counted
+https://sweetbloomcoffee.com,3,,,,"reachable, nothing countable"
+https://timeout.com,4,,,,"reachable, nothing countable"
+https://smokingtiger.com,3,14,zip,CA 90249 | CA 90505 | CA 90603 | CA 90621 | CA 90703 | CA 91007 | CA 91748 | CA 91754 | CA 91768 | CA 91776 | CA 92647 | CA 92821,counted
+https://sunnystreetcafe.com,8,22,jsonld,11692 Manchester Rd. Des Peres 63131 | 1314 S Main St Weatherford 76086 | 1814 Wentzville Pkwy Wentzville 63385 | 2150 N. Josey Ln. Carrollton 75006 | 229 Shops Blvd Suite 103 Willow Park 76087 | 242 Rufe Snow Dr. Keller 76428 | 2480 Taylor Rd. Wildwood 63040 | 2705 Little Elm Parkway Little Elm 750,counted
+https://stack571.com,3,,,,"reachable, nothing countable"
+https://espressoak.com,3,8,address,2860 Doughchee Street | 3506 College Rd | 3506 College Rd. Near University Ave | 3850 Boat Street | 505 Old Steese Hwy | 610 Cushman Street | 720 Kyle Court | 720 Kyle Court On Giest Rd,counted
+https://theboyandthebear.com,3,7,zip,CA 90045 | CA 90066 | CA 90248 | CA 90277 | CA 91106 | CA 91403 | CA 92101,counted
+https://streetfood360.com,3,3,zip,NH 03301 | NH 03801 | NH 03833,counted
+https://sunkingbrewing.com,3,5,zip,IN 46032 | IN 46037 | IN 46074 | IN 46241 | IN 46544,counted
+https://summitcoffee.com,6,,,,"reachable, nothing countable"
+https://taqueriatsunami.com,4,8,zip,GA 30060 | GA 30068 | GA 30092 | GA 30188 | GA 30316 | GA 30501 | GA 30601 | GA 30606,counted
+https://tastytacos.com,3,,,,"reachable, nothing countable"
+https://thumpcoffee.com,4,5,sitemap,central-library | denver | downtown-bend | grove-market-hall | york-roastery,counted
+https://thegrowlerguys.com,4,6,sitemap,ashland-oregon | central-office | eau-claire-wisconsin | grants-pass-oregon | klamath-falls-oregon | seattle-northeast,counted
+https://sushinco.com,3,2,address,459 Lexington Ave | 67 Nassau St,counted
+https://ritzcarlton.com,3,,,,"reachable, nothing countable"
+https://teapiocalounge.com,6,,,,"reachable, nothing countable"
+https://tealeafandcreamery.com,3,6,zip,FL 33009 | GA 30067 | GA 30106 | GA 30308 | GA 30340 | NY 10003,counted
+https://millcoffee.com,4,,,,"reachable, nothing countable"
+https://tipsyscoop.com,3,,,,"reachable, nothing countable"
+https://topburmese.com,4,3,jsonld,12655 SW 1st Ave Beaverton 97005 | 1305 NW 23rd Ave Portland 97210 | 413 NW 21st Ave Portland 97209,counted
+https://subculturecoffee.com,3,6,zip,FL 33401 | FL 33410 | FL 33432 | FL 33444 | FL 33460 | FL 33477,counted
+https://whidbeycoffee.com,6,,,,"reachable, nothing countable"
+https://saltydonut.com,5,22,zip,CO 80212 | DC 20007 | FL 32803 | FL 32821 | FL 33127 | FL 33133 | FL 33143 | FL 33180 | FL 33401 | FL 33604 | FL 33606 | GA 30305,counted
+https://tailgatebeer.com,4,8,zip,TN 37013 | TN 37075 | TN 37129 | TN 37201 | TN 37203 | TN 37206 | TN 37209 | TN 37408,counted
+https://www.3catea.com,4,,,,unreachable
+https://urbanegg.com,5,16,sitemap,austin | briargate | cherry-creek-north | coppell | denver-tech-center | downtown-colorado-springs | downtown-denver | fort-worth-alliance | johnstown | kansas-city | lenexa-city-center | liberty,counted
+https://alfred.la/,4,,,,unreachable
+https://hoglezoo.org,3,2,jsonld,2600 Sunnyside Ave S Salt Lake City 84108 | 2600 Sunnyside Avenue South Salt Lake City 84108,counted
+https://chateaurestaurant.com,3,7,address,1165 Park Street | 131 River Road | 195 School Street | 311 Mishawum Rd | 466 King Street | 48 Bay Road | 535 John Mahar Hwy,counted
+https://www.birchcoffee.com/,7,,,,unreachable
+https://yoccos.com,5,,,,"reachable, nothing countable"
+https://unbienseattle.com,3,2,jsonld,6226 Seaview Ave NW Seattle | 6226 Seaview Avenue Northwest Seattle 98107,counted
+https://yogisgrill.com,7,28,sitemap,1-mesa-fiesta | 1-mesa-fiesta-2 | 10-elliot-val-vista | 11-arizona-ave-ocotillo | 12-tempe-marketplace | 13-peoria-phoenix | 14-woodland-hills | 15-litchfield-park | 16-city-scape | 17-rivulon-gilbert-loop-202 | 18-arrowhead | 19-yuma,counted
+https://getwichdoctor.com,3,3,zip,KY 41035 | KY 41042 | KY 41071,counted
+https://vendettacoffeebar.com,3,3,address,2491 S. Kinnickinnic Ave | 7612 W. State St | 7613 West State Street,counted
+https://caffevita.com,8,,,,unreachable
+https://williamolivers.com,3,3,zip,CO 80026 | CO 80525 | CO 80550,counted
+https://chicagofrenchpress.com/pages/chicago-french-press-retail-locations,4,,,,unreachable
+https://yummy-future.com,3,3,jsonld,"170 University Ave Palo Alto 94301 | 401 E Green St, Suite B Champaign 61820 | 609 E Green St Champaign 61820",counted
+https://califchickencafe.com/,4,13,sitemap,beverly-grove | chatsworth | downtown | el-segundo | encino | hollywood | los-feliz | northridge | pasadena | santa-monica | venice | westwood,counted
+https://dayglow.coffee,3,,,,unreachable
+https://www.devocion.com/pages/devocion-cafe-downtown-brooklyn-ny,5,,,,unreachable
+https://www.eatdinosaurs.com/,3,,,,unreachable
+https://dumplingtime.com/,4,,,,unreachable
+https://www.aypapaquerico.com/,5,9,sitemap,arleta | bakersfield | canoga-park | el-salvador | hollywood | lancaster | palmdale | sun-valley | van-nuys,counted
+https://risesouffle.com,3,,,,"reachable, nothing countable"
+https://www.emmysquaredpizza.com/location/midtown-west-new-york-ny/,9,,,,unreachable
+https://bravopizzany.com,3,,,,"reachable, nothing countable"
+https://www.bruxie.com/order/bruxie-westwood,7,6,address,1114 Gayley Ave | 2181 Rosecrans Ave | 311 E. Broad St | 3333 Bristol St | 500 First St | 5230 Lankershim Blvd,counted
+https://www.dostoros.com/locations/new-york#downtown-brooklyn,19,15,address,00 PM Dupont Circle | 00 PM State Street | 1 State Street | 101 Maiden Lane | 1115 Lexington Ave | 1327 York Ave | 1350 Connecticut Ave | 189 Bedford Ave | 215 Pennsylvania Ave | 225 Liberty Street | 237 Park Ave | 2401 Smith Boulevard,counted
+https://www.thed.com/dining/andiamo-steakhouse/,3,,,,"reachable, nothing countable"
+https://wissotachophouse.com,3,,,,"reachable, nothing countable"
+https://hattieb.com/,4,8,sitemap,atlanta | austin | birmingham | dallas | franklin | memphis | nashville | vegas,counted
+https://1hotels.com,6,,,,"reachable, nothing countable"
+https://www.chengduimpression.com/,3,5,zip,IL 60614 | IL 60616 | IL 60622 | IL 60647 | IL 60660,counted
+https://cruncheeseusa.com/,3,,,,"reachable, nothing countable"
+https://thaibloom.com,3,3,zip,OR 97005 | OR 97210 | WA 98607,counted
+https://wingsnob.com,4,86,zip,AZ 85027 | FL 10444 | FL 30203 | FL 33314 | FL 33545 | FL 33578 | IL 10125 | IL 10350 | IL 16205 | IL 60030 | IL 60048 | IL 60056,counted
+https://cogcoffee.com/,3,2,jsonld,1118 San Julian Street Los Angeles 90015 | 6114 Washington Blvd Culver City 90232,counted
+https://www.jerkyjerk.net/,3,,,,unreachable
+https://www.huckleberrys.com/,10,33,sitemap,huckleberry-gresham | huckleberrys-anaheim | huckleberrys-antelope | huckleberrys-carrolton | huckleberrys-clovis | huckleberrys-elk-grove | huckleberrys-escondido | huckleberrys-fairfield | huckleberrys-fresno-bullard | huckleberrys-fresno-champlain | huckleberrys-fresno-shaw | huckleberrys-gridley,counted
+https://lalalandkindcafe.com/,8,,,,unreachable
+https://tomswatchbar.com,3,15,zip,CA 90015 | CA 92101 | CA 95814 | CO 80202 | FL 32819 | IN 46225 | MD 20745 | MN 55403 | NV 89109 | OH 45202 | PA 15212 | TX 77002,counted
+https://tomwahls.com,7,7,jsonld,1333 Fairport Rd. Fairport 14450 | 2510 Rochester Rd. Canandaigua 14424 | 2545 Monroe Ave. Rochester 14618 | 283 E. Main St. Avon 14414 | 585 West Union St. Newark 14513 | 643 Pittsford-Victor Rd. Pittsford 14534 | 964 Ridge Road Webster 14580,counted
+https://www.mamouns.com/location/mamouns-greenwich-village/,4,,,,unreachable
+http://bluebarngourmet.com,3,,,,"reachable, nothing countable"
+https://locations.eggtuck.com/ll/us/ca/los-angeles/3340-la-cienega-blvd/,4,4,address,1049 Gayley Ave | 3340 La Cienega Blvd | 3458 Wilshire Blvd | 7131 W. Sunset Blvd,counted
+https://www.marucoffee.com/,3,,,,unreachable
+https://www.mrwishusa.com/,6,,,,unreachable
+https://www.gordonramsayrestaurants.com/en/us/gordon-ramsay-burger/locations/chicago,5,,,,"reachable, nothing countable"
+https://www.thenepalhouse.net/,3,,,,unreachable
+https://www.joyridepizza.com/pier-1-the-embarcadero,3,2,zip,CA 94111 | CA 94596,counted
+https://walk-ons.com,7,,,,"reachable, nothing countable"
+https://www.energyfuelny.com/,4,3,zip,NY 11205 | NY 11209 | NY 11238,counted
+https://order.online/store/1304915?pickup=true&redirected=true,5,,,,unreachable
+https://gordotaqueria.co/,4,2,zip,CA 94121 | CA 94122,counted
+https://pepes.com/131/pepes-mexican-food-restaurants-Chicago-IL.php,8,,,,unreachable
+https://www.princeteahouse.com,4,,,,unreachable
+https://pacificcatch.com/location/marina/,10,,,,unreachable
+https://mamannyc.com/locations/midtown-east,20,,,,"reachable, nothing countable"
+https://casitaofbk.com,3,3,zip,NY 10028 | NY 10304 | NY 11215,counted
+https://greekxpress.com,4,5,address,182 New Hyde Park Road | 2636 Hylan Blvd | 37 Great Neck Road | 437 South Oyster Bay Rd | 59 Main Street,counted
+https://www.puregreenfranchise.com/illinois/wicker-park/,11,3,zip,IL 60607 | IL 60622 | IL 60647,counted
+https://redwhiteusa.com/redwhitebonelessramenstudiocity,3,,,,unreachable
+https://www.marthabros.com/,3,2,zip,CA 94110 | CA 94114,counted
+https://www.makennakoffee.com/,3,,,,"reachable, nothing countable"
+https://www.skinnylouie.com/,3,,,,unreachable
+https://www.nativefoods.com/,4,2,address,680 Colorado Blvd | 680 Colorado Boulevard,counted
+https://www.santouka.co.jp/en/shop-foreign/usa/foreign01-005,4,,,,"reachable, nothing countable"
+https://montysgoodburger.com/locations/koreatown-los-angeles,4,2,jsonld,1533 W Sunset Blvd Los Angeles 90026 | 516 S Western Ave Los Angeles 90020,counted
+https://www.sweetmaplesf.com/,3,,,,unreachable
+https://www.teamobobabar.com/,3,,,,unreachable
+https://taimkitchen.com,4,,,,unreachable
+https://www.redefinemeals.com/,25,28,sitemap,astoria | babylon-ny | bellmore-ny | commack-ny | east-meadow-ny | farmingdale-ny | forest-hills-ny | hauppauge-ny | hospital-huntington | huntington-ny | islip-ny | lake-grove-eatery-ny,counted
+https://www.puttersvegas.com/horizon,5,,,,"reachable, nothing countable"
+https://www.puregreen.com,3,,,,"reachable, nothing countable"
+https://homeroom510.com/,3,3,address,1313 Ninth St | 4007 Webster St | 4007 Webster Street,counted
+https://www.qamariacoffee.com/,15,2,address,10509 Dix Ave | 10509 Dix Avenue,counted
+https://thesmithrestaurant.com/,3,6,sitemap,chicago | east-village | lincoln-square | midtown | nomad | penn-quarter,counted
+https://www.nishikiramen.com,4,,,,"reachable, nothing countable"
+https://trulucks.com/locations/la-jolla-california/,5,,,,unreachable
+https://mughlaicuisineny.com/,5,4,zip,NY 10006 | NY 10010 | NY 10019 | NY 10128,counted
+https://www.mixt.com/locations/silver-lake/,7,18,address,100 California St | 114 Sansome St | 2150 Shattuck Ave | 2300 Polk St | 2300 Polk Street | 2355 North Olive St | 240 Kearny St | 3100 West Sunset Blvd | 3130 Fillmore St | 401 Santa Monica Blvd | 475 Sansome St | 51 Yerba Buena Ln,counted
+https://varietycoffeeroasters.com/,7,,,,unreachable
+https://www.tastynoodlehouse.us/sawtelle,3,,,,"reachable, nothing countable"
+https://worldtravelercoffee.com/,3,,,,unreachable
+https://zenramensushiburrito.com,3,,,,"reachable, nothing countable"
+https://www.wingsover.com/locations/detail?location=64,5,,,,unreachable
+https://www.rainbowcone.com/,4,,,,"reachable, nothing countable"
+https://www.sliverpizzeria.com/locations,4,,,,"reachable, nothing countable"
+https://www.snakesandlattes.com/chicago,3,,,,"reachable, nothing countable"
+https://www.tortoricespizza.com/chicago-grand-avenue,3,3,zip,IL 60005 | IL 60515 | IL 60622,counted
+https://uniuni.us,3,,,,"reachable, nothing countable"
+https://mokanco.com/chicago/,8,39,zip,AZ 85004 | AZ 85016 | AZ 85206 | AZ 85225 | CA 94538 | CA 94551 | CT 06901 | IL 60661 | KS 66202 | MI 48104 | MI 48122 | MI 48126,counted
+https://www.themelt.com/,6,18,address,1313 Ninth St | 151 S. Las Posas Rd | 152 E. Palm Avenue | 2020 S. Atlantic Blvd | 2070 Fair Oaks Blvd | 21540 Hawthorne Blvd | 301 W. McKinley Ave | 330 Palladio Parkway | 43 Railroad Avenue | 455 Market St | 635 Fifth Avenue | 665 Spectrum Center Drive,counted
+https://www.upsidepizza.com/,3,,,,"reachable, nothing countable"
+https://springbone.com,4,15,zip,DC 20007 | DC 20036 | NJ 07030 | NJ 07041 | NY 10004 | NY 10010 | NY 10012 | NY 10017 | NY 10022 | NY 10024 | NY 10028 | NY 10036,counted
+https://www.woodsbeer.com/,3,,,,"reachable, nothing countable"
+https://urbanecafe.com/location/las-vegas-henderson/,15,22,zip,CA 91101 | CA 91301 | CA 91324 | CA 91355 | CA 91360 | CA 91381 | CA 91387 | CA 91606 | CA 92020 | CA 92024 | CA 92110 | CA 92121,counted
+https://sugarfishsushi.com/,9,,,,"reachable, nothing countable"
+https://xingfutang.com/,4,,,,"reachable, nothing countable"
+https://konditori.com/our-locations/park-slope-5th/,3,,,,"reachable, nothing countable"
+https://timhowanusa.com,3,4,zip,CA 92606 | HI 96815 | NY 10003 | TX 77449,counted
+https://www.jrecksubs.com/,3,,,,"reachable, nothing countable"
+https://www.wushiland-usa.com,8,,,,"reachable, nothing countable"
+https://www.jackbrownsjoint.com/locations/birmingham/,13,,,,"reachable, nothing countable"

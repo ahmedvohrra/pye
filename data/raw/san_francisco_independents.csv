@@ -1,0 +1,1168 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine
+,,,Mel's Drive-in,,melsdrive-in.com,https://melsdrive-in.com/restaurant/mels-lombard-street/,,,San Francisco,1,,+1-415-921-2867,diner
+,,,Mezze and Mooore,,mezzeandmooore.com,https://www.mezzeandmooore.com/,,,San Francisco,1,mezzeandmooore@gmail.com,+1 415 6545089,lebanese
+,,,John's Grill Live Jazz,,johnsgrill.com,https://www.johnsgrill.com/,,,San Francisco,1,,+1 415-986-0069,steak;seafood
+,,,Little Star Pizza,,littlestarpizza.com,http://www.littlestarpizza.com,,,San Francisco,1,,+1 415 551 7827,pizza
+,,,Caffe Trieste,,caffetrieste.com,https://caffetrieste.com/,,,San Francisco,1,,+1-415-392-6739,coffee_shop
+,,,Tommaso's Ristorante Italiano,,tommasos.com,https://www.tommasos.com/,,,San Francisco,1,,+1-415-398-9696,italian
+,,,Tony's Coal Fired Pizza & Slice House,,tonyscoalfired.com,https://www.tonyscoalfired.com/,,,San Francisco,1,,,pizza
+,,,Bernal Heights Pizzeria,,bernalheightspizzeria.com,https://www.bernalheightspizzeria.com/,,,San Francisco,1,,,pizza
+,,,Joyride Pizza,,joyridepizza.com,https://www.joyridepizza.com/pier-1-the-embarcadero,,,San Francisco,1,,+1 415 237 3888,pizza
+,,,Belle Cora,,thebellecora.com,https://thebellecora.com/,,,San Francisco,1,TheBelleCora@gmail.com,+1 415 8725451,
+,,,Barbara Pinseria & Cocktail Bar,,sfbarbara.com,https://www.sfbarbara.com/,,,San Francisco,1,,+1 415 445 3009,italian;pizza;pinsa
+,,,Original Joe's,,originaljoes.com,https://originaljoes.com/,,,San Francisco,1,info@originaljoes.com,+1 415 7754877,italian;burger;pasta;steak
+,,,Acquolina,,facebook.com,https://www.facebook.com/Acquolina-446017905573613/,,,San Francisco,1,,+1 415-781-0331,
+,,,North Beach Pizza,,northbeachpizza.com,https://www.northbeachpizza.com/,,,San Francisco,1,,,pizza
+,,,Il Pollaio,,ilpollaiosf.com,https://www.ilpollaiosf.com,,,San Francisco,1,,,chicken
+,,,Freddie's Sandwiches,,orderfreddiessandwiches.com,http://orderfreddiessandwiches.com,,,San Francisco,1,,+1-415-433-2882,sandwich
+,,,La Trappe,,latrappecafe.com,https://www.latrappecafe.com/,,,San Francisco,1,,,belgian
+,,,Don Pistos,,donpistos.com,https://www.donpistos.com/,,,San Francisco,1,,,mexican
+,,,Cafe Mason,,masondiner.com,https://www.masondiner.com/,,,San Francisco,1,,+1 415-544-0320,international;mexican
+,,,Pinecrest Diner,,pinecrestdiner.com,https://pinecrestdiner.com/,,,San Francisco,1,,+1 415 8856407,american
+,,,Tommy's Joynt,,tommysjoynt.com,https://tommysjoynt.com/,,,San Francisco,1,,+1-415-949-0399,
+,,,Another Cafe,,anothercafesf.com,https://www.anothercafesf.com/,,,San Francisco,1,info@anothercafesf.com,+1 415 8575770,coffee_shop
+,,,Asa Sushi,,asasushisf.com,http://www.asasushisf.com/,,,San Francisco,1,,+1 415-345-8263,sushi
+,,,Squat & Gobble,,squatandgobble.com,https://squatandgobble.com/,,,San Francisco,1,,+1-415-441-2200,american
+,,,Beach Chalet,,beachchalet.com,https://www.beachchalet.com/,,,San Francisco,1,,,western;grill
+,,,Beach Chalet Brewery & Restaurant,,parkchalet.com,https://www.parkchalet.com,,,San Francisco,1,,,western;grill
+,,,Pancho Villa,,sfpanchovilla.com,https://sfpanchovilla.com/,,,San Francisco,1,,+1-415-864-8840,mexican
+,,,Ike's Kitchen,,ikeskitchensf.com,https://www.ikeskitchensf.com/,,,San Francisco,1,info@ikeskitchensf.com,+1 415 7755800,sushi
+,,,Son & Garden,,sonandgarden.com,https://sonandgarden.com/san-francisco,,,San Francisco,1,eat@sonandgarden.com,+1 415 9137404,
+,,,Underdogs Too,,undrdogstoo.com,https://undrdogstoo.com,,,San Francisco,1,,+1-415-759-8112,mexican
+,,,Chubby Noodle,,chubbynoodle.com,https://www.chubbynoodle.com/north-beach,,,San Francisco,1,,+1 415 2969600,noodle
+,,,Sotto Mare,,sottomaresf.com,https://www.sottomaresf.com/,,,San Francisco,1,sottomare@outlook.com,+1 415 3983181,italian;seafood
+,,,Ritual Coffee Roasters,,ritualroasters.com,https://ritualroasters.com/,,,San Francisco,1,,+1 415 641 1011,coffee_shop
+,,,Giorgio's Pizza,,giorgiospizza.com,https://www.giorgiospizza.com/,,,San Francisco,1,,+1-415-668-1266,pizza
+,,,Cumaica Coffee,,cumaica.com,https://www.cumaica.com/,,,San Francisco,1,,,coffee
+,,,Rose Pizzeria,,rosepizzeria.com,https://www.rosepizzeria.com/,,,San Francisco,1,,,pizza
+,,,Tavola Rustica,,tavolarustica.com,https://www.tavolarustica.com/,,,San Francisco,1,,,italian
+,,,Inle Burmese Cuisine,,inleburmesecuisine.com,https://inleburmesecuisine.com,,,San Francisco,1,,+1-415-374-7378,burmese;thai;asian
+,,,Hot Cookie,,hotcookie.com,https://hotcookie.com/,,,San Francisco,1,,+1 415-621-2350,cookie
+,,,Pakwan,,pakwanrestaurant.com,https://pakwanrestaurant.com/guerrero/,,,San Francisco,1,,+1-415-255-2440,indian;pakistani
+,,,Suppenküche,,suppenkuche.com,https://www.suppenkuche.com/,,,San Francisco,1,,+1 415-252-9289,german
+,,,Delfina,,delfinasf.com,https://www.delfinasf.com/,,,San Francisco,1,,+1 415 552 4055,italian;pizza
+,,,Mochica,,mochicasf.com,https://mochicasf.com/,,,San Francisco,1,,+1 415-278-0480,peruvian
+,,,Goat Hill Pizza,,goathill.com,http://www.goathill.com,,,San Francisco,1,,+1-415-641-1440,pizza
+,,,Thailand Restaurant,,thailandrestaurantsf.com,https://thailandrestaurantsf.com/,,,San Francisco,1,,+1-415-863-6868,thai
+,,,Compton's Coffe House,,comptonscoffee.com,https://www.comptonscoffee.com/,,,San Francisco,1,,,coffee_shop
+,,,Sakana,,sakanasf.com,https://sakanasf.com/,,,San Francisco,1,,,sushi
+,,,Zzan,,zzansf.com,https://www.zzansf.com/,,,San Francisco,1,sangjinkim80@gmail.com,+1 415 8729977,korean
+,,,Akiko's Sushi Bar,,akikossushibar.com,https://akikossushibar.com/,,,San Francisco,1,,+1 415-989-8218,sushi
+,,,Matador,,matadorsf.com,https://matadorsf.com/,,,San Francisco,1,info@matadorsf.com,+1 415 5253557,mexican
+,,,Il Parco,,ilparcosf.com,https://ilparcosf.com/,,,San Francisco,1,,,
+,,,Tlaloc,,tlalocsf.com,https://tlalocsf.com/,,,San Francisco,1,,+1 510-753-0935,mexican
+,,,Lion West Portal,,lionwestportal.com,https://lionwestportal.com/,,,San Francisco,1,,,sushi
+,,,Little Original Joe's,,littleoriginaljoes.com,https://www.littleoriginaljoes.com/,,,San Francisco,1,,,italian
+,,,Cafe Réveille,,cafereveille.com,https://www.cafereveille.com/lowerhaight,,,San Francisco,1,,+1 415-789-6258,sandwich;coffee_shop;salad;breakfast
+,,,Uva Enoteca,,uvaenoteca.com,https://www.uvaenoteca.com/,,,San Francisco,1,,,italian
+,,,Kate's Kitchen,,katieskitchen.com,http://katieskitchen.com,,,San Francisco,1,,+1-415-626-3984,american;breakfast;sandwich
+,,,Memphis Minnie's BBQ Joint,,memphisminniesbbq.com,https://memphisminniesbbq.com,,,San Francisco,1,,+1 415-864-7675,barbecue
+,,,Indian Oven,,indianovensf.com,https://indianovensf.com/,,,San Francisco,1,,+1 415 6261628,indian
+,,,Metro Caffe,,metrocaffe.com,https://metrocaffe.com/,,,San Francisco,1,eat@metrocaffe.com,+1 415 6219536,burger
+,,,KAIYŌ,,kaiyosf.com,https://kaiyosf.com,,,San Francisco,1,,+1-415-525-4804,japanese;peruvian;asian
+,,,Sai's Vietnamese Restaurant,,saisvietnameserestaurant.com,https://saisvietnameserestaurant.com/,,,San Francisco,1,,+1 415 362 3689,vietnamese;noodle;pho;sandwich
+,,,Henry's Hunan,,henryshunanrestaurant.com,https://www.henryshunanrestaurant.com/,,,San Francisco,1,,+1-415-956-7727,
+,,,Vanida Thai Kitchen,,vanidataraval.com,http://www.vanidataraval.com/,,,San Francisco,1,vthaikitchen@gmail.com,+1-415-564-6766,thai
+,,,Pharaohs Mediterranean Sandwiches,,pharaohssf.com,http://pharaohssf.com,,,San Francisco,1,,+1 415 8021824,mediterranean;egyptian
+,,,Milan Pizza,,milanpizzasf.com,http://milanpizzasf.com/,,,San Francisco,1,,+1 415 6741011,pizza
+,,,The Thonglor,,thonglorsf.com,https://www.thonglorsf.com/,,,San Francisco,1,thonglorsf@gmail.com,+1 415 3463121,thai
+,,,Bentotaro,,katanayausa.com,http://www.katanayausa.com/,,,San Francisco,1,,,sushi
+,,,Tratto,,tratto-sf.com,https://www.tratto-sf.com/,,,San Francisco,1,hello@tratto-sf.com,+1 415 2928151,italian;pizza
+,,,Biscuits & Blues,,biscuitsandblues.com,https://biscuitsandblues.com/,,,San Francisco,1,info@biscuitsandblues.com,+1 415 2922583,
+,,,Irving Pizza,,irvingpizza.com,https://www.irvingpizza.com/,,,San Francisco,1,,+1-415-771-0110,pizza
+,,,House of Thai,,houseofthaisf.com,https://www.houseofthaisf.com/,,,San Francisco,1,,,thai
+,,,Ping Yang,,pingyangthaigrilldessert.com,https://www.pingyangthaigrilldessert.com/,,,San Francisco,1,,+1 415 7926899,thai
+,,,Nosh Box,,noshboxsf.com,https://www.noshboxsf.com/,,,San Francisco,1,,,pastry; sandwich; coffee; tea
+,,,Leopold's,,leopoldssf.com,https://www.leopoldssf.com/,,,San Francisco,1,,+1 415 4742000,german
+,,,La Corneta,,lacorneta.com,https://lacorneta.com/lacornetamissionst,,,San Francisco,1,,,mexican
+,,,Miyabiya Sushi and Grill,,miyabiyasf.com,https://www.miyabiyasf.com/,,,San Francisco,1,,+1 415 9893288,japanese;sushi
+,,,Hinodeya Ramen & Bar,,hinodeyaramen.com,https://hinodeyaramen.com/,,,San Francisco,1,,,noodle;ramen
+,,,Marrakech,,marrakechsf.com,https://www.marrakechsf.com/,,,San Francisco,1,,+1 415 7766717,moroccan
+,,,Napoli Pizza,,napolipizzaofsf.com,https://www.napolipizzaofsf.com/,,,San Francisco,1,,+1-415-578-5286,italian
+,,,Rise & Set,,riseandsetsf.com,https://www.riseandsetsf.com/,,,San Francisco,1,,+1-415-714-6177,
+,,,Crostini & Java,,crostiniandjava.com,https://www.crostiniandjava.com/,,,San Francisco,1,info@crostiniandjava.com,+1 415 8729226,coffee_shop;sandwich
+,,,Colombini,,colombinibistro.com,https://colombinibistro.com/,,,San Francisco,1,,+1 415 4478554,italian
+,,,Ben Thai Cafe,,benthaicafe.com,https://www.benthaicafe.com/,,,San Francisco,1,cafe@benthaisf.com,+1 415 7712562,thai
+,,,Nara Sushi,,sfnarasushi.com,https://www.sfnarasushi.com/,,,San Francisco,1,,+1-415-567-1515,
+,,,Swan Oyster Depot,,swanoysterdepot.net,https://swanoysterdepot.net/,,,San Francisco,1,,,
+,,,Himalayan Cuisine,,himalayancuisinesf.com,https://himalayancuisinesf.com/,,,San Francisco,1,contact@himalayancuisinesf.com,+1 415 359 1236,indian;nepalese
+,,,Café de la Presse,,cafedelapresse.com,https://www.cafedelapresse.com/,,,San Francisco,1,olivier@cafedelapresse.com,+1 415 3982680,french
+,,,Farmacy,,farmacysf.com,https://farmacysf.com,,,San Francisco,1,,,
+,,,Truly Mediteranean,,trulyeats.com,https://www.trulyeats.com/,,,San Francisco,1,,,mediterranean
+,,,Tsing Tao,,tsingtaosf.com,https://www.tsingtaosf.com/,,,San Francisco,1,,,chinese
+,,,Shalimar,,shalimarrestaurants.us,https://www.shalimarrestaurants.us/,,,San Francisco,1,,+1 415 9280333,pakistani;indian
+,,,Java Beach Cafe,,javabeachsf.com,http://www.javabeachsf.com,,,San Francisco,1,,+1-415-665-5282,coffee_shop
+,,,Outerlands,,outerlandssf.com,https://outerlandssf.com/,,,San Francisco,1,,+1-415-661-6140,american;organic
+,,,Tea Rex,,tearexsf.com,https://www.tearexsf.com/,,,San Francisco,1,,+1 415-881-0406,tea
+,,,Blue Barn Cole Valley,,bluebarngourmet.com,http://bluebarngourmet.com,,,San Francisco,1,,+1-415-742-5505,salad;sandwich
+,,,Beit Rima,,beitrimasf.com,https://beitrimasf.com/,,,San Francisco,1,,+1-415-566-1274,middle_eastern
+,,,Bello Coffee & Tea,,bello.coffee,https://www.bello.coffee/,,,San Francisco,1,,+1-415-585-3457,
+,,,Rin's Thai,,rinthaisf.com,https://rinthaisf.com/,,,San Francisco,1,,+1-415-792-6134,thai
+,,,Dancing Yak,,dancingyaksf.com,https://dancingyaksf.com/,,,San Francisco,1,,,nepalese
+,,,Pork Store Cafe Valencia,,porkstorecafe.com,http://porkstorecafe.com,,,San Francisco,1,,,
+,,,Giordano Bros.,,giordanobros.com,https://www.giordanobros.com/mission/,,,San Francisco,1,,,sandwich
+,,,The Velo Rouge Cafe,,sfvelorouge.com,https://www.sfvelorouge.com/,,,San Francisco,1,,+1 415-752-7799,
+,,,Palmyra Restaurant,,palmyrasanfrancisco.com,https://palmyrasanfrancisco.com/,,,San Francisco,1,,+1 415-896-4172,mediterranean
+,,,Dynamo Donut & Coffee,,dynamodonut.com,https://dynamodonut.com,,,San Francisco,1,,+1-415-920-1978,coffee_shop;donut
+,,,Rosamunde Sausage Grill,,rosamundesausagegrill.com,https://rosamundesausagegrill.com/,,,San Francisco,1,,+1 415 970 9015,german;grill
+,,,Beretta,,berettasf.com,https://berettasf.com/,,,San Francisco,1,,,italian
+,,,Angelina's Cafe,,angelinasdelicafe.com,https://www.angelinasdelicafe.com/,,,San Francisco,1,,+1-415-221-7801,coffee_shop;sandwich;ice_cream
+,,,Sam Wo Restaurant,,samworestaurant.com,https://samworestaurant.com,,,San Francisco,1,,,chinese
+,,,Mixt,,mixt.com,https://www.mixt.com/locations/240-kearny-street/,,,San Francisco,1,,,salad;soup
+,,,Reem’s California - Mission,,reemscalifornia.com,https://www.reemscalifornia.com/,,,San Francisco,1,,,arab;coffee_shop
+,,,Wooly Pig,,woolypigsf.com,https://woolypigsf.com,,,San Francisco,1,,+1 415-592-8015,
+,,,Teazzert Pho You,,enjoyteazzert.com,https://enjoyteazzert.com/,,,San Francisco,1,,+1-415-508-9306,vietnamese
+,,,Pica Pica,,picapica.com,https://picapica.com/,,,San Francisco,1,,+1 415-400-5453,
+,,,La Stazione,,lastazionesf.com,https://www.lastazionesf.com,,,San Francisco,1,contact@lastazionesf.com,+1-628-225-2387,
+,,,Hook Fish Co,,hookfishco.com,https://www.hookfishco.com,,,San Francisco,1,,,fish
+,,,The Little Chihuahua,,thelittlechihuahua.com,https://www.thelittlechihuahua.com/locations/,,,San Francisco,1,,+1 415-255-8225,mexican
+,,,Lao Table,,laotablesf.com,https://laotablesf.com/,,,San Francisco,1,,+1 415-278-9991,lao
+,,,Luke’s Lobster,,lukeslobster.com,https://www.lukeslobster.com/location/lukes-lobster-soma/,,,San Francisco,1,,,seafood
+,,,Working Girls’ Cafe,,workinggirlscafe.com,https://www.workinggirlscafe.com/,,,San Francisco,1,,,
+,,,Village Tea House,,villageteahousesf.com,https://villageteahousesf.com,,,San Francisco,1,,+1 415-778-2728,chinese
+,,,Vida Cantina,,vidacantinasf.com,https://vidacantinasf.com/,,,San Francisco,1,info@vidacantinasf.com,+1 415-525-3042,mexican
+,,,Hazie's,,haziessf.com,https://www.haziessf.com/,,,San Francisco,1,,+1-415-678-5156,
+,,,Cotogna,,cotognasf.com,https://www.cotognasf.com/,,,San Francisco,1,info@Cotognasf.com,+1-415-775-8508,italian
+,,,Nara,,naraonhaight.com,https://www.naraonhaight.com,,,San Francisco,1,,+1-415-829-2491,japanese
+,,,Burma Love,,burmalove.co,https://www.burmalove.co/,,,San Francisco,1,,+1 415 7644965,burmese
+,,,Bar Crudo,,barcrudo.com,https://www.barcrudo.com/,,,San Francisco,1,,,fish
+,,,Mission Chinese Food,,missionchinesefood.com,https://www.missionchinesefood.com/,,,San Francisco,1,,+1-415-863-2800,chinese
+,,,Town's End Restaurant & Bakery,,townsendrb.com,https://www.townsendrb.com/,,,San Francisco,1,,+1 415 512 0749,
+,,,The Sentinel,,thesentinelsf.com,https://www.thesentinelsf.com/,,,San Francisco,1,,+1-415-284-9960,sandwich
+,,,The Harlequin,,harlequinsf.com,https://www.harlequinsf.com/,,,San Francisco,1,,,american
+,,,Hard Knox Cafe,,hardknoxcafe.com,https://www.hardknoxcafe.com/,,,San Francisco,1,,+1 415-752-3770,american;southern
+,,,Ryoko's,,ryokos.com,https://www.ryokos.com/,,,San Francisco,1,,+1 415 7751028,japanese;sushi
+,,,Tres,,tressf.com,https://tressf.com/,,,San Francisco,1,,+1 415 227 0500,mexican
+,,,Underdogs Cantina,,underdogscantina.com,https://underdogscantina.com/,,,San Francisco,1,,+1-415-416-6873,tacos;bar_and_grill;mexican
+,,,The Bird,,thebirdsf.com,https://www.thebirdsf.com/,,,San Francisco,1,,,sandwich
+,,,Pier 23 Cafe,,pier23cafe.com,https://www.pier23cafe.com,,,San Francisco,1,,+1-415-362-5125,
+,,,Tadich Grill,,tadichgrillsf.com,https://tadichgrillsf.com,,,San Francisco,1,,+1-415-391-1849,
+,,,Cafe Nook,,cafenook.com,http://www.cafenook.com/,,,San Francisco,1,,,
+,,,Abrazo,,abrazosf.com,https://www.abrazosf.com/,,,San Francisco,1,,+1-415-872-9239,spanish
+,,,Swensen's Ice Cream,,swensensofsf.com,https://swensensofsf.com/,,,San Francisco,1,,+1-415-775-6818,ice_cream
+,,,Roxanne Cafe,,roxannecafesf.com,https://www.roxannecafesf.com/,,,San Francisco,1,,+1 415 989-5555,
+,,,Jay's Grill,,jaysgrills.com,https://jaysgrills.com/,,,San Francisco,1,jaysgrill3@gmail.com,+1-415-875-9356,mediterranean
+,,,Spice Kit,,spicekit.com,http://www.spicekit.com/,,,San Francisco,1,,,vietnamese
+,,,Dumpling Zone,,dumplingzonesf.com,https://www.dumplingzonesf.com/,,,San Francisco,1,,+1-415-665-6888,
+,,,Yogi Sushi House,,sushishoh.com,http://www.sushishoh.com,,,San Francisco,1,,,sushi
+,,,Chouchou,,chouchoubistro.com,https://www.chouchoubistro.com/,,,San Francisco,1,,+1-415-242-0960,french
+,,,Sapphire,,sapphiretasteofburma.com,http://www.sapphiretasteofburma.com/,,,San Francisco,1,,,asian
+,,,Super Duper Burgers,,superduperburgers.com,https://www.superduperburgers.com/,,,San Francisco,1,,,burger
+,,,Ironwoods,,presidiogolf.com,https://www.presidiogolf.com/ironwoods,,,San Francisco,1,,+1-415-561-4600,american
+,,,Souvenir Coffee,,souvenir-coffee.com,https://www.souvenir-coffee.com/,,,San Francisco,1,,,coffee_shop
+,,,Cafe Zoetrope,,cafecoppola.com,www.cafecoppola.com/cafezoetrope/,,,San Francisco,1,,+1 415 291 1700,italian
+,,,Stable Cafe,,stablecafe.com,https://www.stablecafe.com/,,,San Francisco,1,,+1 415 552 1199,coffee_shop
+,,,Delancey Street Restaurant,,delanceystreetfoundation.org,http://www.delanceystreetfoundation.org/enterrestaurant.php,,,San Francisco,1,,,american
+,,,Mehfil Indian Restaurant,,mehfilsf.com,https://mehfilsf.com,,,San Francisco,1,,+1 415-896-9000,indian
+,,,Doobu,,doobusf.com,https://www.doobusf.com/,,,San Francisco,1,,+1 415 2926002,korean
+,,,Momo's,,sfmomos.com,https://www.sfmomos.com/,,,San Francisco,1,info@sfmomos.com,+1 415 227 8660,
+,,,Proper Food,,properfood.com,https://properfood.com/,,,San Francisco,1,,+1 415-862-8740,
+,,,Boichik,,boichikbagels.com,https://boichikbagels.com,,,San Francisco,1,battery@boichikbagels.com,+1-415-757-0375,bagel
+,,,Kokkari Estiatorio,,kokkari.com,https://kokkari.com/,,,San Francisco,1,,+1 415 9810983,greek
+,,,Schroeder's Restaurant,,schroederssf.com,https://www.schroederssf.com/,,,San Francisco,1,,+1 415 421 4778,german
+,,,Amber India,,amber-india.com,https://www.amber-india.com/Indian-Restaurant-San-Francisco/,,,San Francisco,1,,,indian
+,,,Gumbo Social,,gumbosocial.com,https://gumbosocial.com,,,San Francisco,1,,+1 415 822-1517,
+,,,ABSteak,,absteaksf.com,https://absteaksf.com/,,,San Francisco,1,,+1-415-421-9014,steak_house
+,,,Sightglass Coffee,,sightglasscoffee.com,https://sightglasscoffee.com/,,,San Francisco,1,,+1 415 463 1673,coffee_shop
+,,,Bouche,,bouchesf.com,https://www.bouchesf.com/,,,San Francisco,1,,+1 415 956 0396,french
+,,,The Front Porch,,thefrontporchsf.com,https://www.thefrontporchsf.com/,,,San Francisco,1,,+1-415-695-7800,
+,,,"Subs, Inc.",,subsincsf.com,https://www.subsincsf.com/,,,San Francisco,1,,+1-415-648-4256,sandwich;ice_cream
+,,,Barney's Gourmet Hamburgers,,barneyshamburgers.com,https://www.barneyshamburgers.com/barneys-san-francisco,,,San Francisco,1,,+1-415-282-7770,burger
+,,,Bonita,,sfbonita.com,https://sfbonita.com/,,,San Francisco,1,,+1-415-590-2483,mexican
+,,,Casa Mexicana,,casamexicanasf.com,https://www.casamexicanasf.com/,,,San Francisco,1,,+1-415-648-0477,mexican
+,,,Ap's Cafe,,apscafesf.com,https://apscafesf.com/,,,San Francisco,1,,+1-415-642-1316,
+,,,Novy,,novysf.com,https://www.novysf.com/,,,San Francisco,1,,+1-415-829-8383,greek;california
+,,,Tung Sing Restaurant,,tung-sing-restaurant.hub.biz,https://tung-sing-restaurant.hub.biz/,,,San Francisco,1,,+1-415-648-8582,chinese
+,,,Pancake Boy,,pancakeboysf.com,https://pancakeboysf.com/,,,San Francisco,1,,+1-415-647-7037,american;breakfast
+,,,Hamano Sushi,,hamanosushi.com,https://hamanosushi.com/,,,San Francisco,1,,,japanese;sushi;omakase
+,,,Genki Ramen,,genkiramen.com,http://genkiramen.com,,,San Francisco,1,genkiramen@gmail.com,+1 415 7522663,japanese;ramen
+,,,Cantina Los Mayos,,cantinalosmayas.com,https://cantinalosmayas.com,,,San Francisco,1,,+1 415-571-8027,mexican;brunch
+,,,Burma Superstar,,burmasuperstar.com,https://www.burmasuperstar.com/,,,San Francisco,1,,+1 415 387 2147,asian
+,,,Chao Pescao,,chaopescaosf.com,https://www.chaopescaosf.com/,,,San Francisco,1,,+1 415-621-2200,
+,,,Papalote,,papalote-sf.com,https://www.papalote-sf.com/,,,San Francisco,1,,+1 415-776-0106,mexican
+,,,Tropisueño,,tropisueno.com,https://www.tropisueno.com/,,,San Francisco,1,,+1 415-985-2264,mexican
+,,,Ono Hawaiian BBQ,,onohawaiianbbq.com,https://www.onohawaiianbbq.com/,,,San Francisco,1,,+1-415-681-6388,hawaiian
+,,,Lou's Cafe,,louscafesf.com,www.louscafesf.com,,,San Francisco,1,,+1 415 379 4429,sandwich
+,,,Sonamu,,sonamusf.com,https://www.sonamusf.com/,,,San Francisco,1,,+1 415-578-6808,korean
+,,,B Star,,bstarbar.com,https://www.bstarbar.com/,,,San Francisco,1,hello@bstarbar.com,+1-415-933-9900,asian;burmese;thai;chinese;filipino;korean;indian
+,,,lily,,lilyonclement.com,https://www.lilyonclement.com/,,,San Francisco,1,,+1-415-742-5285,vietnamese
+,,,Kitchen Istanbul,,kitchenistanbulsf.com,https://www.kitchenistanbulsf.com/,,,San Francisco,1,,,turkish;mediterranean
+,,,Gaspare's,,gasparespizza.com,https://www.gasparespizza.com/,,,San Francisco,1,,,italian
+,,,Gordo Taqueria,,gordotaqueria.co,https://gordotaqueria.co/,,,San Francisco,1,,,mexican
+,,,Per Diem,,perdiemsf.com,https://www.perdiemsf.com/,,,San Francisco,1,,+1-415-989-0300,italian
+,,,Taqueria Zorro,,taqueriazorro.com,https://www.taqueriazorro.com/,,,San Francisco,1,,,mexican
+,,,Deli Board,,deliboardsf.com,https://www.deliboardsf.com,,,San Francisco,1,,,sandwich
+,,,Yuubi Japanese Restaurant,,yuubisf.com,https://www.yuubisf.com/,,,San Francisco,1,,+1 415 386 2011,japanese
+,,,Kippu,,kippusushi.com,https://www.kippusushi.com/,,,San Francisco,1,,+1 415 3461212,sushi
+,,,Donburi Ya,,donburiyasf.com,https://donburiyasf.com,,,San Francisco,1,,+1 415-896-2288,japanese
+,,,Chaat Corner,,chaatcornersf.com,https://chaatcornersf.com/,,,San Francisco,1,,+1 415 979 9946,indian
+,,,Bocado,,mybocado.com,https://mybocado.com/,,,San Francisco,1,,,peruvian
+,,,Fang,,fangrestaurant.com,https://www.fangrestaurant.com/,,,San Francisco,1,,,chinese
+,,,New Burma,,burmagrub.com,https://burmagrub.com/,,,San Francisco,1,hello@burmagrub.com,+1 415-552-4782,
+,,,Telescope Coffee,,telescopecoffee.com,https://www.telescopecoffee.com/,,,San Francisco,1,telescopecoffee@gmail.com,,coffee_shop;pastry
+,,,L'ardoise Bistro,,ardoisesf.com,https://www.ardoisesf.com/,,,San Francisco,1,,+1-415-437-2600,french
+,,,Dinosaurs,,eatdinosaurs.com,https://www.eatdinosaurs.com/,,,San Francisco,1,,+1-415-503-1421,vietnamese;sandwich
+,,,E&O Kitchen and Bar,,eandokitchen.com,https://eandokitchen.com/,,,San Francisco,1,,+1-415-693-0303,asian
+,,,Scott's Chowder House,,scottschowderhouse.com,https://www.scottschowderhouse.com/san-francisco-grant-avenue/,,,San Francisco,1,,+1 415 3910207,seafood
+,,,Saffron Grill,,saffrongrillsf.com,https://www.saffrongrillsf.com/,,,San Francisco,1,,+1 415-567-5100,indian
+,,,El Rancho Grande,,elranchograndeca.com,https://elranchograndeca.com,,,San Francisco,1,,+1-415-673-8226,mexican
+,,,Cha Cha Cha,,chachachasf.com,https://www.chachachasf.com/,,,San Francisco,1,,+1 415-386-7670,caribbean;cuban;tapas
+,,,Taco Rouge,,tacorouge.com,https://www.tacorouge.com,,,San Francisco,1,,,mexican
+,,,The House of Hummus,,houseofhummusca.com,https://houseofhummusca.com/,,,San Francisco,1,,+1-415-374-7803,mediterranean
+,,,Helmand Palace,,helmandpalacesf.com,https://www.helmandpalacesf.com/,,,San Francisco,1,,,
+,,,Fish in the Box,,fishinthebox-sf.com,https://www.fishinthebox-sf.com/,,,San Francisco,1,,+1-415-563-2828,japanese;sushi;poke;donburi
+,,,Flywheel Coffee,,flywheelcoffee.com,https://flywheelcoffee.com/,,,San Francisco,1,,,
+,,,Oz Pizza,,ozpizzasf.com,https://www.ozpizzasf.com/,,,San Francisco,1,,+1-415-861-2525,pizza
+,,,Taqueria El Farolito,,elfarolitosf.com,https://elfarolitosf.com/,,,San Francisco,1,,,mexican
+,,,Art's Cafe,,sfartscafe.com,https://www.sfartscafe.com/index.php,,,San Francisco,1,,+1-415-665-7440,korean;american;breakfast;burger
+,,,Abu Salim Middle Eastern Grill,,abusalimsf.com,https://www.abusalimsf.com/home,,,San Francisco,1,,+1 415-522-0122,middle_eastern
+,,,Epic Steak,,epicsteak.com,https://www.epicsteak.com/,,,San Francisco,1,,+1 415 369 9955,
+,,,Buckhorn,,buckhorngrill.com,https://buckhorngrill.com/locations/sf-metreon/,,,San Francisco,1,,+1-415-369-6150,barbecue
+,,,Aaha Indian Cuisine,,aahasfo.com,https://www.aahasfo.com/,,,San Francisco,1,aahasfo@gmail.com,+1-415-814-2049,indian
+,,,Prospect,,prospectsf.com,https://www.prospectsf.com/,,,San Francisco,1,,,
+,,,Hakashi Japanese Sushi Bar & Grill,,hakashisushi.com,https://hakashisushi.com/,,,San Francisco,1,,,japanese
+,,,Paprika,,paprikasf.com,https://www.paprikasf.com/,,,San Francisco,1,,+1-415-375-1477,czech;hungarian
+,,,Zante Pizza & Indian Cuisine,,zantespizza.com,https://www.zantespizza.com/,,,San Francisco,1,,+1 415-821-3949,pizza;indian
+,,,Fiore Caffè,,ordercaffefioresf.com,https://www.ordercaffefioresf.com,,,San Francisco,1,,+1-415-642-4822,italian
+,,,The Salad Place & Rotisserie,,thesaladplacenrotisserie.com,https://www.thesaladplacenrotisserie.com/,,,San Francisco,1,,+1 415 444 6350,sandwich;salad;coffee;breakfast
+,,,Old Jerusalem,,oldjerusalem.mobile-webview1.com,http://oldjerusalem.mobile-webview1.com/,,,San Francisco,1,,+1 415-642-5958,middle_eastern
+,,,Dim Sum Bistro,,dim-sum-bistro.com,https://dim-sum-bistro.com/,,,San Francisco,1,,+1 415 7887028,chinese;dumpling
+,,,Côte Ouest Bistro,,coteouestbistro.com,https://www.coteouestbistro.com,,,San Francisco,1,contact@coteouestbistro.com,+1 415-896-4709,french
+,,,La Promenade Cafe,,lapromenadecafe.com,https://www.lapromenadecafe.com/,,,San Francisco,1,,,
+,,,Flying Pig Bistro,,flyingpigbistropub.com,https://flyingpigbistropub.com/,,,San Francisco,1,TheFlyingPigBistro@gmail.com,+1-415-934-1234,sandwich
+,,,Miss Saigon,,misssaigonsf.com,www.misssaigonsf.com,,,San Francisco,1,,+1-415-522-0322,vietnamese
+,,,Precita Park Cafe,,precitaparkcafe.com,http://www.precitaparkcafe.com/,,,San Francisco,1,,+1-415-647-7702,
+,,,Flour + Water,,flourandwater.com,https://flourandwater.com,,,San Francisco,1,,+1 415-826-7000,italian
+,,,Heirloom Cafe,,heirloom-sf.com,https://heirloom-sf.com/,,,San Francisco,1,,+1 415-821-2500,italian
+,,,BullsHead Restaurant,,bullsheadsf.com,https://www.bullsheadsf.com/,,,San Francisco,1,,+1-415-665-4350,steak_house;american
+,,,The Station,,thestationsf.com,https://www.thestationsf.com/,,,San Francisco,1,chefchris@thestationsf.com,+1 415-291-0690,coffee_shop
+,,,Matching Half Cafe,,matchinghalfcafe.com,https://www.matchinghalfcafe.com/,,,San Francisco,1,,,coffee_shop
+,,,Tacorea,,tacorea.com,https://tacorea.com/,,,San Francisco,1,,,burrito;tacos;korean;mexican
+,,,Fin Thai Eatery,,finthaisf.com,https://finthaisf.com/,,,San Francisco,1,,+14156369966,thai
+,,,La Folie,,lafolie.com,https://www.lafolie.com/,,,San Francisco,1,,,french;fine_dining
+,,,Lemongrass,,lemongrasssf.com,https://www.lemongrasssf.com/,,,San Francisco,1,,+1-415-929-1183,thai
+,,,Loving Cup,,lovingcupsf.com,https://www.lovingcupsf.com/,,,San Francisco,1,,+1 415-440-6900,
+,,,Royal Ground Coffee,,royalgroundcoffee.net,http://www.royalgroundcoffee.net/,,,San Francisco,1,,,cafe
+,,,Mac'd,,getmacd.com,https://getmacd.com/sf-russian-hill,,,San Francisco,1,hello@getmacd.com,,
+,,,Lord Stanley,,t2joldlittlethai.com,http://www.t2joldlittlethai.com/,,,San Francisco,1,,+1-415-771-5544,
+,,,Tai Chi Restaurant,,taichi-sf.com,http://www.taichi-sf.com/,,,San Francisco,1,,+1-415-441-6758,chinese
+,,,Cafe Okawari,,cafeokawari.com,https://www.cafeokawari.com/,,,San Francisco,1,,,japanese
+,,,Marlowe,,marlowesf.getbento.com,https://marlowesf.getbento.com/,,,San Francisco,1,,+1 415 777 1413,american
+,,,Old Skool Cafe,,oldskoolcafe.org,https://www.oldskoolcafe.org/,,,San Francisco,1,,,american
+,,,Internos Wine Cafe,,internoswinecafe.com,https://internoswinecafe.com/,,,San Francisco,1,,+1-415-751-2661,
+,,,Giola Pizzeria,,gioiapizzeria.com,https://www.gioiapizzeria.com/,,,San Francisco,1,,+1 415 872 9427,pizza
+,,,Brochette Dumpling,,brochettedumpling.com,https://www.brochettedumpling.com/,,,San Francisco,1,,+1-415-333-1199,chinese
+,,,Taqueria Dos Charros,,ordertaqueriadoscharros.com,https://ordertaqueriadoscharros.com/,,,San Francisco,1,,+1 415 334 6075,mexican
+,,,Ladle & Leaf,,ladleandleaf.com,https://ladleandleaf.com/,,,San Francisco,1,,,
+,,,Cafe Mystique,,cafe-mystique.com,http://www.cafe-mystique.com,,,San Francisco,1,,+1-415-865-9963,
+,,,Marcello's Pizza,,marcellospizzasf.com,https://marcellospizzasf.com/,,,San Francisco,1,,+1-415-863-3900,pizza
+,,,Tanglad,,tangladsf.webflow.io,https://tangladsf.webflow.io/,,,San Francisco,1,,,vietnamese
+,,,Wasabi Bistro,,wasabibistrosf.com,http://www.wasabibistrosf.com/,,,San Francisco,1,,,sushi
+,,,Anchor Oyster Bar,,anchoroysterbar.com,http://anchoroysterbar.com,,,San Francisco,1,,+1 415-431-3990,seafood
+,,,The Sausage Factory,,thesausagefactorysf.com,https://thesausagefactorysf.com/,,,San Francisco,1,,+1 415-626-1250,italian
+,,,Phat Thai,,phatthaisf.com,https://www.phatthaisf.com/,,,San Francisco,1,,,thai
+,,,Starbelly,,starbellysf.com,https://starbellysf.com/,,,San Francisco,1,info@starbellysf.com,+1 415-252-7500,
+,,,Monte's Bar,,omnihotels.com,https://www.omnihotels.com/hotels/san-francisco/dining/montes-bar,,,San Francisco,1,,+1 415 2733088,
+,,,SAJJ Mediterranean,,sajjstreeteats.com,https://www.sajjstreeteats.com/location/san-francisco-fidi-at-88-belden-place/,,,San Francisco,1,contact@sajjstreeteats.com,+1 415 814 3210,mediterranean
+,,,Leleka,,lelekasf.com,https://www.lelekasf.com/,,,San Francisco,1,,+1 415-901-3434,dumpling;ukrainian
+,,,Bean Bag Cafe,,beanbag.cafe,https://beanbag.cafe/,,,San Francisco,1,,+1 415-563-3634,coffee_shop;american;mexican;juice
+,,,Ristorante Parma,,sfparma.com,https://www.sfparma.com/,,,San Francisco,1,,+1 415-567-0500,italian
+,,,Morella,,morellasf.com,https://www.morellasf.com/,,,San Francisco,1,hello@morellasf.com,+1-626-286-9698,italian;argentinian
+,,,Nippon Curry,,nipponcurry.com,https://www.nipponcurry.com/,,,San Francisco,1,sf@nipponcurry.com,+1 415 6605170,japanese;curry
+,,,Pacific Catch,,pacificcatch.com,https://pacificcatch.com/location/marina/,,,San Francisco,1,,+1-415-440-1950,seafood
+,,,Bistro Aix,,bistroaix.com,https://www.bistroaix.com/,,,San Francisco,1,,+1 415-202-0100,french
+,,,St Francis Fountain,,stfrancisfountainsf.com,https://stfrancisfountainsf.com/,,,San Francisco,1,,+1 415-826-4200,american
+,,,Honeybear Boba,,honeybearbobaco.com,https://www.honeybearbobaco.com/,,,San Francisco,1,,+1-415-654-5314,bubble_tea;tea
+,,,Just For You,,justforyoucafe.com,https://www.justforyoucafe.com/index.html,,,San Francisco,1,,+1-415-647-3033,diner
+,,,Judahlicious,,judahlicious.com,http://judahlicious.com/,,,San Francisco,1,,,juice;breakfast;salad;soup
+,,,Caffè Macaroni,,caffemacaroni.com,https://www.caffemacaroni.com/,,,San Francisco,1,,+1-415-956-9737,italian
+,,,Fiorella Sunset,,fiorella-sf.com,https://www.fiorella-sf.com/,,,San Francisco,1,,+1 415 404 6997,pizza
+,,,Izakaya Sozai,,izakayasozai.com,https://www.izakayasozai.com/,,,San Francisco,1,,+1 415-742-5122,japanese
+,,,Ernest,,ernestsf.com,https://www.ernestsf.com/,,,San Francisco,1,,+1-415-829-2961,
+,,,Andersen Bakery,,andersenbakeryusa.com,https://www.andersenbakeryusa.com/,,,San Francisco,1,,+1-415-757-0090,sandwich
+,,,Capital One 360 Café,,cafes.capitalone360.com,http://cafes.capitalone360.com/san_francisco/,,,San Francisco,1,,,coffee_shop;tea
+,,,um.ma,,ummasf.com,https://www.ummasf.com/,,,San Francisco,1,,+1 415-943-6071,japanese;korean
+,,,The Ramp,,rampsf.com,https://www.rampsf.com/,,,San Francisco,1,,+1-415-621-2876,
+,,,Regent Thai,,regentthaisf.com,https://www.regentthaisf.com/,,,San Francisco,1,,,thai
+,,,Mercury Cafe,,mercurycafe.net,https://www.mercurycafe.net/,,,San Francisco,1,,,coffee_shop;sandwich
+,,,RT Bistro,,richtablesf.com,https://www.richtablesf.com/location/rt-bistro/,,,San Francisco,1,,,american
+,,,Rad Radish,,eatradradish.com,https://www.eatradradish.com/,,,San Francisco,1,,,
+,,,Lers Ros,,lersros.com,https://lersros.com/,,,San Francisco,1,,+1 415 874 9661,thai
+,,,Patxi's Pizza,,patxispizza.com,https://patxispizza.com/location/hayes-pizza,,,San Francisco,1,,+1-415-588-9991,pizza
+,,,Taqueria Cancun,,taqueriacancunsf.net,https://taqueriacancunsf.net,,,San Francisco,1,,+1 415 2529560,mexican
+,,,Waraku,,ramenwaraku.com,https://www.ramenwaraku.com/,,,San Francisco,1,,+1 415 2923388,ramen
+,,,Dos Piñas,,dospinas.com,https://dospinas.com,,,San Francisco,1,,+1 415-252-8220,mexican
+,,,Pasta Supply Co,,pastasupplyco.com,https://www.pastasupplyco.com/,,,San Francisco,1,,+1-415-236-2668,italian;pasta
+,,,Basil Thai Resaurant & Bar,,basilthai.com,https://www.basilthai.com/,,,San Francisco,1,,+1-415-552-8999,thai
+,,,Kasa,,kasaindian.com,https://www.kasaindian.com/,,,San Francisco,1,,+1 415 9313991,indian
+,,,Santeria,,santeria-sf.com,https://santeria-sf.com/,,,San Francisco,1,,+1 415-896-4496,mexican
+,,,Ingredients,,ingredientssf.com,https://ingredientssf.com/,,,San Francisco,1,,+1 415-660-7124,fusion
+,,,Mr. Pickle's Sandwich Shop,,sfmrpickles.com,http://www.sfmrpickles.com/,,,San Francisco,1,,+1-415-826-0143,sandwich
+,,,Pizza Hacker,,thepizzahacker.com,http://thepizzahacker.com/,,,San Francisco,1,,,pizza
+,,,Blue Plate,,blueplatesf.com,https://www.blueplatesf.com,,,San Francisco,1,Info@blueplatesf.com,+1 415 2826777,american
+,,,Sweet Basil Thai Cuisine,,sf.sweetbasilthai.net,http://sf.sweetbasilthai.net/,,,San Francisco,1,,,thai
+,,,Noeteca,,noeteca.com,https://noeteca.com/,,,San Francisco,1,,+1-415-824-5524,
+,,,Alice's,,alicesrestaurantsf.com,https://alicesrestaurantsf.com/,,,San Francisco,1,,,chinese
+,,,Beloved Cafe,,belovedcafesf.com,https://www.belovedcafesf.com/,,,San Francisco,1,info@belovedcafesf.com,+1-415-800-6546,coffee_shop;ice_cream;breakfast;tea;juice;asian
+,,,Salmon Bar,,salmonbarsf.com,https://salmonbarsf.com/,,,San Francisco,1,salmonbarsf@gmail.com,,seafood;japanese
+,,,Greens Restaurant,,greensrestaurant.com,https://greensrestaurant.com/,,,San Francisco,1,info@greensrestaurant.com,+1 415 7716222,
+,,,The Ice Cream Bar,,theicecreambarsf.com,https://www.theicecreambarsf.com/,,,San Francisco,1,,,ice_cream
+,,,Nopalito,,nopalitosf.com,https://www.nopalitosf.com/,,,San Francisco,1,,+1-415-535-3969,mexican
+,,,Underdogs Tres,,underdogstres.com,https://underdogstres.com/,,,San Francisco,1,,+1 415-566-8700,mexican;bar_and_grill;fish;tacos
+,,,Wen Chang Dumplings,,wenchangusa.com,https://wenchangusa.com/,,,San Francisco,1,,+1 415-702-6156,asian
+,,,Pizzetta 211,,pizzetta211.com,https://pizzetta211.com/,,,San Francisco,1,,+1-415-379-9880,pizza
+,,,Pagan,,pagansf.com,https://www.pagansf.com/,,,San Francisco,1,,+1-415-751-2598,burmese
+,,,Pacific Cafe,,pacificcafesf.com,https://www.pacificcafesf.com/,,,San Francisco,1,,+1-415-387-7091,seafood
+,,,Saap Ver,,saapver.com,https://www.saapver.com/,,,San Francisco,1,contact@saapver.com,+1 415-255-8188,thai
+,,,Good Good Culture Club,,goodgoodcultureclub.com,https://goodgoodcultureclub.com/,,,San Francisco,1,hello@ggccsf.com,,hawaiian;asian;american
+,,,Ham and Cheese Deli,,hamandcheesesf.com,https://www.hamandcheesesf.com/,,,San Francisco,1,,+1 415 592 9782,sandwich;deli;coffee;breakfast
+,,,Jane On Larkin,,itsjane.com,https://www.itsjane.com/location/jane-on-larkin/,,,San Francisco,1,,+1 415 8759532,coffee_shop
+,,,Nabe,,nabesf.com,https://www.nabesf.com/,,,San Francisco,1,,,japanese;nabe;hotpot
+,,,Estela's Fresh Sandwiches,,orderestelasfreshsandwiches.com,http://orderestelasfreshsandwiches.com,,,San Francisco,1,,+1-415-553-6068,sandwich
+,,,Robin's Cafe,,robinscafesf.com,https://www.robinscafesf.com/,,,San Francisco,1,,+1-415-549-8549,coffee_shop;juice
+,,,The Mill,,themillsf.com,http://themillsf.com/,,,San Francisco,1,,,coffee_shop
+,,,Bravado,,bravadolounge.com,https://www.bravadolounge.com/,,,San Francisco,1,,+1 415-957-1100,coffee_shop
+,,,Perry's,,perryssf.com,https://www.perryssf.com/location/embarcadero/,,,San Francisco,1,,+1 415-495-6500,american
+,,,Angler,,anglerrestaurants.com,https://www.anglerrestaurants.com/san-francisco,,,San Francisco,1,,,seafood
+,,,Local Kitchen & Wine Merchant,,sf-local.com,https://www.sf-local.com/,,,San Francisco,1,,,italian
+,,,Elsy's,,orderelsysrestaurant.com,http://orderelsysrestaurant.com/,,,San Francisco,1,,+1 415-642-0104,salvadoran
+,,,The Crepe House,,thecrepehouse.com,https://thecrepehouse.com/,,,San Francisco,1,,,
+,,,Yakiniku Shodai,,shodaisf.com,https://www.shodaisf.com/,,,San Francisco,1,,+1 415-757-0201,japanese
+,,,Pokebola,,pokebolasf.com,https://www.pokebolasf.com/,,,San Francisco,1,,+1 415-655-9293,fish
+,,,Chicano Nuevo,,chicanonuevo.com,https://www.chicanonuevo.com/,,,San Francisco,1,,,mexican
+,,,Papito,,papitosf.com,http://www.papitosf.com/,,,San Francisco,1,papitosf2@gmail.com,+1 415-695-0147,mexican
+,,,Chez Maman East,,chezmamansf.com,http://chezmamansf.com/cmpotrero.html,,,San Francisco,1,,+1 415-655-9542,french
+,,,Hayes Street Grill,,hayesstreetgrill.com,https://www.hayesstreetgrill.com/,,,San Francisco,1,,+1 415-863-5545,
+,,,Sextant Coffee Roasters,,sextantcoffee.com,https://sextantcoffee.com/,,,San Francisco,1,,+1-415-355-1415,coffee_shop
+,,,The Big Four,,thehuntingtonhotel.com,https://www.thehuntingtonhotel.com/the-big-four/,,,San Francisco,1,,+1-415-775-1140,american
+,,,El Capitan Taqueria,,elcapitantaqueriasf.com,https://www.elcapitantaqueriasf.com/,,,San Francisco,1,,,mexican
+,,,La Boulangerie de San Francisco,,laboulangeriesf.com,https://www.laboulangeriesf.com/,,,San Francisco,1,,,french
+,,,Martha & Bros. Coffee Co.,,marthabros.com,https://www.marthabros.com/,,,San Francisco,1,,+1-415-641-4433,coffee_shop
+,,,La Ciccia,,laciccia.com,https://www.laciccia.com/,,,San Francisco,1,,+1-415-550-8114,italian
+,,,4505 Burgers & BBQ,,4505burgersandbbq.com,https://www.4505burgersandbbq.com/,,,San Francisco,1,bbq@yumyuminc.com,+1-415-231-6993,barbecue
+,,,The Stinking Rose,,thestinkingrose.com,https://thestinkingrose.com/,,,San Francisco,1,sfcomments@thestinkingrose.com,+1 415 7817673,italian;pasta;garlic
+,,,"Bon, nene",,bonnene.com,https://bonnene.com,,,San Francisco,1,,+1 415-872-9332,japanese
+,,,Cafe Capriccio,,foodeist.com,https://foodeist.com/place/cafecapriccio,,,San Francisco,1,,,
+,,,Kama Sushi,,kama-sushi.com,http://www.kama-sushi.com/,,,San Francisco,1,,+1 415 400 5925,japanese
+,,,Big Chef Tom's Belly Burgers,,bctbellyburgers.com,http://bctbellyburgers.com,,,San Francisco,1,,+1 415 513 1331,burger
+,,,Perilla,,perillasf.com,http://perillasf.com,,,San Francisco,1,,+1 415 564 9980,vietnamese
+,,,Le Sandwich,,lesandwichsf.com,https://www.lesandwichsf.com,,,San Francisco,1,chefelias@lesandwichsf.com,+1 415-947-7137,sandwich
+,,,CDXX,,cdxx.co,http://cdxx.co/,,,San Francisco,1,,+1-415-652-5450,regional
+,,,Bamboo Asia,,eatatbamboo.com,http://www.eatatbamboo.com/,,,San Francisco,1,,,asian
+,,,Great Eastern Restaurant,,greateasternsf.com,http://www.greateasternsf.com,,,San Francisco,1,,,chinese
+,,,Turtle Tower,,turtletowersf.com,https://turtletowersf.com/,,,San Francisco,1,,+1 415-409-3333,vietnamese
+,,,Taylor Street Coffee Shop,,taylorcafesf.com,https://taylorcafesf.com/,,,San Francisco,1,,+1-415-567-4031,american;breakfast
+,,,Pearl's Deluxe Burgers,,pearlsdeluxe.com,https://pearlsdeluxe.com,,,San Francisco,1,,+1 415 409 6120,burger
+,,,Twin Peaks Pizza,,twinpeakspizza.com,https://www.twinpeakspizza.com/,,,San Francisco,1,,,pizza
+,,,Cafe Francisco,,cafefrancisco.com,http://www.cafefrancisco.com/,,,San Francisco,1,cafe@cafefrancisco.com,+1-415-397-2602,sandwich
+,,,Yank Sing,,yanksing.com,https://www.yanksing.com/,,,San Francisco,1,,+1-415-781-1111,chinese
+,,,Hong Kong Clay Pot Restaurant,,hongkongclaypotrestaurant.webs.com,https://hongkongclaypotrestaurant.webs.com/,,,San Francisco,1,eunicelu1026@yahoo.com,+1 415 9892638,chinese
+,,,La Taqueria,,lataqueriasf.com,https://lataqueriasf.com/,,,San Francisco,1,,+1-415-285-7117,mexican
+,,,Damansara,,damansarasf.com,https://damansarasf.com/,,,San Francisco,1,,+1 415-914-0931,malaysian
+,,,Una Pizza Napoletana,,unapizza.com,https://unapizza.com/home,,,San Francisco,1,,,pizza
+,,,Old Mandarin Islamic Restaurant,,oldmandarin.com,https://www.oldmandarin.com/,,,San Francisco,1,,+1-415-564-3481,mandarin
+,,,Ocean Beach Cafe,,oceanbeachcafe.com,https://www.oceanbeachcafe.com,,,San Francisco,1,,,
+,,,King of Noodles,,kingofnoodlessf.com,https://kingofnoodlessf.com,,,San Francisco,1,,+1-415-566-8318,chinese;noodle
+,,,Absinthe Brasserie & Bar,,absinthe.com,https://www.absinthe.com/,,,San Francisco,1,talk@absinthe.com,+1 415-551-1590,french;american
+,,,Oasis Grill,,oasisgrill.com,https://oasisgrill.com/,,,San Francisco,1,,+1 415 2404291,mediterranean;kebab
+,,,Bay Watch,,sfbaywatch.com,https://www.sfbaywatch.com/,,,San Francisco,1,,+1-415-775-9673,
+,,,United Dumplings,,uniteddumplings.com,https://www.uniteddumplings.com/,,,San Francisco,1,,+1 415-757-0008,chinese;dumpling
+,,,Saiwalks,,saiwalks.com,http://www.saiwalks.com/,,,San Francisco,1,,+1-415-549-7932,vietnamese
+,,,Toma Mexican Restaurant,,tomasf.com,https://www.tomasf.com/,,,San Francisco,1,,+1 415-921-8662,mexican
+,,,Super Duper Burger,,superdupersf.com,https://www.superdupersf.com/,,,San Francisco,1,,+1-415-558-8123,burger
+,,,Tipsy Pig,,thetipsypigsf.com,https://www.thetipsypigsf.com/,,,San Francisco,1,,+1 415-292-2300,
+,,,Mamacita,,mamacitasf.com,http://www.mamacitasf.com/,,,San Francisco,1,,+1-415-346-8494,mexican
+,,,Mezes Kitchen & Wine Bar,,mezessf.com,https://mezessf.com/,,,San Francisco,1,,+1 415-409-7111,greek
+,,,Mr. Charlie's TMS,,mrcharlies.co,https://mrcharlies.co/,,,San Francisco,1,,+1-415-658-7239,burger;fast_food
+,,,Taqueria Mana,,taqueriamanasf.net,http://taqueriamanasf.net/,,,San Francisco,1,,+1-415-421-3781,mexican;american
+,,,Uncle Vito's Pizzeria,,unclevitos.com,https://www.unclevitos.com/,,,San Francisco,1,,+1-415-391-5008,italian
+,,,Salty's,,saltysf.com,https://www.saltysf.com/,,,San Francisco,1,saltyssf@gmail.com,+1 415 4004180,sandwich
+,,,The CAVALIER,,thecavaliersf.com,https://thecavaliersf.com/,,,San Francisco,1,,+1-415-321-6000,international
+,,,SOMA Restaurant & Bar,,somarestaurantandbar.com,https://somarestaurantandbar.com/,,,San Francisco,1,,+1-415-778-8500,mediterranean
+,,,Freshroll,,eatatfreshroll.com,https://www.eatatfreshroll.com/,,,San Francisco,1,,+1 415 3481858,vietnamese
+,,,West Coast Sourdough,,wcsourdough.com,https://www.wcsourdough.com/,,,San Francisco,1,,,sandwich
+,,,Dirty Habit,,dirtyhabitsf.com,dirtyhabitsf.com,,,San Francisco,1,,+1-415-348-1555,american
+,,,Souvla,,souvla.com,https://www.souvla.com/location/souvla-hayes-valley/,,,San Francisco,1,hello@souvla.com,+1-415-570-6500,greek
+,,,Menya Kanemaru,,menya-kanemaru.com,https://www.menya-kanemaru.com/,,,San Francisco,1,golden-ramen@menya-kanemaru.com,+1 415 5276577,japanese;ramen
+,,,Pizza Zone N Grill,,pizzazonegrill.com,https://www.pizzazonegrill.com/,,,San Francisco,1,,,pizza
+,,,Papa's Kitchen,,thepapakitchen.com,https://www.thepapakitchen.com/,,,San Francisco,1,,+1 415-742-4040,asian
+,,,Harbor Villa Restaurant,,harborvillasf.com,https://www.harborvillasf.com,,,San Francisco,1,,+1-415-282-8883,chinese
+,,,Firehouse Pizzeria,,firehousepizzeriasf.com,http://firehousepizzeriasf.com/,,,San Francisco,1,,+1-415-221-7603,pizza
+,,,Bursa,,bursasf.com,https://bursasf.com/,,,San Francisco,1,,,mediterranean
+,,,Calibur,,calibursf.com,https://www.calibursf.com/,,,San Francisco,1,,+1-415-742-4931,burger;american
+,,,Elena's,,elenasmexican.com,https://www.elenasmexican.com/,,,San Francisco,1,,+1-415-622-1440,mexican
+,,,Copper Chimney Indian Restaurant,,wpcopperchimney.com,https://wpcopperchimney.com,,,San Francisco,1,ccssf415@gmail.com,+1-415-757-0113,indian
+,,,Clay Oven,,clayovensf.com,https://clayovensf.com/,,,San Francisco,1,,,indian
+,,,Smile House Cafe,,smilehousecafe.com,http://www.smilehousecafe.com/,,,San Francisco,1,,+1 415 230-0388,chinese
+,,,Bowl'd Acai,,bowldacai.com,https://www.bowldacai.com/,,,San Francisco,1,,,smoothie;poke
+,,,Omakase,,omakasesf.com,http://www.omakasesf.com/,,,San Francisco,1,,,sushi
+,,,Dumpling Time,,dumplingtime.com,https://dumplingtime.com/,,,San Francisco,1,info@dumplingtimesf.com,+1 415-525-4797,chinese
+,,,i'a poke,,iapoke.com,https://www.iapoke.com/,,,San Francisco,1,,+1-415-757-0550,sushi;hawaiian
+,,,Manora`s Thai Cuisine,,manorathai.com,https://www.manorathai.com/,,,San Francisco,1,,,thai
+,,,The Willows,,thewillowssf.com,http://www.TheWillowsSF.com/,,,San Francisco,1,info@thewillowssf.com,+1-415-529-2039,american
+,,,Basil Canteen,,basilcanteen.com,https://www.basilcanteen.com/,,,San Francisco,1,,+1 415 5523963,thai
+,,,Pizzalicious,,orderpizzalicious.com,https://www.orderpizzalicious.com/,,,San Francisco,1,,+1 415 8729406,pizza
+,,,Elephant Sushi,,elephantsushi.com,https://elephantsushi.com/,,,San Francisco,1,,+1-415-440-1905,sushi
+,,,Frascati,,frascatisf.com,https://www.frascatisf.com,,,San Francisco,1,,+1-415-928-1406,mediterranean
+,,,Hardwood Bar & Smokery,,hardwoodsf.com,https://hardwoodsf.com/,,,San Francisco,1,,,barbecue
+,,,Submarine Center,,submarinecenter.com,https://www.submarinecenter.com,,,San Francisco,1,,,sandwich
+,,,Snow Bliss Cafe,,snow-bliss-cafe.square.site,https://snow-bliss-cafe.square.site/,,,San Francisco,1,,,chinese; bubble_tea; dessert
+,,,Khao Tiew,,chaiyathairestaurant.com,http://www.chaiyathairestaurant.com/,,,San Francisco,1,,,thai
+,,,Turquaz,,turquazsf.com,https://www.turquazsf.com/,,,San Francisco,1,,+1 415-791-0770,turkish;mediterranean
+,,,Manna Korean Cuisine,,mannasf.com,https://mannasf.com/,,,San Francisco,1,,+1-415-665-5969,korean
+,,,Rose Indian Cusine,,roseindiansf.com,https://roseindiansf.com,,,San Francisco,1,,+1 415-213-5654,indian
+,,,Snowbird Coffee,,snowbirdcoffee.com,http://snowbirdcoffee.com,,,San Francisco,1,,,coffee_shop
+,,,Pure Cane Juice Company,,milktealabs.com,https://milktealabs.com/,,,San Francisco,1,,,bubble_tea
+,,,Sriracha Thai Cuisine,,srirachathaicuisine.com,http://srirachathaicuisine.com,,,San Francisco,1,,+1 415-564-7722,thai
+,,,Cybelle's Front Room,,cybellesfrontroom.com,https://cybellesfrontroom.com,,,San Francisco,1,,+1 415-665-8088,regional;pizza
+,,,Masala Dosa,,masaladosasf.com,https://masaladosasf.com/,,,San Francisco,1,,,indian
+,,,Mario's Bohemian Cigar Store Cafe,,mariosbohemian.com,https://mariosbohemian.com,,,San Francisco,1,,+1-415-362-0536,
+,,,Plow,,eatatplow.com,https://www.eatatplow.com/,,,San Francisco,1,info@eatatplow.com,+1-415-821-7569,regional;breakfast
+,,,Picaro,,picarocafe.com,https://picarocafe.com/,,,San Francisco,1,,,spanish;tapas
+,,,Holy Crepe,,holycrepesf.com,https://www.holycrepesf.com/,,,San Francisco,1,,,crepe;coffee_shop
+,,,Nan King Road Bistro,,nankingroadbistro.net,http://nankingroadbistro.net/,,,San Francisco,1,,,chinese
+,,,Flour + Water Pizzeria,,fwpizzeria.com,https://www.fwpizzeria.com/,,,San Francisco,1,,,italian;pizza
+,,,Red Window,,theredwindow.com,https://www.theredwindow.com/,,,San Francisco,1,info@theredwindow.com,+1 415 7570600,
+,,,Marnee Thai,,marneethaisf.com,https://www.marneethaisf.com/,,,San Francisco,1,,+1 415-731-9999,thai
+,,,Little Sweet,,little-sweet.com,https://www.little-sweet.com,,,San Francisco,1,info@little-sweet.com,+1-415-340-3373,bubble_tea
+,,,Kiki,,kikisushi.com,https://kikisushi.com,,,San Francisco,1,,+1 415-661-5522,japanese
+,,,Ebisu,,ebisusushi.com,https://ebisusushi.com/,,,San Francisco,1,,+1-415-566-1770,japanese
+,,,Sip Tea Room,,siptearoom.com,http://siptearoom.com/,,,San Francisco,1,,,tea;pastry
+,,,Park Gyros,,parkgyros.net,http://parkgyros.net/,,,San Francisco,1,,,greek
+,,,You See Sushi,,youseesushi.com,https://www.youseesushi.com/,,,San Francisco,1,,,japanese
+,,,Enjoy Vegetarian Restaurant,,enjoyveggie.com,https://www.enjoyveggie.com/,,,San Francisco,1,,,chinese
+,,,Gurung Kitchen,,gurungkitchensf.com,https://gurungkitchensf.com/,,,San Francisco,1,,+1 415-379-4674,indian
+,,,Momo Tea,,momoteaus.com,https://momoteaus.com/,,,San Francisco,1,,+1-415-571-8372,
+,,,Kokio Republic,,kokiorepublicsf.com,https://www.kokiorepublicsf.com/,,,San Francisco,1,,+1 323-421-7987,chicken
+,,,grubbin',,grubbinsf.com,https://grubbinsf.com/,,,San Francisco,1,,,sandwich
+,,,D'Maize,,dmaize.com,https://dmaize.com/,,,San Francisco,1,,,salvadoran
+,,,Tacolicious,,tacolicious.com,https://www.tacolicious.com/,,,San Francisco,1,,,mexican
+,,,Tony's Pizza Napoletana,,tonyspizzanapoletana.com,https://tonyspizzanapoletana.com/,,,San Francisco,1,,,pizza
+,,,NTR Biryani,,deccanhousesf.com,http://www.deccanhousesf.com/,,,San Francisco,1,,,indian
+,,,Bottega,,bottegavalencia.com,https://www.bottegavalencia.com/,,,San Francisco,1,,,italian
+,,,Boulevard,,boulevardrestaurant.com,https://www.boulevardrestaurant.com/,,,San Francisco,1,,+1 415-543-6084,
+,,,El Burrito Express,,ebxsf.com,www.ebxsf.com,,,San Francisco,1,,,mexican
+,,,café suspiro,,cafesuspiro.com,https://cafesuspiro.com/,,,San Francisco,1,,,coffee_shop
+,,,Crepes on Cole,,crepesoncole.com,https://crepesoncole.com/,,,San Francisco,1,,,regional
+,,,Double Black,,yardsale.day,https://yardsale.day,,,San Francisco,1,,,coffee_shop
+,,,Woods Cole Valley,,woodsbeer.com,https://www.woodsbeer.com/,,,San Francisco,1,,,beer;wine;grill
+,,,InoVino,,inovinosanfrancisco.com,https://www.inovinosanfrancisco.com,,,San Francisco,1,,+1 415-681-3770,italian
+,,,North India,,northindiasf.com,https://northindiasf.com/,,,San Francisco,1,,+1 415 348 1234,indian
+,,,Citrus Club,,citrusclubsf.com,http://www.citrusclubsf.com/index.html,,,San Francisco,1,,+1 415-387-6366,asian;noodle
+,,,Saucy Asian,,saucyasian.com,https://www.saucyasian.com/,,,San Francisco,1,,,asian;burrito;fusion
+,,,Scopo Divino,,scopodivino.com,https://www.scopodivino.com/,,,San Francisco,1,,+1-415-928-3728,
+,,,Savor,,savor.menu,https://savor.menu,,,San Francisco,1,,+1 415-702-6048,arab
+,,,The Spice Jar,,thespicejarsf.com,http://www.thespicejarsf.com,,,San Francisco,1,,+1 415-829-3668,asian
+,,,Mission Street Oyster Bar,,missionstreetoysterbarsf.com,https://missionstreetoysterbarsf.com/,,,San Francisco,1,,+1-415-621-6987,seafood
+,,,Yo También Cantina,,ytc2go.com,https://ytc2go.com,,,San Francisco,1,,+1 415-937-3692,mexican
+,,,Curio,,curiobarsf.com,https://www.curiobarsf.com/,,,San Francisco,1,,+1 415-551-7306,bar_and_grill
+,,,Izakaya Yoki,,izakayayoki.com,https://izakayayoki.com/,,,San Francisco,1,,+1 415 9231141,japanese
+,,,Columbus Burger,,columbusburger.com,https://www.columbusburger.com/,,,San Francisco,1,,+1 415 6056181,burger
+,,,Trestle,,trestlesf.com,https://www.trestlesf.com/,,,San Francisco,1,,,
+,,,Kam Po Kitchen,,kampokitchen.shop,https://kampokitchen.shop/,,,San Francisco,1,,+1-415-982-3516,chinese
+,,,Sushi Uma,,thesushiuma.com,https://www.thesushiuma.com/,,,San Francisco,1,,+1-415-968-9933,sushi
+,,,Sunrise Deli,,sunrisedelisf.com,https://www.sunrisedelisf.com/,,,San Francisco,1,,+1 415-664-8210,middle_eastern
+,,,Farmhouse Kitchen,,farmhousesf.com,http://farmhousesf.com,,,San Francisco,1,,+1 415-814-2920,thai
+,,,Mikado Sushi,,mikadosushisf.com,https://www.mikadosushisf.com/,,,San Francisco,1,,+1 415-565-0988,japanese
+,,,Oishii Matcha,,oishiimatcha.com,https://www.oishiimatcha.com/home,,,San Francisco,1,,+16282014327,bubble_tea
+,,,Doppio Zero,,dzpizzeria.com,https://dzpizzeria.com/dz-san-francisco/,,,San Francisco,1,,+1-415-624-3634,italian;pizza
+,,,Hing Lung Co,,go-duck-yourself.com,https://go-duck-yourself.com/,,,San Francisco,1,,,
+,,,Lomo Libre,,lomolibre.com,https://lomolibre.com,,,San Francisco,1,,,peruvian
+,,,SF Hole In The Wall Pizza,,sfhole.com,https://sfhole.com,,,San Francisco,1,,,pizza
+,,,Hon's Wun-Tun House 洪記面家,,honswuntunhouse-sf.com,https://honswuntunhouse-sf.com/,,,San Francisco,1,,,chinese;noodle
+,,,Szechuan Cuisine,,szechuancuisinesf.com,https://www.szechuancuisinesf.com/,,,San Francisco,1,,+1-415-661-8322,chinese
+,,,Gao Viet Kitchen,,gaokitchen.com,https://gaokitchen.com/,,,San Francisco,1,,+1-415-592-8090,vietnamese
+,,,Bangkok House,,bangkokthaisf.com,https://bangkokthaisf.com/,,,San Francisco,1,,+1 415-753-3347,thai
+,,,Goody Cafe,,fortmason.org,https://fortmason.org/resident/goody-cafe/,,,San Francisco,1,,,
+,,,Korean Soul Chicken,,koreansoulchicken.com,https://koreansoulchicken.com/,,,San Francisco,1,,+1 415 7963538,korean;chicken
+,,,Thai Spice,,thaispiceonpolkstreet.com,https://www.thaispiceonpolkstreet.com/new/,,,San Francisco,1,,+1-415-775-4777,thai
+,,,Otra,,otrasf.com,https://www.otrasf.com/,,,San Francisco,1,info@otrasf.com,+1 415 5002774,mexican
+,,,Duboce Park Cafe,,parkcafelife.com,https://parkcafelife.com/locations/duboce-park-cafe/,,,San Francisco,1,,,sandwich;salad;juice;coffee_shop;breakfast
+,,,Gyro King,,gyrokingca.com,https://www.gyrokingca.com/,,,San Francisco,1,,+1 415-621-8313,mediterranean
+,,,Espetus Churrascaria,,espetus.com,https://www.espetus.com/,,,San Francisco,1,,+1 415-552-8792,brazilian
+,,,CityPop,,citypopcafe.com,https://www.citypopcafe.com/,,,San Francisco,1,Citypopcafe1@gmail.com,+1 415 996 0342,bubble_tea
+,,,Hi Hat,,hihatsf.com,https://hihatsf.com/,,,San Francisco,1,,+1-415-795-1139,pizza
+,,,Queen's Louisiana Po-Boy Cafe,,queenslapoboyscafe.com,https://queenslapoboyscafe.com/,,,San Francisco,1,,+1-415-656-0711,cajun
+,,,SSAL,,ssalsf.com,https://ssalsf.com/,,,San Francisco,1,info@ssalsf.com,,korean
+,,,Dando la Brasa,,dandolabrasa.com,https://dandolabrasa.com,,,San Francisco,1,,+34 946 75 61 96,japanese;mexican;spanish
+,,,Agape,,restauranteagape.com,http://www.restauranteagape.com,,,San Francisco,1,,,regional
+,,,Ruby's,,rubyssf.com,https://www.rubyssf.com/,,,San Francisco,1,,+1-415-659-8627,american;mexican
+,,,Yee's Restaurant,,yeesrestaurant.com,http://www.yeesrestaurant.com/,,,San Francisco,1,,,chinese
+,,,Primo Pizza,,primopizzasf.com,https://www.primopizzasf.com/,,,San Francisco,1,,+1 415-359-9300,pizza
+,,,Komaaj,,komaaj.com,https://www.komaaj.com/,,,San Francisco,1,,+1-415-598-8286,northern_iranian
+,,,Coco's Ramen,,cocoramen.com,https://www.cocoramen.com/,,,San Francisco,1,,+1 415-648-7722,japanese
+,,,Aramex,,aramexrestaurantinc.com,https://www.aramexrestaurantinc.com,,,San Francisco,1,,,
+,,,High Horse SF,,highhorsesf.com,https://highhorsesf.com/,,,San Francisco,1,,+1-415-981-1500,
+,,,Kusakabe,,kusakabe-sf.com,https://kusakabe-sf.com/,,,San Francisco,1,,,sushi
+,,,Tricolore,,tricoloresf.com,https://www.tricoloresf.com/,,,San Francisco,1,,,italian
+,,,The Grove,,thegrovesf.com,https://thegrovesf.com/,,,San Francisco,1,,+1 415-655-9194,american
+,,,Osmanthus Dim Sum Lounge,,osmanthusdimsum.com,https://www.osmanthusdimsum.com/,,,San Francisco,1,,+1 415 872 9648,chinese;dim_sum
+,,,The Italian Homemade Company,,italianhomemade.com,https://italianhomemade.com,,,San Francisco,1,,+1-415-712-8874,italian
+,,,Muracci's Japanese Curry and Grill,,muraccis.com,https://www.muraccis.com/,,,San Francisco,1,,+1 415 773 1101,japanese
+,,,Chicken G's,,chickengs.com,https://chickengs.com/,,,San Francisco,1,,,chicken
+,,,Leo's Oyster Bar,,leossf.com,https://leossf.com/,,,San Francisco,1,,+1 415-872-9982,american
+,,,The Rabbit Hole,,therabbithole-sf.com,https://therabbithole-sf.com/,,,San Francisco,1,,,asian
+,,,Akiko's,,akikosrestaurant.com,http://akikosrestaurant.com/,,,San Francisco,1,,+1 415-397-3218,sushi
+,,,Playa Azul,,playaazulsf.com,https://playaazulsf.com/,,,San Francisco,1,,,mexican
+,,,Prubechu,,prubechu.com,https://www.prubechu.com/,,,San Francisco,1,,+1 415-853-0671,guamanian
+,,,YAMO,,yamosf.net,https://yamosf.net/,,,San Francisco,1,,+1-415-553-8911,burmese;noodle;curry
+,,,Taqueria El Buen Sabor,,taqueriaelbuensabor.com,https://www.taqueriaelbuensabor.com,,,San Francisco,1,,+1 415 552 8816,mexican
+,,,Dabao Singapore,,dabaosingapore.com,https://dabaosingapore.com,,,San Francisco,1,,,asian;chinese;malaysian
+,,,R & G Lounge,,rnglounge.com,https://www.rnglounge.com/,,,San Francisco,1,info@rnglounge.com,+1-415-982-7877,chinese;cantonese
+,,,Kingdom of Dumpling,,kingdomofdumplingsf.com,https://www.kingdomofdumplingsf.com/,,,San Francisco,1,kingdomofdumplings0@gmail.com,+1 415 5666143,chinese
+,,,BB Tea,,bbteastation.kwickmenu.com,https://bbteastation.kwickmenu.com,,,San Francisco,1,,+1 415 681 5888,
+,,,Wise Sons,,wisesonsdeli.com,https://www.wisesonsdeli.com/location/24thstreet/,,,San Francisco,1,,+1 415-831-7237,jewish;sandwich;bagel
+,,,La Playa Taqueria,,laplayataqueriaca.com,https://laplayataqueriaca.com/,,,San Francisco,1,,+1-415-592-8760,mexican
+,,,The Pizza Place,,pizzaplacesf.com,http://pizzaplacesf.com/,,,San Francisco,1,,+1-415-759-5752,pizza
+,,,Papa Mak's Burgers,,papamaks.com,https://www.papamaks.com/,,,San Francisco,1,,+1 415-340-3171,burger
+,,,Toyose,,toyose.org,https://toyose.org/,,,San Francisco,1,,,korean;chinese
+,,,El Salvador Restaurant,,elsalvadorestaurant.com,https://elsalvadorestaurant.com/menu/,,,San Francisco,1,,,salvadoran
+,,,Sweet Maple,,sweetmaplesf.com,https://www.sweetmaplesf.com/,,,San Francisco,1,eat@sweetmaplesf.com,+1 415 6559169,breakfast;panini
+,,,Wok & Go,,wokgochinese.com,https://www.wokgochinese.com/,,,San Francisco,1,,+1-415-642-4313,chinese
+,,,El Faro,,elfarosoma.com,https://www.elfarosoma.com,,,San Francisco,1,elfaromexicanfood@gmail.com,+1-415-495-4426,mexican
+,,,Mo'z,,moz-cafe.com,http://www.moz-cafe.com,,,San Francisco,1,mo@moz-cafe.com,+1 415 7771080,breakfast
+,,,Yemeni Kebab & Mediterranean,,yemenikababnmediterranean.com,https://www.yemenikababnmediterranean.com/,,,San Francisco,1,,+1-415-515-2431,mediterranean
+,,,Little Window by Bicycle Banh Mi,,eatbanhmi.com,http://www.eatbanhmi.com,,,San Francisco,1,,,vietnamese
+,,,Sutter Street Cafe,,ordersutterstreetcafe.com,http://ordersutterstreetcafe.com/,,,San Francisco,1,,+1 415 3628342,sandwich
+,,,Parrot Pizzeria & Rotisserie,,pizzanobhill.com,http://www.pizzanobhill.com/,,,San Francisco,1,,+1-415-322-3334,pizza;italian
+,,,Bun Mee,,bunmee.co,https://bunmee.co/financial-district,,,San Francisco,1,,+1-415-362-8663,sandwich;vietnamese
+,,,Sears Fine Food,,searsfinefood.com,http://www.searsfinefood.com/,,,San Francisco,1,,+1 415-986-0700,pancake;seafood;pasta;fish_and_chips;burger;salad
+,,,Boudin Bakery & Cafe,,boudinbakery.com,https://www.boudinbakery.com/index.cfm,,,San Francisco,1,,,sandwich
+,,,Capital Restaurant,,capitalsf.com,http://www.capitalsf.com,,,San Francisco,1,,+1-415-397-6269,
+,,,Hollywood Café,,hollywoodcafesf.com,https://www.hollywoodcafesf.com/,,,San Francisco,1,,+1-415-563-3779,breakfast
+,,,Plentea,,plentea.net,https://plentea.net/,,,San Francisco,1,plenteaus@gmail.com,+1 415 7570223,bubble_tea
+,,,Butter Love,,butterlovebakeshop.com,http://www.butterlovebakeshop.com/,,,San Francisco,1,,,
+,,,Kio Ramen,,kioramen.com,https://www.kioramen.com,,,San Francisco,1,,,japanese
+,,,The Venue,,thevenue-sf.com,https://thevenue-sf.com,,,San Francisco,1,,+1-415-658-7401,
+,,,House of Nanking,,houseofnankingsf.com,https://www.houseofnankingsf.com/,,,San Francisco,1,,,chinese
+,,,5th Ave Deli & Market,,5thavesf.com,https://5thavesf.com,,,San Francisco,1,,+1 415-757-0950,
+,,,Coqueta,,coquetasf.com,https://coquetasf.com/,,,San Francisco,1,,+1-415-704-8866,spanish
+,,,Angie's,,angiespizzasf.com,http://angiespizzasf.com/,,,San Francisco,1,,+1 415 829 2040,pizza
+,,,Terra Cotta Warrior,,tcwus.com,https://tcwus.com,,,San Francisco,1,,+1 415-681-3288,chinese
+,,,Sunflower,,sunflowersf.com,https://www.sunflowersf.com/,,,San Francisco,1,,+1-415-861-2336,vietnamese
+,,,hed verythai,,hedverythai.com,https://hedverythai.com/,,,San Francisco,1,,+1 415-849-6809,thai
+,,,State Bird Provisions,,statebirdsf.com,https://statebirdsf.com/,,,San Francisco,1,,+1 415-795-1272,american;tapas
+,,,Lee's Deli,,leesdeli.com,https://www.leesdeli.com/,,,San Francisco,1,info@leesdeli.com,+1 415 6159889,chinese;sandwich
+,,,Slice House by Tony Gemignani,,visitthemarket.com,https://www.visitthemarket.com/food/pizzeria/,,,San Francisco,1,,,pizza
+,,,Farley's,,farleyscoffee.com,https://farleyscoffee.com/,,,San Francisco,1,,+1-415-648-1545,coffee_shop
+,,,B Restaurant and Bar,,bsanfrancisco.com,http://bsanfrancisco.com,,,San Francisco,1,,,
+,,,Casario Ostaria,,casaroosteria.com,https://www.casaroosteria.com/,,,San Francisco,1,,+1-415-926-8916,italian
+,,,Chotto,,chottosf.com,https://chottosf.com/,,,San Francisco,1,,,japanese
+,,,Gamine,,gaminesf.com,http://gaminesf.com,,,San Francisco,1,,,french
+,,,International Smoke,,michaelmina.net,https://www.michaelmina.net/restaurants/san-francisco-bay-area/international-smoke/,,,San Francisco,1,,,barbecue
+,,,Progress,,theprogress-sf.com,https://theprogress-sf.com/,,,San Francisco,1,,+1 415-673-1294,american
+,,,A-Z Deli & Grill,,azdeliandgrill.com,https://azdeliandgrill.com/,,,San Francisco,1,,,chicken;sandwich
+,,,My Father’s Kitchen,,myfatherskitchensf.com,https://myfatherskitchensf.com/,,,San Francisco,1,,+1-415-829-2610,vietnamese
+,,,Park Gym,,theparkgym.com,https://www.theparkgym.com,,,San Francisco,1,,,
+,,,Lokma,,lokmasf.com,https://www.lokmasf.com/,,,San Francisco,1,,,turkish;mediterranean
+,,,Nob Hill Cafe,,nobhillcafe.com,https://www.nobhillcafe.com/,,,San Francisco,1,,+1 415 7766500,italian
+,,,Hazel's Kitchen,,hazelskitchen.com,http://www.hazelskitchen.com/,,,San Francisco,1,,+1 415-647-7941,
+,,,Tazaki Sushi,,tazakisushisf.com,https://tazakisushisf.com,,,San Francisco,1,,,sushi
+,,,Sunset Cantina,,sunsetcantinasf.com,https://sunsetcantinasf.com/,,,San Francisco,1,,,mexican
+,,,DamnFine Pizza,,damnfineco.com,https://damnfineco.com/,,,San Francisco,1,,,pizza
+,,,Fish & Farm,,fishandfarmsf.com,https://www.fishandfarmsf.com/,,,San Francisco,1,info@fishandfarmsf.com,+1-415-474-3474,fish
+,,,Kopiku,,beanekacoffee.com,https://www.beanekacoffee.com/pages/our-location,,,San Francisco,1,,,indonesian
+,,,Poc-Chuc,,poc-chuc.com,http://www.poc-chuc.com,,,San Francisco,1,,+1 415-558-1583,
+,,,Sodini's,,sodinisgreenvalley.com,https://sodinisgreenvalley.com/,,,San Francisco,1,,+1-415-291-0499,italian
+,,,Fondue Chinoise,,fondue-chinoise.business.site,https://fondue-chinoise.business.site,,,San Francisco,1,,,
+,,,Golden Boy Pizza,,goldenboypizza.com,www.GoldenBoyPizza.com,,,San Francisco,1,,+1 415-982-9738,
+,,,Phillies,,philliessf.square.site,https://philliessf.square.site/,,,San Francisco,1,philliessf@gmail.com,+1-415-334-9606,burger;cheesesteaks;hoagies
+,,,Pork Store Cafe,,pscsf.com,https://www.pscsf.com/,,,San Francisco,1,,,american;coffee_shop;breakfast
+,,,Aydea,,aydeasf.com,https://aydeasf.com,,,San Francisco,1,,+1 4158759029,tatar;russian
+,,,Kirimachi Ramen,,kirimachi.com,http://kirimachi.com/,,,San Francisco,1,,+1 415 8729171,ramen
+,,,Mangia Tutti Ristorante,,mangia-tutti.com,https://mangia-tutti.com/,,,San Francisco,1,,+1-415-788-2088,italian
+,,,Perbacco,,perbaccosf.com,https://www.perbaccosf.com/,,,San Francisco,1,,+1 415 9550663,italian
+,,,Shizen,,shizensf.com,https://www.shizensf.com/,,,San Francisco,1,,+1 415 6785767,sushi;japanese;ramen
+,,,The Coffee Smith,,thecoffeesmithsf.com,https://www.thecoffeesmithsf.com/,,,San Francisco,1,thecoffeesmithsf@gmail.com,,coffee_shop;sandwich
+,,,Sababa,,sababasf.com,https://www.sababasf.com/,,,San Francisco,1,,+1 415 8006853,mediterranean;israeli;falafel
+,,,Foundation Cafe,,foundationcafesf.com,https://www.foundationcafesf.com/,,,San Francisco,1,info@foundationcafesf.com,+1-415-781-8880,coffee_shop;filipino;sandwich
+,,,Rock,,orderrockjapanesecuisine.com,https://orderrockjapanesecuisine.com/,,,San Francisco,1,,+1 415-399-0882,japanese
+,,,Rooster & Rice,,roosterandrice.com,https://www.roosterandrice.com/,,,San Francisco,1,,+1-415-776-3647,
+,,,Pescatore,,hotelzoesf.com,https://www.hotelzoesf.com/dining,,,San Francisco,1,,,italian
+,,,Himalayan Pizza & Momo,,himalayanpizzanmomoca.com,http://www.himalayanpizzanmomoca.com/,,,San Francisco,1,himalayanpizzasf@gmail.com,+1 415 6587696,pizza;indian
+,,,Jin Mi Korean Cuisine,,jinmikoreancuisine.com,https://www.jinmikoreancuisine.com/,,,San Francisco,1,,+1 415 8345007,korean
+,,,Dandelion Chocolate Factory & Café,,dandelionchocolate.com,https://www.dandelionchocolate.com/,,,San Francisco,1,,,
+,,,What the Cluck,,whatthecluckus.com,https://www.whatthecluckus.com/,,,San Francisco,1,,+1 415 7804728,thai
+,,,Hikari,,hikarisushibarsf.com,https://www.hikarisushibarsf.com/,,,San Francisco,1,hikari1734@gmail.com,+1 415 8729116,sushi;japanese
+,,,Sanppo Sushi,,sanpposushisf.com,https://sanpposushisf.com/,,,San Francisco,1,,+1 415 3463486,sushi;japanese
+,,,Daeho,,daehokalbijjim.com,https://daehokalbijjim.com/,,,San Francisco,1,,+1 415-563-1388,korean
+,,,Bombay Buzzing,,bombaybuzzing.com,https://bombaybuzzing.com/,,,San Francisco,1,,,indian
+,,,Hang Ah Tea Room,,hangahtearoom.com,https://hangahtearoom.com/,,,San Francisco,1,,+1-415-982-5686,chinese;dim_sum;cantonese
+,,,La Fusión,,lafusion-sf.com,https://lafusion-sf.com/index.html,,,San Francisco,1,,+1 415-781-0894,spanish
+,,,Sushirrito,,sushirrito.com,https://www.sushirrito.com/,,,San Francisco,1,,+1 415 5449868,sushi;burrito
+,,,Asha Tea House,,ashateahouse.com,https://ashateahouse.com,,,San Francisco,1,asha17kearny@gmail.com,+1 415 5493688,bubble_tea
+,,,Hot Sauce and Panko,,hotsauceandpanko.com,https://hotsauceandpanko.com/,,,San Francisco,1,,,wings;chicken;sandwich;fish_and_chips
+,,,Falafel City,,fcorner.com,https://fcorner.com,,,San Francisco,1,falafelcitysf@gmail.com,+1-415-655-3285,mediterranean
+,,,Fifty Vara,,fiftyvarasf.com,https://www.fiftyvarasf.com,,,San Francisco,1,,+1-415-571-8701,californian;american;brewery;wine_bar
+,,,Fino Bar & Restaurant,,finoristorante.com,https://www.finoristorante.com/,,,San Francisco,1,,,italian
+,,,La Viña de San Francisco,,lavinadesanfrancisco.com,http://www.lavinadesanfrancisco.com,,,San Francisco,1,,+34 946 547 101,
+,,,Momen Pizza,,momenpizzabilbao.com,http://momenpizzabilbao.com/,,,San Francisco,1,,,pizza
+,,,Restaurante Arima,,restaurantearima.com,https://www.restaurantearima.com/,,,San Francisco,1,,+34 944 743 024,
+,,,Auskalo,,barcafeauskalo.webs.com,https://barcafeauskalo.webs.com/,,,San Francisco,1,,+34 667 331 376,
+,,,Sarean,,sarean.info,https://sarean.info/,,,San Francisco,1,,,
+,,,Anton's Falafel House,,antonsfalafelhouse.com,https://www.antonsfalafelhouse.com/,,,San Francisco,1,,,lebanese
+,,,Mosto,,mostobar.com,https://www.mostobar.com/,,,San Francisco,1,,,mexican
+,,,China Live,,chinalivesf.com,https://chinalivesf.com/,,,San Francisco,1,,+1-415-788-8188,chinese
+,,,Little Vietnam Cafe / Koja Kitchen,,places.singleplatform.com,http://places.singleplatform.com/little-vietnam/menu,,,San Francisco,1,,,vietnamese
+,,,Pinhole Coffee,,pinholecoffee.com,https://www.pinholecoffee.com,,,San Francisco,1,,,coffee_shop
+,,,Chai Bar by David Rio,,chaibarsf.com,https://www.chaibarsf.com/,,,San Francisco,1,info@chaibarsf.com,+1 415 8650677,coffee_shop
+,,,LittleNepal,,littlenepalsf.com,http://littlenepalsf.com/,,,San Francisco,1,,+1-415-643-3881,nepalese
+,,,3rd Cousin,,3rdcousinsf.com,https://www.3rdcousinsf.com/,,,San Francisco,1,,+1-415-814-3709,
+,,,Taqueria La Cumbre,,tlctaco.com,https://www.tlctaco.com/,,,San Francisco,1,,+1-415-863-8205,mexican
+,,,Teaspoon,,teaspoonlife.com,https://www.teaspoonlife.com/,,,San Francisco,1,,,bubble_tea
+,,,Horse Feather,,horsefeather.com,https://www.horsefeather.com,,,San Francisco,1,,+1-415-895-2531,california;american;comfort
+,,,Hamburger Project,,hamburgerproject.com,https://hamburgerproject.com/,,,San Francisco,1,,,burger
+,,,Yum Yum Hunan,,yumyumhunan.com,https://www.yumyumhunan.com/,,,San Francisco,1,,,chinese
+,,,All Good Pizza,,allgoodpizza.com,https://www.allgoodpizza.com/,,,San Francisco,1,,+1 415-933-9384,pizza
+,,,a Mano,,amanosf.com,https://www.amanosf.com,,,San Francisco,1,,+1-415-506-7401,pizza;italian
+,,,Sri Thai Cuisine,,srithaisf.com,https://www.srithaisf.com/,,,San Francisco,1,,+1-415-682-7700,thai
+,,,YH-Beijing,,yh-beijing.com,https://yh-beijing.com/,,,San Francisco,1,,+1 415 3559125;+1 415 3559132;+1 415 3559137,chinese
+,,,Kibatsu,,kibatsusushi.com,https://www.kibatsusushi.com/,,,San Francisco,1,,+1 415 872 9636,sushi
+,,,El Aji,,orderelajica.com,https://www.orderelajica.com,,,San Francisco,1,,,peruvian
+,,,Finjan Qahwa,,finjanqahwa.com,https://finjanqahwa.com/,,,San Francisco,1,,,coffee;yemeni;palestinian;arab
+,,,Golden State Pizza & Grill,,goldenstatepizzaandgrill.com,https://www.goldenstatepizzaandgrill.com/,,,San Francisco,1,,+1-415-780-0778,pizza
+,,,Chīsai Sushi Club,,chisaisushiclub.com,https://chisaisushiclub.com/,,,San Francisco,1,,,sushi
+,,,El Buen Comer,,elbuencomersf.com,http://www.elbuencomersf.com/,,,San Francisco,1,,+1-415-817-1542,mexican
+,,,Mandarin House SF,,mandarinhouseca.com,https://www.mandarinhouseca.com/,,,San Francisco,1,,+1-415-282-6898,chinese
+,,,Vega,,vegapizzasf.com,https://www.vegapizzasf.com/,,,San Francisco,1,,+1-415-285-6000,italian;pizza
+,,,Akira,,akirasf.com,https://akirasf.com/,,,San Francisco,1,,+1 415 800 8498,japanese
+,,,Curry Leaf,,curryleafsf.com,http://www.curryleafsf.com,,,San Francisco,1,,+1 415 440 4293,indian
+,,,Chili Cha Cha 2,,chilisf.com,https://www.chilisf.com/,,,San Francisco,1,,+1 415 8292960,thai
+,,,Baby Blues BBQ,,babybluesbbq.com,https://babybluesbbq.com/,,,San Francisco,1,,+1-415-896-4250,barbecue
+,,,Chavita's Mexican Restaurant,,chavitasca.com,https://www.chavitasca.com/,,,San Francisco,1,,+1-415-285-6927,mexican
+,,,Bayshore Taqueria,,bayshoretaqueria.com,https://bayshoretaqueria.com/,,,San Francisco,1,,+1-415-285-1100,mexican
+,,,The Salad Place,,thesaladplace.weebly.com,https://thesaladplace.weebly.com/,,,San Francisco,1,,+1-415-333-4030,salad;sandwich
+,,,Dagwood & Scoops,,dagwoodandscoops.com,https://www.dagwoodandscoops.com/,,,San Francisco,1,,+1-415-814-3459,sandwich
+,,,Breakfast at Tiffany's,,breakfastattiffanyssf.com,https://www.breakfastattiffanyssf.com/,,,San Francisco,1,,+1-415-468-8805,breakfast;sandwich
+,,,Ocean Indian Cuisine,,oceanindiancuisine.com,https://www.oceanindiancuisine.com/,,,San Francisco,1,Oceanindiancuisine@gmail.com,+1-415-751-4433,indian
+,,,Cafe Enchante,,cafe-enchante.cafes-city.com,https://cafe-enchante.cafes-city.com/,,,San Francisco,1,,+1-415-500-3345,bakery
+,,,Do-Re-Mi,,doremirice.com,https://doremirice.com/,,,San Francisco,1,,,asian
+,,,Moki's Sushi & Pacific Grill,,mokisf.com,https://www.mokisf.com,,,San Francisco,1,,+1-415-970-9336,seafood
+,,,Surisan,,surisansf.com,https://www.surisansf.com,,,San Francisco,1,,+1-415-771-8449,american;korean
+,,,Andytown Coffee,,andytownsf.com,https://www.andytownsf.com,,,San Francisco,1,,,coffee_shop
+,,,Blue Mermaid,,argonauthotel.com,https://www.argonauthotel.com/fishermans-wharf-seafood-restaurants/,,,San Francisco,1,,+1 415 7712222,seafood;sandwich
+,,,Pink Onion,,pinkonionpizza.com,https://www.pinkonionpizza.com/,,,San Francisco,1,,+1-415-529-2635,italian_pizza
+,,,Sunset Squares Slice Shop,,instagram.com,https://www.instagram.com/sunsetsquaresslices/,,,San Francisco,1,,,pizza
+,,,Linea Cafe,,lineacaffe.com,https://lineacaffe.com/,,,San Francisco,1,,+1-415-590-3011,coffee_shop
+,,,Mensho Ramen,,menshogroup.com,https://menshogroup.com/,,,San Francisco,1,,,ramen;japanese
+,,,Bandit,,banditsf.com,https://www.banditsf.com/,,,San Francisco,1,,+1 415 6587780,burger
+,,,Il Casaro Pizzeria,,ilcasaropizzeria.com,https://www.ilcasaropizzeria.com/,,,San Francisco,1,,+1 415 677 9455,italian;pizza;napoletana
+,,,Paula's Cafe,,paulascafesf.com,https://www.paulascafesf.com/,,,San Francisco,1,,+1 415 865 0522,mexican;salvadoran
+,,,Seniore's Pizza,,seniorespizza.com,https://seniorespizza.com/,,,San Francisco,1,info@seniorespizza.com,+1 415 400 5222,pizza
+,,,The Radical Reading Room,,theradicalreadingroom.org,https://theradicalreadingroom.org,,,San Francisco,1,,,
+,,,Müesi Cafe,,muesi.com,https://www.muesi.com/,,,San Francisco,1,,,
+,,,Turo Cafe and Grill,,turocafeandgrill.com,https://www.turocafeandgrill.com/,,,San Francisco,1,,+1-415-825-5983,barbecue;filipino
+,,,Zaika Indian Cuisine,,zaikasf.com,https://zaikasf.com/,,,San Francisco,1,,+1 415 872 9957,indian
+,,,Minnie Bell's Soul Movement,,minniebellssoul.com,https://www.minniebellssoul.com/,,,San Francisco,1,,+1-415-829-3498,american;regional;chicken
+,,,Sheba Piano Lounge,,shebapianolounge.com,https://www.shebapianolounge.com/,,,San Francisco,1,,+1 415 4407414,ethiopian
+,,,Balompié Cafe No. 3,,balompie3.com,https://www.balompie3.com/,,,San Francisco,1,,+1 415-647-4000,pupusa;salvadoran
+,,,The Brazen Head,,brazenheadsf.com,https://www.brazenheadsf.com/,,,San Francisco,1,,+1-415-921-7600,
+,,,Boba Guys,,bobaguys.com,https://www.bobaguys.com/,,,San Francisco,1,,,bubble_tea
+,,,Pa'ina,,painasf.com,https://www.painasf.com/,,,San Francisco,1,painalounge@gmail.com,+1 415 8292642,hawaiian
+,,,Royal Indian Cuisine,,royalindiancusine.com,https://royalindiancusine.com/,,,San Francisco,1,,+1 415-567-7789,indian
+,,,Supreme Pizza,,supremepizzasf.com,https://www.supremepizzasf.com/,,,San Francisco,1,,+1 415-437-9400,pizza
+,,,Sofiya,,eatatsofiya.com,https://www.eatatsofiya.com/,,,San Francisco,1,sofiyataj2023@outlook.com,+1 415 8759547,
+,,,Kalaches,,kalaches.com,https://www.kalaches.com/,,,San Francisco,1,,,
+,,,El Pípila,,elpipila.com,https://www.elpipila.com/,,,San Francisco,1,,,mexican
+,,,Nojo Ramen Tavern,,nojosframen.com,https://nojosframen.com/,,,San Francisco,1,,,japanese;ramen
+,,,The Melt,,themelt.com,https://www.themelt.com/,,,San Francisco,1,,+1 415 689 5879,american
+,,,Casey's Pizza,,caseyspizzas.square.site,https://caseyspizzas.square.site/,,,San Francisco,1,caseyspizza@gmail.com,+1 415-814-2482,pizza
+,,,Parker,,parkerpotrero.com,https://www.parkerpotrero.com/,,,San Francisco,1,,+1 415 413 4355,regional
+,,,MacDaddy,,macdaddysf.com,http://www.macdaddysf.com/,,,San Francisco,1,,,pasta;regional
+,,,Le Marché Cezanne,,lemarchecezanne.com,https://www.lemarchecezanne.com/,,,San Francisco,1,,+1-415-361-1496,coffee_shop;salad
+,,,Sanraku,,sanraku.com,https://www.sanraku.com/sanraku-on-sutter/,,,San Francisco,1,,+1 415 7710803,japanese;sushi
+,,,Tacobar,,tacobarsf.com,https://www.tacobarsf.com/,,,San Francisco,1,,,mexican
+,,,Demaio,,demaio.es,https://demaio.es/,,,San Francisco,1,,+34 684156979,pizza
+,,,Villon,,villonsf.com,http://www.villonsf.com/,,,San Francisco,1,,,american
+,,,Ippudo (一風堂),,ippudo-us.com,https://ippudo-us.com/,,,San Francisco,1,,+1 415 348 1202,ramen;japanese;noodle
+,,,As Quoted,,eatasquoted.com,https://www.eatasquoted.com/,,,San Francisco,1,,,brunch;american;salad;sandwich
+,,,Suavecito Birria & Tacos,,sfsuavecito.com,https://www.sfsuavecito.com/,,,San Francisco,1,,,mexican
+,,,Home Plate,,sfhomeplate.com,https://www.sfhomeplate.com/,,,San Francisco,1,homeplate2150@gmail.com,+1-415-922-4663,breakfast
+,,,Radhaus,,radhaussf.com,https://radhaussf.com/,,,San Francisco,1,,+1-415-445-4556,german
+,,,Barbary Coast,,barbarycoastsf.org,http://barbarycoastsf.org,,,San Francisco,1,,+1 415-243-4400,
+,,,Kiss of Matcha,,kissofmatcha.com,http://www.kissofmatcha.com/,,,San Francisco,1,,,bubble_tea
+,,,Good Luck Dim Sum,,goodluckdimsum.store,https://goodluckdimsum.store/,,,San Francisco,1,,+1 415 386 3388,chinese
+,,,Wooden Spoon,,woodenspoonsf.com,https://www.woodenspoonsf.com/,,,San Francisco,1,,+1 415-946-3005,american;brunch;breakfast
+,,,Neighbor's Corner,,neighborscornersf.com,http://www.neighborscornersf.com/,,,San Francisco,1,,,
+,,,Hey Neighbor Cafe,,heyneighborcafe.com,https://heyneighborcafe.com/,,,San Francisco,1,,,coffee_shop
+,,,Pizzelle di North Beach,,pizzelle314.com,https://www.pizzelle314.com/,,,San Francisco,1,,+1-415-398-3555,pizza;italian
+,,,House of Bagels,,houseofbagels.com,https://houseofbagels.com,,,San Francisco,1,,+1 415-752-6000,bakery;sandwich
+,,,Dumpling Story,,dumplingstoryvalencia.com,https://www.dumplingstoryvalencia.com,,,San Francisco,1,,+1-415-757-0890,chinese
+,,,Farm:Table,,farmtablesf.com,https://www.farmtablesf.com/,,,San Francisco,1,infor@farmtablesf.com,+1 415 300 5652,american;breakfast
+,,,Kiss My Seoul,,kissmyseoul.com,https://www.kissmyseoul.com/,,,San Francisco,1,order@kissmyseoul.com,+1 415 510 2734,burger;korean
+,,,El Porteño,,elporteno.com,https://elporteno.com/,,,San Francisco,1,,+1-415-513-4529,argentinian
+,,,RT Rotisserie,,rtrotisserie.com,https://www.rtrotisserie.com/,,,San Francisco,1,,,chicken
+,,,Honey B,,honeybsf.com,https://honeybsf.com,,,San Francisco,1,,+1 415 221 1668,
+,,,Noodle In A Haystack,,exploretock.com,https://www.exploretock.com/noodleinahaystack,,,San Francisco,1,,,noodle
+,,,Hi-Way,,hi-wayburger.com,https://www.hi-wayburger.com/,,,San Francisco,1,,+1-415-641-6000,burger;fries;american
+,,,Mesopotamia Kitchen,,ordermesopotamiakitchen.com,https://www.ordermesopotamiakitchen.com/,,,San Francisco,1,,+1 415-923-8545,mediterranean
+,,,Vive La Tarte,,vivelatarte.com,https://vivelatarte.com,,,San Francisco,1,,,sandwich;french
+,,,Cafe La Tazita,,cafelatazita.com,https://cafelatazita.com/,,,San Francisco,1,,+1 415-872-9067,coffee_shop;sandwich
+,,,Win Garden,,wingardensanfrancisco.com,https://www.wingardensanfrancisco.com/,,,San Francisco,1,,,chinese
+,,,Glen Park Cafe,,glenparkcafe.com,https://glenparkcafe.com/,,,San Francisco,1,,+1 415-294-1710,
+,,,E Tea,,eteasf.com,https://eteasf.com/san-francisco-richmond/,,,San Francisco,1,,+1-415-406-9753,bubble_tea
+,,,NaYa Dessert Cafe,,nayadessertcafe.com,https://www.nayadessertcafe.com/,,,San Francisco,1,nayacafesf@gmail.com,+1 415 2135308,dessert;ice_cream
+,,,Harborview Go,,harborviewsf.com,https://www.harborviewsf.com/,,,San Francisco,1,,+1 628 867 7350,chinese
+,,,Roosevelt Tamale Parlor,,rooseveltsipneat.com,https://www.rooseveltsipneat.com,,,San Francisco,1,eatattheroosevelt@gmail.com,+1-415-824-2600,mexican
+,,,Wooden Coffeehouse,,woodencoffeehouse.com,http://www.woodencoffeehouse.com/,,,San Francisco,1,,+1-415-742-4887,coffee_shop
+,,,Jijime,,jijime.com,https://www.jijime.com/,,,San Francisco,1,,+1 415 2215353,korean
+,,,Hummus Bodega,,hummusbodega.com,https://hummusbodega.com,,,San Francisco,1,,,
+,,,Gratified,,sfpl.org,https://sfpl.org/locations/main-library/cafe,,,San Francisco,1,,,coffee_shop;sandwich
+,,,Local Roots,,localrootssf.com,https://www.localrootssf.com/,,,San Francisco,1,info@localrootssf.com,+1 415-576-1144,
+,,,Kitaro,,kitarosushi.com,http://kitarosushi.com/kitaro/,,,San Francisco,1,,,japanese;sushi
+,,,Los Kuyas,,loskuyas.com,https://www.loskuyas.com/,,,San Francisco,1,loskuyas.event@gmail.com,,filipino;mexican
+,,,Donairo’s Pizza,,donairospizza.com,https://www.donairospizza.com/,,,San Francisco,1,donairospizza@gmail.com,+1 415 831 8288,pizza;pasta
+,,,Woodhouse Fish Co.,,woodhousefish.com,woodhousefish.com,,,San Francisco,1,,+1 415-437-2722,seafood
+,,,StreetTaco,,streettacosf.com,https://streettacosf.com/,,,San Francisco,1,,+1 415-525-4435,mexican
+,,,BANGKOK STREET Thai Street Food,,bangkokstreetsf.com,https://www.bangkokstreetsf.com/,,,San Francisco,1,,+1 415 292 9027,thai;curry;asian
+,,,The Detour,,detoursf.com,https://www.detoursf.com/,,,San Francisco,1,,+1 415 8725310,pizza;wings;salad;sandwich
+,,,Aria Korean Tapas,,ariasf.com,https://ariasf.com/,,,San Francisco,1,contact@ariasf.com,+1 415 2926914,chicken;wings;korean
+,,,Tommy’s Mexican Restaurant,,tommystequila.com,https://www.tommystequila.com/,,,San Francisco,1,,+1-415-387-4747,mexican
+,,,Khan Toke Thai House,,khantokethaisf.com,https://www.khantokethaisf.com/,,,San Francisco,1,,+1-415-668-6654,thai
+,,,Bambū,,bambusf.com,https://www.bambusf.com/,,,San Francisco,1,,+1 415-379-4683,
+,,,Cafe Josephine,,randallmuseum.org,https://www.randallmuseum.org/cafe-josephine/,,,San Francisco,1,,,
+,,,Florio Bar & Café,,floriosf.com,https://www.floriosf.com/,,,San Francisco,1,,+1-415-775-4300,french;italian
+,,,Crazy Pepper,,crazypepperchinese.com,https://www.crazypepperchinese.com/,,,San Francisco,1,,+1-415-337-1888,chinese
+,,,Oren's Hummus,,orenshummus.com,https://www.orenshummus.com,,,San Francisco,1,info@orenshummus.com,+1 415-915-6736,middle_eastern;mediterranean
+,,,Mijoté,,mijotesf.com,https://www.mijotesf.com/,,,San Francisco,1,,,french
+,,,Ginza,,ginzasanfrancisco.com,https://ginzasanfrancisco.com,,,San Francisco,1,,+1 415 742 0552,japanese
+,,,Sushi Bistro @ 6th&B,,sushibistro.com,https://sushibistro.com,,,San Francisco,1,,,sushi;japanese
+,,,Taqueria Los Mayas,,taquerialosmayassf.com,https://www.taquerialosmayassf.com/,,,San Francisco,1,,+1 415 548 2800,mexican
+,,,Clementina,,clementinasf.com,https://www.clementinasf.com/,,,San Francisco,1,,+1-415-571-8542,italian
+,,,Om Indian Cuisine,,"omsanfrancisco,com","https://omsanfrancisco,com",,,San Francisco,1,,+1 415-525-3705,indian
+,,,Bizza,,eatbizza.com,https://eatbizza.com/,,,San Francisco,1,,+1-415-814-2580,mediterranean;pizza
+,,,Sandy's Muffulettas,,sandysmuffs.com,https://www.sandysmuffs.com/,,,San Francisco,1,,+1-415-655-9691,sandwich;muffuletta
+,,,Slice House,,slicehousehaight.com,http://www.slicehousehaight.com/,,,San Francisco,1,,,pizza
+,,,Dalida,,dalidasf.com,https://www.dalidasf.com/,,,San Francisco,1,,,
+,,,Golden Edge Pizza,,goldenedgepizzasf.com,https://goldenedgepizzasf.com/,,,San Francisco,1,,+1 415-742-4999,pizza
+,,,Nakorn Thai,,nakornthaisf.com,https://www.nakornthaisf.com/,,,San Francisco,1,,+1-415-752-5198,thai
+,,,Sakesan,,sakesansf.com,https://www.sakesansf.com/,,,San Francisco,1,,,japanese
+,,,La Mar Cebicheria Peruana,,lamarsf.com,https://lamarsf.com/,,,San Francisco,1,,+1-415-397-8880,peruvian
+,,,Che Fico,,chefico.com,https://www.chefico.com,,,San Francisco,1,,+1-415-416-6959,italian
+,,,Blackwood,,blackwoodsf.com,https://www.blackwoodsf.com,,,San Francisco,1,,+1-415-931-9663,american
+,,,Tastebuds,,sftastebuds.com,https://www.sftastebuds.com/,,,San Francisco,1,,+1 415 668 9298,brunch;breakfast;southern
+,,,Avenues San Francisco,,avsf.co,https://avsf.co,,,San Francisco,1,,+1-415-702-9198,
+,,,Shanghai Dumpling King,,shanghaidumplingkingsf.com,https://www.shanghaidumplingkingsf.com/,,,San Francisco,1,,,chinese
+,,,City View,,cityviewdimsum.com,https://cityviewdimsum.com/,,,San Francisco,1,,+1 415 3982838,chinese;cantonese;dim_sum;dumpling
+,,,Shoshin Sushi,,shoshinsushi.com,https://www.shoshinsushi.com,,,San Francisco,1,,+1 415-386-8008,japanese;sushi
+,,,The Coffee Movement,,thecoffeemovement.com,https://www.thecoffeemovement.com,,,San Francisco,1,,,
+,,,Wang Wah,,wangwahsf.com,https://www.wangwahsf.com/,,,San Francisco,1,,+1-415-585-4953,chinese;asian;seafood
+,,,Hunan House,,hunanhouse-sf.com,https://www.hunanhouse-sf.com/,,,San Francisco,1,,+1-415-398-1299,chinese
+,,,Ristorante Fior d'Italia,,fior.com,https://fior.com/,,,San Francisco,1,fior@fior.com,+1 415-986-1886,italian
+,,,Cilantro SF Taqueria,,cilantrosftaqueria.com,https://cilantrosftaqueria.com/,,,San Francisco,1,cilantrosftaqueria@gmail.com,+1 415-655-9948,mexican
+,,,Steps Coffee,,sfmoma.org,https://www.sfmoma.org/visit/dining-at-sfmoma/#steps-coffee,,,San Francisco,1,,,coffee_shop
+,,,Blind Butcher,,blindbutchersf.com,https://blindbutchersf.com/,,,San Francisco,1,,+1-415-529-2478,american
+,,,Aiso,,welcometoaiso.com,https://www.welcometoaiso.com/,,,San Francisco,1,,,
+,,,Poesia,,poesiasf.com,https://www.poesiasf.com/,,,San Francisco,1,,+1-415-252-9325,italian
+,,,Cuisine of Nepal,,cuisineofnepal.com,https://cuisineofnepal.com/,,,San Francisco,1,,+1 415 647 2222,nepalese
+,,,Bacon Bacon,,baconbaconsf.com,https://baconbaconsf.com,,,San Francisco,1,,+1-415-218-4347,bacon;breakfast;cookie;burrito
+,,,Sohn,,sohnsf.com,https://www.sohnsf.com/,,,San Francisco,1,,,coffee_shop
+,,,Mersea,,mersea.restaurant,https://www.mersea.restaurant/,,,San Francisco,1,events@mersea.restaurant,,
+,,,The Den By Craftsman And Wolves,,craftsman-wolves.com,https://www.craftsman-wolves.com/,,,San Francisco,1,,,coffee_shop
+,,,Spike's Coffees and Teas,,spikescoffee.com,https://spikescoffee.com/,,,San Francisco,1,,+1 415-626-5573,coffee_shop
+,,,Betos Lomitos,,betos.com.ar,https://betos.com.ar/,,,San Francisco,1,,+5 3564430202; +54 3564479010,
+,,,Presidio Pizza Company,,presidiopizzacompany.com,https://www.presidiopizzacompany.com/,,,San Francisco,1,,+1-415-409-6672,pizza
+,,,Canna Bistro,,cannabistrotogo.com,https://www.cannabistrotogo.com,,,San Francisco,1,,,
+,,,Fresco Pizza Grill Shawerma,,frescopizzashawarmasf.com,https://www.frescopizzashawarmasf.com,,,San Francisco,1,,+1 415-440-4410,pizza
+,,,Po'Boys Kitchen,,poboyskitchen.com,https://poboyskitchen.com/,,,San Francisco,1,,+1-415-525-4088,american;southern
+,,,Mediterranean Aroma,,mediterraneanaroma.com,https://www.mediterraneanaroma.com/,,,San Francisco,1,,+1 415 829 3119,mediterranean
+,,,Okane,,okanesf.com,https://www.okanesf.com/,,,San Francisco,1,,+1 415-865-9788,sushi
+,,,Makers Cafe,,cca.cafebonappetit.com,https://cca.cafebonappetit.com/,,,San Francisco,1,,,
+,,,All Star Cafe,,grubhub.com,https://www.grubhub.com/restaurant/all-star-cafe-98-9th-st-san-francisco/321637,,,San Francisco,1,,+1 415-863-4949,burger;sandwich;breakfast;asian;local;american;noodle;bagel;donut
+,,,Mastro's Steakhouse,,mastrosrestaurants.com,https://www.mastrosrestaurants.com/location/mastros-steakhouse-san-francisco,,,San Francisco,1,,+1 415-363-9539,steak_house
+,,,Star India,,starindiasf.com,https://starindiasf.com/,,,San Francisco,1,,+1 415-668-4466,indian
+,,,Nick's Lighthouse,,nickslighthouse.com,http://nickslighthouse.com/,,,San Francisco,1,,+1-415-929-1300,seafood
+,,,Dumpling Home,,dumplinghome.com,https://www.dumplinghome.com/,,,San Francisco,1,,+1 415 5031666,chinese;dumpling
+,,,Ramen Yamadaya,,ramen-yamadaya.com,https://www.ramen-yamadaya.com/san-francisco,,,San Francisco,1,info@ramen-yamadaya.com,+1 415 7954164,japanese;ramen
+,,,TxuKruT Vegan Bar,,txukrutveganbar.es,https://www.txukrutveganbar.es/,,,San Francisco,1,,,
+,,,Sorrel,,sorrelrestaurant.com,https://www.sorrelrestaurant.com/,,,San Francisco,1,info@sorrelrestaurant.com,+1-415-525-3765,californian;italian;modern
+,,,Tea & Others,,teaandothers.com,http://teaandothers.com/,,,San Francisco,1,info@teaandothers.com,+1 415-864-4920,bubble_tea
+,,,Twisted St. Café,,twistedstcafe.com,https://www.twistedstcafe.com,,,San Francisco,1,info@twistedstcafe.com,+1-415-579-5950,
+,,,Yossie's Cantina,,yossiescantinasf.com,https://www.yossiescantinasf.com/,,,San Francisco,1,,,mexican
+,,,On the Bridge,,onthebridgesf.com,http://onthebridgesf.com/,,,San Francisco,1,,+1 415 9227765,japanese
+,,,Bellissimo Pizza,,bellissimopizzasf.com,https://www.bellissimopizzasf.com/,,,San Francisco,1,,+1 415 8854445,pizza
+,,,Oma Sushi,,omasushisf.com,https://www.omasushisf.com/,,,San Francisco,1,sfonosushi@gmail.com,+1 415 7570066,sushi
+,,,Black Sugar,,blacksugarboba.com,https://www.blacksugarboba.com/,,,San Francisco,1,blacksugarboba@gmail.com,+1 415 5212022,bubble_tea
+,,,Matcha Cafe Maiko,,matchacafe-maiko.com,https://www.matchacafe-maiko.com/eng/,,,San Francisco,1,,+1 415 7570919,bubble_tea;ice_cream
+,,,Beque,,bequekoreangrill.com,https://bequekoreangrill.com/,,,San Francisco,1,bequekoreangrill@gmail.com,+1 415 8729868,korean
+,,,Yakitori Edomasa,,edomasa-us.com,https://www.edomasa-us.com/,,,San Francisco,1,,+1 415-872-7646,japanese
+,,,Udon Mugizo,,mugizo-us.com,https://www.mugizo-us.com/san-francisco,,,San Francisco,1,,+1 415 9313118,japanese;noodle
+,,,Marufuku Ramen,,marufukuramen.com,https://www.marufukuramen.com/sanfrancisco,,,San Francisco,1,,+1 415-872-9786,ramen
+,,,Izumi Sushi,,izumikaitensushi.com,https://www.izumikaitensushi.com/,,,San Francisco,1,,+1 415 8729545,sushi
+,,,Takoyaki Yamachan,,takoyakiyamachan.com,https://www.takoyakiyamachan.com/,,,San Francisco,1,taisukey46@gmail.com,,japanese;takoyaki
+,,,Lapisara,,lapisaraeatery.com,https://www.lapisaraeatery.com/,,,San Francisco,1,,+1 415 6553556,thai;breakfast
+,,,Teakwood by Burma Love,,burmateakwood.com,https://www.burmateakwood.com/,,,San Francisco,1,,+1-415-874-9000,
+,,,The Tailor's Son,,thetailorssonsf.com,https://www.thetailorssonsf.com/,,,San Francisco,1,,+1 415 673 7200,italian
+,,,apizza,,apizzaforeveryone.com,https://www.apizzaforeveryone.com/,,,San Francisco,1,,+1 415 7962037,pizza
+,,,Noosh,,nooshsf.com,https://www.nooshsf.com/,,,San Francisco,1,,+1 415 231 5985,mediterranean
+,,,Geary Kebab House,,gearykebabhouse.com,https://www.gearykebabhouse.com/,,,San Francisco,1,,+1 415 941 7285,kebab
+,,,Compton's Coffee House,,comptonscoffeehouse.com,https://comptonscoffeehouse.com/,,,San Francisco,1,,+1 415 416 6173,coffee_shop
+,,,Rural Ramen Bar,,ruralramenbar.com,https://ruralramenbar.com/,,,San Francisco,1,ruralramenbar@gmail.com,+1 415 2749942,ramen;thai
+,,,Joy's Place,,joysplacecafe.com,https://joysplacecafe.com/,,,San Francisco,1,joysplacecafe@gmail.com,+1 415 8171391,coffee_shop
+,,,Bluestone Lane,,bluestonelane.com,https://bluestonelane.com/coffee-shops/theatre-district-562-sutter-st-san-francisco/,,,San Francisco,1,,+1 718 3746858,coffee_shop
+,,,World Wrapps,,worldwrapps.com,https://worldwrapps.com/,,,San Francisco,1,stephanie@worldwrapps.com,+1 415 6545313,mexican;indian;asian;sushi;thai
+,,,Aliment,,alimentsf.com,https://www.alimentsf.com/,,,San Francisco,1,,+1 415 8292737,american
+,,,By Me Boba Tea,,bymebobatea.com,https://www.bymebobatea.com/,,,San Francisco,1,,+1 415 7993850,bubble_tea
+,,,Golden Horse Restaurant,,goldenhorsesfca.com,https://www.goldenhorsesfca.com/,,,San Francisco,1,,+1 415 4418889,chinese
+,,,Cha-Ya Vegetarian,,chayasf.com,https://www.chayasf.com/,,,San Francisco,1,info@chayasf.com,+1 415 2527825,japanese
+,,,Berlin Döner & Kebab House,,berlindonerkebabhouse.com,https://www.berlindonerkebabhouse.com/,,,San Francisco,1,,+1-415-914-5598,turkish;kebab
+,,,Bite,,bitesandwiches.com,https://www.bitesandwiches.com/,,,San Francisco,1,contact@bitesandwiches.com,+1 415 5632483,sandwich
+,,,Super Pan,,superpansanfrancisco.com,https://superpansanfrancisco.com/,,,San Francisco,1,,+1-415-668-5344,japanese;ramen;hotpot
+,,,Big Lantern,,biglanternsf.com,https://www.biglanternsf.com/,,,San Francisco,1,,+1 415 8638100,chinese
+,,,Gusto,,gustosf.com,https://www.gustosf.com/,,,San Francisco,1,,+1 415 6785339,italian;pizza;pasta
+,,,Home Coffee Roasters,,homecoffeesf.com,https://homecoffeesf.com,,,San Francisco,1,hello@homecoffeesf.com,+1 415 7805423,coffee_shop
+,,,Sammie Cafe,,sammiecafe.com,https://www.sammiecafe.com/,,,San Francisco,1,sammiecafe@gmail.com,+1 415-866-8811,coffee_shop;sandwich
+,,,Better Than Sweet,,better-than-sweet.square.site,https://better-than-sweet.square.site,,,San Francisco,1,,,
+,,,New York Pizza Kitchen,,nypizza-sf.com,https://www.nypizza-sf.com/,,,San Francisco,1,,+1-415-409-1212,
+,,,Pizza Due,,pizza-due.com,https://pizza-due.com/,,,San Francisco,1,,+1 415 6587525,pizza
+,,,Palette Tea House,,paletteteahouse.com,https://paletteteahouse.com/,,,San Francisco,1,sf@paletteteahouse.com,+1 415 3478888,tea
+,,,Tad's Steaks,,tadssf.com,https://www.tadssf.com/,,,San Francisco,1,info@tadssf.com,+1 415 9562139,
+,,,Toy Soldier,,toysoldiersf.com,https://www.toysoldiersf.com/,,,San Francisco,1,,+1 415-875-9514,california;comfort_food
+,,,The Little Spot Cafe,,littlespotcafe.com,https://littlespotcafe.com/,,,San Francisco,1,,,
+,,,Hawker Alley,,hawkeralley.com,https://www.hawkeralley.com/,,,San Francisco,1,,,asian
+,,,Ox & Tiger,,oxandtiger.co,https://oxandtiger.co/,,,San Francisco,1,hello@oxandtiger.co,,filipino;japanese
+,,,The Pawn Shop,,thepawnshopsf.com,https://thepawnshopsf.com/,,,San Francisco,1,damien@thepawnshopsf.com,+1 415 8748041,spanish;tapas
+,,,La Cuisine Cafe,,lacuisinecafesf.com,https://lacuisinecafesf.com/,,,San Francisco,1,,+1 415-757-0133,
+,,,Los Cilantros,,loscilantrossf.com,http://loscilantrossf.com/,,,San Francisco,1,dilsalugo@loscilantrossf.com,,mexican
+,,,Fluid Cooperative Cafe,,fluidcoopsf.com,https://www.fluidcoopsf.com/,,,San Francisco,1,info@fluidcoopsf.com,,coffee_shop
+,,,Teranga,,terangajuice.com,http://www.terangajuice.com/,,,San Francisco,1,info@terangalife.com,+1 415 8798372,african;senegalese
+,,,Baiano Pizzeria,,baianopizzeria.com,https://www.baianopizzeria.com/,,,San Francisco,1,,+1 415-621-1401,
+,,,Octavia,,octavia-sf.com,https://www.octavia-sf.com/,,,San Francisco,1,info@octavia-sf.com,+1 415 4087507,
+,,,Grand Lake Kitchen,,grandlakekitchen.com,https://www.grandlakekitchen.com/location/noe-valley/,,,San Francisco,1,,,
+,,,Locali Mediterranean,,localisf.com,http://localisf.com/,,,San Francisco,1,,+1-415-399-9991,
+,,,Alegrias Food from Spain,,alegriassf.com,https://www.alegriassf.com/,,,San Francisco,1,,+1 415-929-8888,
+,,,La Marsa,,lamarsasf.com,https://www.lamarsasf.com/,,,San Francisco,1,contact@lamarsasf.com,,tunisian
+,,,Le Marais Bakery Market Cafe,,lemaraisbakery.com,https://www.lemaraisbakery.com/,,,San Francisco,1,info@lemaraisbakery.com,+1 415 8729694,
+,,,Roka Akor,,rokaakor.com,https://www.rokaakor.com/san-francisco/,,,San Francisco,1,,+1 415 362 8887,japanese;sushi;steak_house
+,,,Aoba,,sushiaoba.com,https://www.sushiaoba.com/,,,San Francisco,1,,+1-415-658-7388,sushi;japanese
+,,,El Pollo Supremo,,elpollosupremosf.com,https://elpollosupremosf.com,,,San Francisco,1,,+1-415-337-5750,mexican
+,,,Max's Opera Cafe,,maxsoperasf.com,https://www.maxsoperasf.com/,,,San Francisco,1,MaxsOperaSF@maxsworld.com,+1 415 7717300,jewish
+,,,Jackson Fillmore Trattoria,,jacksonfillmoresf.com,https://www.jacksonfillmoresf.com/,,,San Francisco,1,,+1-415-346-5288,
+,,,Nakama Sushi,,nakamasushisf.com,https://www.nakamasushisf.com,,,San Francisco,1,,+1-628-867-6697,japanese
+,,,CoffeeShop,,subscribecoffeeshop.com,https://subscribecoffeeshop.com/,,,San Francisco,1,w@subscribecoffeeshop.com,+1 415-404-8120,coffee_shop
+,,,Van Ness Cafe & Gyros,,ordervannesscafe.com,https://www.ordervannesscafe.com/,,,San Francisco,1,,+1 415 5897900,mediterranean
+,,,Phonobar & Om Sabor,,phonobarsf.com,https://phonobarsf.com/,,,San Francisco,1,,,
+,,,Maruya,,maruyasf.org,https://www.maruyasf.org/,,,San Francisco,1,,+1 415 5030702,sushi
+,,,Burke & Black,,burkeandblack.com,https://www.burkeandblack.com/,,,San Francisco,1,,,
+,,,Pinsa Rossa,,pinsarossa.com,https://www.pinsarossa.com/,,,San Francisco,1,,,pizza
+,,,Sweet Glory,,sweetglorysf.com,https://www.sweetglorysf.com/,,,San Francisco,1,sweetglorysf@hotmail.com,+1 415 7430724,dessert
+,,,Sons & Daughters,,sonsanddaughterssf.com,https://www.sonsanddaughterssf.com/,,,San Francisco,1,info@sonsanddaughterssf.com,+1 415 9947933,
+,,,Kuma Sushi + Sake,,kumasf.com,https://www.kumasf.com/,,,San Francisco,1,sushi@kumasf.com,+1 415 9627400,japanese;sushi
+,,,Sam's Grill,,samsgrill-sf.com,https://samsgrill-sf.com/,,,San Francisco,1,,+1 415-421-0594,seafood
+,,,Manny's,,welcometomannys.com,https://welcometomannys.com/,,,San Francisco,1,,,breakfast;bakery;coffee_shop
+,,,One65 Bistro & Grill,,one65sf.com,https://www.one65sf.com/,,,San Francisco,1,,+1 415 8148888,
+,,,The Bird Cage,,thebirdcagesf.com,https://thebirdcagesf.com/,,,San Francisco,1,,,coffee_shop
+,,,Torraku Ramen,,torrakuramen.com,https://torrakuramen.com/,,,San Francisco,1,torrakuramen2@gmail.com,+1 415 9363641,ramen;japanese
+,,,Handroll Project,,handrollproject.com,https://www.handrollproject.com/,,,San Francisco,1,info@handrollproject.com,,sushi
+,,,Barrio,,barriosf.com,https://www.barriosf.com/location/barrio-ghirardelli-square/,,,San Francisco,1,info@barriosf.com,+1 415 7412000,mexican
+,,,Hardware Coffee Co.,,hardwarecoffee.co,https://www.hardwarecoffee.co/,,,San Francisco,1,,,coffee_shop
+,,,Square Pie Guys,,squarepieguys.com,https://squarepieguys.com/,,,San Francisco,1,info@squarepieguys.com,+1 415 8902335,pizza
+,,,Flying Ninja,,flyingninjasf.com,https://www.flyingninjasf.com/,,,San Francisco,1,,+1 415 2926255,sushi
+,,,Venice Pizza,,venicesfpizza.com,https://venicesfpizza.com,,,San Francisco,1,,+1 415 333 5500,pizza
+,,,Reina's Restaurant,,reinasrestaurant.com,https://www.reinasrestaurant.com,,,San Francisco,1,,+1 415 585 7694,mexican;salvadoran
+,,,Fishmandu Sushi,,fishmandusushi.com,https://www.fishmandusushi.com/,,,San Francisco,1,fishmandusushi@gmail.com,+1 415 8008777,sushi
+,,,Mongol Cafe,,mongol.cafe,http://mongol.cafe/,,,San Francisco,1,,,mongolian
+,,,Los Hermanos Taqueria,,loshermanosonline.com,https://loshermanosonline.com/,,,San Francisco,1,,+1 415 474 0530,mexican;burger
+,,,Zushi Puzzle,,zushipuzzle.com,https://www.zushipuzzle.com/,,,San Francisco,1,,+1 415-931-9319,japanese
+,,,heist,,heistsf.com,https://www.heistsf.com/,,,San Francisco,1,,,breakfast;sandwich;burger
+,,,Golden Era Vegan Restaurant,,goldeneravegan.com,https://www.goldeneravegan.com/,,,San Francisco,1,,+1-415-487-8687,
+,,,Abe's Pizza,,abespizza.com,https://www.abespizza.com,,,San Francisco,1,,+14159826168,pizza
+,,,Boogaloos,,boogaloossf.com,http://www.boogaloossf.com,,,San Francisco,1,,+1-415-896-4611,diner
+,,,Clay Pot House,,claypothousesf.com,https://www.claypothousesf.com/,,,San Francisco,1,,+1-415-668-0838,chinese
+,,,Diamond,,diamondbeans.com,https://www.diamondbeans.com/,,,San Francisco,1,,+1-628-226-9139,coffee_shop
+,,,Koolah Cafe,,koolahcafe.com,https://www.koolahcafe.com/,,,San Francisco,1,info@koolahcafe.com,+1 415 3794366,coffee_shop;sandwich
+,,,Chambers,,chambers-sf.com,https://www.chambers-sf.com/,,,San Francisco,1,info@chambers-sf.com,+1 415 4965178,american
+,,,Spice of India,,spiceofindia.com,http://www.spiceofindia.com,,,San Francisco,1,,+1 415-658-7720,indian
+,,,Kimbap Heaven,,kimbapheaventogo.com,https://www.kimbapheaventogo.com/,,,San Francisco,1,,+1 415-500-3022,korean
+,,,Caffe Central,,caffecentral.com,https://www.caffecentral.com/,,,San Francisco,1,,,
+,,,Madam Zola's Fortune,,themidwaysf.com,https://themidwaysf.com/culinary/madam-zolas-fortune/,,,San Francisco,1,,+1 415 6290712,
+,,,Mr. East Kitchen,,mreastkitchen.com,https://www.mreastkitchen.com,,,San Francisco,1,,+1 415-658-7335,chinese;breakfast
+,,,Sushi GoGo,,sushigogo11.com,www.sushigogo11.com,,,San Francisco,1,,,sushi
+,,,Limoncello,,limoncellostogo.com,https://limoncellostogo.com,,,San Francisco,1,,+1-415-638-6361,italian
+,,,Hideaway Cafe,,hide-awaycafe.com,https://hide-awaycafe.com/,,,San Francisco,1,,+1 415 4566786,smoothie;açaí
+,,,Eight Tables,,eighttables.com,https://eighttables.com/,,,San Francisco,1,host@eighttables.com,+1 415 7888788,chinese
+,,,Spro,,sprocoffeelab.com,https://www.sprocoffeelab.com/,,,San Francisco,1,,,
+,,,Hinata,,hinatasf.com,https://www.hinatasf.com/,,,San Francisco,1,,,japanese
+,,,Grand Coffee Too,,grandcoffeesf.com,https://www.grandcoffeesf.com/,,,San Francisco,1,,,coffee_shop
+,,,Bobaville,,bobaville.com,https://www.bobaville.com/our-boba,,,San Francisco,1,,,bubble_tea
+,,,Sidewalk Café,,cheeseplus.com,https://cheeseplus.com/,,,San Francisco,1,,+1 415-921-2001,sandwich
+,,,Mini Potstickers,,minipotstickers.kwickmenu.com,https://minipotstickers.kwickmenu.com,,,San Francisco,1,,+1-415-742-4681,chinese
+,,,Dragoneats,,dragoneats.com,https://dragoneats.com,,,San Francisco,1,,+1-415-522-6689,vietnamese
+,,,Montesacro,,montesacro.com,https://montesacro.com/sanfrancisco,,,San Francisco,1,soma@montesacro.com,+1 415 795 3040,italian
+,,,iKU Sushi,,ikusushi.com,https://www.ikusushi.com/,,,San Francisco,1,contact.ikusushi@gmail.com,+1 628 226 9228,sushi;japanese
+,,,Sidewalk Juice,,sidewalkjuice.com,https://sidewalkjuice.com/locations/haight-st/,,,San Francisco,1,,,juice
+,,,Social Cafe,,socialcafesf.com,https://socialcafesf.com/,,,San Francisco,1,,,cuban;pastry;sandwich
+,,,Robin,,robinsanfrancisco.com,http://robinsanfrancisco.com/,,,San Francisco,1,,,japanese
+,,,Deja Vu Pizza & Pasta,,dejavupizzaandpasta.com,https://dejavupizzaandpasta.com/,,,San Francisco,1,,,pizza;pasta
+,,,Wildseed,,wildseedsf.com,https://www.wildseedsf.com,,,San Francisco,1,,+1 415-872-7350,
+,,,Flipper's Gourmet Burgers,,flippersgourmetburger.com,https://www.flippersgourmetburger.com/,,,San Francisco,1,,+1 415 529 2493,burger
+,,,Dragon Well,,dragonwell.com,https://www.dragonwell.com/,,,San Francisco,1,,+1-415-474-6888,chinese
+,,,Dong Baek,,dongbaeksf.com,http://www.dongbaeksf.com/,,,San Francisco,1,,+1 415-776-1898,korean
+,,,Panchitas,,panchitaspupuseria.com,https://www.panchitaspupuseria.com/,,,San Francisco,1,,+1-415-431-4232,salvadoran
+,,,Turn Café x Little Sweet,,little-sweet.square.site,https://little-sweet.square.site,,,San Francisco,1,info@little-sweet.com,+1-628-242-0310,bubble_tea
+,,,Sam's American Eatery,,samssf.com,https://samssf.com,,,San Francisco,1,,,american
+,,,Dumpling House,,dumplinghouse.us,http://www.dumplinghouse.us,,,San Francisco,1,,+1 415-829-2789,chinese
+,,,Chuck’s Takeaway,,chuckstakeaway.com,https://www.chuckstakeaway.com,,,San Francisco,1,,,vietnamese
+,,,JjamPpong,,maps.kim,https://maps.kim/jjamppong,,,San Francisco,1,,+1 415 347 7412,asian;korean;chinese;seafood
+,,,Muscle Maker Grill,,musclemakergrill.com,https://musclemakergrill.com,,,San Francisco,1,,+1-628-250-8578,
+,,,DESTAPAS,,destapas.com,https://destapas.com,,,San Francisco,1,info@destapas.com,+1 415-829-7045,
+,,,Base Camp,,basecampsf.com,https://basecampsf.com/,,,San Francisco,1,hello@basecampsf.com,+1-415-654-5349,asian
+,,,Namaste Indian Cuisine,,namasteindianbistro.com,https://namasteindianbistro.com,,,San Francisco,1,,+14157963640,indian;nepalese;curry
+,,,Osito,,ositosf.co,https://www.ositosf.co/,,,San Francisco,1,,+1 415-817-1585,american
+,,,Kin Khao,,kinkhao.com,https://www.kinkhao.com/,,,San Francisco,1,,+1-415-362-7456,thai
+,,,Tio Chilo's Grill,,tiochilos.com,https://www.tiochilos.com/,,,San Francisco,1,,+1 415-285-1382,mexican
+,,,Sake Bomb,,sakebombsf.com,https://www.sakebombsf.com/,,,San Francisco,1,,+1 415-824-2878,japanese
+,,,La Palma Mexicatessen,,lapalmasf.com,http://www.lapalmasf.com,,,San Francisco,1,,+1 415-647-1500,mexican
+,,,L’s Caffe,,ls-caffe.com,http://ls-caffe.com/,,,San Francisco,1,,,
+,,,Healthyish Republic,,healthyishrepublic.com,https://www.healthyishrepublic.com/,,,San Francisco,1,hello@healthyishrepublic.com,+1 415-601-2856,
+,,,Excelsior Coffee,,xlcrsf.com,https://www.xlcrsf.com/,,,San Francisco,1,,,
+,,,b Patisserie,,bpatisserie.com,https://www.bpatisserie.com/,,,San Francisco,1,,+1 415-440-1700,breakfast;cake;coffee_shop;french
+,,,Tea Hut,,teahut.us,https://teahut.us/,,,San Francisco,1,,,bubble_tea
+,,,Botanica,,botanicapanama.com,http://botanicapanama.com,,,San Francisco,1,,2701111,pizza;pasta
+,,,Udupi Palace,,udupipalacesanfranciscoca.com,https://udupipalacesanfranciscoca.com/,,,San Francisco,1,,+1-415-970-8000,indian
+,,,Domo,,domosf.com,http://domosf.com/index.htm,,,San Francisco,1,,+1-415-861-8887,sushi
+,,,Nepa Indian & Nepalese Cuisine,,nepaindiancusine.com,https://nepaindiancusine.com,,,San Francisco,1,,+1 415-829-3180,indian
+,,,Nizario's,,nizariosgeary.com,https://www.nizariosgeary.com/,,,San Francisco,1,,+1 415-752-7777,pizza
+,,,Bella Trattoria,,osteriabella.com,https://osteriabella.com/,,,San Francisco,1,,+1 415-221-0305,italian
+,,,Besharam,,besharamrestaurant.com,https://besharamrestaurant.com/,,,San Francisco,1,info@besharamsf.com,+1-415-580-7662,indian
+,,,Mr. T Cafe,,mrtcafesf.com,https://mrtcafesf.com/,,,San Francisco,1,,+1-415-769-5681,bubble_tea;tea
+,,,Nirvana Soul,,nirvanasoulcoffee.com,https://www.nirvanasoulcoffee.com/,,,San Francisco,1,,,coffee_shop
+,,,Peaches Patties,,qrcodes.pro,https://qrcodes.pro/4aqrMr#,,,San Francisco,1,,,jamaican
+,,,Colibri Mexican Bistro,,colibrimexicanbistro.com,https://www.colibrimexicanbistro.com/,,,San Francisco,1,,+1-415-678-5170,mexican
+,,,Fox and Lion Bread Company,,foxandlionbread.com,https://www.foxandlionbread.com/,,,San Francisco,1,info@foxandlionbread.com,+1 415 872 9789,
+,,,Big Fish House,,39miles.com,https://www.39miles.com/p/00338241,,,San Francisco,1,,,japanese
+,,,Smokin D’s BBQ SF,,smokindsbbqsf.com,https://www.smokindsbbqsf.com/,,,San Francisco,1,,+1-415-349-3491,barbecue
+,,,Wabi-Sabi SF,,wabisabisf.com,https://www.wabisabisf.com/,,,San Francisco,1,,,sushi
+,,,La Rana Dorada San Francisco,,laranadorada.com,https://www.laranadorada.com/,,,San Francisco,1,info@laranadorada.com,+507 391-8151,cervecería;pizza
+,,,Onde el Gringo,,ondeelgringobbq.com,https://ondeelgringobbq.com/,,,San Francisco,1,,+507 6545-6575,barbecue;american
+,,,We San Francisco - Fresh Market & Cafe,,wepanama.com,https://wepanama.com/,,,San Francisco,1,hola@wepanama.com,"+507 387-5506 (no WhatsApp), +507 6055-0737 (WhatsApp, para entregas a domicilio)",breakfast
+,,,Q's Sandwich Shop,,qssandwichshop.com,https://www.qssandwichshop.com,,,San Francisco,1,,+1-415-757-0112,sandwich
+,,,Café de Olla,,cafedeollasf.square.site,https://cafedeollasf.square.site/,,,San Francisco,1,,+1 415-870-5755,
+,,,Bay of Burma,,bayofburma.com,https://bayofburma.com/,,,San Francisco,1,,,
+,,,Hotpot Champ,,hotpotchamp.com,https://www.hotpotchamp.com/,,,San Francisco,1,,+1-415-400-4528,chinese;hotpot
+,,,Flippin' Burger,,eatatflippinburger.com,https://eatatflippinburger.com/,,,San Francisco,1,,+1-415-875-9933,burger;sandwich;fries;american
+,,,Boochmania,,boochmania.com,https://boochmania.com/,,,San Francisco,1,,,
+,,,Thai Curry,,thaicurrysf.com,https://www.thaicurrysf.com/,,,San Francisco,1,,+1 415-874-9929,thai
+,,,Marigold Cafe,,marigoldsf.com,https://www.marigoldsf.com/coffee-page,,,San Francisco,1,,+1 415-660-7933,coffee_shop
+,,,The Vault Steakhouse,,vaultsteakhouse.com,https://www.vaultsteakhouse.com/,,,San Francisco,1,,+1 415-508-4675,steak_house
+,,,Latin Steak House,,latinsteakhousesf.com,https://www.latinsteakhousesf.com/,,,San Francisco,1,,+1 415-874-9966,steak_house
+,,,Bento Peak,,bentopeak.com,https://bentopeak.com,,,San Francisco,1,,+1 415-592-8069,japanese
+,,,Pat's Cafe,,patscafesf.com,https://patscafesf.com/,,,San Francisco,1,patscafesf@gmail.com,+1 415-776-8735,american;breakfast
+,,,Hole in the Wall Pizza,,sfholewallpizza.com,https://sfholewallpizza.com/,,,San Francisco,1,,,pizza
+,,,Ollei,,qr.imenupro.com,https://qr.imenupro.com/1j0o-4,,,San Francisco,1,,+1-415-757-0721,korean
+,,,Chile Lindo,,chilelindo.com,https://chilelindo.com/,,,San Francisco,1,,,empanada;chilean
+,,,Cento Coffee Systeme D,,centocoffee.com,https://centocoffee.com,,,San Francisco,1,,,coffee_shop
+,,,Chouquet's,,chouquets.com,https://www.chouquets.com/,,,San Francisco,1,,,french
+,,,Pomegranate,,pomegranatebythebay.com,https://www.pomegranatebythebay.com,,,San Francisco,1,,,
+,,,Pasta Panino,,pastapanino.com,https://www.pastapanino.com/,,,San Francisco,1,,+1-415-829-3806,italian
+,,,Tosto Coffee,,tostocoffee.com,https://www.tostocoffee.com,,,San Francisco,1,,+507 381-9803,coffee_shop
+,,,Kokeshi Sushi Bar,,kokeshisushibar.com,https://kokeshisushibar.com,,,San Francisco,1,,+507 6850-2508,japanese
+,,,Magic Donuts & Coffee,,magicdonuts.com,https://www.magicdonuts.com/,,,San Francisco,1,,+1-628-221-0111,donut
+,,,La Connessa,,laconnessa.com,https://www.laconnessa.com/,,,San Francisco,1,,+1-628-221-0123,italian
+,,,Louie's Original,,louiesoriginal.com,https://www.louiesoriginal.com/,,,San Francisco,1,,+1-628-221-0221,burger;american
+,,,Dartealing Lounge,,dartealinglounge.com,https://www.dartealinglounge.com/,,,San Francisco,1,,+1-415-234-9920,teahouse
+,,,Manhu,,restaurantemanhu.com,https://restaurantemanhu.com,,,San Francisco,1,,+34 688624913,
+,,,The Plant,,theplantcafe.com,https://theplantcafe.com,,,San Francisco,1,,,
+,,,Cypress Grill,,tpc.com,https://tpc.com/hardingpark/dining/,,,San Francisco,1,,,american;burger;salad;sandwich;fries
+,,,Hot Dog Bill's,,hotdogbills.com,https://www.hotdogbills.com/,,,San Francisco,1,,,hot_dog
+,,,The Rotunda,,stores.neimanmarcus.com,https://stores.neimanmarcus.com/restaurants/San%20Francisco/CA/1012-R-1/The%20Rotunda?storeId=12%2FSF,,,San Francisco,1,,,
+,,,Villa Taverna,,villataverna.org,https://villataverna.org/,,,San Francisco,1,,,italian
+,,,Kitava Kitchen,,kitava.com,https://www.kitava.com,,,San Francisco,1,,+1-415-780-1661,
+,,,The Hungry Café,,thehungrycafe.com,https://thehungrycafe.com,,,San Francisco,1,,,
+,,,Loard’s Ice Cream,,loards.com,http://www.loards.com/,,,San Francisco,1,,,ice_cream;sandwich
+,,,Lando's Cafe,,landzcafe.net,http://landzcafe.net,,,San Francisco,1,landzcafe@gmail.com,09857748735,filipino
+,,,The Sarap Shop,,thesarapshop.com,https://www.thesarapshop.com/pages/hq,,,San Francisco,1,,+1 415 935 4785,filipino
+,,,Xebec,,xebec-sf.com,https://xebec-sf.com/,,,San Francisco,1,,+1 415-266-7798,mediterranean
+,,,Izzy & Wooks,,izzyandwooks.com,https://izzyandwooks.com/,,,San Francisco,1,,,asian
+,,,Foghorn Taproom,,foghorntaproom.com,https://www.foghorntaproom.com/,,,San Francisco,1,,,grill
+,,,Early to Rise,,earlytorisesf.com,https://www.earlytorisesf.com/,,,San Francisco,1,,+1 415-796-3360,breakfast
+,,,Nute's,,nutes-101067.square.site,https://nutes-101067.square.site/,,,San Francisco,1,nutesnoodle@gmail.com,+1 415 260 0192,japanese;noodles;ramen;thai
+,,,Osha Thai,,oshathaimontgomery.com,https://www.oshathaimontgomery.com/,,,San Francisco,1,,+1-415-426-1789,thai
+,,,The Soup,,thesoupsf.com,http://thesoupsf.com/,,,San Francisco,1,,+1-415-463-6099,chinese
+,,,Kevin's Noodle House,,kevinnoodlehouse.com,http://kevinnoodlehouse.com/,,,San Francisco,1,,+1-415-664-0469,vietnamese
+,,,Keeva,,keevasf.com,https://keevasf.com,,,San Francisco,1,,,indian
+,,,Andina,,andinasf.square.site,https://andinasf.square.site/,,,San Francisco,1,,,sandwich;venezuelan
+,,,Nightbird,,nightbirdrestaurant.com,https://www.nightbirdrestaurant.com/,,,San Francisco,1,,+1-415-829-7565,
+,,,Teawood Cafe,,teawoodcafe.com,https://www.teawoodcafe.com/,,,San Francisco,1,,+1-415-571-8268,chinese
+,,,Loveski Deli,,loveskideli.com,https://loveskideli.com,,,San Francisco,1,,,
+,,,Oodle Yunnan Rice Noodle,,oodlesf.square.site,https://oodlesf.square.site,,,San Francisco,1,,+1 415-571-8889,chinese
+,,,Petit Bistro,,decapolishotel.com,https://www.decapolishotel.com/dining/petit-bistro-bon-appetit,,,San Francisco,1,,,french
+,,,Long Bridge Pizza Company,,longbridgepizza.com,https://www.longbridgepizza.com/,,,San Francisco,1,,+1-415-829-8999,pizza
+,,,Maison Nico,,maisonnico.com,https://maisonnico.com/,,,San Francisco,1,,+1-415-359-1000,french;cafe;bakery;viennoiserie
+,,,Piccino Presidio,,piccinopresidio.com,https://www.piccinopresidio.com/,,,San Francisco,1,,,italian
+,,,Taco Primo,,tacoprimo.com,https://www.tacoprimo.com/thrive-city-at-chase-center,,,San Francisco,1,,,
+,,,Chalos,,chalossf.com,https://chalossf.com,,,San Francisco,1,,,empanada
+,,,La Fromagerie,,lafromageriesf.com,https://lafromageriesf.com,,,San Francisco,1,,+1 415-503-7678,
+,,,Jo Jo's Cafe,,jojoscafe-sf.com,https://www.jojoscafe-sf.com/,,,San Francisco,1,,,chinese;vietnamese
+,,,Apna Chulha,,apnachulhasf.com,https://www.apnachulhasf.com/,,,San Francisco,1,,+1-415-400-4774,indian
+,,,Leo's Tacos Truck,,leostacostruck.com,https://www.leostacostruck.com,,,San Francisco,1,,,mexican
+,,,La Méditerranée,,lamednoe.com,https://lamednoe.com,,,San Francisco,1,,,mediterranean
+,,,Ikon Coffee,,ikoncoffee.com,https://www.ikoncoffee.com/,,,San Francisco,1,,,coffee_shop
+,,,Valencia Pizza & Pasta,,valenciapizzapasta.com,https://www.valenciapizzapasta.com/,,,San Francisco,1,,+1 415-642-1882,pizza
+,,,Mission Picnic,,missionpicnic.com,https://www.missionpicnic.com/,,,San Francisco,1,,+1 415 800 2018,sandwich
+,,,Rusty Ladle,,rustyladle.com,https://rustyladle.com/,,,San Francisco,1,,+1-415-205-0860,
+,,,Mumu Hot Pot,,mumuhotpot.com,http://www.mumuhotpot.com/,,,San Francisco,1,,+1 415 466 6748,asian;hot_pot
+,,,Progeny Coffee,,progenycoffee.com,https://progenycoffee.com,,,San Francisco,1,,,coffee_shop
+,,,Venga Empanadas,,vengaempanadas.com,http://www.vengaempanadas.com/,,,San Francisco,1,,,
+,,,Martin De Porres House of Hospitality,,martindeporres.org,https://martindeporres.org/,,,San Francisco,1,,,
+,,,Café Lavanda,,glavanda.com,https://glavanda.com/cafelavanda,,,San Francisco,1,,+50765436100,brunch
+,,,Jalebi Street,,jalebi-street.square.street,https://jalebi-street.square.street,,,San Francisco,1,,+1-408-504-5183,indian
+,,,Mission Blue,,missionbluesf.com,https://missionbluesf.com/,,,San Francisco,1,,+1-415-508-7416,
+,,,Nameless Tea & Coffee,,namelessteasf.com,https://www.namelessteasf.com/,,,San Francisco,1,,+1-415-926-0166,bubble_tea
+,,,Sunset Commons,,sunsetcommons.store,https://sunsetcommons.store,,,San Francisco,1,,+1 415-881-0160,coffee_shop
+,,,Brew Cha,,brewchasf.com,https://www.brewchasf.com/,,,San Francisco,1,,,bubble_tea
+,,,Billingsgate,,billingsgatesf.com,https://www.billingsgatesf.com/,,,San Francisco,1,,+1-415-590-3001,fish
+,,,Outta Sight Pizza II,,thatsouttasight.com,https://www.thatsouttasight.com/,,,San Francisco,1,,+1-415-363-9775,pizza
+,,,Lai Hong Lounge,,laihonglounge.com,https://www.laihonglounge.com/,,,San Francisco,1,laihonglounge1416@gmail.com,+1 415-397-2290,chinese
+,,,Chacho Sushi,,chachosushi.com,https://www.chachosushi.com/,,,San Francisco,1,chachosushi@gmail.com,+1-415-349-4406,sushi
+,,,Troya Mediterranean Kitchen,,troyasf.com,https://www.troyasf.com/home,,,San Francisco,1,,,mediterranean
+,,,Bageletto,,bageletto.com,https://bageletto.com,,,San Francisco,1,,+1-415-869-8811,bagel
+,,,Tiya,,tiyasf.com,https://tiyasf.com,,,San Francisco,1,hello@tiyasf.com,+1-415-400-8500,indian
+,,,Media Cancha Restaurante,,mediacancharestaurante.com,https://mediacancharestaurante.com/,,,San Francisco,1,,+1-415-347-7247,salvadoran;mexican
+,,,Casa de la Condesa,,casadelacondesa.com,https://www.casadelacondesa.com,,,San Francisco,1,,+1-415-829-3300,mexican
+,,,El Mansour Restaurant,,elmansour.com,https://www.elmansour.com/,,,San Francisco,1,eat@elmansour.com,+1 415 849-7898,moroccan
+,,,Cocina Mamá Cholita,,mamacholita.com,https://www.mamacholita.com,,,San Francisco,1,CocinaMamaCholita@gmail.com,+1-415-874-9720,mexican
+,,,California Kahve,,californiakahve.com,https://www.californiakahve.com/,,,San Francisco,1,californiakahve@gmail.com,+1-415-254-5388,coffee_shop
+,,,Ample Vitals,,amplevitals.com,https://amplevitals.com,,,San Francisco,1,,,juice
+,,,Curry Hyuga,,curryhyuga.com,https://curryhyuga.com/,,,San Francisco,1,,,japanese;curry
+,,,The Food Pavillion,,thefoodpavilionsf.org,https://www.thefoodpavilionsf.org/,,,San Francisco,1,,,
+,,,Breakthrough Sushi,,breakthroughsushi.com,https://www.breakthroughsushi.com/,,,San Francisco,1,,+1-415-373-1023,sushi
+,,,LeQuy,,pholequy.com,https://pholequy.com/,,,San Francisco,1,,+1-415-829-3442,vietnamese
+,,,Q Specialty Coffee,,qspecialtycoffee.com,https://www.qspecialtycoffee.com/,,,San Francisco,1,,+14157570536,breakfast;coffee_shop;crepe;sandwich;tea
+,,,Doppio Cafe,,doppiosf.com,https://doppiosf.com/,,,San Francisco,1,,+16288677985,
+,,,One Waan,,onewaansf.com,https://www.onewaansf.com/,,,San Francisco,1,,+1-415-586-6742,thai
+,,,Itria,,itriasf.com,https://www.itriasf.com/,,,San Francisco,1,,,italian
+,,,Roosters,,roostersperu.com,https://roostersperu.com/,,,San Francisco,1,,,peruvian;chicken
+,,,Chef's Table,,ccsf.edu,https://www.ccsf.edu/academics/schools/business-fashion-hospitality/culinary-arts-and-hospitality-studies-department/whats-cooking,,,San Francisco,1,,+1-415-239-3855,
+,,,El Jacal Mexican Grill,,eljacal-mexicangrill.com,https://eljacal-mexicangrill.com,,,San Francisco,1,eljacalmexgrill@gmail.com,+1-415-374-7379,mexican
+,,,Maillards Smash Burgers,,maillardssf.com,https://www.maillardssf.com,,,San Francisco,1,,,burger;ice_cream
+,,,EL BUEN SABOR,,restauranteelbuensabor.gmail.com,restauranteelbuensabor.gmail.com,,,San Francisco,1,,0981411390,fine_dining;western
+,,,House of Dim Sum,,whadaphosf.com,https://www.whadaphosf.com/,,,San Francisco,1,,,asian
+,,,Zhengxin Chicken Steak,,zhengxinca.com,https://zhengxinca.com/,,,San Francisco,1,,+1-415-829-3294,chicken
+,,,Al Carajo,,alcarajosf.com,https://alcarajosf.com/,,,San Francisco,1,,,mexican
+,,,Serrano's Pizza,,serranospizza.com,https://www.serranospizza.com,,,San Francisco,1,,+1-415-695-1615,pizza
+,,,Golden Goat Coffee,,goldengoatcoffee.com,https://www.goldengoatcoffee.com/,,,San Francisco,1,,,coffee_shop
+,,,Heung Yuen,,heungyuen.com,http://www.heungyuen.com/,,,San Francisco,1,,+1 415-648-2666,chinese
+,,,Coffee Wafflee,,coffeewafflee.com,https://www.coffeewafflee.com/,,,San Francisco,1,,,coffee_shop
+,,,Luisa's Ristorante and Wine Bar,,italianrestaurantsanfrancisco.com,https://italianrestaurantsanfrancisco.com/,,,San Francisco,1,,+1 415-800-7544,italian
+,,,Chaat Diner,,chaatdinersf.com,https://www.chaatdinersf.com/,,,San Francisco,1,,+1-415-947-7434,indian
+,,,Frenchie,,frenchiewinebar.com,https://frenchiewinebar.com/,,,San Francisco,1,,+1 415-793-5897,
+,,,Aroi Thai,,aroisf.com,https://www.aroisf.com/,,,San Francisco,1,,+1 415-655-9696,thai
+,,,Yummy Pizza,,yummypizzatwo.com,https://www.yummypizzatwo.com/,,,San Francisco,1,,+1 415-500-4244,pizza
+,,,Stonemill Matcha,,stonemillmatcha-us.com,https://www.stonemillmatcha-us.com/,,,San Francisco,1,,+1 415-796-3876,tea
+,,,Curry Up Now,,curryupnow.com,https://www.curryupnow.com/,,,San Francisco,1,,+1-800-536-0000,indian
+,,,Cochinita,,cochinitasf.com,https://cochinitasf.com/food-truck,,,San Francisco,1,,,mexican
+,,,Maria Isabel,,mariaisabelsf.com,https://www.mariaisabelsf.com/,,,San Francisco,1,,+1-415-275-0075,mexican
+,,,Sam's Panini,,samspanini.com,https://samspanini.com/,,,San Francisco,1,,,sandwich;mediterranean
+,,,Four Chairs,,fourchairssf.com,https://www.fourchairssf.com/,,,San Francisco,1,,+1 415-400-4788,brunch
+,,,El Burger,,elburgersf.com,https://www.elburgersf.com/,,,San Francisco,1,,,burger
+,,,Restaurante Guatemalteco Ebenezer,,restauranteguatemaltecoebenezerca.com,https://restauranteguatemaltecoebenezerca.com/,,,San Francisco,1,,+1 415-915-6426,guatemalan
+,,,Jasmine Tea House,,jasmineteatogo.com,https://jasmineteatogo.com/,,,San Francisco,1,,+1 415-826-6288,
+,,,La Cigale,,la-cigale-sf.com,https://www.la-cigale-sf.com/,,,San Francisco,1,,,french
+,,,Las Catrachitas Restaurant 504,,lascatrachitas.com,https://www.lascatrachitas.com/,,,San Francisco,1,,+1 628-201-4156,honduran
+,,,Waterfall Cevicheria,,doloreswaterfall.com,https://doloreswaterfall.com/,,,San Francisco,1,,+1-415-658-7134,mexican
+,,,Saru Handroll Bar,,saruhandroll.com,https://saruhandroll.com/,,,San Francisco,1,info@saruhandroll.com,+1-415-801-0348,sushi;japanese
+,,,Falasteen,,falasteen-sf.com,https://falasteen-sf.com/,,,San Francisco,1,,+1-415-347-7796,palestinian
+,,,Memento SF,,mementosf.com,https://mementosf.com/,,,San Francisco,1,,+1-415-829-3099,american
+,,,PPQ Dungeness Island,,ppqsf11.con,ppqsf11.con,,,San Francisco,1,,+1-415-386-8266,
+,,,Spicy & Cloud Restaurant,,spicycloudrestaurant.com,https://www.spicycloudrestaurant.com/,,,San Francisco,1,,+14153986883,chinese
+,,,Mountain Boba,,mountainboba.com,https://mountainboba.com/,,,San Francisco,1,,+1-415-745-5986,bubble_tea
+,,,Arsicault Bakery,,arsicault-bakery.com,https://arsicault-bakery.com/locations/,,,San Francisco,1,,+1-415-374-7310,
+,,,Texas de Brazil,,texasdebrazilpty.com,https://texasdebrazilpty.com/,,,San Francisco,1,,+507 6202-2520,brazilian;steak_house
+,,,Stizzoli,,linktr.ee,https://linktr.ee/casastizzoli,,,San Francisco,1,,+507 310-2402,italian
+,,,Athanasiou,,athanasioupastry.com.pa,https://athanasioupastry.com.pa/,,,San Francisco,1,pacific@athanasioupty.com,+507 6038-7739,
+,,,Paper Son at Soon and Soon,,papersoncoffee.com,https://papersoncoffee.com,,,San Francisco,1,papersoncoffee@gmail.com,+1-415-857-9688,
+,,,Suvlas,,suvlas.com,https://www.suvlas.com/,,,San Francisco,1,,,mediterranean;greek
+,,,Ajisen Ramen,,ajisenramenpanama.com,https://ajisenramenpanama.com/,,,San Francisco,1,,+507 6846-1786,ramen
+,,,Kiwa Kitchen,,kiwasf.com,https://www.kiwasf.com/,,,San Francisco,1,,,japanese
+,,,Seafood Station,,seafoodstationsf.com,https://www.seafoodstationsf.com/,,,San Francisco,1,seafoodstationsf@gmail.com,+1-415-655-3245,seafood
+,,,Ghien Banh Mi,,ghienbanhmisf.com,https://www.ghienbanhmisf.com/,,,San Francisco,1,,+1-415-702-6013,sandwich;vietnamese
+,,,Oishinbo Sushi,,oishinbosushi.menu11.com,https://oishinbosushi.menu11.com/,,,San Francisco,1,,,sushi
+,,,Equator,,equatorcoffees.com,https://www.equatorcoffees.com/blogs/cafes/fort-mason,,,San Francisco,1,,+1 415 7201461,coffee_shop
+,,,Round House Café,,presidio.gov,https://presidio.gov/places/round-house-cafe,,,San Francisco,1,,+1-415-603-0366,sandwich
+,,,Miller & Lux Provisions,,millerandluxrestaurant.com,https://millerandluxrestaurant.com/pages/provisions,,,San Francisco,1,,,
+,,,Red's Java House,,redsjavahouse.com,https://www.redsjavahouse.com/,,,San Francisco,1,,,burger
+,,,DNA Pizza,,dnapizza.com,https://www.dnapizza.com/,,,San Francisco,1,,+1 415 6260166,pizza
+,,,Del Popolo,,delpopolosf.com,https://delpopolosf.com,,,San Francisco,1,,+1 415 5897940,pizza
+,,,Cafe Tiramisu,,tiramisusf.com,https://tiramisusf.com/,,,San Francisco,1,info@tiramisusf.com,+1 415 4217044,italian
+,,,Rintaro,,izakayarintaro.com,https://izakayarintaro.com/,,,San Francisco,1,,,japanese
+,,,54 Mint,,54mint.com,https://www.54mint.com/,,,San Francisco,1,,,italian
+,,,Wolfe's Lunch,,yelp.com,https://www.yelp.com/biz/wolfes-lunch-san-francisco,,,San Francisco,1,,+1-415-621-3684,american;japanese
+,,,Split,,spliteats.com,https://www.spliteats.com/,,,San Francisco,1,,+1-415-296-8009,american
+,,,Saint Frank,,saintfrankcoffee.com,https://www.saintfrankcoffee.com/,,,San Francisco,1,,+1 415-881-8062,coffee_shop
+,,,Mozzarella di Bufala,,dibufala.com,https://dibufala.com/,,,San Francisco,1,,+1-415-661-8900,italian;brazilian;pizza
+,,,Proposition Chicken,,propositionchicken.com,https://www.propositionchicken.com,,,San Francisco,1,,+1 415-329-5111,barbecue;wings;chicken
+,,,Taksim,,taksimsf.com,https://www.taksimsf.com/,,,San Francisco,1,,+1 415 757 0989,mediterranean
+,,,Letssweet Kitchen,,letssweetkitchen.com,https://www.letssweetkitchen.com,,,San Francisco,1,,,chinese
+,,,Agrodolce Provisions,,agrodolcesf.com,https://agrodolcesf.com/,,,San Francisco,1,,,italian
+,,,Cioppino's,,cioppinosf.com,https://www.cioppinosf.com,,,San Francisco,1,,+1 415 7759311,seafood
+,,,Double Decker,,doubledeckerssf.square.site,https://doubledeckerssf.square.site/,,,San Francisco,1,,+1 415-552-8042,burger
+,,,707 Sutter,,707suttersf.com,https://www.707suttersf.com/,,,San Francisco,1,707sutter@gmail.com,+1 415 3467979,korean
+,,,AK Subs,,aksubs.net,https://www.aksubs.net/,,,San Francisco,1,,+1 415-241-9600,burger
+,,,Akari Japanese Bistro,,akari-japanese.com,https://www.akari-japanese.com/,,,San Francisco,1,,,japanese
+,,,1428 Haight,,1428haight.com,https://1428haight.com/,,,San Francisco,1,,+1 415-864-8484,american
+,,,Brenda's French Soul Food,,frenchsoulfood.com,https://www.frenchsoulfood.com,,,San Francisco,1,,+1 415-345-8100,southern;american
+,,,Atlas Cafe,,atlascafe.net,https://www.atlascafe.net/,,,San Francisco,1,,+1-415-648-1047,coffee_shop
+,,,Zuni Café,,zunicafe.com,https://zunicafe.com/,,,San Francisco,1,,+1 415-552-2522,
+,,,Tower Burger,,towerburgersf.com,http://www.towerburgersf.com/,,,San Francisco,1,,+1-415-504-6340,burger
+,,,House of Prime Rib,,houseofprimerib.net,https://www.houseofprimerib.net/,,,San Francisco,1,houseofprimerib@aol.com,+1 415 8854605;+1 415 8854606,steak_house
+,,,Señor Sisig,,senorsisig.com,https://www.senorsisig.com/,,,San Francisco,1,,+1 855 7474455,filipino
+,,,Newkirk's,,newkirkssf.com,https://www.newkirkssf.com/,,,San Francisco,1,,+1-415-962-7695,sandwich;burger;cheesesteak;salad;soup
+,,,Liholiho Yacht Club,,lycsf.com,https://lycsf.com/,,,San Francisco,1,aloha@lycsf.com,,hawaiian
+,,,Mandalay,,mandalaysf.com,https://www.mandalaysf.com/,,,San Francisco,1,,+1 415-386-3895,burmese
+,,,Ramenwell,,ramenwell.com,https://www.ramenwell.com/,,,San Francisco,1,ramenwell@gmail.com,+1 415 5897680,japanese;ramen
+,,,Penny Roma,,pennyroma.com,https://pennyroma.com/,,,San Francisco,1,,,
+,,,Nopa,,nopasf.com,https://www.nopasf.com,,,San Francisco,1,,+1 415-864-8643,american
+,,,Brenda's Meat & Three,,brendasmeatandthree.com,https://brendasmeatandthree.com/,,,San Francisco,1,,+1 415-926-8657,southern;comfort;american
+,,,Copra,,coprarestaurant.com,https://coprarestaurant.com,,,San Francisco,1,,+1-415-873-0795,indian
+,,,Mangrove,,mangrovekitchensf.com,https://mangrovekitchensf.com/,,,San Francisco,1,,+1-415-552-6881,thai
+,,,Mission Rock Resort,,missionrockresort.com,https://www.missionrockresort.com,,,San Francisco,1,,+1-415-701-7625,seafood
+,,,Tartine,,tartinebakery.com,https://tartinebakery.com/san-francisco/inner-sunset,,,San Francisco,1,,+1-415-742-5005,
+,,,San Tung,,santungsf.com,https://www.santungsf.com,,,San Francisco,1,,,chinese
+,,,Balboa Cafe,,balboacafesf.com,https://www.balboacafesf.com/,,,San Francisco,1,,,
+,,,Viva Goa,,vivagoaindiancusine.com,https://vivagoaindiancusine.com,,,San Francisco,1,,+1-415-440-2600,indian
+,,,Indigo,,indigoinsf.com,https://www.indigoinsf.com/,,,San Francisco,1,,,american
+,,,Spruce,,sprucesf.com,https://www.sprucesf.com/,,,San Francisco,1,,,american;californian;wine_bar
+,,,Chapeau!,,chapeausf.com,https://www.chapeausf.com/,,,San Francisco,1,,+1-415-387-0408,french
+,,,The Fold,,thefoldsf.com,https://www.thefoldsf.com/,,,San Francisco,1,,,coffee_shop
+,,,Pho Huynh Hiep 2 - Kevin's Noodle House,,kevinsnoodlehouse.com,https://www.kevinsnoodlehouse.com,,,San Francisco,1,,+1 415-664-0469,vietnamese
+,,,Sheng Kee Bakery,,shengkee.com,https://www.shengkee.com,,,San Francisco,1,,+1-415-564-4800,
+,,,Fiery Hot Pot and Grill,,fierysf.com,https://www.fierysf.com/,,,San Francisco,1,,+1-628-280-1776,chinese
+,,,Beep's Burgers,,beepsburgers.com,https://www.beepsburgers.com/,,,San Francisco,1,,+1-415-584-2650,burger
+,,,Szchuan Tasty,,sichuantasty.com,https://www.sichuantasty.com/,,,San Francisco,1,,,chinese
+,,,K-Elements BBQ,,kelementsbbq.com,https://www.kelementsbbq.com/,,,San Francisco,1,,+1 415 780 1629,korean;barbecue
+,,,Hakka Restaurant,,hakkasf.com,http://www.hakkasf.com/,,,San Francisco,1,,,chinese
+,,,Iggy's Place,,cassavasf.com,http://www.cassavasf.com/#home-hero,,,San Francisco,1,,,american
+,,,The Old Clam House,,theoldclamhouse.com,https://theoldclamhouse.com/,,,San Francisco,1,,+1-415-826-4880,seafood;pasta
+,,,Sunday Gather,,thesunday.family,https://thesunday.family,,,San Francisco,1,,,hawaiian
+,,,Scoma's,,scomas.com,https://www.scomas.com,,,San Francisco,1,,+1 415 7714383,seafood
+,,,Capurro's,,capurros.com,https://capurros.com/,,,San Francisco,1,,+1 415-771-9371,seafood;pasta
+,,,Harris',,harrisrestaurant.com,https://www.harrisrestaurant.com/,,,San Francisco,1,,,steak_house
+,,,Cafe Alma,,cafealmasf.com,https://www.cafealmasf.com,,,San Francisco,1,,+1-415-336-3286,
+,,,Grubstake,,sfgrubstake.com,https://sfgrubstake.com/,,,San Francisco,1,,+1 415 673 8268,burger
+,,,Oasis - pizzeria & event venue,,treasureislandevent.com,treasureislandevent.com,,,San Francisco,1,,+1-415-765-1900,pizza
+,,,Piazza Pellegrini,,piazzapellegrini.com,https://www.piazzapellegrini.com,,,San Francisco,1,piazzapellegrini@att.net,+1-415-397-7355,italian
+,,,Wayfare Tavern,,wayfaretavern.com,https://www.wayfaretavern.com/,,,San Francisco,1,,+1 415 772 9060,
+,,,Le Central,,lecentralbistro.com,https://lecentralbistro.com/,,,San Francisco,1,,+1-415-391-2233,french
+,,,Kahnfections,,kahnfections.com,https://kahnfections.com/,,,San Francisco,1,,,breakfast;coffee_shop
+,,,Lavash,,lavashsf.com,https://www.lavashsf.com/,,,San Francisco,1,,,persian
+,,,Niko's Cafe,,nikoscafe.com,https://nikoscafe.com/,,,San Francisco,1,,,
+,,,Taulú,,talulu.com.pa,www.talulu.com.pa,,,San Francisco,1,,507 304 3629,
+,,,Taqueria Cazadores,,taqueriacazadores.net,http://taqueriacazadores.net/,,,San Francisco,1,,+1 415 503 0340,mexican
+,,,San Ho Won,,sanhowon.com,https://www.sanhowon.com/,,,San Francisco,1,hello@sanhowon.com,+1 415-868-4479,korean
+,,,Atwater Tavern,,atwatertavern.com,https://www.atwatertavern.com/,,,San Francisco,1,,+1-415-512-7153,burger;american
+,,,Kushi Tsuru,,kushitsuru.com,https://www.kushitsuru.com/,,,San Francisco,1,kushitsuru16@gmail.com,+1 415 9229902,japanese;ramen;sushi
+,,,Oma San Francisco Station,,omasfstation.com,https://omasfstation.com/,,,San Francisco,1,contact@omasfstation.com,,japanese
+,,,Ramen Hiroshi,,ramenhiroshi.com,http://ramenhiroshi.com/san-francisco,,,San Francisco,1,,+1 415-997-0997,ramen;japanese
+,,,An Sushi,,sushiansf.com,https://sushiansf.com/,,,San Francisco,1,info@sushiansf.com,+1 415 2507276,japanese
+,,,Screen Savor,,screensavor.com,https://screensavor.com/,,,San Francisco,1,,,coffee_shop;bubble_tea
+,,,SaSa Japanese Restaurant,,sasasf.com,https://www.sasasf.com/,,,San Francisco,1,,+1 628 6006945,japanese
+,,,Tazza D’ Amore,,tazzadamorecafe.com,https://www.tazzadamorecafe.com/,,,San Francisco,1,,+1-415-344-0098,coffee_shop;pizza
+,,,Cholita Linda,,cholitalinda.com,https://cholitalinda.com/,,,San Francisco,1,info@cholitalinda.com,,latin_american
+,,,Imperial Tea Court,,imperialtea.com,https://www.imperialtea.com/,,,San Francisco,1,,+1 415 5449830,tea
+,,,Gott's Roadside,,gotts.com,https://www.gotts.com/location/sfferrybuilding,,,San Francisco,1,,+1 415-318-3423,american
+,,,Tycoon Kitchen,,tycoonkitchen.com,https://www.tycoonkitchen.com/,,,San Francisco,1,,,thai;sandwich
+,,,Che Fico Pizzeria,,cheficopizzeria.com,https://www.cheficopizzeria.com/,,,San Francisco,1,,,pizza
+,,,Bar Sprezzatura,,barsprezzatura.com,https://www.barsprezzatura.com/,,,San Francisco,1,,,italian
+,,,Hillstone,,hillstonerestaurant.com,https://www.hillstonerestaurant.com/,,,San Francisco,1,,,american
+,,,Delizzia Pizzeria,,delizzia-pizzeria.com,https://delizzia-pizzeria.com,,,San Francisco,1,,0998758768,pizza;italian

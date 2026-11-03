@@ -1,0 +1,201 @@
+﻿company,website,domain,city,state,employees,apollo_locations,pos_vendor,pos_confidence,pos_evidence,phone,outcome
+Proper Food,http://www.properfood.com,properfood.com,San Francisco,California,86,18,,,,'+1 415-992-6781,"reachable, no POS on the page"
+El Carajo Tapas and Wines,http://www.el-carajo.com,el-carajo.com,Miami,Florida,42,1,,,,'+1 305-856-2424,"reachable, no POS on the page"
+Bens Kosher Deli,http://www.bensdeli.net,bensdeli.net,New York,New York,24,7,,,,'+1 516-933-8400,"reachable, no POS on the page"
+"Rao's Specialty Foods, Inc.",http://www.raos.com,raos.com,New York,New York,26,1,,,,'+1 800-466-3623,"reachable, no POS on the page"
+Cluck-UChicken,http://www.cluckuchicken.com,cluckuchicken.com,Laurel,Maryland,22,10,,,,'+1 301-604-2535,"reachable, no POS on the page"
+Gino's Pizza & Spaghetti House,http://www.ginospizza.com,ginospizza.com,New York,New York,37,13,,,,'+1 304-722-3511,unreachable
+Riscky's BBQ,http://www.risckys.com,risckys.com,Fort Worth,Texas,64,9,,,,'+1 817-877-3306,"reachable, no POS on the page"
+DALLAS,http://www.smoothiefactorykitchen.com,smoothiefactorykitchen.com,Dallas,Texas,48,14,,,,'+1 214-302-5979,"reachable, no POS on the page"
+JCI by James Coney Island,http://www.jamesconeyisland.com,jamesconeyisland.com,Houston,Texas,53,17,,,,'+1 713-932-1500,"reachable, no POS on the page"
+"M&M Custard, LLC dba Freddy's Frozen Custard & Steakburgers",http://www.scoopingsmiles.com,scoopingsmiles.com,Overland Park,Kansas,60,31,,,,'+1 913-515-6626,"reachable, no POS on the page"
+Sansai Japanese Grill,http://www.sansaigrill.com,sansaigrill.com,Torrance,California,35,3,,,,'+1 310-643-5961,unreachable
+Chi'Lantro,http://www.chilantrobbq.com,chilantrobbq.com,Austin,Texas,64,3,Toast,high,"3624 item-level-1""><a href=""https://www.toasttab.com/chilantro-south-sho",'+1 512-800-9098,pos found
+Straw Hat Pizza,http://www.strawhatpizza.com,strawhatpizza.com,San Ramon,California,99,23,,,,'+1 661-412-7524,"reachable, no POS on the page"
+Gambinos Pizza,http://www.gambinospizza.com,gambinospizza.com,Monett,Missouri,64,15,,,,'+1 913-367-4100,"reachable, no POS on the page"
+Poke Me,http://www.pokemeusa.com,pokemeusa.com,Los Angeles,California,27,3,DoorDash,low,"item--external""> <a href=""https://order.online/online-ordering/bus",,pos found
+Sierra Cafe,http://www.sienacafe.net,sienacafe.net,Irving,Texas,26,1,,,,,unreachable
+avo,http://www.orderavo.com,orderavo.com,New York,New York,42,5,Incentivio,low,"""> <a href=""https://order.incentivio.com/c/avocaderia/giftca",'+1 347-596-6967,pos found
+Resident Hospitality,http://www.meetresident.com,meetresident.com,New York,New York,88,23,,,,'+1 203-273-1688,"reachable, no POS on the page"
+Donut Bar,http://www.donutbar.com,donutbar.com,San Diego,California,28,3,,,,'+1 619-255-6360,unreachable
+Sumo Sushi,http://www.sumosushiphiladelphia.com,sumosushiphiladelphia.com,Camarillo,California,56,1,,,,'+1 215-985-1115,unreachable
+Hideout,http://www.findhideout.com,findhideout.com,Los Angeles,California,50,1,ChowNow,low,&quot;href&quot;: &quot;https://direct.chownow.com/order/18671/locatio,'+1 323-836-9639,pos found
+ALife Hospitality Group,http://www.bungalowdining.com,bungalowdining.com,Houston,Texas,66,15,,,,,"reachable, no POS on the page"
+Deep Purpl - Acai Bowls,http://www.deeppurplchicago.com,deeppurplchicago.com,Chicago,Illinois,36,12,,,,'+1 312-999-7695,unreachable
+Impasta,http://www.impastacompany.com,impastacompany.com,Beverly Hills,California,24,1,,,,'+1 310-726-3232,unreachable
+Dairi-O,http://www.dairio.com,dairio.com,Winston-Salem,North Carolina,93,13,Olo,low,"wp-element-button"" href=""https://dairio.olo.com/"">ORDER ONLINE NOW<",'+1 336-448-5314,pos found
+ZIKI,http://www.ziki.kitchen,ziki.kitchen,Austin,Texas,33,5,,,,'+1 845-741-8359,unreachable
+Colette,http://www.colette.world,colette.world,New York,New York,58,1,,,,'+1 212-891-2721,"reachable, no POS on the page"
+Crave Kitchens,http://www.cravekitchens.com,cravekitchens.com,Austin,Texas,33,2,,,,'+1 817-480-1675,unreachable
+Mudslinger's Coffee,http://www.projectpollo.com,projectpollo.com,San Antonio,Texas,22,4,,,,'+1 210-742-4461,unreachable
+SLP Holdings LLC,http://www.slpholdings.com,slpholdings.com,Houston,Texas,50,21,,,,'+1 713-266-3481,"reachable, no POS on the page"
+FUEL JUICE BARS LIMITED,http://www.fueljuicebars.com,fueljuicebars.com,Sugar Land,Texas,55,23,,,,'+44 146 323 9175,"reachable, no POS on the page"
+The Manner,http://www.themanner.com,themanner.com,New York,New York,29,1,,,,'+1 929-526-3330,"reachable, no POS on the page"
+Santouka Ramen,http://www.santouka.co.jp,santouka.co.jp,Seattle,Washington,71,11,,,,'+1 714-434-1101,"reachable, no POS on the page"
+Planet Wings,http://www.planetwings.com,planetwings.com,Newburgh,New York,50,15,Toast,high,"mary"" > <a href=""https://order.toasttab.com/online/planet-wings",'+1 845-346-0060,pos found
+Pure Green Franchise,http://www.puregreenfranchise.com,puregreenfranchise.com,Sunrise,Florida,50,1,,,,'+1 614-610-9898,"reachable, no POS on the page"
+Super Mex,http://www.supermex.com,supermex.com,Cypress,California,59,13,,,,'+1 562-436-4728,"reachable, no POS on the page"
+TARRANT,http://www.ehsandwich.com,ehsandwich.com,Dallas,Texas,22,3,BentoBox,low,East Hampton Sandwich Co.</title> <!-- Powered by BentoBox http://getbento.com,'+1 214-363-2888,pos found
+Cornerstone Restaurant Group,http://www.cornerstonerestaurants.com,cornerstonerestaurants.com,Chicago,Illinois,94,14,,,,'+1 312-455-8626,"reachable, no POS on the page"
+El Pato Mexican Food,http://www.elpatomexicanfood.com,elpatomexicanfood.com,Brownsville,Texas,76,13,,,,'+1 956-428-6224,"reachable, no POS on the page"
+Boston’s Pizza Restaurant and Sports Bar – Franchising – United States,http://www.ownabostons.com,ownabostons.com,Dallas,Texas,30,21,,,,'+1 972-484-9022,"reachable, no POS on the page"
+The Verant Group,http://www.verantgroup.com,verantgroup.com,San Diego,California,45,7,,,,'+1 619-276-6700,"reachable, no POS on the page"
+Munchery,http://www.munchery.com,munchery.com,San Francisco,California,65,4,,,,'+1 888-458-5376,unreachable
+"Fresco Foods, Inc.",http://www.eatfrescofoods.com,eatfrescofoods.com,Tampa,Florida,35,1,,,,'+1 844-837-3726,"reachable, no POS on the page"
+Rosewood Bar & Grill,http://www.rosewoodbarandgrill.com,rosewoodbarandgrill.com,Lodi,California,24,1,,,,'+1 209-369-0470,"reachable, no POS on the page"
+Forever Yogurt,http://www.primelenox.com,primelenox.com,Chicago,Illinois,38,14,,,,'+1 312-878-7597,"reachable, no POS on the page"
+Mama Fu's Asian House,,,Austin,Texas,92,20,,,,'+1 512-637-6773,no website
+Country Waffles,http://www.countrywaffles.com,countrywaffles.com,Pleasanton,California,51,16,,,,'+1 925-779-0134,"reachable, no POS on the page"
+Almanac,http://www.almanacbeer.com,almanacbeer.com,Alameda,California,26,2,Toast,high,"""> <a href=""https://order.toasttab.com/egiftcards/almanac-",'+1 415-992-3438,pos found
+Fornino,http://www.fornino.com,fornino.com,New York,New York,48,4,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/online/fornino-gree",'+1 718-389-5300,pos found
+Sticky's,http://www.stickys.com,stickys.com,New York,New York,58,13,,,,'+1 917-755-1770,"reachable, no POS on the page"
+UBATUBA ACAI LLC,http://www.ubatubaacai.com,ubatubaacai.com,Los Angeles,California,61,22,,,,'+1 818-207-8060,"reachable, no POS on the page"
+Pacific Drive-Ins - dba Sonic Drive-In,http://www.pacificdriveins.com,pacificdriveins.com,Oceanside,California,78,14,,,,'+1 858-694-0388,"reachable, no POS on the page"
+Hong Kong Garden Restaurant,http://www.hongkonggardenca.com,hongkonggardenca.com,Aptos,California,21,1,,,,,unreachable
+"Burger Boss, LLC",http://www.burgerboss.com,burgerboss.com,Corona,California,24,4,OrderExperience,low,"arget=""_blank"" href=""https://burgerboss.orderexperience.net/locations"">ORDER NO",'+1 714-236-5110,pos found
+ICICLES,http://www.iciclescreamroll.com,iciclescreamroll.com,San Jose,California,46,13,Toast,high,"AQ</a> <a href=""https://order.toasttab.com/egiftcards/icicles-",,pos found
+Bushfire Kitchen,http://www.bushfirekitchen.com,bushfirekitchen.com,Carlsbad,California,51,12,Toast,high,"-testid=""linkElement"" href=""https://www.toasttab.com/catering/locations/",'+1 951-296-0190,pos found
+Bahia Bowls Acai Cafe,http://www.bahiabowls.com,bahiabowls.com,Estero,Florida,51,16,DoorDash,low,"<a target=""_blank"" href=""https://order.online/business/Bahia%20Bo",'+1 818-823-8391,pos found
+Berry Blendz,http://www.berryblendz.com,berryblendz.com,Fort Collins,Colorado,50,14,,,,,"reachable, no POS on the page"
+Hummus Republic,http://www.thehummusrepublic.com,thehummusrepublic.com,Los Angeles,California,92,18,,,,,unreachable
+El Gallo Giro,http://www.gallogiro.com,gallogiro.com,Downey,California,78,13,,,,'+1 562-904-7088,"reachable, no POS on the page"
+WoodHouse,http://www.woodhouseus.com,woodhouseus.com,Dallas,Texas,52,10,,,,,"reachable, no POS on the page"
+Willie's Grill & Icehouse LLC,http://www.williesgrillandicehouse.com,williesgrillandicehouse.com,Houston,Texas,70,21,,,,'+1 281-477-6300,unreachable
+Marufuku Ramen,http://www.marufukuramen.com,marufukuramen.com,San Francisco,California,35,15,,,,'+1 415-872-9786,"reachable, no POS on the page"
+Starwood Cafe,http://www.starwoodcafe.com,starwoodcafe.com,Frisco,Texas,43,12,SpotHopper,site,"gtag('set', 'linker', {'domains': ['tmt.spotapps.co','spothopperapp.com",'+1 817-849-2204,pos found
+Becks Prime,http://www.becksprime.com,becksprime.com,Houston,Texas,87,11,,,,'+1 713-524-7085,"reachable, no POS on the page"
+Eat Out In,http://www.eatoutin.com,eatoutin.com,Austin,Texas,27,1,,,,'+1 512-346-9990,"reachable, no POS on the page"
+Epic Burger,http://www.epicburger.com,epicburger.com,Chicago,Illinois,57,9,Toast,high,"estid=""linkElement"" href=""https://order.toasttab.com/online/locations/7e",'+1 312-243-3605,pos found
+Celia's Mexican Restaurant,http://www.celiasberkeley.com,celiasberkeley.com,Berkeley,California,57,15,,,,'+1 510-549-1460,unreachable
+Harbin Hot Springs,http://www.harbin.org,harbin.org,Middletown,California,61,1,,,,'+1 707-987-2477,"reachable, no POS on the page"
+Jerry's Subs & Pizza,http://www.jerrysusa.com,jerrysusa.com,Gaithersburg,Maryland,50,21,,,,'+1 800-990-9176,"reachable, no POS on the page"
+Loop Pizza Grill,,,Jacksonville,Florida,48,12,,,,'+1 336-703-9882,no website
+Brown Bag Seafood Co.,http://www.brownbagseafood.com,brownbagseafood.com,Chicago,Illinois,67,11,BentoBox,low,"taurant in NC, IL, and GA</title> <!-- Powered by BentoBox http://getbento.com",'+1 312-496-3999,pos found
+The Waldwin Group,http://www.thewaldwingroup.com,thewaldwingroup.com,Boston,Massachusetts,34,16,,,,'+1 617-541-1911,"reachable, no POS on the page"
+Jalapeno Tree,http://www.jalapenotree.com,jalapenotree.com,San Antonio,Texas,36,13,DoorDash,low,"r"" required> <option value=""https://order.onlineordr.com/menu/athens",'+1 972-831-0911,pos found
+Old Irving Brewing Co.,http://www.oldirvingbrewing.com,oldirvingbrewing.com,Chicago,Illinois,24,1,Toast,high,"ank"" rel=""noopener"" href=""https://order.toasttab.com/online/old-irving-b",'+1 773-916-6421,pos found
+Sonoma-Cutrer Vineyards,http://www.sonomacutrer.com,sonomacutrer.com,Windsor,California,49,1,,,,'+1 707-237-3489,"reachable, no POS on the page"
+ALFRED,http://www.alfred.la,alfred.la,West Hollywood,California,72,23,,,,'+1 424-364-2500,"reachable, no POS on the page"
+Land and Sea Dept.,http://www.landandseadept.com,landandseadept.com,Chicago,Illinois,40,15,,,,'+1 312-282-6092,"reachable, no POS on the page"
+FURRS FAMILY DINING,http://www.furrs.net,furrs.net,San Antonio,Texas,79,15,,,,'+1 972-881-1959,unreachable
+Fajita Pete's,http://www.fajitapetes.com,fajitapetes.com,Houston,Texas,100,30,,,,'+1 713-723-8100,"reachable, no POS on the page"
+Whitey's Ice Cream,http://www.whiteysicecream.com,whiteysicecream.com,Moline,Illinois,67,9,,,,'+1 563-386-0600,"reachable, no POS on the page"
+Cabo Bob’s,http://www.cabobobs.com,cabobobs.com,Austin,Texas,76,11,Toast,high,"om menu-item-1144""><a href=""https://www.toasttab.com/cabo-bobs-burritos-",'+1 512-432-1115,pos found
+DELICHURROS,http://www.delichurros.com.mx,delichurros.com.mx,Los Angeles,California,42,18,,,,,"reachable, no POS on the page"
+Fuego Tortilla Grill,http://www.fuegotortillagrill.com,fuegotortillagrill.com,College Station,Texas,40,8,Toast,high,"--external""> <a href=""https://www.toasttab.com/fuego-tortilla-gril",'+1 479-435-5529,pos found
+Nick & Moes,http://www.nickandmoes.com,nickandmoes.com,Lakeland,Florida,27,12,,,,'+1 863-858-0928,"reachable, no POS on the page"
+Wafels & Dinges,http://www.wafels.com,wafels.com,New York,New York,32,11,,,,'+1 646-257-2592,"reachable, no POS on the page"
+Thundercloud Subs,http://www.thundercloud.com,thundercloud.com,Round Rock,Texas,92,30,Square,high,"lank"" href=""https://thundercloud-100219.square.site/?shipping=true"">Gif",'+1 512-479-8805,pos found
+Rosati's Franchise & Development,http://www.rosatispizza.com,rosatispizza.com,Schaumburg,Illinois,46,35,,,,'+1 630-393-2280,"reachable, no POS on the page"
+Brown's Chicken & Pasta,http://www.brownschicken.com,brownschicken.com,Elmhurst,Illinois,31,21,Square,high,"<a href=""https://brownschicken.square.site/s/order"" class=""the",'+1 630-359-5358,pos found
+Snake Oil Cocktail Company,http://www.snakeoilcocktail.com,snakeoilcocktail.com,San Diego,California,54,1,Square,high,"""_blank"" href=""https://snakeoilcocktail.square.site/"">Buy Our Mixes!</a",'+1 858-754-9173,pos found
+Old Skool Cafe,http://www.oldskoolcafe.org,oldskoolcafe.org,San Francisco,California,83,1,,,,'+1 415-822-8531,"reachable, no POS on the page"
+Mobile Meals,http://www.mobilemeals.com,mobilemeals.com,Tampa,Florida,36,1,,,,'+1 813-907-6325,"reachable, no POS on the page"
+Menin Hospitality,http://www.meninhospitality.com,meninhospitality.com,Miami Beach,Florida,93,20,,,,'+1 786-975-2584,"reachable, no POS on the page"
+Smitten Ice Cream,http://www.smittenicecream.com,smittenicecream.com,San Francisco,California,37,3,Toast,high,"e</a></li> <li><a href=""https://www.toasttab.com/smitten-ice-cream-m",'+1 408-508-5360,pos found
+Ritters Frozen Custard,http://www.ritters.com,ritters.com,New York,New York,35,11,DoorDash,low,"Georgia</a></nav></div><a href=""https://order.online/business/RittersFro",'+1 800-212-5416,pos found
+MISS SAIGON RESTAURANT,http://www.misssaigonchicago.com,misssaigonchicago.com,Chicago,Illinois,21,1,,,,'+1 202-333-5545,"reachable, no POS on the page"
+FARE,http://www.foodbyfare.com,foodbyfare.com,Chicago,Illinois,42,9,,,,'+1 607-438-3273,"reachable, no POS on the page"
+The Group Hospitality,http://www.thegroupus.com,thegroupus.com,New York,New York,53,12,BentoBox,low,I Hospitality Group in US</title> <!-- Powered by BentoBox http://getbento.com,,pos found
+Hodo,http://www.hodofoods.com,hodofoods.com,Oakland,California,67,1,,,,'+1 510-464-2977,"reachable, no POS on the page"
+Parakeet Cafe,,,San Diego,California,60,13,,,,,no website
+Chicken Delight,http://www.chickendelight.com,chickendelight.com,New York,New York,45,16,,,,'+1 204-885-7570,"reachable, no POS on the page"
+taim mediterranean kitchen,http://www.taimkitchen.com,taimkitchen.com,New York,New York,78,16,,,,'+1 212-691-1287,"reachable, no POS on the page"
+Amici's East Coast Pizzeria,http://www.amicis.com,amicis.com,San Mateo,California,75,11,,,,'+1 650-373-3440,"reachable, no POS on the page"
+K-Bobs Steakhouse,http://www.k-bobs.com,k-bobs.com,Houston,Texas,84,11,,,,'+1 713-355-4300,"reachable, no POS on the page"
+DALLAS,http://www.ifratellipizza.com,ifratellipizza.com,Irving,Texas,68,16,HungerRush,high,"mentor-size-sm"" href=""https://ifratelli.hungerrush.com/?_gl=1*v1o5gy*_ga*M",'+1 718-904-4450,pos found
+"Klatch Coffee, Inc.",http://www.klatchcoffee.com,klatchcoffee.com,Rancho Cucamonga,California,89,12,Toast,high,"=""Store Gift Cards"" href=""https://order.toasttab.com/egiftcards/klatch-c",'+1 909-599-0452,pos found
+Double Daves Pizza,,,San Antonio,Texas,100,12,,,,,no website
+Preferred Valet Parking,http://www.preferredvaletparking.com,preferredvaletparking.com,San Diego,California,78,1,,,,'+1 619-233-7275,"reachable, no POS on the page"
+Giardino Gourmet Salads-Bowls-Wraps-Soups,http://www.giardinosalads.com,giardinosalads.com,Miami,Florida,43,11,,,,'+1 305-595-4495,"reachable, no POS on the page"
+PINCHO,http://www.pincho.com,pincho.com,Miami,Florida,33,12,,,,'+1 305-501-2877,"reachable, no POS on the page"
+Louisiana Famous Fried Chicken,http://www.louisianafriedchickenhq.com,louisianafriedchickenhq.com,Banning,California,53,23,,,,'+1 562-716-3603,"reachable, no POS on the page"
+"PAK Foods, LLC>",http://www.myyumbrands.com,myyumbrands.com,Houston,Texas,70,28,,,,'+1 281-569-4637,"reachable, no POS on the page"
+Salad Creations,http://www.saladcreationskw.com,saladcreationskw.com,Coconut Creek,Florida,97,6,,,,'+1 757-596-1011,"reachable, no POS on the page"
+Pollo Rico,http://www.pollosricos.com,pollosricos.com,San Benito,Texas,98,24,Heartland,high,"d=""linkElement"" href=""https://epr.hrpos.heartland.us/"" target=""_blank"" r",'+1 512-339-7300,pos found
+"RENESON HOTELS, INC.",http://www.renesonhotels.com,renesonhotels.com,Daly City,California,27,13,,,,'+1 650-449-5353,"reachable, no POS on the page"
+Flippin'​ Pizza,http://www.flippinpizza.com,flippinpizza.com,Carlsbad,California,70,12,,,,'+1 760-434-4468,"reachable, no POS on the page"
+Pizzanos Pizza & Grinderz,http://www.pizzanosbradenton.com,pizzanosbradenton.com,Lake Wales,Florida,21,1,HungerRush,high,"lement"" href=""https://pizzanosbradenton.hungerrush.com"" target=""_blank"" re",'+1 941-751-4111,pos found
+Sunda New Asian,http://www.sundanewasian.com,sundanewasian.com,Chicago,Illinois,97,5,Toast,high,"OnlineLinks\"":{\""pickup\"":\""https://www.toasttab.com/sunda-new-asian-110",'+1 312-644-0500,pos found
+Aloha Poke Co.,http://www.alohapokeco.com,alohapokeco.com,Chicago,Illinois,90,24,,,,'+1 312-285-2345,unreachable
+The Abbey Food & Bar,http://www.theabbeyweho.com,theabbeyweho.com,West Hollywood,California,24,29,,,,'+44 55 1143 0382,unreachable
+Lick Honest Ice Creams,http://www.ilikelick.com,ilikelick.com,Austin,Texas,44,3,,,,'+1 512-363-5622,"reachable, no POS on the page"
+LaGondola Spaghetti House,http://www.lagondolaspaghettihouse.com,lagondolaspaghettihouse.com,Bloomington,Illinois,37,11,,,,'+1 309-828-4141,unreachable
+Coolgreens,http://www.coolgreens.com,coolgreens.com,Nichols Hills,Oklahoma,40,11,,,,,"reachable, no POS on the page"
+Kumori Sushi & Teppanyaki / MORI Japanese Grill,http://www.kumorisushi.com,kumorisushi.com,McAllen,Texas,94,11,Toast,high,""" ><a target=""_blank"" href=""https://www.toasttab.com/kumori-sushi-browns",,pos found
+Sal's Pizzeria,http://www.salspizzerias.com,salspizzerias.com,Lake Forest,California,37,12,Toast,high,"""> <a href=""https://www.toasttab.com/sals-pizzeria-footh",'+1 949-582-8531,pos found
+Dom's Kitchen & Market,http://www.domschicago.com,domschicago.com,Chicago,Illinois,54,3,,,,'+1 312-549-8795,"reachable, no POS on the page"
+Las Vegas Cuban Cuisine,http://www.lasvegascubancuisine.com,lasvegascubancuisine.com,Delray Beach,Florida,36,11,DoorDash,low,"n-link elementor-size-sm"" href=""https://order.online/business/~46201/"" t",'+1 954-981-6777,pos found
+Stout NYC Hospitality Group,http://www.stoutnychospitalitygroup.com,stoutnychospitalitygroup.com,New York,New York,40,19,,,,'+1 212-260-1088,"reachable, no POS on the page"
+"Deli Delicious Franchising, Inc.",http://www.deli-delicious.com,deli-delicious.com,Fresno,California,40,24,,,,'+1 661-829-2559,"reachable, no POS on the page"
+The Texan Stores,http://www.thetexanstores.com,thetexanstores.com,Yorktown,Texas,83,16,,,,'+1 361-564-9504,"reachable, no POS on the page"
+Boba Bee,http://www.bobabee.com,bobabee.com,Chicago,Illinois,23,3,,,,,"reachable, no POS on the page"
+FAR Out Hospitality,http://www.farouthospitality.com,farouthospitality.com,Fort Worth,Texas,72,16,,,,'+1 817-989-9702,"reachable, no POS on the page"
+Panino Sandwich Co.,,,Los Olivos,California,24,11,,,,,no website
+Slice Factory,http://www.slicefactory.com,slicefactory.com,Chicago,Illinois,31,13,,,,,"reachable, no POS on the page"
+Roasting Plant Coffee,http://www.roastingplant.com,roastingplant.com,New York,New York,44,14,,,,'+1 212-775-7755,"reachable, no POS on the page"
+Juan Pollo,http://www.juanpollo.com,juanpollo.com,San Bernardino,California,110,25,,,,'+1 909-885-6324,"reachable, no POS on the page"
+Original Hooters,http://www.originalhooters.com,originalhooters.com,Clearwater,Florida,46,22,,,,'+1 727-797-4008,unreachable
+"Lakhani Hospitality, Inc.",http://www.lakhanihospitality.com,lakhanihospitality.com,Skokie,Illinois,39,14,,,,'+1 847-763-3062,"reachable, no POS on the page"
+Stonewood Grill & Tavern,,,Jacksonville Beach,Florida,50,20,,,,,no website
+Cowgirl Creamery,http://www.cowgirlcreamery.com,cowgirlcreamery.com,Petaluma,California,39,3,,,,'+1 415-362-9354,"reachable, no POS on the page"
+Gyroville,http://www.gyrovillefranchising.com,gyrovillefranchising.com,Fort Lauderdale,Florida,39,20,,,,'+1 954-906-5503,"reachable, no POS on the page"
+Whiting's Foods,http://www.whitingsfoods.com,whitingsfoods.com,Santa Cruz,California,74,27,,,,'+1 831-423-1890,"reachable, no POS on the page"
+Bread Zeppelin,http://www.breadzeppelin.com,breadzeppelin.com,Dallas,Texas,78,9,Incentivio,low,"n-item text-center"" href=""https://order.incentivio.com/c/breadzeppelin"" ta",'+1 469-359-2661,pos found
+Karbach Brewing Co.,http://www.karbachbrewing.com,karbachbrewing.com,Houston,Texas,90,1,,,,'+1 713-680-2739,"reachable, no POS on the page"
+Joinery,http://www.thejoinerylkld.com,thejoinerylkld.com,New York,New York,69,1,Toast,high,"al""> <a href=""https://order.toasttab.com/egiftcards/the-join",'+1 863-808-4025,pos found
+Chicken Meets Rice,http://www.chickenmeetsrice.com,chickenmeetsrice.com,Santa Clara,California,32,4,Toast,high,"4""><a target=""_blank"" href=""https://www.toasttab.com/chicken-meets-rice-",'+1 408-212-7928,pos found
+Burrito Parrilla Mexicana,http://www.burritopm.com,burritopm.com,Lombard,Illinois,22,1,,,,'+1 630-305-9833,"reachable, no POS on the page"
+Nation's,http://www.nationsrestaurants.com,nationsrestaurants.com,El Cerrito,California,46,25,,,,'+1 650-755-8880,"reachable, no POS on the page"
+Funky Buddha Brewery,http://www.funkybuddha.com,funkybuddha.com,Fort Lauderdale,Florida,48,1,,,,'+1 954-440-0046,"reachable, no POS on the page"
+Score Pizza Franchising LTD,http://www.scorepizza.ca,scorepizza.ca,Waterloo,California,28,8,Clover,high,"gallery-grid-item""><a href=""https://www.clover.com/online-ordering/sco",,pos found
+Pilot Project Brewing,http://www.pilotprojectbrewing.com,pilotprojectbrewing.com,Chicago,Illinois,56,3,Toast,high,"external""> <a href=""https://order.toasttab.com/online/locations/f4",'+1 773-770-3779,pos found
+The Slanted Door Group,http://www.slanteddoor.com,slanteddoor.com,San Francisco,California,52,3,,,,'+1 415-861-8032,"reachable, no POS on the page"
+Taco Bell (US Leader Restaurants),http://www.usleadercareers.com,usleadercareers.com,Miami,Florida,56,25,,,,,unreachable
+Mi Cocina Restaurants,,,Irving,Texas,79,25,,,,,no website
+Malai,http://www.malai.co,malai.co,New York,New York,70,5,Square,high,"<a href=""https://malai-localpickup.square.site/"" class=""Mobile-ove",'+1 347-889-5789,pos found
+Fox & Hound,http://www.foxandhound.com,foxandhound.com,San Diego,California,78,36,,,,'+1 316-634-0505,unreachable
+Paciugo Gelato,http://www.paciugo.com,paciugo.com,Dallas,Texas,73,23,,,,'+1 214-654-9991,"reachable, no POS on the page"
+Super Chix,http://www.superchix.com,superchix.com,Plano,Texas,150,49,,,,817-795-1828,unreachable
+Great Steak,http://www.thegreatsteak.com,thegreatsteak.com,Scottsdale,Arizona,59,20,,,,'+1 480-362-4800,"reachable, no POS on the page"
+Md Landscaping,http://www.mdlandscapinginc.com,mdlandscapinginc.com,Los Angeles,California,22,2,,,,'+1 208-354-8816,unreachable
+Dimo's Pizza,http://www.dimospizza.com,dimospizza.com,Chicago,Illinois,23,4,Toast,high,"<a target=""_blank"" href=""https://www.toasttab.com/catering/locations/",'+1 773-525-4580,pos found
+"Cafe Brazil, LLC",http://www.cafebrazil.com,cafebrazil.com,Dallas,Texas,88,6,,,,'+1 214-691-7791,"reachable, no POS on the page"
+LA Bella Pizza,http://www.labellasi.com,labellasi.com,New York,New York,68,1,Slice,low,"> <a rel=""nofollow"" href=""https://slicelife.com/restaurants/ny/stat",'+1 718-981-5508,pos found
+Blizzfull,http://www.blizzfull.com,blizzfull.com,Glendale,California,11,4,,,,'+1 213-529-3956,"reachable, no POS on the page"
+Dos Coyotes Border Cafe,http://www.doscoyotes.com,doscoyotes.com,San Ramon,California,82,11,DoorDash,low,"n-link elementor-size-sm"" href=""https://order.online/business/-33972/en-",'+1 530-753-0202,pos found
+Capital Tacos,http://www.capitaltacos.com,capitaltacos.com,Brandon,Florida,55,1,,,,'+1 813-973-3777,unreachable
+Taco Rico Tex Mex Cafe,http://www.tacoricotmc.com,tacoricotmc.com,Coral Gables,Florida,28,11,DoorDash,low,"ve-menu uabb-cm-style""><a href=""https://order.online/business/~206059""><",,pos found
+Señor Sisig,http://www.senorsisig.com,senorsisig.com,San Francisco,California,21,7,BentoBox,low,Filipino Restaurant in CA</title> <!-- Powered by BentoBox http://getbento.com,'+1 855-747-4455,pos found
+Quiznos Subs,http://www.quiznossub.co.uk,quiznossub.co.uk,Roscoe,Illinois,49,1,,,,'+44 20 7242 3326,unreachable
+Lucky Goat Coffee Co.,http://www.luckygoatcoffee.com,luckygoatcoffee.com,Tallahassee,Florida,84,14,,,,'+1 850-422-0300,"reachable, no POS on the page"
+Chicken Guy,http://www.chickenguy.com,chickenguy.com,Lake Buena Vista,Florida,77,19,,,,'+1 865-263-1200,"reachable, no POS on the page"
+Prentice Hospitality Group,http://www.prenticehospitality.com,prenticehospitality.com,Portland,Maine,37,13,,,,'+1 207-517-1100,"reachable, no POS on the page"
+Camille's Sidewalk Cafe,http://www.camillescafe.com,camillescafe.com,Jacksonville,Florida,47,8,,,,'+1 505-722-5017,"reachable, no POS on the page"
+Cruz Blanca,http://www.cruzblanca.com,cruzblanca.com,Chicago,Illinois,24,1,,,,'+1 312-733-1975,"reachable, no POS on the page"
+CAMO,http://www.camoeats.com,camoeats.com,Anaheim,California,33,8,,,,'+1 213-297-4499,"reachable, no POS on the page"
+JoJo's shakeBAR,http://www.jojosshakebar.com,jojosshakebar.com,Chicago,Illinois,79,4,,,,'+1 312-624-8963,unreachable
+Eggbred,http://www.eggbred.com,eggbred.com,La Habra,California,23,11,Toast,high,"er""> <a href=""https://www.toasttab.com/local/order/eggbred",'+1 562-472-0788,pos found
+Stars Drive In,http://www.starsdrivein.com,starsdrivein.com,La Feria,Texas,80,37,,,,,"reachable, no POS on the page"
+Eli Zabar,http://www.elizabar.com,elizabar.com,New York,New York,41,6,,,,'+1 212-772-0022,unreachable
+Boudreaux's Cajun Kitchen,http://www.go-cajun.com,go-cajun.com,Plano,Texas,64,5,Toast,high,"enu-item-21244534""><a href=""https://www.toasttab.com/boudreauxs-cajun-ki",'+1 713-463-0099,pos found
+Maggie Moos Icecream Treatery,http://www.maggiemoos.com,maggiemoos.com,Frisco,Texas,25,12,,,,'+1 877-639-2361,unreachable
+Cool de Sac,http://www.cool-de-sac.com,cool-de-sac.com,Miami,Florida,29,3,,,,'+1 305-446-1686,"reachable, no POS on the page"
+Pearl Companies,http://www.pearlcompanies.com,pearlcompanies.com,Peoria Heights,Illinois,81,34,,,,'+1 800-322-2488,"reachable, no POS on the page"
+J&K Subway,http://www.jandkrestaurants.com,jandkrestaurants.com,North Canton,Ohio,63,12,,,,'+1 330-497-4484,"reachable, no POS on the page"
+Melt Shop,http://www.meltshop.com,meltshop.com,New York,New York,63,14,,,,'+1 212-974-3423,"reachable, no POS on the page"
+Bruxie - Fried Chicken Forever,http://www.bruxie.com,bruxie.com,Los Angeles,California,61,7,,,,'+1 714-633-3900,"reachable, no POS on the page"
+Eaglewood Resort & Spa,http://www.eaglewoodresort.com,eaglewoodresort.com,Itasca,Illinois,74,1,,,,'+1 630-773-1400,"reachable, no POS on the page"
+Kreation Organic Juice,http://www.kreationjuice.com,kreationjuice.com,Santa Monica,California,85,25,Square,high,"""> <a href=""https://squareup.com/gift/MLVW7Q4M0CC8F/",'+1 310-314-7778,pos found
+Bonhomme Hospitality Group,http://www.bonhommegroup.com,bonhommegroup.com,Chicago,Illinois,40,15,,,,'+1 312-600-6336,"reachable, no POS on the page"
+Lapaz Batchoy,http://www.lapazbatchoy.com,lapazbatchoy.com,Daly City,California,78,14,,,,'+1 650-994-2451,"reachable, no POS on the page"
+The Crack Shack,http://www.crackshack.com,crackshack.com,San Diego,California,87,5,Toast,high,"<a target=""_blank"" href=""https://www.toasttab.com/catering/locations/",'+1 619-795-3299,pos found
+Yum Yum Donuts,http://www.yumyumdonuts.com,yumyumdonuts.com,Lynwood,California,39,42,,,,'+1 626-964-1478,"reachable, no POS on the page"
+Skrimp Shack,http://www.skrimpshack.com,skrimpshack.com,Yorktown,Virginia,95,16,,,,'+1 757-715-1118,"reachable, no POS on the page"
+JAE Restaurant Group,http://www.jaerestaurantgroup.com,jaerestaurantgroup.com,Pompano Beach,Florida,69,,,,,'+1 561-997-6002,"reachable, no POS on the page"
+Half Moon Empanadas,http://www.halfmoonempanadas.com,halfmoonempanadas.com,Miami,Florida,64,26,Square,high,"rel=""preconnect"" href=""https://connect.squareup.com"" crossorigin="""">",'+1 305-869-3499,pos found
+Cigar City Brewing,http://www.cigarcitybrewing.com,cigarcitybrewing.com,Tampa,Florida,51,3,,,,'+1 813-348-6363,unreachable
+Vicious Biscuit,http://www.viciousbiscuit.com,viciousbiscuit.com,Mount Pleasant,South Carolina,78,12,Olo,low,"k"" href=""https://viciousbiscuitcatering.olo.com/search"" target=""_bl",'+1 216-354-6080,pos found
+Cali Coffee,http://www.calicoffee.com,calicoffee.com,Pembroke Pines,Florida,97,16,,,,,"reachable, no POS on the page"
+CANOPY ROAD CAFÉ,http://www.canopyroadcafe.com,canopyroadcafe.com,Tallahassee,Florida,43,11,,,,'+1 850-668-6600,"reachable, no POS on the page"
+Incipio Group,http://www.incipio-group.co.uk,incipio-group.co.uk,Irvine,California,60,10,,,,'+44 20 3637 9880,"reachable, no POS on the page"

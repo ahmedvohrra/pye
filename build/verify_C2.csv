@@ -1,0 +1,38 @@
+email,restaurant,source,sequence,state,first_name
+austin.carpenter@jackstackbbq.com,Jack Stack Barbecue - Overland Park,littrell,H - they run several locations,KS,Austin
+daisy.whittemore@wearefoundingfarmers.com,Founding Farmers,littrell,G - they pay for their own ordering,DC,Daisy
+don.c@paulmartinsamericangrill.com,Paul Martin's American Grill,littrell,E - we can see their POS,CA,Don
+eric@portagebaycafe.com,Portage Bay Cafe,littrell,E - we can see their POS,WA,Eric
+fernando@lacalletacos.com,La Calle Tacos,littrell,E - we can see their POS,TX,Fernando
+javier.leon@rockandbrews.com,Rock & Brews,littrell,H - they run several locations,CA,Javier
+jeremy.mathias@mymidici.com,MidiCi Wood Fired Pizza,littrell,H - they run several locations,CA,Jeremy
+keegan@plantpowerfastfood.com,Plant Power Fast Food,littrell,H - they run several locations,CA,Keegan
+lloyd@piggiepark.com,Maurice's Piggie Park BBQ,littrell,G - they pay for their own ordering,SC,Lloyd
+mark@indaynyc.com,Inday,littrell,G - they pay for their own ordering,NY,Mark
+michael@slackwaterpizzeria.com,Slackwater - Salt Lake City,littrell,H - they run several locations,UT,Michael
+ody@giardinosalads.com,Giardino Gourmet Salads,littrell,H - they run several locations,FL,Ody
+rick@americansocialbar.com,American Social,littrell,E - we can see their POS,FL,Rick
+sarah@pitfirepizza.com,Pitfire Artisan Pizza,littrell,E - we can see their POS,CA,Sarah
+41st@wolfgangssteakhouse.net,Wolfgang’s Steakhouse,our_scrape,H - they run several locations,NY,
+anushaj757@gmail.co,Planet Smoothie,fdd,D - opening a location,NE,
+anz6875@hotmail.co,Cold Stone Creamery,fdd,CS - Cold Stone,CA,
+catering@craveworthybrands.com,Taim Mediterranean Kitchen,referral,H - they run several locations,NY,
+catering@patxispizza.com,Patxi's Pizza,our_scrape,H - they run several locations,CA,
+cfo@fatbrands.com,Fatburger,fdd,D - opening a location,,
+deeya04@yahoo.co,Cold Stone Creamery,fdd,CS - Cold Stone,,
+info@5411empanadas.com,5411 EMPANADAS,our_scrape,E - we can see their POS,IL,
+la@mrcharlies.co,Mr.Charlie’s,our_scrape,E - we can see their POS,CA,
+ljshd@ljsilvers.com,Long John Silver's,fdd,D - opening a location,,
+rockwall@elchico.com,El Chico,osm_discovery,H - they run several locations,OK,
+talk2us@spotcoffee.com,SPoT Coffee,our_scrape,E - we can see their POS,NY,
+training@meltingpot.com,The Melting Pot,fdd,D - opening a location,,
+gricci@jplicks.com,J.P. Licks,littrell,H - they run several locations,MA,
+jbruce@goldenspoon.com,Golden Spoon,littrell,H - they run several locations,CA,
+jpedersen@reddoorgrill.com,Red Door Woodfired Grill,littrell,E - we can see their POS,KS,
+kbardin@colonygrill.com,Colony Grill,littrell,H - they run several locations,CT,
+lortega@stonefiregrill.com,Stonefire Grill,littrell,H - they run several locations,CA,
+mhubbard@razzoos.com,Razzoo's Cajun Cafe,littrell,H - they run several locations,TX,
+mperez@stonecreekcoffee.com,Stone Creek Coffee - Factory Cafe,littrell,H - they run several locations,WI,
+mtyska@eddiemerlots.com,Eddie Merlot's,littrell,H - they run several locations,IN,
+sk@cotenyc.com,Cote Korean Steakhouse,littrell,E - we can see their POS,NY,
+tsourbis@paisanspizza.com,Paisans Pizzeria & Bar,littrell,H - they run several locations,IL,

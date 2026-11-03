@@ -1,0 +1,941 @@
+state,lat,lon,name,brand,brand_wikidata,amenity,website,housenumber,street,city,postcode
+WY,44.9758143,-110.7026646,Terrace Grill,,,restaurant,,,,,
+WY,42.8486627,-106.2655992,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/17867/eastridge-mall-casper-4585-east-2nd-st-casper-wy-826094317-us,4585,E 2nd Street,Casper,82609
+WY,44.4440282,-106.7533293,The Lake Stop Cafe & Store,,,cafe,,9,Lake Desmet Road,Buffalo,82834
+WY,41.6873773,-106.412484,Elk Mountain Restaurant,,,restaurant,,,,,
+WY,41.896031,-106.1984223,JB's Fast Food Shop And Groceries,,,cafe,,,,,
+WY,41.787815,-107.2398661,Anong's,,,restaurant,,210,5th Street,,
+WY,41.7895701,-107.2308714,Rose's Lariat,,,restaurant,,410,East Cedar Street,,
+WY,41.1165676,-104.8027795,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,41.79228,-107.2174711,Hoot & Howel,,,restaurant,,,,,
+WY,41.7762293,-107.224192,Subway,Subway,Q244457,fast_food,,,,,
+WY,41.1605311,-104.7775705,Sonic,Sonic,Q7561808,fast_food,https://locations.sonicdrivein.com/wy/cheyenne/2540-dell-range-blvd.html,2540,Dell Range Boulevard,Cheyenne,82009
+WY,41.1602262,-104.5208397,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/burns/4000-i-80-service-rd-exit-377.html,,,,
+WY,41.1601939,-104.5204691,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_8074,4000,I-80 Service Road,Burns,82053
+WY,42.8326428,-108.72743,Lander Bar,,,bar,https://www.landerbar.com,,,,
+WY,42.8326999,-108.7278624,Cowfish,,,restaurant,,,128 Main Street,,
+WY,42.8326665,-108.7275915,Gannett Grill,,,restaurant,,,126 Main Street,,
+WY,41.6100401,-109.2309403,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/23556.html,1607,Elk Street,Rock Springs,82901
+WY,42.0504241,-109.4383336,Eden Valley Saloon,,,pub,,,,,
+WY,43.4793503,-110.7670641,Ocean City,,,restaurant,,,,,
+WY,42.0644099,-109.439011,Country Burgers,,,restaurant,,5,Basco Avenue,Farson,82932
+WY,41.3028209,-105.5941648,Mulligan's Pub & Package Liquors,,,bar,,1115,South 3rd Street,Laramie,82070
+WY,41.2994109,-105.5934867,Sushi Boat Restaurant & Bar,,,restaurant,,,,,
+WY,41.3095631,-105.5628044,McAlister's Deli,McAlister's Deli,Q17020829,restaurant,,,,,
+WY,41.3094989,-105.5618217,Hambones Pizza,,,restaurant,,,,,
+WY,41.309506,-105.5620133,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/wy/laramie/sandwiches-980.html,2405,Grand Avenue,Laramie,82070
+WY,41.3100633,-105.5587162,Perkins,Perkins,Q7169056,restaurant,https://www.perkinsrestaurants.com/locations/us/wy/laramie/204-s-30th-street/,204,South 30th Street,Laramie,82070
+WY,41.3095505,-105.5624639,Coal Creek Cafe,,,cafe,,,,,
+WY,41.309432,-105.5600039,Chili's,Chili's,Q1072948,restaurant,,2523,,,
+WY,41.2994504,-105.595402,Buffalo,,,restaurant,https://buffaloindian.com/,1502,South 3rd Street,Laramie,82070
+WY,41.1768368,-104.0752945,Hot Stuff,,,fast_food,,,,,
+WY,41.1770508,-104.0753696,Currie's Family Dining,,,restaurant,https://www.curriescuisine.com/,711,Parson Street,Pine Bluffs,82082
+WY,41.1771275,-104.076286,A&W,A&W,Q277641,fast_food,,,,,
+WY,41.1768808,-104.0754938,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/pine-bluffs/715-parsons-street,715,Parsons Street,Pine Bluffs,82082
+WY,44.5023737,-109.9636979,Tepee Tavern,,,bar,,,,,
+WY,44.4571889,-110.8289848,Geyser Grill,,,fast_food,,,,,
+WY,43.478337,-110.769605,Bubba's BBQ,,,restaurant,https://bubbasjh.com/,100,Flat Creek Drive,Jackson,83001
+WY,43.1651942,-111.0177673,Yankee Doodle's Cafe,,,restaurant,https://yankeedoodlescafe.com/,20,US Highway 89,Alpine,83128
+WY,43.1622871,-111.0220165,Cheeseburger Factory,,,restaurant,,,,,
+WY,43.1623668,-111.0187898,Bull Moose Saloon,,,bar,,,,,
+WY,43.1645898,-111.0165467,Greys River Tavern,,,bar,,,,,
+WY,43.1703233,-111.017411,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/alpine/46-iron-horse-drive,46,Iron Horse Drive,Alpine,83128
+WY,43.1737232,-111.007921,Flying Saddle,,,restaurant,,,,,
+WY,43.657529,-110.710637,Dornans Pizza and Pasta Company,,,restaurant,https://dornans.com/dining/pizza-pasta-co/,12170,Dornan Road,Moose,83012
+WY,43.479259,-110.763887,D.O.G.,,,restaurant,http://dishingjh.com/directory/listing/d-o-g,25,South Glenwood Street,Jackson,83001-8759
+WY,41.161421,-104.7927,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/wy/82009/cheyenne/1958b-dell-range-blvd,1958,Dell Range Boulevard,Cheyenne,82009
+WY,41.1611415,-104.792721,China Buffet,,,restaurant,,1958,Dell Range Boulevard,Cheyenne,82009
+WY,41.1609784,-104.792713,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/wy/cheyenne/1958-dell-range-blvd.html,1958,Dell Range Boulevard,Cheyenne,82007
+WY,44.8273389,-106.9600503,Country Kitchen,Country Kitchen,Q121434650,restaurant,,,,,
+WY,41.0989575,-104.85382,Denny's,Denny's,Q1189695,restaurant,https://www.dennys.com/,2250,Etchepare Drive,Cheyenne,82007
+WY,41.7930765,-107.2099949,KFC / Taco Bell,,,fast_food,https://locations.tacobell.com/wy/rawlins/2421-plaza-street.html,2421,Plaza Street,Rawlins,82301
+WY,41.788385,-107.2375596,1880 Coco Restaurant,,,restaurant,,221,W Cedar St,,
+WY,41.1042835,-104.7781674,Talon's Table,,,restaurant,https://www.lccc.wy.edu/life/food.aspx,1400,East College Drive,Cheyenne,82007
+WY,41.1042067,-104.778318,Cafe Deli,,,cafe,,,,,
+WY,41.1604001,-104.7687239,Taco John's,Taco John's,Q7673962,fast_food,https://www.tacojohns.com/,,Dell Range Boulevard,Cheyenne,82009
+WY,43.479884,-110.762527,Million Dollar Cowboy Bar,,,pub,https://www.milliondollarcowboybar.com/,25,North Cache Street,Jackson,83001-8680
+WY,43.4797056,-110.76005,Persephone Bakery,,,cafe,https://persephonebakery.com/,145,East Broadway Avenue,Jackson,83001
+WY,43.4739109,-110.7814667,Gun Barrel,,,restaurant,https://www.gunbarrel.com/,,West Broadway Avenue,,
+WY,43.4800388,-110.762517,Local Restaurant and Bar,,,restaurant,https://localjh.com/,55,North Cache Street,Jackson,83001
+WY,43.478659,-110.761012,Thai Me Up,,,restaurant,http://www.thaijh.com,,,,
+WY,43.468195,-110.792312,Pizza Artisan,,,restaurant,,690,South Highway 89,Jackson,83001
+WY,42.8480519,-106.2546672,Olive Garden,Olive Garden,Q3045312,restaurant,,5070,East 2nd Street,Casper,82609
+WY,42.8482307,-106.2581147,Red Lobster,Red Lobster,Q846301,restaurant,,5010,East 2nd Street,Casper,82609
+WY,42.8508216,-106.270018,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_7129,81,Southeast Wyoming Boulevard,Casper,82609
+WY,42.8492439,-106.2762153,Original Hamburger Stand,,,fast_food,,3930,East 2nd Street,Casper,82609
+WY,42.8474687,-106.2587251,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,5011,East 2nd Street,Casper,82609
+WY,43.0244859,-108.387566,Brown Sugar Roastery,,,cafe,,,East Main Street,Riverton,82501
+WY,43.0613087,-108.4587126,Fat Boys,,,restaurant,,,,,
+WY,43.471897,-110.787295,Pica's Mexican Taqueria,,,restaurant,https://www.picastaqueria.com/,1160,Alpine Lane,Jackson,83001-8605
+WY,43.4588241,-110.7938947,Quiznos,Quiznos,Q1936229,fast_food,,,,,
+WY,43.8433521,-110.611448,Deadman's Bar,,,bar,,,,,
+WY,43.843509,-110.611372,The Peaks Restaurant,,,restaurant,https://www.signalmountainlodge.com/,1,Inner Park Road,Moran,83013
+WY,43.8434085,-110.6112917,Timbers,,,cafe,,,,,
+WY,43.843449,-110.611435,Trapper Grill,,,restaurant,https://www.signalmountainlodge.com/dining/the-trapper-grill,1,Inner Park Road,Moran,83013
+WY,42.715969,-110.9329613,Heggs Grill,,,restaurant,,825,South Washington Avenue,Afton,83110
+WY,43.58679,-110.828917,Il Villaggio Osteria,,,restaurant,https://jhosteria.com/,3335,West Village Drive,Teton Village,83025
+WY,43.587732,-110.8280842,Tram Dock,,,restaurant,https://www.jacksonhole.com/dining/tram-dock,,,,
+WY,43.586614,-110.829929,The Spur Restaurant and Bar,,,restaurant,https://www.tetonlodge.com/spur-restaurant.aspx,3385,Cody Lane,Teton Village,83025
+WY,42.5677541,-106.7166766,Sunset Bar and Grill,,,restaurant,,22250,Wyoming 220,Alcova,82620
+WY,43.9030884,-110.6415677,Cafe Court,,,cafe,https://www.gtlc.com/dining/colter-bay-village-cafe-court.aspx,,,,
+WY,43.9028227,-110.641692,Ranch House,,,restaurant,https://www.gtlc.com/dining/colter-bay-village-ranch-house.aspx,,,,
+WY,41.1057434,-104.801408,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/cheyenne/1308-s-greeley-hwy,1308,South Greeley Highway,Cheyenne,82007
+WY,42.8664011,-109.8622597,China Gourmet,,,restaurant,,44,West Pine Street,Pinedale,82941
+WY,41.2072277,-106.7916521,How You Bean Coffee Shop,,,cafe,,,,,
+WY,41.2170219,-106.7786782,Mangy Moose,,,bar,,,,,
+WY,41.2170905,-106.7782062,Bear Trap Cafe & Bar,,,restaurant,,,,,
+WY,41.1388211,-104.7879707,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/wy/cheyenne/2414-e-lincolnway,2414,East Lincolnway,Cheyenne,82001
+WY,41.1381444,-104.7860905,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/226.html,2535,East Lincolnway,Cheyenne,82001-5449
+WY,41.123175,-104.8425287,Down Home Diner,,,restaurant,https://www.facebook.com/DownHomeDinercheyennewy,2310,West Lincolnway,Cheyenne,82001
+WY,42.8336226,-106.338365,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/casper/1111-cy-avenue,1111,Cy Avenue,Casper,82604
+WY,44.8214499,-106.9559936,My Buddys Place,,,bar,,2146,North Main Street,Sheridan,82801
+WY,42.8660033,-109.8747527,Sophie & Tavio's,,,fast_food,,1088,West Pine Street,Pinedale,82941
+WY,41.5768596,-109.2528546,Old Chicago Pizza + Taproom,,,restaurant,,,,,
+WY,41.608976,-109.230443,Denny's,Denny's,Q1189695,restaurant,,,,,
+WY,41.6110989,-109.2310364,Santa Fe,,,restaurant,https://www.santafesouthwestgrill.com/,,,,
+WY,41.3119285,-105.5952674,Buckhorn Bar,,,bar,,114,East Ivinson Avenue,Laramie,82070
+WY,42.8664626,-109.862947,Los Cabos,,,restaurant,http://loscabospinedale.com/,120,West Pine Street,Pinedale,82941
+WY,42.8664662,-109.8627809,Cowboy Bar and Lounge,,,bar,,104,West Pine Street,Pinedale,82941
+WY,42.8668392,-109.8627495,Stockman's Saloon,,,bar,https://www.stockmans.biz,117,West Pine Street,Pinedale,82941
+WY,42.8664177,-109.8619977,Corral Bar,,,bar,,30,West Pine Street,Pinedale,82941
+WY,41.3093447,-105.5667112,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,41.3086178,-105.5569332,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/4163.html,3000,Grand Avenue,Laramie,82070-5105
+WY,41.3098736,-105.6162389,Chester's,Chester's,Q5093401,fast_food,,,,,
+WY,41.3288226,-105.6192715,Iron Skillet,Iron Skillet,Q64052855,restaurant,,,,,
+WY,41.327183,-105.6104067,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/laramie/1564-mccue-street,1564,McCue Street,Laramie,82072
+WY,44.7813555,-106.942102,Burger King,Burger King,Q177054,fast_food,,,,,
+WY,44.7984341,-106.9561426,Beaver Creek Saloon,,,bar,,112,North Main Street,Sheridan,82801
+WY,44.8005846,-106.9560136,Rainbow Bar,,,pub,,264,North Main Street,Sheridan,82801
+WY,44.6806629,-106.9918603,Big Horn Mercantile,,,restaurant,,,,,
+WY,44.7987937,-106.955613,Midtown Cafe,,,pub,https://www.midtownsheridan.com/,137,North Main Street,Sheridan,82801
+WY,43.9710554,-107.9467159,Green Hills Resturant and Bar,,,pub,,,,,
+WY,44.4890992,-108.0554383,Coffee Bar,,,cafe,,,,,
+WY,44.4887353,-108.053294,CC's Pizza,,,fast_food,,,,,
+WY,44.4886805,-108.053686,Silver Spur,,,bar,,,,,
+WY,44.7335515,-110.4898242,Canyon Eatery,,,fast_food,,,,,
+WY,44.7334237,-110.4898594,M66 Bar & Grill,,,restaurant,,,,,
+WY,44.733872,-110.4897158,Canyon Lodge Cafeteria,,,restaurant,,,,,
+WY,44.733673,-110.4910936,Canyon Lodge Fountain & Grill,,,restaurant,,,,,
+WY,42.9681828,-111.0118133,Old Mill Ice Cream Shop,,,cafe,,15,Cedar Creek Road,Freedom,83120
+WY,44.3477323,-106.6987475,Main Street Diner,,,restaurant,,41,North Main Street,Buffalo,82834
+WY,43.420013,-110.776938,The Bird,,,restaurant,https://www.thebirdinjh.com/,4125,South Pub Place,Jackson,83001
+WY,43.4725593,-110.7860438,Pizza Hut,Pizza Hut,Q191615,restaurant,,180,Powderhorn Lane,Jackson,83001
+WY,43.479344,-110.7630067,Pizzeria Caldera,,,restaurant,,20,West Broadway Avenue,,83001
+WY,43.4692996,-110.791076,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/jackson/520-s-highway-89-unit-6,520,West Broadway,Jackson,83001
+WY,44.9759844,-110.702403,Dining Room,,,restaurant,,,,,
+WY,43.4693118,-110.7912911,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/jackson/520-south-highway-89,520,South Highway 89,Jackson,83001
+WY,43.4791839,-110.7632103,Pinky G's Pizzeria,,,restaurant,https://pinkygs.com/,50,West Broadway Avenue,Jackson,83001
+WY,43.4732604,-110.7868208,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/jackson/1110-w-broadway/6435.html,,,,
+WY,43.4739464,-110.7787288,The Virginian,,,restaurant,http://www.virginianrestaurant.net/#_=_,750,West Broadway,,83001
+WY,43.9304347,-110.639717,Leeks Pizzeria,,,restaurant,https://www.signalmountainlodge.com/dining/leeks-pizzeria/,,,,
+WY,43.47942,-110.7607956,Häagen-Dazs,Häagen-Dazs,Q1143333,ice_cream,,,,,
+WY,43.4700855,-110.7872998,Picnic,,,cafe,https://picnicjh.com/,1110,Maple Way,Jackson,83001
+WY,44.4567615,-110.8297996,Snow Lodge Obsidian Dining Room,,,restaurant,https://www.yellowstonenationalparklodges.com/restaurant/old-faithful-snow-lodge-obsidian-dining-room/,,,,
+WY,41.1443336,-104.769084,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/12423/albertsons-cheyenne-0065-3355-e-pershing-blvd-cheyenne-wy-820015764-us,3355,East Pershing Boulevard,Cheyenne,82001
+WY,41.757278,-104.81954,Stampede Saloon and Eatery,,,restaurant,https://www.thestampedesaloon.com/,417,1st Street,Chugwater,82210
+WY,41.4549751,-106.807141,The Lazy Cantina,,,restaurant,https://dukesbarandgrille.com/,110,East Bridge Avenue,Saratoga,82331
+WY,41.4546456,-106.8072059,Lollypops,,,cafe,,113,East Bridge Avenue,Saratoga,82331
+WY,41.4544808,-106.808042,Sunny Cup,,,restaurant,https://www.thesunnycupwyo.com/,101,South 1st Street,Saratoga,82331
+WY,41.4530196,-106.801683,Silver Saddle,,,restaurant,,,,,
+WY,43.5969426,-110.8708072,Top of the World Waffles,,,restaurant,,,,,
+WY,44.0166431,-107.961585,Ranchito Mexican Restaurant,,,restaurant,,544,West Big Horn Avenue,Worland,82401-2602
+WY,42.8470003,-106.215212,Schlotzsky's,Schlotzsky's,Q2244796,fast_food,,6985,Nugget,Evansville,82636
+WY,44.2705205,-105.4977321,The Main Bagel,,,cafe,https://www.themainbagel.com/,2610,South Douglas Highway,Gillette,82718
+WY,44.2714891,-105.4966864,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,https://www.buffalowildwings.com/locations/us/wy/gillette/2550-s-douglas-hwy/sports-bar-1245/,2550,South Douglas Highway,Gillette,82718
+WY,44.5011514,-108.0555805,A&W,A&W,Q277641,fast_food,https://awrestaurants.com/locations/wyoming/greybull/1140-north-6th-street/,1140,North 6th Street,,82426
+WY,42.0572213,-104.170731,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_7766,1020,East Valley Road,Torrington,82240
+WY,42.0588681,-104.174614,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/torrington/800-east-valley-highway/33658.html,800,East Valley Road,,
+WY,44.2761217,-105.4901387,Sapporo,,,restaurant,http://sapporowy.com/default.aspx,,,,
+WY,44.2759849,-105.4922253,Great Wall Restaurant,,,restaurant,https://www.greatwallwy.com/,2007,South Douglas Highway,Gillette,82718
+WY,44.2755537,-105.4900457,Rustic 13,,,bar,,,,,
+WY,44.2908018,-105.494654,Pokey's B-B-Q and Smokehouse,,,restaurant,https://www.pokeysbbq.com/,408,South Douglas Highway,Gillette,82716
+WY,44.2811392,-105.4915446,China King Buffet,,,restaurant,,900,Camel Drive,Gillette,82716
+WY,44.2900182,-105.5182004,The Coffee Shoppe,,,cafe,,,,,
+WY,44.2821033,-105.4935788,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,https://www.jerseymikes.com/40005/gillette-wy,1215,South Douglas Highway,Gillette,82716
+WY,44.5894231,-104.6996026,Restaurant and Souvenirs,,,restaurant,,,,,
+WY,44.5498219,-110.3997617,Lake Hotel Deli,,,restaurant,,,,,
+WY,44.6824133,-104.6003248,Hitching Post Cafe,,,restaurant,,,,,
+WY,44.682416,-104.600187,Red Rock Cafe,,,restaurant,,,,,
+WY,44.2803408,-105.508819,El Burrito Listo,,,restaurant,,500,O-R Drive,Gillette,82716
+WY,44.2714933,-105.4961827,Q Pot Korea BBQ & Hot Pot,,,restaurant,https://www.qpotkoreabbqhotpot.com/,2550,South Douglas Highway,Gillette,82718
+WY,44.2706217,-105.4951653,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/,2610,South Douglas Highway,Gillette,82718
+WY,41.3085442,-105.5581684,Corona Village Andale Rapido,,,restaurant,,2900,East Grand Avenue,Laramie,82070
+WY,44.2953059,-105.5276776,Albertano's,,,restaurant,https://albertanosmexicanrestaurant.com/albertanos-gillette,,,,
+WY,44.2923675,-105.5179917,Silver Bullet Lounge,,,bar,,,,,
+WY,42.8668843,-109.8622443,Pine Coffee Supply,,,cafe,,47,West Pine Street,Pinedale,82941
+WY,44.4047966,-104.379527,Higbees's Breakfast,,,restaurant,,101,North 3rd Street,Sundance,82729
+WY,42.8661665,-109.8568256,Dave's Last Stand,,,cafe,https://www.daveslaststand.com,310,East Pine Street,Pinedale,82941
+WY,44.2929424,-105.504288,Ice Cream Cafe,,,ice_cream,https://www.theicecreamcafe307.com/,202,South Gillette Avenue,Gillette,82716
+WY,43.0448113,-108.381489,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_5353,2150,North Federal Boulevard,Riverton,82501-5206
+WY,42.7634591,-104.4524145,The Pizza Place,,,restaurant,,,,,
+WY,44.271006,-105.4929,Good Times Lounge,,,bar,https://www.facebook.com/GoodTimesLiquor/,2701,South Douglas Highway,Gillette,82718
+WY,44.2703198,-105.4932265,Smiling Moose Deli,,,fast_food,https://www.smilingmoosedeli.com/,2711,South Douglas Highway,Gillette,82718
+WY,44.2702147,-105.4932483,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/wy/gillette/2711-s-douglas-hwy,2711,South Douglas Highway,Gillette,82718
+WY,44.2701521,-105.493026,City Brew Coffee,,,cafe,https://www.citybrewgillette.com/,2711,South Douglas Highway,Gillette,82718
+WY,42.0821894,-110.9483126,Gold Buckle Grill,,,restaurant,https://www.facebook.com/davemckayt/?fref=ts,10812,US Highway 30,Cokeville,83114
+WY,42.0494261,-104.9626681,The Commodore,,,bar,,,,,
+WY,42.8458104,-106.2522608,Firehouse Pizza Wood Fired,,,restaurant,https://www.firehousepizzawoodfired.com/,395,Newport Street,Casper,
+WY,43.5338065,-109.6310409,Perch Coffee House,,,cafe,http://theperchcoffehouse.com,132,East Ramshorn,,82513
+WY,44.2914452,-105.5044347,Coffee Friends,,,cafe,,320,South Gillette Avenue,Gillette,82716
+WY,41.3099988,-105.616242,Papa John's,Papa John's,Q2759586,fast_food,,,,,
+WY,41.1306278,-104.8185181,Coffee Depot,,,cafe,,,,,
+WY,41.1320132,-104.8139937,Accomplice Beer Company,,,restaurant,https://accomplicebeer.com,115,West 15th Street,Cheyenne,
+WY,41.1330834,-104.815316,Paramount Café,,,cafe,https://paramountcafecheyenne.com/,1607,Capitol Avenue,Cheyenne,82001
+WY,41.1327338,-104.8164983,The Cheyenne Cup,,,cafe,https://www.facebook.com/thecheyennecup/,1611,Carey Avenue,Cheyenne,
+WY,41.1344797,-104.8140016,Two Doors Down,,,restaurant,https://2doorsdown.net,118,East 17th Street,Cheyenne,82001
+WY,41.1340038,-104.8152913,Bejo Sushi/Asian,,,restaurant,https://bejosushi.com,112,West 17th Street,Cheyenne,82001
+WY,41.1349473,-104.814812,Paris West,,,restaurant,https://parisinthewest.com,1719,Central Avenue,Cheyenne,82001
+WY,41.1353838,-104.8137184,Danielmark Brewing Co.,,,bar,,,,,
+WY,41.1611789,-104.7896732,Wasabi's,,,restaurant,http://wasabigrillandbar.com/,4620,Grandview Avenue,Cheyenne,
+WY,41.1598558,-104.799924,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/10867,4516,Stillwater Avenue,Cheyenne,82009
+WY,41.1587246,-104.8051048,L'Osteria Mondello's,,,restaurant,,,,,
+WY,41.1605144,-104.7843849,Cold Stone Creamery,Cold Stone Creamery,Q1094923,ice_cream,,,,,
+WY,43.5338897,-109.6359095,Coyote Blue coffee,,,cafe,,,,,
+WY,44.2921445,-105.4928626,Ice Cream Land,,,ice_cream,,802,East 3rd Street,Gillette,82716
+WY,44.2937297,-105.5042852,Center Bar,,,bar,,,,,
+WY,44.2939985,-105.5043109,Montgomery Bar,,,bar,,,,,
+WY,41.7784654,-107.3098601,Denny's,Denny's,Q1189695,restaurant,,,,,
+WY,44.2917282,-105.4870896,Lariat Restaurant,,,restaurant,,,,,
+WY,44.2917262,-105.487221,Sundance Lounge,,,bar,,,,,
+WY,44.281325,-105.4928644,"The Frosty Cow, LLC",,,ice_cream,,900,Camel Drive,Gillette,82716
+WY,44.2813262,-105.4923433,Frida's House,,,restaurant,,900,Camel Drive,Gillette,82716
+WY,41.1357743,-104.8063523,Baskin-Robbins,Baskin-Robbins,Q584601,ice_cream,https://locations.baskinrobbins.com/wy/cheyenne/723-e-16th-st-361097-br,723,East 16th Street,Cheyenne,82001
+WY,41.1365061,-104.80457,Blackjack Pizza,Blackjack Pizza,Q4923061,fast_food,,,,,
+WY,44.8226259,-106.9559721,Firewater,,,bar,,2125,North Main Street,Sheridan,82801
+WY,43.473438,-110.781006,Chinatown Restaurant,,,restaurant,,850,West Broadway,Jackson,83001
+WY,43.87738,-110.577471,Pioneer Grill,,,restaurant,https://www.gtlc.com/dining/pioneer-grill-jackson-lake-lodge,101,Jackson Lake Lodge Road,Moran,83013
+WY,43.481253,-110.762252,Liberty Burger,,,restaurant,https://www.givemelibertyburger.com/,160,North Cache Street,Jackson,83001
+WY,44.2695441,-105.5074593,Godfather's Pizza,Godfather's Pizza,Q5576353,restaurant,,,,,
+WY,44.2699983,-105.4970368,K's Koffe & Deli,,,cafe,,2701,Powder Basin Avenue,Gillette,82718
+WY,42.5381588,-110.1094222,Silver Spur Bar,,,bar,,106,Front Street,Big Piney,83113
+WY,43.587444,-110.828078,South Cable,,,cafe,http://www.calderahouse.com/restaurant/southcable-cafe/,3275,West Village Drive,Teton Village,83025
+WY,43.5877663,-110.8273429,Alpenhof Bistro,,,restaurant,,,,,
+WY,43.588437,-110.827753,Cafe 6311,,,cafe,,7720,Granite Loop Road,Teton Village,83025
+WY,43.588711,-110.8281612,Tin Can Cantina,,,cafe,,,,,
+WY,43.6015586,-110.8540122,Rendezvous,,,restaurant,,,,,
+WY,43.6014486,-110.854146,Piste Mountain Bistro,,,restaurant,,,,,
+WY,43.601669,-110.854066,Off Piste Market,,,cafe,https://www.jacksonhole.com/dining/off-piste,3395,Cody Lane,Teton Village,83025
+WY,44.4608102,-110.8336781,Basin Store,,,restaurant,,,,,
+WY,43.4799296,-110.7661121,New York City Sub Shop,,,cafe,,,,,
+WY,43.4723728,-110.7891105,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/68889/albertsons-jackson-hole-183-105-buffalo-way-jackson-wy-830014806-us,105,Buffalo Way,Jackson,83001
+WY,43.6041373,-110.7360922,Jedediah's,,,cafe,,,,,
+WY,44.2769689,-105.488285,Quiznos,Quiznos,Q1936229,fast_food,,,,,
+WY,43.480728,-110.762258,Hand Fire Pizza,,,restaurant,https://www.handfirepizza.com/,120,North Cache Street,Jackson,83001
+WY,44.2917576,-105.5037809,Encanto,,,restaurant,https://www.encantorestaurantbarwy.com/,311,South Gillette Avenue,Gillette,82716
+WY,43.497822,-110.8732473,Pearl Street Bagels,,,fast_food,https://jacksonholebagels.com/,5674,Highway 22,Wilson,
+WY,41.2642097,-110.957475,Taco Time,Taco Time,Q7673969,fast_food,https://www.tacotime.com/stores/6550,106,North 3rd Street,Evanston,82930
+WY,42.7622085,-105.4048008,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/douglas/1119-w-yellowstone,1119,West Yellowstone,Douglas,82633
+WY,42.7632775,-105.4037575,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,42.7624488,-105.4029715,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/douglas/355-n-russell-ave/store-6443/,355,North Russell Avenue,Douglas,82633
+WY,42.7633546,-105.4030895,La Costa,,,restaurant,,,,,
+WY,42.7633999,-105.4010725,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/douglas/1090-w-yellowstone-hwy/7608.html,,,,
+WY,41.5907126,-109.219002,Casa Chavez,,,restaurant,https://casachavezmexicanrestaurant.com/,744,Pilot Butte Avenue,Rock Springs,82901
+WY,41.2635276,-110.9821071,JB's Restaurant,,,restaurant,,,,,
+WY,44.22829,-105.4566999,Legends Lounge,,,bar,https://legendsgillette.com/,10800,South Douglas Highway,Gillette,82718
+WY,44.2581253,-105.5058639,High Plains Grill,,,cafe,,,,,
+WY,44.3466042,-106.6989126,Clear Creek Cantina,,,restaurant,,2,South Main Street,Buffalo,82834
+WY,44.346452,-106.6988656,Century Club,,,bar,,14,South Main Street,Buffalo,82834
+WY,41.5862704,-109.218831,Abarrotes El Primo Carniceria,,,restaurant,https://www.abarroteselprimocarniceria.com/,516,Broadway Street,Rock Springs,82901
+WY,43.4807427,-110.761595,Moo's Gourmet Ice Cream,,,ice_cream,,,,,
+WY,42.6649437,-110.9337118,Shumway Farms Farm Store,,,ice_cream,https://www.shumwayfarms.com/,2325,WY-241,Afton,83110
+WY,44.3809135,-108.039345,Copper Corner Cafe,,,restaurant,,403,C Street,Basin,
+WY,41.5252064,-109.4612087,Hitching Post Restaurant & Saloon,,,restaurant,,580,East Flaming Gorge Way,,
+WY,43.1618708,-111.0232025,Driftwood Pizzeria,,,restaurant,https://www.reallygoodpizzapie.com/wp-content/endurance-page-cache/_index.html,170,US Highway 89,Alpine,83128
+WY,44.4596261,-110.8257382,Old Faithful Lodge Cafeteria,,,restaurant,,,,,
+WY,44.4595875,-110.8311558,Old Faithful Inn Dining Room,,,restaurant,https://yellowstonenationalparklodges.com/restaurant/old-faithful-inn-dining-room/,,,,
+WY,44.4567248,-110.8296531,Firehole Lounge,,,bar,,,,,
+WY,44.5146289,-109.1020684,The Cody Cattle Company,,,restaurant,https://thecodycattlecompany.com/,1910,Demaris Drive,Cody,82414
+WY,43.4735472,-110.7813979,Tortilleria y Tacos El Metate,,,restaurant,https://www.tacoselmetate.com/,850,West Broadway Avenue,Jackson,83001
+WY,43.4808917,-110.7619913,The Bunnery Bakery and Restaurant,,,restaurant,https://www.bunnery.com,130,North Cache Street,Jackson,83001
+WY,43.4811925,-110.7622556,The Merry Piglets Mexican Cafe,,,restaurant,https://merrypiglets.com/,160,North Cache Street,Jackson,83001
+WY,43.4810812,-110.7622524,Moe's Southwest Grill,Moe's Southwest Grill,Q6889938,fast_food,https://www.moesoriginalbbq.com/lo/jackson/,140,North Cache Street,Jackson,83001
+WY,43.4807118,-110.7628544,Thai Plate,,,restaurant,,135,North Cache Street,Jackson,83001
+WY,43.480464,-110.762547,Cowboy Coffee,,,cafe,https://cowboycoffee.com/,125,North Cache Street,Jackson,83001
+WY,43.479273,-110.765426,Bin 22,,,restaurant,https://bin22jacksonhole.com/,200,West Broadway Avenue,Jackson,83001-8635
+WY,43.5191631,-110.7487521,Palate,,,restaurant,https://palatejh.com/,2820,Rungius Road,Jackson,83001
+WY,44.392552,-110.5523695,Grant Village Lake House Restaurant,,,restaurant,https://www.yellowstonenationalparklodges.com/restaurant/grant-village-lake-house-restaurant/,,,,
+WY,44.489167,-108.0501423,Lisa's Diner,,,restaurant,https://facebook.com/LisasWesternCuisineandSpirits,,,,
+WY,44.5258613,-109.0573523,Granny's,,,restaurant,,,,,
+WY,43.4804532,-110.7621955,Jackson Drug,,,bar,https://jacksondrug.com,15,East Deloney Avenue,Jackson,83001
+WY,44.4597583,-110.8314287,Bear Paw Deli,,,restaurant,https://www.yellowstonenationalparklodges.com/restaurant/old-faithful-inn-bear-paw-deli/,3200,Old Faithful Inn Road,,82180
+WY,43.8507473,-104.2384212,Hi-16 Cafe,,,cafe,,,,,
+WY,43.8483642,-104.1956962,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/newcastle/710-s-summit,710,South Summit,Newcastle,82701
+WY,42.8167882,-106.3741575,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/casper-(w)/4255-cy-ave,4255,Cy Avenue Wyoming Boulevard,Casper (W),82604
+WY,44.5167404,-109.0837474,Bubba’s Bar-B-Que,,,restaurant,https://bubbasbar-b-que.com/,512,Yellowstone Avenue,Cody,82414
+WY,43.479852,-110.759546,Healthy Being Cafe and Juicery,,,cafe,https://www.hbcafeandjuicery.com/,165,East Broadway Avenue,Jackson,83001
+WY,43.479088,-110.763894,Trio,,,restaurant,https://bistrotrio.com/,45,South Glenwood Street,Jackson,83001-8759
+WY,43.4797169,-110.7632784,Silver Dollar Bar and Grill,,,restaurant,,,,,
+WY,43.0197109,-108.380191,El Durango,,,restaurant,,489,South Federal Boulevard,Riverton,82501
+WY,41.4560406,-106.8065714,Firewater Public House,,,restaurant,,,,,
+WY,41.579804,-109.2588121,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/wy/rock-springs/2705-dewar-drive,2705,Dewar Drive,Rock Springs,82901
+WY,41.5798251,-109.2588845,Long John Silver's,Long John Silver's,Q1535221,fast_food,,,,,
+WY,44.2958958,-105.5294906,Papa John's,Papa John's,Q2759586,fast_food,,,,,
+WY,42.8468456,-106.21491,Hooch's Bar & Drive-Thru,,,restaurant,,6985,Nugget,Evansville,82636
+WY,42.8469172,-106.215028,Moe's Southwest Grill,Moe's Southwest Grill,Q6889938,fast_food,,6985,Nugget,Evansville,82636
+WY,42.8469993,-106.21537,Cinnabon,Cinnabon,Q1092539,fast_food,,6985,Nugget,Evansville,82636
+WY,42.8328163,-108.7304947,Lander Bake Shop,,,cafe,,,,,
+WY,44.5638141,-104.6880449,Devil’s Tower View,,,restaurant,,,,,
+WY,43.4793165,-110.763995,Hatch,,,restaurant,,,,,
+WY,44.1492604,-104.0837545,Buckhorn bar,,,bar,,,,Buckhorn,
+WY,42.6824714,-109.2802734,Big Sandy Lodge,,,restaurant,,,,,
+WY,43.5300981,-110.8427987,Sudachi,,,restaurant,https://sudachijh.com/,3465,North Pines Way,Wilson,83014
+WY,41.0104627,-106.170392,Wycolo Lodge,,,restaurant,https://wycololodge.com/,4039,State Highway 230,Mountain Home,82070
+WY,42.7167154,-110.9299282,Star Valley Medical Center - Swift Creek Cafe,,,cafe,,114,Hospital Lane,Afton,83110
+WY,44.264054,-104.944678,Caribou Coffee,Caribou Coffee,Q5039494,cafe,https://locations.cariboucoffee.com/us/wy/moorcroft/506-e-converse-street,506,East Converse Street,Moorcroft,82721
+WY,41.1739173,-104.8291206,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1015656/yellowstone-and-storey-cheye-5930-yellowstone-rd-cheyenne-wy-820094130-us,,,Cheyenne,82009
+WY,42.7235723,-110.933873,Rocky Mountain Seafood,,,restaurant,http://www.rockymountainseafoodllc.com/,495,Washington Street,Afton,83110
+WY,42.7236832,-110.933873,Shelly's Cowboy Bar,,,bar,https://shellys-cowboy-bar.edan.io/,486,Washington Street,Afton,83110
+WY,42.7240102,-110.9339013,Agave Family Mexican Restaurant,,,restaurant,,470,Washington Street,Afton,83110
+WY,42.7238392,-110.9332957,Salt River Grill,,,restaurant,https://m.facebook.com/Salt-River-Grill-484368208244839/,485,Washington Street,Afton,83110
+WY,42.7240125,-110.9333429,Stella's 467 Dough Box & Roadhouse,,,fast_food,https://stellas-467-dough-box-roadhouse.business.site/,467,Washington Street,Afton,83110
+WY,44.1639931,-107.2154999,Meadowlark Ski Lodge,,,restaurant,https://www.lodgesofthebighorns.com/meadowlark-ski-lodge-wyoming.php,426,Forest Service Road,Ten Sleep,82442
+WY,42.7242791,-110.9332937,Los Cabos Baja Family Mexican Restaurant,,,restaurant,http://places.singleplatform.com/los-cabos-baja-family-mexican-restaurant/menu?ref=google,453,Washington Street,Afton,83110
+WY,42.7144244,-110.9344123,Lulu's Italian Ice,,,ice_cream,,900,Washington Street,Afton,83110
+WY,42.7268136,-110.9338094,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/afton/338-washington,338,Washington Street,Afton,83110
+WY,42.7335631,-110.9337141,Burger King,Burger King,Q177054,fast_food,https://burgerking.com/store-locator/store/restaurant_7286,37,Swift Creek Lane,Afton,83110
+WY,42.7262185,-110.9332756,Valleon Cafe,,,cafe,https://www.colterslodge.com/,355,Washington Street,Afton,83110
+WY,42.7261991,-110.9331258,Trapper's Steakhouse,,,restaurant,https://www.colterslodge.com/,355,Washington Street,Afton,83110
+WY,42.727173,-110.9331847,The Pop Shop,,,restaurant,,303,Washington Street,Afton,83110
+WY,44.2781786,-105.4887566,The Takeout,,,restaurant,,,,,
+WY,42.7367348,-110.9325038,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/afton/249-north-washington-street,249,North Washington Street,Afton,83110
+WY,41.1605306,-104.7811458,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/wy/cheyenne/2440-dell-range-blvd.html,2440,Dell Range Boulevard,Cheyenne,82009
+WY,41.1643524,-104.82282,Tacqueria Mexicana Mi Tierra,,,restaurant,,314,Dell Range Boulevard,Cheyenne,82009
+WY,41.1372886,-104.7657674,Durbar Nepalese and Indian Restaraunt,,,restaurant,https://durbarbistro.com/cheyenne/,3515,East Lincolnway,Cheyenne,82001
+WY,42.7213757,-110.9334555,The Rolling Omelet,,,fast_food,http://therollingomelet.com/,595,Washington Street,Afton,83110
+WY,41.1611069,-104.7638684,Hong Kong Chinese Restaurant,,,restaurant,https://hongkongcwtogo.com/,3806,Dell Range Boulevard,Cheyenne,82009
+WY,42.8332314,-108.732383,The Middle Fork,,,restaurant,,351,Main ST,Lander,82520
+WY,41.3679198,-110.3008696,Cowboy Cafe,,,restaurant,,,,,
+WY,43.5298303,-110.8428079,Persephone Bakery,,,cafe,https://persephonebakery.com/,3445,North Pines Way,Wilson,83014
+WY,42.9194132,-111.0020858,Pines Bar,,,bar,,260,North Main Street,Thayne,83127
+WY,42.9207597,-111.0022039,Graze,,,restaurant,,100,Wright Street,Thayne,83127
+WY,42.9218251,-111.0027957,Juan's House of Tacos,,,restaurant,http://www.juanshouseoftacos.com/,477,North Main Street,Thayne,83127
+WY,42.9202166,-111.0026428,Dad's Steakhouse,,,restaurant,,283,North Main Street,Thayne,83127
+WY,43.1637793,-111.0184955,Taco Bus,,,restaurant,https://alpinetacobus.com/,60,US Highway 89,Alpine,83128
+WY,43.1650389,-111.0177925,Rivers Coffee Hours,,,cafe,https://yankeedoodlescafe.com/coffee-bar/,20,US Highway 89,Alpine,83128
+WY,43.1644743,-111.0178844,La Cabaña Del Tequila,,,restaurant,https://www.facebook.com/La-Caba%C3%B1a-Del-Tequila-2052132341483320/,40,US Highway 89,Alpine,83128
+WY,43.0310564,-111.0124692,Horseshoe Inn,,,cafe,https://www.facebook.com/Horseshoe-CAFE-in-Etna-WY-101715985212095/,107757,US Highway 89,Etna,83118
+WY,43.0325284,-111.0123652,Etna Trading Company,,,cafe,https://www.facebook.com/profile.php?id=100046528884901,107857,US Highway 89,Etna,83118
+WY,42.6903785,-110.9309423,The Bear Pit BBQ,,,restaurant,https://www.facebook.com/thebearpitbbq,82717,US Highway 89,Afton,83110
+WY,41.17273,-104.8297653,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/12389/albertsons-cheyenne-0066-5800-yellowstone-rd-cheyenne-wy-820094131-us,5800,Yellowstone Road,Cheyenne,82009
+WY,43.0225402,-111.0128704,Jacz Drive In,,,fast_food,https://jaczdrivein.wixsite.com/jaczdrivein,107157,US Highway 89,Etna,83118
+WY,43.4983397,-110.8769384,Streetfood @ The Stagecoach,,,restaurant,https://www.streetfoodjh.com/,5755,West Highway 22,Wilson,83014
+WY,43.4977103,-110.8757425,Rations,,,restaurant,,5720,West Highway 22,Wilson,83014
+WY,42.8344042,-108.7332485,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/lander/175-n-4th-street,175,North 4th Street,Lander,82520
+WY,44.6810693,-106.9919714,Just LeDoux It Saloon,,,restaurant,https://www.ledouxsaloon.com,158,Johnson Street,Big Horn,82833
+WY,43.478695,-110.765679,Everest Momo Shack,,,restaurant,https://everestmomoshack.com,245,West Pearl Avenue,Jackson,83001-5300
+WY,44.0165863,-107.9508174,The Other Store,,,restaurant,,1316,Big Horn Avenue,Worland,82401
+WY,43.782725,-110.724836,Jenny Lake Lodge,,,restaurant,https://www.gtlc.com/dining/the-dining-room-at-jenny-lake-lodge,,,Moran,83001
+WY,42.8203864,-106.3697531,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/6805/cy-ave-sw-wyoming-blvd-cas-4003-cy-ave-casper-wy-826044238-us,4003,CY Avenue,Casper,82604
+WY,42.8201936,-106.3700282,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/wy/casper/4009-cy-ave.html,4009,CY Avenue,Casper,82604
+WY,43.3015687,-110.6693917,Camp Creek Inn,,,restaurant,,,,,
+WY,44.7743524,-106.9381855,Champs Chicken,,,fast_food,,,,,
+WY,43.479777,-110.765903,Annie’s Thai Kitchen,,,restaurant,https://www.munchem.com/ANNIEKITCHEN,265,West Broadway Avenue,Jackson,83001
+WY,43.478391,-110.766056,Inversion Cafe,,,cafe,https://healthandwellnessjackson.com,260,West Pearl Avenue,Jackson,83001
+WY,43.4786907,-110.7666819,Big Hole Barbecue,,,restaurant,,,,,
+WY,43.479233,-110.767059,Bapp,,,restaurant,https://bappinjh.com/,340,West Broadway Avenue,Jackson,83001
+WY,43.478661,-110.763524,Gather,,,restaurant,https://gatherjh.com/,72,South Glenwood Street,Jackson,83001-8759
+WY,43.4794019,-110.7619007,Koi,,,restaurant,,,,,
+WY,43.4793898,-110.7620608,Roadhouse Brewing Co,,,bar,,,,,
+WY,44.5161207,-109.0898144,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/cody/250-yellowstone-avenue/store-7765/,250,Yellowstone Avenue,Cody,82414
+WY,42.9712481,-110.947226,Three Canyons Restaurant,,,restaurant,https://threecanyonsrestaurant.com/,1800,Cedar Creek Drive,Star Valley Ranch,83127
+WY,43.478739,-110.763501,Gather,,,restaurant,https://gatherjh.com/,72,South Glenwood Street,Jackson,83001-8759
+WY,42.84233,-106.3661234,Hideaway Bar & Package,,,bar,,,,,
+WY,43.4811344,-110.7622533,SUDA Izakaya,,,restaurant,https://sudajh.com,140,North Cache Street,Jackson,83001
+WY,41.3094932,-105.5614042,Mary's Mountain Cookies,,,restaurant,,,,,
+WY,41.3094982,-105.5614699,Inta Juice,,,restaurant,,,,,
+WY,41.3119315,-105.5955806,San Luis,,,restaurant,,,,,
+WY,41.3113266,-105.5956151,Cask 307,,,restaurant,,,,,
+WY,43.589114,-110.827204,Handle Bar,,,bar,,7680,Granite Loop Road,Teton Village,83025
+WY,44.3543428,-106.6935002,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/buffalo/350-e-hart-st,350,East Hart Street,Buffalo,82834
+WY,44.3513753,-106.6882842,Duffy's Bluff,,,restaurant,,207,South Bypass Road,Buffalo,82834
+WY,44.7991538,-106.9560426,Java Moon,,,cafe,https://www.javamooncoffee.com/,,,,
+WY,44.8029712,-106.9536364,Luminous Brewhouse,,,pub,,,,,
+WY,42.063453,-104.184538,Broncho Grill House & Bar,,,restaurant,,,,,
+WY,42.0634024,-104.1853373,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/torrington/128-west-valley-rd/store-6315/,128,West Valley Road,Torrington,82240
+WY,42.0636382,-104.1859361,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/torrington/1934-west-a-st,1934,West A Street,Torrington,82240
+WY,42.064899,-104.1845697,THe Java Jar,,,cafe,,,,,
+WY,42.0653602,-104.1841261,San Pedro Mexican Restaurant,,,restaurant,,,,,
+WY,42.0554106,-104.1657861,307 Grill,,,restaurant,,,,,
+WY,44.4468379,-108.4320193,The Burlington Place,,,restaurant,,,,,
+WY,44.4880874,-108.0550185,The Tipsy Cow,,,restaurant,,,,,
+WY,44.4887253,-108.0542473,Bob's Diner & Bakery,,,restaurant,,,,,
+WY,44.4890583,-108.0551904,Los Gabanes,,,restaurant,,,,,
+WY,44.4890864,-108.054714,Smokehouse Saloon,,,bar,,,,,
+WY,44.4890973,-108.0543984,Beijing Garden,,,restaurant,,,,,
+WY,44.2639589,-104.9447131,Pizza Hut Express,Pizza Hut,Q191615,fast_food,https://locations.pizzahut.com/wy/moorcroft/506-e-converse-st,506,East Converse Street,Moorcroft,82721
+WY,41.7877044,-107.2519111,Mukwano Coffee,,,cafe,https://www.mukwanocoffee.com/,1410,West Pine Street,Rawlins,82301
+WY,41.2542602,-110.9697435,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/evanston/134-yellow-creek-rd,134,Yellow Creek Road,Evanston,82930
+WY,41.2577067,-110.9856409,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/wy/evanston/737-overthrust,737,Overthrust,Evanston,82930
+WY,41.1381021,-104.7857282,Hi Sushi,,,restaurant,,,,,
+WY,41.1381011,-104.7856262,Delectable Donuts,,,restaurant,,,,,
+WY,44.7988625,-106.9561177,Cowboy Cafe,,,restaurant,,138,North Main Street,,82801
+WY,42.8102203,-106.3445679,Whiskers & Meows Cat Cafe,,,cafe,https://www.caspercatcafe.com/,4010,South Poplar Street,Casper,82601
+WY,43.8544924,-110.2699989,Turpin meadow ranch,,,restaurant,,,,,
+WY,43.4789064,-110.766723,Anie’s Thai Kitchen,,,restaurant,,,,,
+WY,43.1599826,-110.3629691,Branding Iron,,,cafe,,,,,
+WY,44.5169916,-109.0926693,Champs Chicken,Champs Chicken,Q120122669,fast_food,,,,,
+WY,44.5168704,-109.0927035,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/11695/,,,,
+WY,44.5146046,-109.0509419,Burger King,Burger King,Q177054,fast_food,,,,,
+WY,41.3097308,-105.5743949,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/laramie-wyoming/1710-e-grand-ave,1710,East Grand Avenue,Laramie Wyoming,82070
+WY,41.3097449,-105.5745282,Niko Sushi & Steak,,,restaurant,,1702,East Grand Avenue,Laramie,82070
+WY,41.3102957,-105.594778,The Sugar Mouse,,,restaurant,,,,,
+WY,41.3140644,-105.593623,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/wy/laramie/252-n-3rd-st.html,252,North 3rd Street,Laramie,82072
+WY,41.3141498,-105.5936154,Bagelmakers,,,fast_food,,,,,
+WY,41.5763302,-109.251779,Subway,Subway,Q244457,fast_food,,,,,
+WY,41.5282248,-109.4678075,Ponderosa Bar,,,bar,,,,,
+WY,41.5280242,-109.4674563,Embassy Tavern,,,bar,,,,,
+WY,41.5279273,-109.4672637,Town Bar & Grill,,,bar,,,,,
+WY,41.5276263,-109.4667985,Green Gander Bar,,,bar,,,,,
+WY,43.4735977,-110.783646,The Whistling Grizzly,,,restaurant,https://www.wyominginn.com/the-whistling-grizzly,930,West Broadway,Jackson,83001
+WY,42.8648295,-109.853879,Secret Garden Cafe,,,cafe,https://www.mountain-fresh-produce.com/cafe,461,South Pine Street,Pinedale,82941
+WY,43.6381284,-108.2118705,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/thermopolis/545-shoshoni-st,545,Shoshoni Street,Thermopolis,82443
+WY,44.0337226,-107.4484232,1 Cow,,,restaurant,,,,,
+WY,42.8919107,-110.0739424,Bear Den,,,restaurant,,,,,
+WY,44.4046289,-104.3799062,Uncle Louie's Diner,,,restaurant,,,,,
+WY,42.8332484,-108.7291325,Whitebark Cafe,,,cafe,https://www.whitebarklander.com/,135,North Second Street,Lander,82520
+WY,42.2702561,-104.7418438,Ben's Bar and Grill,,,bar,,,,,
+WY,44.3535611,-106.6950895,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/buffalo/307-east-hart-street-suite-c,307,East Hart Street,Buffalo,82834
+WY,41.329021,-105.6110516,Carl's Jr.,Carl's Jr.,Q1043486,fast_food,https://locations.carlsjr.com/wy/laramie/1770-north-mccue-street,1770,McCue Street,Laramie,82072
+WY,41.316833,-105.5925643,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/wy/82072/laramie/553-n-3rd-st,553,North 3rd Street,Laramie,82072
+WY,41.1092788,-104.8001491,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/cheyenne/901-s-greeley-highway-ste-a,901,South Greeley Highway,Cheyenne,82007
+WY,41.1136468,-104.8024075,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/39929.html,410,South Greeley Highway,Cheyenne,82007
+WY,41.1444265,-104.859254,Dunkin',Dunkin',Q847743,fast_food,https://locations.dunkindonuts.com/en/wy/fe-warren-afb/6305-missile-dr/357148,6305,Missile Drive,FE Warren Air Force Base,82005
+WY,41.1458147,-104.8162675,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/cheyenne/511-e-pershing-blvd,511,East Pershing Boulevard,Cheyenne,82001
+WY,41.138029,-104.7905073,Culver's,Culver's,Q1143589,fast_food,https://www.culvers.com/restaurants/cheyenne-wy-lincolnway,2231,East Lincolnway,Cheyenne,82001
+WY,41.1611306,-104.7653215,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/cheyenne/3610-dell-range-blvd,3610,Dell Range Boulevard,Cheyenne,82009
+WY,42.745604,-105.364243,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/douglas/1826-east-richards-street,1826,East Richards Street,Douglas,82633
+WY,42.8479182,-106.2562985,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/5060-east-2nd-street,5060,East 2nd Street,Casper,82609
+WY,42.8328513,-106.2718517,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/casper/1540-centennial-ct,1540,Centennial Court,Casper,82609
+WY,42.8499342,-106.3147005,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/casper/813-e-first-street,813,East First Street,Casper,82601
+WY,42.858238,-106.33168,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/35665.html,600,West F Street,Casper,82601-1300
+WY,43.0316497,-108.3818281,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/riverton/806-n-federal,806,North Federal,Riverton,82501
+WY,42.7213319,-110.934815,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/afton/550-washington-st,550,Washington Street,Afton,83110
+WY,41.2577267,-110.9856167,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/evanston/737-overthrust.html,737,Overthrust,Evanston,82930
+WY,41.2679521,-110.9667063,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/evanston/225-front-st,225,Front Street,Evanston,82930
+WY,41.3143238,-110.5095961,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/fort-bridger/i-80-at-bigelow-rd.html,I-80,At Bigelow Road,Fort Bridger,82933
+WY,41.5601632,-109.5396454,Carl's Jr.,Carl's Jr.,Q1043486,fast_food,https://locations.carlsjr.com/wy/green-river/8901-highway-374,8901,Highway 374,Green River,82935
+WY,41.516081,-109.472539,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/green-river/430-uinta-dr,430,Uinta Drive,Green River,82935
+WY,41.520321,-109.465238,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/green-river/82-uinta-drive.html,82,Uinta Drive,Green River,82935
+WY,41.5962758,-109.2404102,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/rock-springs/3028-college-rd,3028,College Road,Rock Springs,82901
+WY,44.8143298,-106.9559647,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/sheridan/1538-n-main-street,1538,North Main Street,Sheridan,82801
+WY,44.5258541,-109.0590115,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/cody/1454-sheridan-ave,1454,Sheridan Avenue,Cody,82414
+WY,42.848043,-106.2572989,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/wy/casper/5030-e-2nd-st.html,5030,East 2nd Street,Casper,82609
+WY,42.8473249,-106.2615783,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/wy/casper/sandwiches-1638.html,4851,East 2nd Street,Casper,82609
+WY,41.5735469,-109.2444502,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/wy/rocksprings/sandwiches-2257.html,1577,Dewar Drive,Rock Springs,82901
+WY,43.033005,-108.3810499,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/wy/riverton/830-north-federal-boulevard/,830,North Federal Boulevard,Riverton,82501
+WY,44.774094,-106.944458,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/wy/sheridan/sandwiches-1673.html,727,East Brundage Lane,Sheridan,82801
+WY,44.7788802,-106.9420212,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/sheridan/1777-coffeen-ave/store-5528/,1777,Coffeen Avenue,Sheridan,82801
+WY,44.7486593,-108.7697618,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/wy/powell/469-mountain-view-street/16156,469,Mountain View Street,Powell,82435
+WY,43.472933,-110.755947,King‘s Grill,,,restaurant,https://www.kingsgrilljh.com/,402,East Snow King Avenue,Jackson,83001
+WY,41.3144077,-110.5094762,Burger King,Burger King,Q177054,fast_food,,,,,
+WY,44.3891571,-110.5557964,Village Grill,,,restaurant,,,,,
+WY,44.2923568,-105.5030036,The Local,,,cafe,,,,,
+WY,44.7339502,-110.4896506,Falls Café,,,cafe,,,,,
+WY,44.7340238,-110.4895552,Ice Creamery,,,ice_cream,,,,,
+WY,43.877297,-110.5775975,Mural Room,,,restaurant,,,,,
+WY,43.8776828,-110.5779054,Blue Heron Lounge,,,restaurant,,,,,
+WY,44.7970536,-106.9544473,Pony,,,restaurant,,,,,
+WY,44.8063168,-106.9552425,Rib & Chop House,,,restaurant,https://ribandchophouse.com/sheridan-wyoming/,,,,
+WY,44.7832943,-106.9428881,Subway,Subway,Q244457,fast_food,,,,,
+WY,43.1624623,-111.0187636,Bull Moose,,,restaurant,https://bullmooselodge.com/restaurant/,,,,
+WY,44.7989336,-106.9562154,SMITH ALLEY BREWING COMPANY,,,restaurant,https://smithalleybrewingwy.com/,150,North Main Street,,82801
+WY,42.8667775,-109.8606029,Heart & Soul Bakery and Cafe,,,cafe,,27,East Pine Street,Pinedale,82941
+WY,43.5335181,-109.6315826,Rustic Pine Tavern,,,bar,,,,,
+WY,43.5335107,-109.6318175,Cowboy Cafe,,,restaurant,,,,,
+WY,43.5338948,-109.6321141,Noon Rock,,,restaurant,,,,,
+WY,43.5338614,-109.6316308,The Lone Buffalo,,,restaurant,,,,,
+WY,44.0342183,-107.4493222,Ten Sleep Saloon & Restaurant,,,pub,,,,,
+WY,41.1381559,-104.7899278,Subway,Subway,Q244457,fast_food,,,,,
+WY,41.2700784,-110.9853388,Fairway Restaurant and Bar,,,restaurant,,,,,
+WY,43.7611271,-105.4842469,Open Range Steakhouse,,,restaurant,,,,,
+WY,44.753349,-108.75276,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/powell/111-n-evarts-st/12530.html,111,North Evarts Street,,82435
+WY,41.5922638,-109.2180059,Boars Tusk Steakhouse,,,restaurant,https://www.boarstusksteakhouse.com,404,N Street,Rock Springs,82901
+WY,42.8498218,-106.3269132,The Perfect Cup,,,cafe,https://www.facebook.com/theperfectcupwyo/,215,West 1st Street,Casper,82601
+WY,43.6466201,-108.2099618,Black Bear Cafe,,,cafe,,,,,
+WY,43.6463704,-108.2108218,Bangkok Thai,,,restaurant,,,,,
+WY,42.8485406,-106.2903111,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,https://locations.papamurphys.com/wy/casper/201-south-montana,201,South Montana Avenue,Casper,82601
+WY,42.8493855,-106.2810816,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/wy/82609/casper/3476-e-2nd-st,3476,East 2nd Street,Casper,82609
+WY,43.4746036,-110.7836701,Noodle Kitchen,,,restaurant,https://www.noodlekitchenjh.com,945,West Broadway,Jackson,83001
+WY,43.593204,-110.8324149,Trappers,,,restaurant,,,,,
+WY,41.3173905,-105.5945166,Little Caesars,Little Caesars,Q1393809,fast_food,,,,,
+WY,41.3176701,-105.5945049,Firehouse Subs,Firehouse Subs,Q5451873,fast_food,,,,,
+WY,43.4983388,-110.8771727,Stagecoach Bar,,,bar,,,,,
+WY,41.3097125,-105.5746384,Subway,Subway,Q244457,fast_food,,1700,East Grand Avenue,Laramie,82070
+WY,41.3095493,-105.5746484,Hawaiian BBQ House,,,restaurant,,305,South 17th Street,Laramie,82070
+WY,44.5258254,-109.0594152,The beta coffeehouse,,,cafe,,,,,
+WY,44.5258126,-109.059272,Thai Thai,,,restaurant,,,,,
+WY,44.5262609,-109.0589807,The Blanca Tatanka,,,restaurant,,,,,
+WY,42.8661662,-109.8816813,The Grazing Goat,,,restaurant,https://grazinggoatwy.com,,West Pine Street,Pinedale,82941
+WY,42.4711196,-104.970791,B&A cafe,,,cafe,,,,,
+WY,44.2749306,-105.490812,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://www.jimmyjohns.com/find-a-jjs/#/wyoming/gillette,902,Country Club Road,Gillette,82718
+WY,44.5502628,-110.3961579,Lake General Diner,,,restaurant,,,,,
+WY,41.1342757,-104.816488,Hokkaido Ramen,,,restaurant,https://www.cheyennehokkaidoramen.com,1720,Capitol Avenue,Cheyenne,82001
+WY,41.1339147,-104.8214358,Black Tooth Brewing Company,,,pub,https://www.blacktoothbrewingcompany.com,520,West 19th Street,Cheyenne,82001
+WY,44.7326,-110.4862,Canyon Lodge Eatery,,,cafe,,,,,
+WY,42.8489796,-106.3036874,La Costa,,,restaurant,,,,,
+WY,41.144678,-104.7679888,Owen's Hot Chicken,,,restaurant,https://www.owenshotchicken.com/,2815,Ridge Road,Cheyenne,82001
+WY,44.2481429,-105.4784009,Grinners,,,bar,,5201,South Douglas Highway,Gillette,82718
+WY,44.2481747,-105.4788737,Coffee Beanery,,,cafe,,,,,
+WY,41.1674291,-104.8281043,Ziggi's Coffee,,,cafe,,,,,
+WY,41.1543169,-104.7332031,Papa John's,Papa John's,Q2759586,fast_food,,,,,
+WY,41.0999694,-104.848728,Subway,Subway,Q244457,fast_food,,,,,
+WY,41.1469435,-104.8022761,The Office Bar and Grill,,,restaurant,https://www.theofficewy.com/menu,1600,East Pershing Boulevard,Cheyenne,82001
+WY,41.1607865,-104.7973388,Tres Amigos (Dell Range),,,restaurant,,,,,
+WY,41.1618149,-104.799656,Starbucks,Starbucks,Q37158,cafe,,,,,
+WY,41.1648384,-104.8030815,Freddy's,Freddy's,Q5496837,fast_food,https://www.freddys.com/location/ncc-cheyenne,1616,Prairie Avenue,Cheyenne,82009
+WY,41.164799,-104.8029258,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,https://www.jerseymikes.com/40004/cheyenne-wy,1616,Prairie Avenue,Cheyenne,82009
+WY,41.1582028,-104.7769333,"Juicy's Burgers, Dogs, and More",,,fast_food,,4355,Windmill Road,Cheyenne,82009
+WY,41.1693203,-104.8292353,Ziggi's Coffee,,,cafe,,5410,Yellowstone Road,Cheyenne,82009
+WY,43.4794212,-110.7631423,Snake River Roasting Co.,,,cafe,https://www.snakeriverroastingco.com,,,,
+WY,42.8484271,-106.2904014,The Snack Shack,,,cafe,,211,South Montana Avenue,Casper,82609-2001
+WY,41.5744922,-109.2402652,Hooligan's Espresso,,,cafe,,1481,Dewar Drive,Rock Springs,82901-5812
+WY,41.3090247,-105.5539044,Freddy's,Freddy's,Q5496837,fast_food,,,,,
+WY,41.3090293,-105.5537403,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,,,,,
+WY,41.3089532,-105.5879733,Sunshine Coffee - Zero Waste Coffee Shop,,,cafe,,731,East Custer Street,,82070
+WY,43.5877079,-110.8221332,Teton Thai,,,restaurant,https://www.tetonthai.com/,7342,Granite Loop Road,Teton Village,83025
+WY,44.520706,-109.0585076,Pardners Cafe,,,cafe,https://www.codypardners.org/,1500,Heart Mountain Street,Cody,82414
+WY,41.3097227,-105.5754736,O'Dwyers Pub,,,pub,,1622,East Grand Avenue,Laramie,82070
+WY,41.3096748,-105.5752554,WingShack,,,fast_food,,,,,
+WY,43.7886583,-110.9576541,Snorkel's Cafe,,,cafe,,,,,
+WY,42.0651703,-104.183293,The Old Moose Coffee & Events,,,cafe,https://linktr.ee/oldmoose,134,East 21st Avenue,Torrington,82240
+WY,43.6413077,-108.2125189,OEB Saloon,,,bar,,500,South 6th Street,Thermopolis,82443
+WY,42.8385742,-106.2982201,Pho Saigon,,,restaurant,,,,,
+WY,44.5133878,-109.030078,Cody Coffee Roaster,,,cafe,https://codycoffee.com/,,,,
+WY,41.5985554,-109.2066534,Bad Joker Brewing Company,,,pub,,,,,
+WY,43.5335225,-109.6314858,The Fluffy Cow,,,restaurant,https://www.fluffycow.com/,123,East Ramshorn Street,,82513
+WY,41.2995344,-105.5943911,Fernandito's,,,restaurant,https://fernanditosmexicangrill.shop/,1501,South 3rd Street,,82070
+WY,41.3098322,-105.5926038,Alibi Wood Fire Pizza,,,restaurant,,,,,
+WY,42.8358623,-108.7429369,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,41.1317405,-104.8145888,Barrett Creek Coffee,,,cafe,https://www.barrettcreekcoffee.com/,121,West 15th Street,Cheyenne,82001
+WY,43.4824693,-110.762663,Saffron Indian Restaurant,,,restaurant,https://saffronindianrestaurantjackson.com/,225,N Cache St,Jackson,83001
+WY,41.7912012,-107.2169891,Wing's Asian Express,,,restaurant,http://wingsasianexpress.com/,1810,East Cedar Street,Rawlins,82301
+WY,41.6382128,-104.1637716,B & V Coffee Cafe,,,cafe,https://bandvcoffeecafe.godaddysites.com/,,5th Avenue,La Grange,
+WY,43.0237508,-108.3903965,The Breadboard,,,fast_food,,,,Riverton,82501
+WY,43.0420713,-108.3813335,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/riverton/1800-n-federal-blvd,1800,North Federal Boulevard,Riverton,82501
+WY,43.0327741,-108.3809534,Chopstix Asian Bistro,,,restaurant,,,North Federal Boulevard,Riverton,82501
+WY,43.025199,-108.4077398,The Bull,,,restaurant,,,West Main Street,Riverton,82501
+WY,43.0249149,-108.407901,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/riverton/1140-w-main-st/store-5740/,1140,West Main Street,Riverton,82501
+WY,43.0249777,-108.4069651,McDonald's,McDonald's,Q38076,fast_food,,1050,West Main Street,Riverton,82501
+WY,41.7924843,-107.2166629,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,41.2756635,-110.3358408,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/mountain-view/653-hwy-414,653,Highway 414,Mountain View,82939
+WY,41.2758965,-110.336853,Subway,Subway,Q244457,fast_food,,,,,
+WY,41.1607213,-104.8057088,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/wy/cheyenne/1508-dell-range-blvd,1508,Dell Range Boulevard,Cheyenne,82009
+WY,41.1606556,-104.8051482,Olive Garden,Olive Garden,Q3045312,restaurant,https://www.olivegarden.com/locations/wy/cheyenne/cheyenne-frontier-mall/1716,1536,Dell Range Boulevard,Cheyenne,82009
+WY,41.2993444,-105.5909443,Chano's Village Mexican Restaurant,,,restaurant,https://www.chanosvillage.com/,513,Boswell Drive,Laramie,82070
+WY,41.3092098,-105.5654291,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/laramie/2148-grand-ave/store-1109/,2148,East Grand Avenue,Laramie,82070
+WY,41.1222324,-104.8459759,Outback Steakhouse,Outback Steakhouse,Q1064893,restaurant,https://locations.outback.com/wyoming/cheyenne/1626-fleischli-business-parkway,1626,Fleischili Parkway,Cheyenne,82001
+WY,44.3923875,-110.5546149,Grant Village Dining Room,,,restaurant,https://yellowstonenationalparklodges.com/restaurant/grant-village-dining-room/,,,,
+WY,43.4885222,-110.7627118,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/wy/jackson/575-n-cache/3021,575,North Cache,Jackson,83001
+WY,41.5382095,-109.4798471,Penny's Dinner,,,restaurant,,,,,
+WY,41.5263776,-109.4620751,Arctic Circle,Arctic Circle,Q4787501,fast_food,,,,,
+WY,41.5212206,-109.4645715,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/green-river/599-e-4th-s/7107.html,,,,
+WY,44.7834589,-106.9419908,Perkins,Perkins,Q7169056,restaurant,,,,,
+WY,44.7740163,-106.9431326,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/sheridan/2146-coffeen-avenue/32975.html,,"2146 Coffeen Ave, Sheridan, WY 82801, United States",,82801
+WY,41.5108854,-109.4725867,Get Real Coffee,,,cafe,,,,,
+WY,42.1091783,-109.4486187,Farson Mercantile,,,fast_food,,4048,US 191,Farson,82932
+WY,41.7880824,-107.2392547,Buck's Sports Grill,,,restaurant,,401,West Cedar Street,Rawlins,82301
+WY,41.7878824,-107.2382215,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/rawlins/312-w-cedar,312,West Cedar Street,Rawlins,82301
+WY,41.7882149,-107.238329,Shogunz Pizzeria & Bar,,,fast_food,,,,,
+WY,41.7891009,-107.2409704,Aspen House,,,restaurant,,315,5th Street,Rawlins,82301
+WY,41.7901526,-107.2434727,Hole In the Wall,,,bar,,621,West Spruce Street,Rawlins,82301
+WY,41.78844,-107.251642,Ichiban Japanese Steakhouse,,,restaurant,,1307,West Spruce Street,Rawlins,82301
+WY,41.7875533,-107.2558336,Michael's Big City Steakhouse,,,restaurant,,1711,West Spruce Street,Rawlins,82301
+WY,44.7733573,-106.9431475,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/17752/coffeen-brundage-lane-sherid-2208-coffeen-ave-sheridan-wy-828016213-us,2208,Coffeen Avenue,Sheridan,82801
+WY,41.1144728,-104.802814,Outlaw Saloon,,,bar,https://www.cheyenneoutlawsaloon.net/,312,South Greeley Highway,Cheyenne,82007
+WY,41.15908,-104.802701,Penny's Diner,,,restaurant,,1625,Stillwater Avenue,Cheyenne,82009
+WY,41.159821,-104.8069081,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/wy/cheyenne/1401-dell-range-blvd.-87012,1401,Dell Range Boulevard,Cheyenne,82009
+WY,44.8269271,-106.9593754,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/sheridan/2590-n-main/4206.html,2590,North Main Street,Sheridan,82801
+WY,44.8267866,-106.9579133,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/sheridan/2547-n-main-st,2547,North Main Street,Sheridan,82801
+WY,41.263535,-110.9821765,JB's Restaurant,,,restaurant,,,Harrison Drive,Evanston,82930
+WY,41.7912719,-107.2091935,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_11431,2510,East Cedar Street,Rawlins,82301
+WY,41.1001416,-104.8537077,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/12500.html,4000,West College Drive,Cheyenne,82007
+WY,43.5864737,-110.8277564,The Mangy Moose Restaurant and Saloon,,,restaurant,https://mangymoose.com/,3295,Village Drive,Teton Village,83025
+WY,43.4825292,-110.7634791,Glorietta Trattoria,,,restaurant,https://www.gloriettajackson.com/,242,Glenwood Street,Jackson,83001
+WY,43.4808769,-110.7640483,The Kitchen,,,restaurant,https://thekitchenjacksonhole.com/,155,North Glenwood Street,Jackson,83001
+WY,43.4797596,-110.7601898,Cafe Genevieve,,,restaurant,https://genevievejh.com/,135,East Broadway Avenue,Jackson,83001
+WY,43.4797982,-110.7680773,El Abuelitos,,,restaurant,,,,,
+WY,43.4783025,-110.7710429,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/jackson/525-w-broadway,525,West Broadway,Jackson,83001
+WY,43.4798634,-110.7692288,Miazga's,,,restaurant,https://www.miazgas.com/,399,West Broadway Avenue,Jackson,83001-8637
+WY,43.4739616,-110.7892938,Cutty's Grill,,,restaurant,https://cuttysgrill.com/,1140,State Highway 22,Jackson,83001-9401
+WY,41.1452481,-104.7689346,Dunkin',Dunkin',Q847743,fast_food,,,East Pershing Boulevard,Cheyenne,82001
+WY,41.1606533,-104.7964042,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/cheyenne/1830-dell-range-blvd,1830,Dell Range Boulevard,Cheyenne,82009
+WY,41.1582747,-104.7941618,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,https://www.texasroadhouse.com/,1931,Blue Grass Circle,Cheyenne,82009
+WY,41.1598094,-104.7945193,Red Lobster,Red Lobster,Q846301,restaurant,https://www.redlobster.com/,1923,Dell Range Boulevard,Cheyenne,82009
+WY,41.1731221,-104.8093755,Jacksons All American Sports Grill,,,restaurant,https://www.jacksonsallamerican.com/,1121,Old Town Lane,Cheyenne,82009
+WY,43.471219,-110.7907036,Rendezvous Bistro,,,restaurant,,380,South Highway 89,Jackson,83001
+WY,41.1608383,-104.808301,Chili's,Chili's,Q1072948,restaurant,https://www.chilis.com/locations/us/wyoming/cheyenne,1320,Dell Range Boulevard,Cheyenne,82009
+WY,41.1385988,-104.8208951,Epic Egg,,,restaurant,https://epiceggrestaurants.com/,2300,Carey Avenue,Cheyenne,82001
+WY,41.1319386,-104.815205,"The Albany Restaurant, Bar and Liquor Mart",,,restaurant,https://www.albanycheyenne.com/,1506,Capitol Avenue,Cheyenne,82001-4524
+WY,41.1326563,-104.8164091,Crown Bar,,,bar,https://www.facebook.com/TheCrownBarCheyenne,222,West Lincolnway,Cheyenne,82001
+WY,41.1605934,-104.7677701,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/24984.html,2032,Dell Range Boulevard,Cheyenne,82009
+WY,41.1598348,-104.7989936,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/cheyenne/1729-dell-range-blvd.html,1729,Dell Range Boulevard,Cheyenne,82009
+WY,41.1388063,-104.7872352,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/cheyenne/2500-e-lincoln-way.html,2500,East Lincolnway,Cheyenne,82001
+WY,41.1387859,-104.78662,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/cheyenne/2520-e.-lincoln-way,2520,East Lincolnway,Cheyenne,82001
+WY,41.0981701,-104.8487583,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/cheyenne/3305-w-college-dr,3305,West College Drive,Cheyenne,82007
+WY,41.3093736,-105.5947306,The Library,,,pub,http://laramie.librarysportsgrille.com/,201,East Custer Street,Laramie,
+WY,41.3097149,-105.5953114,Prairie Rose Cafe,,,restaurant,https://www.jsprairierose.com/,410,South 2nd Street,Laramie,82070-3614
+WY,41.3103964,-105.5953834,Altitude Chophouse & Brewery,,,restaurant,https://www.altitudechophouse.com/,320,South 2nd Street,Laramie,82070-3612
+WY,41.3109824,-105.5956776,Coal Creek Coffee Company,,,cafe,https://www.coalcreekcoffee.com/,110,East Grand Avenue,Laramie,
+WY,41.3112665,-105.594139,Bejo Dua Sushi and Ramen,,,restaurant,https://bejodua.com/,213,East Grand Avenue,Laramie,
+WY,41.3112508,-105.5938113,Roxie's on Grand,,,restaurant,https://www.roxiesongrand.com/,221,East Grand Avenue,Laramie,82070
+WY,41.3122602,-105.5958587,Anong's Thai Cuisine,,,restaurant,,101,East Ivinson Avenue,Laramie,
+WY,41.3122904,-105.5955418,Big Dipper Ice Cream Shop,,,ice_cream,https://bigdippericecreams.wixsite.com/website,111,East Ivinson Avenue,Laramie,82070
+WY,41.3122842,-105.5956466,Night Heron Books & Coffeehouse,,,cafe,http://www.nightheronbooks.com/,107,East Ivinson Avenue,Laramie,
+WY,41.3119509,-105.5959316,Born in a Barn,,,restaurant,,100,East Ivinson Avenue,Laramie,
+WY,41.3115141,-105.5958954,Front Street Bar,,,bar,,215,South 1st Street,Laramie,
+WY,41.3113501,-105.596015,Lovejoy's Bar & Grill,,,restaurant,https://www.elmerlovejoys.com/,101,East Grand Avenue,Laramie,82070
+WY,41.3115815,-105.595901,Sweet Melissa Cafe and Front Street Tavern,,,restaurant,https://sweetmelissacafe.com,213,South 1st Street,Laramie,
+WY,41.3118609,-105.5952279,Crowbar & Grill,,,restaurant,https://www.thecrowbarandgrill.com/,202,South 2nd Street,Laramie,82070-3602
+WY,41.3116881,-105.593878,Thai Spice,,,restaurant,,204,South 3rd Street,Laramie,82070
+WY,41.3108796,-105.5938443,Third Street Bar,,,bar,,216,East Grand Avenue,Laramie,
+WY,41.1209441,-104.8473071,Tres Amigos,,,restaurant,https://www.tresamigosmexican.com/,2414,West Lincolnway,Cheyenne,82001
+WY,41.1382758,-104.8205779,Taco John's,Taco John's,Q7673962,fast_food,https://locations.tacojohns.com/wy/cheyenne/2220-carey-ave/,2220,Carey Avenue,Cheyenne,82001
+WY,41.1608028,-104.7991703,Perkins,Perkins,Q7169056,restaurant,https://www.perkinsrestaurants.com/locations/us/wy/cheyenne/1730-dell-range-blvd/,1730,Dell Range Boulevard,Cheyenne,82009
+WY,41.1598749,-104.7983452,Guadalajara,,,restaurant,,,,,
+WY,41.1636791,-104.8003298,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,https://www.buffalowildwings.com/,1740,Prairie Avenue,Cheyenne,82009
+WY,41.5901221,-109.224326,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,44.2760938,-105.4933361,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/us-en/locator/Detail/?localechange=1&store-id=3112&,2003,South Douglas Highway,Gillette,82718
+WY,44.2753943,-105.49352,Las Margaritas,,,restaurant,,2107,South Douglas Highway,Gillette,82718
+WY,44.2768386,-105.4933304,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/gillette/1913-s-douglas-highway,1913,South Douglas Highway,Gillette,82718
+WY,44.2739323,-105.4950477,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/wy/gillette/2250-south-douglas-highway,2250,South Douglas Highway,Gillette,82716
+WY,44.2767343,-105.4946865,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/gillette/701-e-boxelder-rd.html,701,East Boxelder Road,Gillette,82718
+WY,44.276736,-105.495447,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/gillette/627-e-boxelder-rd,627,East Boxelder Road,Gillette,82718
+WY,44.2770659,-105.4855988,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/gillette/1107-e-box-elder,1107,East Boxelder Road,Gillette,82718
+WY,44.2745536,-105.4948011,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/restaurants/wy/gillette/2200-south-douglas-highway-5183.html,2200,South Douglas Highway,Gillette,82718
+WY,44.2716513,-105.4951101,Perkins,Perkins,Q7169056,restaurant,https://www.perkinsrestaurants.com/locations/us/wy/gillette/2510-south-douglas/,2510,South Douglas Highway,Gillette,82718
+WY,44.2907568,-105.4765857,Mona's Cafe,,,cafe,,403,U.S. 14,Gillette,82716
+WY,44.2925449,-105.491406,Otherside Bar & Grill,,,bar,,906,East 2nd Street,Gillette,82716
+WY,44.2925996,-105.4923663,Olas Tulum,,,restaurant,https://olastulumwy.com/,806,East 2nd Street,Gillette,82716
+WY,44.2925476,-105.4930431,Dickey's Barbecue Pit,Dickey's Barbecue Pit,Q19880747,restaurant,,804,East 3rd Street,Gillette,82716
+WY,44.2833387,-105.4936594,The Prime Rib Restaurant and Wine Cellar,,,restaurant,https://primeribgillette.com/,1205,South Douglas Highway,Gillette,82716
+WY,44.2820892,-105.4925516,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/10431/,811,Camel Drive,Gillette,82716
+WY,42.8490229,-106.2642641,Perkins,Perkins,Q7169056,restaurant,,4710,East 2nd Street,Casper,82609
+WY,42.848592,-106.2712323,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/casper/4281-east-second-street,4281,East 2nd Street,Casper,82609
+WY,42.8475901,-106.2709842,Village Inn,Village Inn,Q7930659,restaurant,,350,Southeast Wyoming Boulevard,Casper,82609
+WY,41.1380026,-104.8169807,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/17054/21st-central-avenue-cheyenne-2111-central-ave-cheyenne-wy-820013744-us,2111,Central Avenue,Cheyenne,82001
+WY,43.6457362,-108.2117499,Thermopolis Cafe,,,restaurant,,,,,
+WY,43.6380583,-108.2128425,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/thermopolis/611-shoshoni-st/14293.html,611,Shoshoni Street,,82443
+WY,41.2741856,-110.335861,Mountain View Drive-in,,,fast_food,,,,,
+WY,41.1177603,-104.8049142,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/cheyenne/120-n-greeley-hwy,120,North Greeley Highway,Cheyenne,82007
+WY,41.1182397,-104.8038445,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_2236,205,North Greeley Highway,Cheyenne,82007
+WY,41.1359415,-104.8059657,Rodolfo's Mexican,,,fast_food,,,,,
+WY,41.1344683,-104.8097667,Village Inn,Village Inn,Q7930659,restaurant,https://www.villageinn.com/locations/cheyenne-wy-downtown/,411,East Lincolnway,Cheyenne,82001
+WY,41.134455,-104.8116318,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/cheyenne/310-e--lincolnway/store-883/,310,East Lincolnway,Cheyenne,82001
+WY,41.1340743,-104.8127476,Carl's Jr.,Carl's Jr.,Q1043486,fast_food,https://locations.carlsjr.com/wy/cheyenne/216-e-lincolnway,216,East Lincolnway,Cheyenne,82001-4504
+WY,41.1340584,-104.8109574,Hacienda Guadalajara,,,restaurant,,317,East Lincolnway,Cheyenne,82001
+WY,42.8543881,-106.2944667,El Burro Loco,,,restaurant,,2333,East Yellowstone Highway,Casper,82609
+WY,42.4965359,-108.7303329,Atlantic City Mercantile,,,restaurant,,,,,
+WY,43.6566296,-110.7108632,Dornans Chuckwagon,,,restaurant,https://dornans.com/dining/chuckwagon/,,,,
+WY,44.5263164,-109.0604734,Gasthaus Cardi,,,restaurant,,,,,
+WY,44.5263505,-109.0607621,Cody Steakhouse,,,restaurant,,,,,
+WY,44.5263824,-109.0631113,Proud Cut Saloon,,,restaurant,https://www.proudcutsaloon.com/,1227,Sheridan Avenue,Cody,82414
+WY,44.5263178,-109.0584981,Fat Racks BBQ,,,restaurant,,1491,Sheridan Avenue,,
+WY,44.5257734,-109.058613,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/cody/1456-sheridan-ave,1456,Sheridan Avenue,Cody,82414
+WY,44.5263452,-109.0674495,The Meatery,,,restaurant,,,,,
+WY,44.5263998,-109.0662708,Millstone Pizza Company & Brewery,,,restaurant,,,,,
+WY,44.5263769,-109.0682086,Chinatown Chinese Buffet,,,restaurant,,,,,
+WY,44.5197974,-109.0724699,Sunset House,,,restaurant,,,,,
+WY,44.5194867,-109.0723005,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/wy/cody/1701-8th-st/1007,1701,8th Street,Cody,82414-4135
+WY,44.5169912,-109.07337,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/cody/736-yellowstone-ave,736,Yellowstone Avenue,Cody,82414
+WY,44.5121781,-109.1144689,The Terrace,,,restaurant,,,,,
+WY,44.8676679,-109.6437689,Painter Outpost,,,restaurant,,,,,
+WY,41.5810817,-109.2614828,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/wy/rock-springs/2491-foothill-blvd.-98050,,,,
+WY,41.5805156,-109.2627494,Sapporo Japanese Steak House,,,restaurant,,,,,
+WY,41.5808361,-109.2592667,Taco Time,Taco Time,Q7673969,fast_food,https://www.tacotime.com/stores/6411,,,,
+WY,44.5153361,-109.0925674,Cassies Supper Club & Dance Hall,,,restaurant,,,,,
+WY,44.518579,-109.0544743,More Burgers and Shakes,,,restaurant,,,,,
+WY,44.5194589,-109.0546622,The Breadboard,,,restaurant,,1725,17th Street,Cody,
+WY,44.5161567,-109.0540795,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/cody/2005-17th-st/6770.html,,,,
+WY,44.5145741,-109.0528214,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,42.8319305,-108.7239096,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/lander/235-mcfarlane-dr/7611.html,,,,
+WY,41.297761,-106.1400726,The Post,,,restaurant,,2753,State Highway 130,Centennial,82055
+WY,41.2966507,-106.1401676,Old Corral Hotel And Restaurant,,,restaurant,,2750,State Highway 130,Centennial,82055
+WY,41.2968573,-106.1391148,Country Junction,,,ice_cream,,2743,State Highway 130,Centennial,82055
+WY,44.0342235,-107.4502856,Big Horn Bar,,,bar,,,,,
+WY,42.8663336,-109.8712739,Mountain Mocha,,,cafe,https://www.facebook.com/pages/Mountain-Mocha/376900722398641?fref=ts,812,West Pine Street,Pinedale,82941
+WY,42.8669204,-109.8620341,Patio Grill,,,restaurant,https://www.facebook.com/thepatiogrill?fref=ts,35,West Pine Street,Pinedale,82941
+WY,42.8668907,-109.8629461,Stockman’s Steakhouse,,,restaurant,https://www.stockmans.biz,117,West Pine Street,Pinedale,82941
+WY,41.1611321,-104.7903579,Panda Express,Panda Express,Q1358690,fast_food,https://www.pandaexpress.com/locations/wy/cheyenne/2019,2044,Dell Range Boulevard,Cheyenne,82009
+WY,41.1583155,-104.659973,T-Joe's Steakhouse & Saloon,,,restaurant,,12700,I-80 Service Road,Cheyenne,82009
+WY,41.162255,-105.0832572,Bunkhouse Bar & Grill,,,restaurant,,1064,Happy Jack Road,Cheyenne,82009
+WY,44.8936366,-109.1121414,Edelweiss,,,bar,,2900,WY-120,Powell,82435
+WY,42.8670042,-109.8731619,Wrangler Cafe,,,cafe,,905,West Pine Street,Pinedale,82941
+WY,41.1381648,-104.7924557,Redwood Tavern,,,bar,,,,,
+WY,43.4983443,-110.8770691,Stagecoach Bar,,,restaurant,https://stagecoachbar.net/,5755,West Highway 22,Wilson,83014
+WY,42.8661884,-109.8777734,Mallard's and Country Pizza,,,restaurant,http://www.oldstonessmokehouse.com,4,Country Club Lane,Pinedale,82941
+WY,41.3109904,-105.5957983,Coal Creek Tap,,,pub,,,,,
+WY,42.866293,-109.8659009,Wind River Brewing Company,,,restaurant,https://windriverbrewingco.com/,402,West Pine Street,Pinedale,82941
+WY,41.2714479,-110.9436084,Jody's Diner,,,restaurant,https://jodysdiner.com/,260,Bear River Drive,Evanston,82930
+WY,41.5789786,-109.2491552,Los Cabos,,,restaurant,,,,,
+WY,42.8991552,-109.8252662,Lakeside Lodge Resort & Marina,,,restaurant,,,,,
+WY,41.5750125,-109.2505283,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/rock-springs/1899-dewar-dr/store-1600/,1899,Dewar Drive,Rock Springs,82901
+WY,41.309387,-105.5594361,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/wy/laramie/2615-e-grand-ave,2615,East Grand Avenue,Laramie,82070
+WY,42.8670461,-109.8634423,Bison's Bounty,,,cafe,https://www.bisonsbounty.com,21,North Franklin Avenue,Pinedale,82941
+WY,41.3105004,-105.5913201,Ruffed Up Duck,,,bar,,310,South 5th Street,Laramie,
+WY,44.3545522,-106.6919714,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/buffalo/480-e-hart-st/17332.html,480,East Hart Street,Buffalo,82834
+WY,42.8558187,-106.271537,HQ Southern BBQ,,,restaurant,,70,Curtis Street,Evansville,82636
+WY,41.3136524,-105.5930253,Grounds,,,cafe,,171,North 3rd Street,Laramie,82072
+WY,41.314142,-105.5856842,Turtle Rock,,,cafe,,270,North 9th Street,Laramie,82072
+WY,41.2860662,-105.6682169,Fox Run Steakhouse,,,restaurant,,489,State Highway 230,Laramie,82070
+WY,41.3098301,-105.5927171,Alibi Pub,,,pub,,404,South 4th Street,Laramie,82070
+WY,41.3080023,-105.5549195,Mingles,,,bar,,3206,East Grand Avenue,Laramie,82070
+WY,41.3106227,-105.5932964,Mizu Sushi,,,restaurant,https://www.mizusushi.com/,307,South 3rd Street,Laramie,82070
+WY,42.847652,-106.3256013,Wonder Bar,,,bar,http://thewonderbar.com/,256,South Center Street,Casper,82601
+WY,41.3155107,-105.6000234,Bernie's Mexican Restaurant,,,restaurant,,367,West Clark Street,Laramie,82072
+WY,44.4925908,-108.0551329,Brandi's Candies,,,fast_food,,325,North 6th Street,Greybull,
+WY,41.5769949,-109.2559548,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/3631.html,1687,Sunset Drive,Rock Springs,82901-7061
+WY,41.3089037,-105.5604156,Sonic,Sonic,Q7561808,fast_food,https://locations.sonicdrivein.com/wy/laramie/2510-grand-avenue.html,2510,East Grand Avenue,Laramie,82070
+WY,41.7720437,-110.5397689,Arctic Circle,Arctic Circle,Q4787501,fast_food,,4,Highway 189/30,Diamondville,83101
+WY,41.7722555,-110.540628,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/diamondville/335-hwy-30/189,8,Highway 189/30,Diamondville,83101
+WY,41.6171472,-109.2311822,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/rock-springs/1762-elk-street,1762,Elk Street,Rock Springs,82901
+WY,41.6168002,-109.2312635,The Chill Grill,,,restaurant,,,Elk Street,,
+WY,44.2683224,-105.5091118,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/gillette/2809-4j-road,2809,South 4-J Road,Gillette,82718
+WY,44.2939221,-105.5261746,Hong Kong Restaurant,,,restaurant,,,,,
+WY,44.2758936,-105.4964212,Good Times / Taco Johns,,,fast_food,,610,Boxelder Road,Gillette,82718
+WY,44.2934127,-105.5065494,The Coop,,,restaurant,https://thecoopwy.com/,208,West 2nd Street,Gillette,82716
+WY,44.2930625,-105.5007456,Wyoming House of Coffee,,,cafe,,302,East 2nd Street,Gillette,82716
+WY,44.2730448,-105.4931234,Sonic,Sonic,Q7561808,fast_food,https://www.sonicdrivein.com/locations/us/wy/gillette/2309-south-douglas-highway/store-6621/,2309,South Douglas Highway,Gillette,82718
+WY,44.2686918,-105.5081315,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/gillette/403-w-lakeway,309,West Lakeway Road,Gillette,82718
+WY,44.2933265,-105.5086402,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/gillette/400-west-2nd-street,400,West 2nd Street,Gillette,82716
+WY,44.3092683,-105.5297633,The Office Saloon,,,bar,,1400,North Highway 14-16,Gillette,82716
+WY,44.2694528,-105.4945645,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/gillette/2720-s-douglas-hwy/store-5069/,2720,South Douglas Highway,Gillette,82718
+WY,44.2753366,-105.4954421,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,https://www.papamurphys.com/store-finder/WY/82718/WY003/,2126,South Douglas Highway,Gillette,82718
+WY,44.2753519,-105.4923574,Powder River Expresso,,,fast_food,,,,,
+WY,44.2890426,-105.493584,Pizza Corrello,,,restaurant,http://www.pizzacarrello.com/,601,South Douglas Highway,Gillette,82716
+WY,44.6536363,-106.1305438,Arvada Bar,,,bar,,,Railway Street,Arvada,82831
+WY,44.2698151,-105.4946758,Armando's Taco & Pasta Shop,,,restaurant,https://armandostacopastashop.toast.site/,2700,South Douglas Highway,Gillette,82718
+WY,44.2943353,-105.5043365,Lula Belle's,,,cafe,https://lulabellescafe.com,101,South Gillette Avenue,Gillette,82716
+WY,44.2941295,-105.505286,Ranch and Roost,,,restaurant,,101,South Warren Avenue,Gillette,82716
+WY,44.2954799,-105.5282729,Fireside Lounge,,,bar,,,,,
+WY,41.15961,-104.7792333,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/wy/dell-range,4435,Windmill Road,Cheyenne,82009
+WY,42.8449337,-106.3283535,The Office Bar and Grill,,,restaurant,,520,South Ash Street,Casper,82601
+WY,41.7568577,-104.8216029,Chugwater Soda Fountain,,,restaurant,,314,1st Street,Chugwater,82210
+WY,44.2694478,-105.4926291,Wyoming's Rib & Chophouse,,,restaurant,https://www.facebook.com/RibandChopHouseGillette/,2721,South Douglas Highway,Gillette,82718
+WY,42.0483251,-104.9625853,Burger King,Burger King,Q177054,fast_food,,,,,
+WY,42.047993,-104.9641156,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/wheatland/91-16th-st/store-5439/,91,16th Street,Wheatland,82201
+WY,41.5781937,-109.2520208,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/10227/i-80-dewar-dr-rock-springs-118-westland-way-rock-springs-wy-829015751-us,118,Westland Way,Rock Springs,82901
+WY,41.5778125,-109.2515053,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/rock-springs/108-westland-way.html,108,Westland Way,Rock Springs,82901
+WY,41.5776163,-109.2501008,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/rock-springs/91-gateway-blvd,91,Gateway Boulevard,Rock Springs,82901
+WY,41.5781958,-109.2501679,Sonic,Sonic,Q7561808,fast_food,https://locations.sonicdrivein.com/wy/rocksprings/97-gateway-boulevard.html,97,Gateway Boulevard,Rock Springs,82901
+WY,41.5774856,-109.2492884,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/rock-springs/80-gateway-blvd,80,Gateway Boulevard,Rock Springs,82901
+WY,41.5773587,-109.2484281,Dickey's Barbecue Pit,Dickey's Barbecue Pit,Q19880747,restaurant,,,,,
+WY,41.5760212,-109.248581,Village Inn,Village Inn,Q7930659,restaurant,,,,,
+WY,41.5756722,-109.2469824,Bonsai,,,restaurant,,,,,
+WY,41.5755214,-109.2462708,Golden Corral,Golden Corral,Q4039560,restaurant,,,,,
+WY,44.2763437,-105.4879181,Old Chicago,Old Chicago,Q64411347,restaurant,https://oldchicago.com/locations/gillette,1100,East Boxelder Road,Gillette,82718
+WY,44.2768073,-105.4988381,Ruby Tuesday,Ruby Tuesday,Q7376400,restaurant,https://www.rubytuesday.com/locations/gillette/,420,East Boxelder Road,Gillette,82718
+WY,44.2914424,-105.5309473,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/33714.html,2112,Westover Road,Gillette,82718
+WY,44.2159171,-105.4512874,Roberto's Cafe,,,cafe,,,,,
+WY,42.0562825,-104.1685735,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/torrington/1120-e-valley,1120,East Valley,Torrington,82240
+WY,44.2938246,-105.5050991,Big Lost Meadery and Brewery,,,pub,https://www.biglostmeadery.com/,105,South Warren Avenue,Gillette,82716-3727
+WY,41.3098236,-105.5671129,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,2111,East Grand Avenue,Laramie,82072
+WY,41.6877807,-106.4139919,Elk Mountain Trading Company,,,restaurant,,205,Bridge Street,Elk Mountain,
+WY,41.1680492,-104.8292138,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/cheyenne/5250-yellowstone-rd/store-7434/,5250,Yellowstone Road,Cheyenne,82009
+WY,41.177531,-104.0754299,Estela's,,,restaurant,,701,Parson Street,Pine Bluffs,82082
+WY,41.1790828,-104.0762339,The Knotty Pine Saloon,,,bar,,603,West 6th Street,Pine Bluffs,82082
+WY,44.2935131,-105.5234049,Sherpa Indian Kitchen,,,restaurant,https://sherpaindiankitchen.com/,1414,West 2nd Street,Gillette,82716
+WY,44.2937569,-105.5279097,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/gillette/1711-w-2nd-st,1711,West 2nd Street,Gillette,82716
+WY,44.2933092,-105.5272413,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/gillette/1703-w-2nd-st,1703,West 2nd Street,Gillette,82716
+WY,41.1335206,-104.8169558,The Metropolitan Downtown,,,restaurant,https://themetdowntown.com,1701,Carey Avenue,Cheyenne,82001
+WY,44.2790424,-105.5079628,Humphrey's Bar & Grill,,,restaurant,https://www.humphreysbargrill.com/,408,West Juniper Lane,Gillette,82718
+WY,41.1599472,-104.7967001,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/cheyenne/1821-dell-range-blvd,1821,Dell Range Boulevard,Cheyenne,82009
+WY,41.6060406,-109.230053,Marty's,,,bar,https://www.martybombers.com/,1549,Elk Street,Rock Springs,82901
+WY,41.610555,-109.2294254,Renegade Cafe,,,restaurant,,1610,Elk Street,,
+WY,41.6117033,-109.2310103,Taco Time,Taco Time,Q7673969,fast_food,https://www.tacotime.com/stores/6416,1639,Elk Street,,
+WY,41.6120158,-109.2310105,Pasta Veloce,,,restaurant,,,,,
+WY,43.4978071,-110.8745721,Nora's Fish Creek Inn,,,restaurant,https://www.norasfishcreekinn.com/,5600,WY 22,Wilson,83014
+WY,44.2936257,-105.5036397,The Railyard,,,restaurant,https://www.railyardrestaurants.com/store/19447,113,South Gillette Avenue,Gillette,82716
+WY,41.2732626,-110.3367727,F&M Liquor,,,bar,,,,,
+WY,41.3271238,-110.2932929,TJ's Pizza,,,restaurant,,,,,
+WY,41.3278124,-110.2925976,Taco Time,Taco Time,Q7673969,fast_food,https://www.tacotime.com/stores/6420,,,,
+WY,41.3266473,-110.2932572,John's Bar,,,bar,,,,,
+WY,41.3103989,-110.3358613,Fiesta Guadlajara,,,restaurant,,,,,
+WY,41.311515,-110.3357065,Green Onion,,,bar,,,,,
+WY,41.3174884,-110.3854331,Jim Bridger Club,,,bar,,,,,
+WY,41.2701259,-110.3397467,Cowboy Bar,,,bar,,,,,
+WY,44.7505607,-108.7614047,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/powell/261-west-coulter-ave,446,West Coulter Avenue,Powell,82435
+WY,44.7496184,-108.7646305,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/powell/451-west-coulter,451,West Coulter Avenue,Powell,82435
+WY,41.3073996,-105.6152203,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/laramie/515-adams-st,515,South Adams Street,Laramie,82070
+WY,41.3092555,-105.5559824,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/laramie/3103-grand-ave,3103,Grand Avenue,Laramie,82070
+WY,41.3093363,-105.5569832,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_1155,3001,East Grand Avenue,Laramie,82070-5104
+WY,41.3093387,-105.5564854,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1007116/laramie-grand-30th-3021-grand-ave-laramie-wy-820705104-us,3021,East Grand Avenue,Laramie,82070
+WY,41.1386936,-104.8160616,Bella Fuoco Wood-Fired Pizza,,,restaurant,https://bellafuocopizza.com/,2115,Warren Avenue,Cheyenne,82001-3739
+WY,41.1598264,-104.7962371,Rolando's Mexican Grill,,,restaurant,,,,,
+WY,41.1604465,-104.7703513,City Brew Coffee,,,cafe,,,,,
+WY,41.3131476,-105.5928878,Daylight Donuts,Daylight Donuts,Q48970508,fast_food,,151,North 3rd Street,Laramie,82072
+WY,42.1324532,-104.3415726,Lira's,,,restaurant,,120,Connely Avenue,Lingle,82223
+WY,42.0513387,-104.9614548,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,44.2940789,-105.5266394,Los Compadres Mexican Restaurant,,,restaurant,https://loscompadres.toast.site/,,,,
+WY,43.02418,-108.390757,The Depot,,,restaurant,,,,,
+WY,42.8543266,-106.2662608,Outback Steakhouse,Outback Steakhouse,Q1064893,restaurant,,229,Miracle Street,Evansville,82636
+WY,44.7746483,-106.9430791,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/wy/sheridan/2112-coffeen-ave.html,2112,Coffeen Avenue,Sheridan,82801
+WY,41.3097567,-105.5666213,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/laramie/2121-grand-ave.html,2121,East Grand Avenue,Laramie,82070
+WY,43.0319856,-108.3800217,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/riverton/813-n-federal-blvd/35345.html,,,,
+WY,43.0325023,-108.3800994,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/wy/riverton/819-n-federal-blvd/1296,819,North Federal Boulevard,Riverton,82501-2961
+WY,43.0328069,-108.3798582,Trailhead,,,restaurant,,,,,
+WY,43.0248023,-108.3971229,Roasted Bean,,,cafe,,,,,
+WY,43.024348,-108.397394,Perets,,,restaurant,,,,,
+WY,41.327405,-105.5914633,La Perla Tapatía,,,restaurant,,1665,North 3rd Street,Laramie,82072
+WY,42.532757,-106.7757627,Casper Boat Club,,,restaurant,,,,,
+WY,42.8184291,-106.3687057,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/32780.html,4010,Plaza Drive,Casper,82604
+WY,42.8180998,-106.3668673,J's Pub & Grill,,,restaurant,,3201,Southwest Wyoming Boulevard,Casper,82604
+WY,42.8199469,-106.370881,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_1504,4051,CY Avenue,Casper,82604
+WY,44.3544182,-106.6937966,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/buffalo/110-e-hart-st,110,East Hart Street,Buffalo,82834
+WY,44.2814591,-105.4933814,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/4703.html,806,Camel Drive,Gillette,82716
+WY,42.4938913,-107.8250744,Split Rock Bar and Cafe,,,restaurant,,,,,
+WY,41.1462592,-104.8075907,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/us-en/locator/Detail/?localechange=1&&store-id=2645,1038,East Pershing Boulevard,Cheyenne,82001
+WY,41.1456905,-104.8082035,Four Winds Liquor & Lounge,,,bar,,,,,
+WY,44.7800874,-106.9421049,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/sheridan/1655-coffeen-ave.html,1655,Coffeen Avenue,Sheridan,82801
+WY,42.8508947,-106.2716266,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/casper/86-se-wyoming-blvd.html,86,Southeast Wyoming Boulevard,Casper,82609
+WY,42.8511933,-106.2714984,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/casper/80-se-wyoming-blvd/store-849/,80,Southeast Wyoming Boulevard,Casper,82609
+WY,43.0425802,-108.3811722,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/riverton/1812-north-federal-blvd.html,1812,North Federal Boulevard,Riverton,82501
+WY,41.2638281,-110.9544617,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/evanston/115-n-2nd-street,115,North 2nd Street,Evanston,82930
+WY,41.2627904,-110.9564917,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/evanston/158-front-st/store-1597/,158,Front Street,Evanston,82930
+WY,41.1463935,-104.8317605,Espi's Restaurant,,,restaurant,https://espisrestaurant.com,904,West Pershing Boulevard,Cheyenne,82001
+WY,41.7890422,-107.2325592,La Abuelita,,,restaurant,,304,East Cedar Street,Rawlins,82301
+WY,41.7919228,-107.2142425,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/rawlins/2014-e-cedar,2014,East Cedar,Rawlins,82301
+WY,41.8697108,-106.5627581,Skinny's Beer Garden,,,bar,,605,2nd Street,Hanna,
+WY,41.1528673,-104.8229458,Nathaly’s Tacos y Papusas,,,restaurant,,4014,Central Avenue,Cheyenne,82001
+WY,41.1520116,-104.8228635,Central Cafe,,,cafe,https://centralcafewy.com/,3920,Central Avenue,Cheyenne,82001-1327
+WY,41.7934558,-107.2115379,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/rawlins/2225-plaza-street/6139.html,2225,East Cedar Street,Rawlins,82301
+WY,41.5767949,-109.2518643,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_1208,1665,Sunset Drive,Rock Springs,82901-7048
+WY,41.5742283,-109.2468022,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/rock-springs/1981-dewar-drive,1981,Dewar Drive,Rock Springs,82901
+WY,41.0997659,-104.8471991,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/cheyenne/3228-w--college-dr/store-7432/,3228,West College Drive,Cheyenne,82007
+WY,44.7084923,-105.8359484,Spotted Horse Bar and Grill,,,bar,,,,,
+WY,42.7657083,-104.9266559,Lost Bar,,,bar,,1,Main Street,Manville,82227
+WY,44.292997,-105.5088976,Don Chino Asian Street Food,,,restaurant,https://www.donchinoasianstreetfoodwy.com/,200,Richards Avenue,Gillette,82716
+WY,43.026613,-108.3802755,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/riverton/215-n-federal-blvd,215,North Federal Boulevard,Riverton,82501
+WY,42.8323239,-108.725261,The Oxbow,,,restaurant,,,,,
+WY,41.1692873,-104.8291412,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/cheyenne/5410-yellowstone-drive,5410,Yellowstone Road,Cheyenne,82009
+WY,41.1684006,-104.8291165,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/cheyenne/5320-yellowstone-rd,5320,Yellowstone Road,Cheyenne,82009
+WY,41.1693011,-104.8281936,Taco John's,Taco John's,Q7673962,fast_food,,5412,Yellowstone Road,Cheyenne,82009
+WY,41.170994,-104.829861,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/cheyenne/111-w-carlson,111,West Carlson Street,Cheyenne,82009
+WY,41.1716844,-104.8292506,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/5701.html,5700,North Yellowstone Road,Cheyenne,82009-4132
+WY,41.1604787,-104.7792061,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1019751/dell-range-and-windmill-rd-2518-dell-range-blvd-cheyenne-wy-820095273-us,2518,Dell Range Boulevard,Cheyenne,82009
+WY,42.7241546,-110.9338896,Coffee Cow Cafe & Patisserie,,,cafe,,,,,
+WY,42.7242125,-110.9339871,Zheng Zhong Chinese & Thai Restaurant,,,restaurant,http://www.zhengzhongaftonwy.com/,458,Washington Street,Afton,83110
+WY,42.7277286,-110.9329542,Taco Time,Taco Time,Q7673969,fast_food,https://www.tacotime.com/stores/06419,295,North Washington Street,Afton,83110
+WY,41.1585314,-104.8018623,Mongolian Grill,,,restaurant,,1637,Stillwater Avenue,Cheyenne,82009
+WY,41.1588576,-104.8098152,Culver's,Culver's,Q1143589,fast_food,https://www.culvers.com/restaurants/cheyenne,1239,Dell Range Boulevard,Cheyenne,82009
+WY,44.7513905,-108.7581321,Jen;s China Garden,,,restaurant,,,,,
+WY,44.7513534,-108.7584084,The Skyline Cafe,,,restaurant,,,,,
+WY,44.7513821,-108.7583762,The Skyline Cafe,,,restaurant,,,,,
+WY,44.7526372,-108.7571388,Millstone Pizza and Brewing,,,restaurant,,,,,
+WY,41.1340373,-104.8139146,Sanford's Grub & Pub,,,restaurant,https://www.thegrubandpub.com/,115,East 17th Street,Cheyenne,82001
+WY,41.1340773,-104.8141084,Rubyjuice Fruit & Smoothies,,,restaurant,,113,East 17th Street,Cheyenne,82001
+WY,42.9145426,-106.3423274,The Hangar,,,restaurant,https://www.wyominghangar.com/,1410,Prairie Lane,Bar Nunn,82601
+WY,41.1456451,-104.8311579,Korean House Restaraunt,,,restaurant,,3219,Snyder Avenue,Cheyenne,82001
+WY,41.1603435,-104.7758005,Destination Taiwan,,,restaurant,https://www.shiuanskitchen.com/,2634,Dell Range Boulevard,Cheyenne,82009
+WY,44.7989348,-106.9555015,The Mint Bar,,,bar,https://www.mintbarwyo.com/,151,North Main Street,Sheridan,82801
+WY,44.8010178,-106.9540006,Black Tooth Brewery,,,pub,,312,Broadway Street,Sheridan,82801
+WY,42.8476274,-106.3288998,"Yellowstone Garage Bar, Grill & Avenue",,,restaurant,,355,West Yellowstone Highway,Casper,82601
+WY,42.8489647,-106.325685,"Bourgeois Pig, Casper, WY",,,cafe,,114,West 2nd Street,Casper,82601
+WY,41.145221,-104.7679931,Taco John's,Taco John's,Q7673962,fast_food,,3411,East Pershing Boulevard,Cheyenne,82001-5915
+WY,41.2634142,-110.9573071,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/evanston/212-front-st/6814.html,,,,
+WY,41.2721937,-110.9711925,Alpine Distilling,,,restaurant,https://www.alpinedistilling.com,1512,W. Main Street,Evanston,82930
+WY,41.2636049,-110.9564246,Costa Vida,Costa Vida,Q108403192,fast_food,,,,,
+WY,41.2707972,-110.9497919,Don Pedro's Family Mexican Resturant,,,restaurant,https://www.donpedrosfamilymexicanrestaurant.com,203,Bear River Drive,Evanston,82930
+WY,41.1604014,-104.768733,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,44.784276,-106.9420904,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/wy/sheridan/1319-coffeen-ave,1319,Coffeen Avenue,Sheridan,82801
+WY,41.7910796,-110.5363125,Taco Time,Taco Time,Q7673969,fast_food,https://www.tacotime.com/stores/6414,1121,Coral Street,Kemmerer,83101
+WY,44.4595949,-110.8309955,Bear Pit Lounge,,,bar,,3200,Old Faithful Inn Road,,82190
+WY,42.9150738,-106.3412958,Chatters,,,bar,,1324,Prairie Lane,Bar Nunn,82601
+WY,42.8561272,-106.3353989,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_6669,596,North Poplar Street,Casper,82601
+WY,42.8563511,-106.3339328,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/wy/casper/603-n-poplar-st/3028,603,North Poplar Street,Casper,82601
+WY,42.8188002,-106.3674626,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/casper/3141-sw-wyoming-blvd,3141,Southwest Wyoming Boulevard,Casper,82604
+WY,42.8561541,-106.3254551,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1007031/w-e-st-n-center-st-caspe-560-n-center-street-casper-wy-826017001-us,560,North Center Street,Casper,82601
+WY,42.8574974,-106.3259773,Taco John's,Taco John's,Q7673962,fast_food,,80,West F Street,Casper,82601
+WY,42.8523068,-106.2716741,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/8067.html,40,Southeast Wyoming Boulevard,Casper,82609
+WY,42.8530655,-106.274189,Denny's,Denny's,Q1189695,restaurant,,4220,Hospitality Lane,Casper,82609
+WY,42.8534474,-106.2639576,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,,210,Miracle Street,Evansville,82636
+WY,41.1239817,-104.8084482,Lamp Lounge,,,bar,,101,West 6th Street,Cheyenne,82007
+WY,41.3236052,-105.5918448,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/wy/laramie/1253-n-3rd-st/13890,1253,North 3rd Street,Laramie,82072-2007
+WY,41.3254704,-105.5923689,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/laramie/1460-n-3rd-st,1460,North 3rd Street,Laramie,82072
+WY,41.1617763,-104.8058998,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/1400-dell-range-blvd,1400,Dell Range Boulevard,Cheyenne,82009
+WY,41.1619896,-104.8060539,Nay&Jays,,,restaurant,https://www.frontiermall.com/store/nayandjays?location=u089,1400,Dell Range Boulevard,Cheyenne,82009
+WY,41.1617627,-104.8060706,Dickey's Barbecue Pit,Dickey's Barbecue Pit,Q19880747,restaurant,https://www.dickeys.com/locations/wyoming/cheyenne/cheyenne,1400,Dell Range Boulevard,Cheyenne,82009
+WY,41.1625251,-104.8047521,Honolulu Poke & Ramen,,,fast_food,https://www.frontiermall.com/store/honolulu_poke_and_ramen?location=u036,1400,Dell Range Boulevard,Cheyenne,82009
+WY,41.1623465,-104.8046821,TCBY Pretzel Maker,,,fast_food,https://www.frontiermall.com/store/tcby_pretzelmaker?location=u040,1400,Dell Range Boulevard,Cheyenne,82009
+WY,41.1624697,-104.8047519,Renzio's Greek Food,,,fast_food,https://www.frontiermall.com/store/renzios_greek_food?location=u037,1400,Dell Range Boulevard,Cheyenne,82009
+WY,41.1625126,-104.8050927,Michoacan A Pedir De Boca,,,ice_cream,https://lamichoacanaweb.com/,1400,Dell Range Boulevard,Cheyenne,82009
+WY,44.2635223,-104.9445048,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/moorcroft/600-e-converse-st,600,East Converse Street,Moorcroft,82721
+WY,41.895898,-106.2034375,C-Spear,,,restaurant,,202,US-30,Medicine Bow,82329
+WY,41.896067,-106.1979011,Old West,,,restaurant,,,,,
+WY,44.016494,-107.94532,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/wy/worland/1700-big-horn-ave/17071.html,1700,Big Horn Avenue,Worland,82401
+WY,44.0165585,-107.9463555,Brass Plum,,,restaurant,,1620,Big Horn Avenue,Worland,82401
+WY,44.0165595,-107.948086,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/wy/worland/1500-big-horn-ave/store-6170/,1500,Big Horn Avenue,Worland,82401
+WY,44.0182385,-107.95556,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/worland/210-north-10th-street,210,North 10th Street,Worland,82401
+WY,44.0202698,-107.9553824,Goodies,,,restaurant,https://eatgoodies.com/,400,North 10th Street,Worland,82401
+WY,44.0236996,-107.9555102,Stogie Joe's,,,restaurant,https://slicelife.com/,800,North 10th Street,Worland,82401
+WY,41.1161881,-104.8023725,Sonic,Sonic,Q7561808,fast_food,https://locations.sonicdrivein.com/wy/cheyenne/125-s.-greeley-highway.html,125,South Greeley Highway,Cheyenne,82001
+WY,41.308864,-105.5589938,The Human Bean,The Human Bean,Q7740821,cafe,,2700,East Grand Avenue,Laramie,82070
+WY,41.3086505,-105.6180164,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/13848.html,1666,Snowy Range Road,Laramie,82070
+WY,42.7583891,-104.4516266,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/wy/lusk/601-s-main-st,601,South Main Street,Lusk,82225
+WY,40.9987321,-109.6767894,Hub/Mustang,,,restaurant,,4484,,Manila,84046
+WY,41.787743,-110.539548,El Jalicience,,,restaurant,,1433,Central Avenue,Kemmerer,83101
+WY,41.191565,-104.3593582,The Rustic Plate,,,cafe,,,,,
+WY,44.3544385,-106.6943094,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/wy/buffalo/104-e-hart-st,104,East Hart Street,Buffalo,82834
+WY,43.7139182,-106.6384062,The Chicken Coop,,,cafe,,125,Nolan Avenue,Kaycee,82639
+WY,43.7123329,-106.6388656,Country Inn,,,restaurant,,255,Nolan Avenue,Kaycee,82639
+WY,43.7091263,-106.6395911,Powder River Pub,,,bar,,502,Nolan Avenue,Kaycee,82639
+WY,44.3537823,-106.6881915,The Bozeman Trail Steakhouse,,,restaurant,,675,East Hart Street,Buffalo,82834
+WY,42.063323,-104.1847589,The Mint Bar,,,bar,,,,,
+WY,42.0635275,-104.1839635,Garcia's Mexican Restaurant,,,restaurant,,,,,
+WY,42.0642071,-104.1869005,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+WY,42.0717204,-104.1881732,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/wyoming/torrington/2741-west-c-st,2741,West C Street,Torrington,82240
+WY,42.0711149,-104.1891409,Cowboy Cup Coffee,,,cafe,,,,,
+WY,41.796287,-107.215061,Penny's Diner Rawlins,,,restaurant,,,,,
+WY,41.7942065,-107.215681,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/wy/rawlins/506-higley-blvd,506,Higley Boulevard,Rawlins,82301
+WY,41.784938,-107.264417,Cappy's Restaurant & Bar,,,restaurant,,2351,West Spruce Street,Rawlins,82301
+WY,41.7895545,-107.232604,Kegspirit & Saloon,,,bar,,307,East Cedar Street,Rawlins,82301
+WY,44.2936641,-105.5164016,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,https://pizzaranch.com/locations/wy/gillette/1000-west-2nd-street,1000,West 2nd Street,Gillette,82716
+WY,44.2763519,-105.4934941,Scooter's,,,cafe,https://www.scooterscoffee.com,2001,South Douglas Highway,Gillette,82718
+WY,44.2674799,-105.5101052,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1039606/lakeway-s-four-j-rd-2900-s-four-j-rd-gillette-wy-82718-us,2900,South 4-J Road,Gillette,82718
+WY,44.908445,-107.1676584,Innominate Coffehouse & Bakery,,,cafe,https://www.innominatebakery.com/,652,Dayton Street,Ranchester,82839
+WY,44.908645,-107.1694379,Buckshot Saloon,,,bar,,,,,
+WY,44.9086359,-107.1643807,Silver Spur Lounge,,,bar,,,,,
+WY,44.2741944,-105.4947813,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/,2224,South Douglas Highway,Gillette,82718
+WY,41.3104163,-105.5618668,Rib & Chop House,,,restaurant,,2415,East Grand Avenue,Laramie,82070
+WY,41.2088733,-106.7954231,Dee's Cafe & Bar,,,restaurant,,621,Macfarlane Avenue,Encampment,82325
+WY,41.4564821,-106.807899,Bella's Bistro,,,restaurant,https://www.bellaswyoming.com/,218,North 1st Street,Saratoga,82331
+WY,42.8295751,-106.3527118,How You Bean Coffee,,,cafe,,2310,CY Avenue,Casper,82604
+WY,41.4577623,-106.807236,Hugus & Co,,,restaurant,,405,North 1st Street,Saratoga,82331
+WY,41.4550405,-106.8063829,Rustic Bar,,,bar,,124,East Bridge Avenue,Saratoga,82331
+WY,41.8773226,-106.5379985,Nugget Bar,,,bar,,,,,
+WY,41.2079003,-106.7911601,The Divide Restaurant & Lounge,,,restaurant,,520,McCaffrey Avenue,Encampment,82325
+WY,41.0341529,-107.535217,Dixon Club,,,bar,,216,,Dixon,
+WY,41.4546122,-106.8085673,The Grumpy Italian,,,restaurant,,113,West Bridge Avenue,Saratoga,82331
+WY,41.1442739,-104.7894668,Clean Eatz,Clean Eatz,Q124412638,cafe,https://locations.cleaneatz.com/wy/cheyenne/meal-prep-133.html,2320,Chestnut Drive,Cheyenne,82001
+WY,41.1800821,-104.0753475,Sadie's Cafe,,,cafe,,,,,
+WY,42.7642112,-104.4519124,Silver Dollar Bar,,,bar,,,,,
+WY,42.7624633,-104.4513472,Rough N Refined,,,cafe,,,,,
+WY,42.2696638,-104.7380364,Lockmans Lunch Box,,,restaurant,,,,,
+WY,44.9088574,-107.1683881,Hooting Owl Cafe,,,cafe,,,,,
+WY,44.9086748,-107.165054,The Dry Bean Coffee Shed,,,cafe,,,,,
+WY,44.8713557,-107.2631772,Mountain Inn Bar,,,bar,,,,,
+WY,44.8769745,-107.2623699,Crazy Woman Saloon,,,bar,,,,,
+WY,44.6828156,-104.5997453,Ponderosa Cafe,,,restaurant,,115,Main Street,Hulett,82720
+WY,41.1589501,-104.5114423,The Tumbleweed Grill,,,bar,,,,,
+WY,41.2547104,-110.9704379,Misk'i,,,restaurant,,,,,
+WY,44.8942447,-108.5945272,Wyoming 310,,,restaurant,https://www.wyoming310.com/,,,,
+WY,43.4987987,-110.8764352,Wilson's Pizza,,,restaurant,https://www.wilsons-pizza.com/,1295,West Street,Wilson,83014
+WY,42.555675,-110.1104871,The Bread Barn Pizzeria,,,restaurant,,5,West 3rd Street,Marbleton,83113
+WY,42.5563921,-110.1103227,Café on 4th,,,cafe,,8,West 4th Street,Marbleton,83113
+WY,44.8035461,-106.9561916,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/wy/sheridan/544-n-main-st/1010,544,North Main Street,Sheridan,82801-3631
+WY,41.804807,-110.536086,The Ham's Fork Grill,,,restaurant,,,,,
+WY,42.8240895,-106.3667815,Poncho's Mexican Food,,,fast_food,https://www.ponchosmexicanfoodcasper.com/,3700,CY Avenue,Casper,82604
+WY,42.823399,-106.367791,Pizza Hut,Pizza Hut,Q191615,restaurant,https://pizzahut.com,3738,CY Avenue,Casper,82604
+WY,42.8267028,-106.3614903,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/wy/casper/3340-c-y-ave.html,3340,C-Y Avenue,Casper,82604
+WY,42.840668,-106.369557,Bayou Bar & Grill,,,pub,,301,Platte Avenue,Mills,82644
+WY,42.8577281,-106.2777229,Butch's Bar,,,bar,,1180,Oildale Street,Evansville,82636
+WY,42.848533,-106.275875,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/wy/casper/3845-e-2nd-st/8589,3845,East 2nd Street,Casper,82609-2388
+WY,42.850949,-106.268965,On The Border,On The Border,Q7091305,restaurant,,71,Southeast Wyoming Boulevard,Casper,82609
+WY,42.851265,-106.2689245,Sanford's Grub & Pub,,,restaurant,,61,Southeast Wyoming Boulevard,Casper,82609
+WY,42.849192,-106.2742625,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/wy/casper/4100-east-second-street,4100,East 2nd Street,Casper,82609
+WY,42.837167,-106.3374315,Pizza hut,,,fast_food,,,South Poplar Street,,82604
+WY,42.5379265,-110.110677,La Cabaña,,,restaurant,,120,Budd Avenue,Big Piney,83113
+WY,41.3104823,-105.5946376,Range Coffee Roasters,,,cafe,,315,South 2nd Street,Laramie,82070
+WY,43.5181095,-110.8413265,Calico Bar & Restaurant,,,restaurant,https://www.calicorestaurant.com,2650,Moose-Wilson Road,Wilson,83014
+WY,43.5174823,-110.8410814,Sidewinders American Grill,,,restaurant,,2550,Moose-Wilson Road,Wilson,83014
+WY,41.7941016,-110.5373833,Fossil Fuel Coffee Company,,,cafe,https://www.fossilfuelwy.com/,819,South Main Street,Kemmerer,83101
+WY,41.2631179,-110.972694,Legal Tender,,,restaurant,,,,,

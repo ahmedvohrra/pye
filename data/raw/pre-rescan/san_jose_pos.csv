@@ -1,0 +1,319 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine,rest_email,rest_email_grade,pos_vendor,pos_confidence
+,,,LeYou Ethiopian,,leyou-sj.com,https://leyou-sj.com/,,,San Jose,1,,,ethiopian,,none,,
+,,,Phở Bel-Air,,phobelair.business.site,https://phobelair.business.site/,,,San Jose,1,,+1-408-452-1060,vietnamese;soup,,none,,
+,,,Sam & Curry,,samandcurry.com,https://samandcurry.com/,,,San Jose,1,,+1 669 242 7956,indian,,none,,
+,,,Con Azucar Café,,conazucarcafe.com,https://www.conazucarcafe.com/,,,San Jose,1,,,mexican;sandwich,,none,,
+,,,Uncle John's Pancake House,,unclejohnspancakes.com,https://unclejohnspancakes.com/,,,San Jose,1,,,breakfast,winchester@unclejohnspancakes.com,owner_direct,Toast,high
+,,,Thyme to Eat,,thymetorelax.org,https://www.thymetorelax.org/,,,San Jose,1,,,coffee_shop;regional,thymetorelax2014@gmail.com,freemail,Square,high
+,,,Tony Di Maggios Pizza,,tonystromboli.com,http://www.tonystromboli.com,,,San Jose,1,,+1-408-629-7775,pizza,,none,,
+,,,The Creek Eatery,,thecreekeatery.com,http://www.thecreekeatery.com/,,,San Jose,1,,+1-408-440-0944,italian;american,eliasthecreekeatery@gmail.com,freemail,Toast,high
+,,,Mr. Mojito JF Bar & Grill,,mrmojitobar.com,https://mrmojitobar.com,,,San Jose,1,,+1-408-300-1021,burger,,none,,
+,,,bb.q Chicken,,bbqchicken.com,https://bbqchicken.com/locations/,,,San Jose,1,,+1-408-707-0998,chicken,,none,DoorDash,low
+,,,CoCo Cafe & Tea,,cococafesj.com,http://www.cococafesj.com/,,,San Jose,1,,,bubble_tea;vietnamese,,none,,
+,,,Original Joe’s,,originaljoes.com,https://originaljoes.com/,,,San Jose,1,,+1 408 292 7030,italian,westlake@originaljoes.com,owner_direct,DoorDash,low
+,,,Mojo Burger,,mojoburger.com,https://www.mojoburger.com/,,,San Jose,1,,+1-408-448-1992,burger,,none,,
+,,,SJ Omogari Korean Restaurant,,omogarisj.com,https://omogarisj.com,,,San Jose,1,info@omogarisj.com,+1 408-288-8134,korean,info@omogarisj.com,osm,DoorDash,low
+,,,Willow Street Pizza,,willowstreet.com,https://www.willowstreet.com/,,,San Jose,1,,+1-408-971-7080,pizza;italian;american,,none,,
+,,,Baja Fresh Mexican Grill,,bajafresh.com,https://www.bajafresh.com/mexican-food-san-jose-blossom-hill/,,,San Jose,1,,,mexican,,none,,
+,,,Empire Armadillo BBQ & Deli,,empirearmadillo.com,https://www.empirearmadillo.com/,,,San Jose,1,,,barbecue,catering@empirearmadillo.com,business,Toast,high
+,,,Scrambl'z,,scramblz.com,http://www.scramblz.com/,,,San Jose,1,,,,,none,,
+,,,Erawan Thai Cuisine,,erawanthaicuisine.com,http://erawanthaicuisine.com/,,,San Jose,1,,,thai,,none,,
+,,,Happi House,,happihouse.com,https://happihouse.com/,,,San Jose,1,,,,get_happi@happihouse.com,owner_direct,Toast,high
+,,,Zazil,,zazilsantanarow.com,https://zazilsantanarow.com/,,,San Jose,1,,+1 408-564-4162,mexican,,none,Toast,high
+,,,Fitoor,,eatdrinkfitoor.com,https://eatdrinkfitoor.com,,,San Jose,1,,+1 408-705-2233,indian,,none,,
+,,,Zeytoun Restaurant,,zeytoun.com,http://www.zeytoun.com/,,,San Jose,1,,,international,,none,,
+,,,Kizuna,,kizunasushisj.com,https://www.kizunasushisj.com/,,,San Jose,1,,+1-408-477-2633,japanese,,none,,
+,,,La Lune Sucree,,lalunesucree.com,https://lalunesucree.com/,,,San Jose,1,,+1-408-292-2070,french,,none,Square,high
+,,,Pappa Georggeo Pizza,,pappagpizza.com,https://pappagpizza.com/,,,San Jose,1,,+1 408 267 9700,pizza,,none,,
+,,,Burrito Factory,,burritofactory.net,http://burritofactory.net,,,San Jose,1,,+1-408-224-2215,mexican,info@burritofactorysanjose.com,business,Toast,high
+,,,On a Roll,,sanpedrosquaremarket.com,https://sanpedrosquaremarket.com/San-Pedro-Square-Market-Tenants/on-a-roll,,,San Jose,1,,,vietnamese;spring_roll,,none,,
+,,,Crepevine,,crepevine.com,https://crepevine.com/locations/san-jose-willow-glen/,,,San Jose,1,,+1-408-297-1100,,,none,,
+,,,Fred's Burger,,fredsburger.com,https://fredsburger.com/,,,San Jose,1,,+1-408-415-0146,burger,,none,,
+,,,Taqueria Parranga,,parranga.com,https://parranga.com/,,,San Jose,1,,+1 408-333-9339,mexican,,none,Toast,high
+,,,Bình Dân Quán,,binhdanquan.net,http://binhdanquan.net/,,,San Jose,1,,,vietnamese,,none,,
+,,,Bill's Cafe,,billscafe.com,https://www.billscafe.com/,,,San Jose,1,,+1-408-294-1125,,billscafe@gmail.com,freemail,,
+,,,John's of Willow Glen,,johnsofwg.com,https://www.johnsofwg.com/,,,San Jose,1,,+1-408-998-1440,american,info@johnsofwg.com,business,Toast,high
+,,,The Grill On The Alley,,thegrill.com,https://www.thegrill.com/locations/the-grill-san-jose-california,,,San Jose,1,,+1 408 294 2244,,,none,,
+,,,Élyse Restaurant,,elyserestaurant.com,https://www.elyserestaurant.com/,,,San Jose,1,info@elyserestaurant.com,+1 408-899-2762,french;vietnamese,info@elyserestaurant.com,osm,Olo,low
+,,,Rookies Sports Lounge,,rookieslodge.com,https://rookieslodge.com/downtown-san-jose/,,,San Jose,1,,+1-408-292-4300,american,,none,,
+,,,SAJJ Mediterranean,,sajjstreeteats.com,https://www.sajjstreeteats.com/location/san-jose-north-side/,,,San Jose,1,contact@sajjstreeteats.com,+1 408 944 9022,mediterranean,contact@sajjstreeteats.com,osm,BentoBox,low
+,,,Hunan Impression,,hunan-impression.com,http://www.hunan-impression.com/,,,San Jose,1,,+1-408-873-9982,chinese,,none,,
+,,,The Farmers Union,,thefarmersunion.com,https://www.thefarmersunion.com/,,,San Jose,1,,,,contact@thefarmersunion.com,business,Toast,high
+,,,Pizza Bocca Lupo,,pizzaboccalupo.com,https://pizzaboccalupo.com/,,,San Jose,1,,,pizza,pblsanjose@gmail.com,freemail,Square,high
+,,,The City Fish,,thecityfish.online,https://www.thecityfish.online/,,,San Jose,1,,+1 408-293-3474,fish_and_chips,,none,,
+,,,Sushi Maru,,sushimarusj.com,https://sushimarusj.com,,,San Jose,1,,+1 408-998-8170,sushi,,none,ChowNow,low
+,,,Nick the Greek,,nickthegreeksj.com,http://nickthegreeksj.com/,,,San Jose,1,,,greek,lucy@nickthegreeksj.com,owner_direct,,
+,,,King Kong NY Pizza,,orderkingkongnypizza.com,https://www.orderkingkongnypizza.com/,,,San Jose,1,,+1-408-412-9926,pizza,,none,Slice,low
+,,,Chikin Drip,,instagram.com,https://www.instagram.com/chikindrip,,,San Jose,1,,+1-669-900-3829,chicken;fries,,none,,
+,,,Bluefin,,bluefinsanjose.com,http://bluefinsanjose.com/,,,San Jose,1,,,sushi,,none,,
+,,,City Bagels,,citybagels.biz,http://citybagels.biz/,,,San Jose,1,,+1 408-275-0151,sandwich;donut;bubble_tea;coffee_shop,,none,,
+,,,Spread,,spreaddeli.com,https://spreaddeli.com,,,San Jose,1,,+1 408-275-9491,sandwich;ice_cream,,none,,
+,,,B'anne,,bannebakery.com,https://bannebakery.com/,,,San Jose,1,,+1-408-709-7978,,,none,SpotOn,high
+,,,Mommy’s Bánh Mì,,mommysbanhmi.com,https://www.mommysbanhmi.com/,,,San Jose,1,,,vietnamese;sandwich,,none,Square,high
+,,,Crawdaddy,,crawdaddy.co,http://www.crawdaddy.co/,,,San Jose,1,,+1-408-286-2729,seafood,,none,,
+,,,Dynasty Chinese Seafood Restaurant,,dynasty-restaurant.com,http://dynasty-restaurant.com,,,San Jose,1,,,chinese;seafood,,none,,
+,,,King Eggroll,,kingeggroll.com,https://kingeggroll.com/,,,San Jose,1,,+1-408-999-0798,chinese,impallari@gmail.com,freemail,ChowNow,low
+,,,Sizzle Spot,,sizzlespotworld.com,http://sizzlespotworld.com/,,,San Jose,1,,,vietnamese,,none,,
+,,,Okayama,,okayamasushi.menu11.com,https://okayamasushi.menu11.com/,,,San Jose,1,,+1-408-289-9508,japanese;okinawan,,none,,
+,,,Shabu Time,,shabutime.com,https://www.shabutime.com/,,,San Jose,1,,+1-408-275-1888,japanese;hotpot,shabutimesj@gmail.com,freemail,,
+,,,The Pressroom,,pressroomsj.com,https://pressroomsj.com/,,,San Jose,1,,,,,none,Toast,high
+,,,Sagar Sweets,,sagarsweetsrestaurant.com,https://www.sagarsweetsrestaurant.com/,,,San Jose,1,,+1-408-291-8832,indian,,none,DoorDash,low
+,,,Kaita,,kaitarestaurant.com,https://kaitarestaurant.com,,,San Jose,1,,+1 408-287-5551,japanese,,none,,
+,,,Mezcal,,mezcalrestaurantsj.com,https://mezcalrestaurantsj.com//,,,San Jose,1,,,mexican,,none,,
+,,,Astroid Burgers & Wings,,astroidburgers.com,https://astroidburgers.com/,,,San Jose,1,,,burger;wings,,none,,
+,,,Punjab Cafe,,punjabcafesanjose.com,https://www.punjabcafesanjose.com/,,,San Jose,1,,,indian,,none,,
+,,,BellBottoms Cafe,,bellbottomscafe.com,http://bellbottomscafe.com/,,,San Jose,1,,,coffee_shop,,none,,
+,,,Fox Tales,,foxtalefermentationproject.com,https://www.foxtalefermentationproject.com/,,,San Jose,1,,,,collabs@foxtalefermentationproject.com,owner_direct,,
+,,,HōM Korean Kitchen,,homkoreankitchen.com,https://homkoreankitchen.com/,,,San Jose,1,,,korean,,none,,
+,,,Aloha Fresh,,alohafreshpoke.com,https://www.alohafreshpoke.com/,,,San Jose,1,,,hawaiian;seafood,,none,,
+,,,Vegan Bistro Donuts & Cafe,,veganbistrodonuts.com,https://www.veganbistrodonuts.com,,,San Jose,1,mailto:Fantasticveganbistro@gmail.com,+1-408-606-8664,donut,mailto:Fantasticveganbistro@gmail.com,osm,,
+,,,Angelou’s Mexican Grill,,angelousmexicangrill.com,https://angelousmexicangrill.com/,,,San Jose,1,,,mexican,teresalpb2020@gmail.com,freemail,DoorDash,low
+,,,Thai Chili Express,,thaichili-express.business.site,https://thaichili-express.business.site/,,,San Jose,1,,+1-408-816-8479,thai,,none,,
+,,,Tofoo Cơm Chay,,tofoo-com-chay.com,http://www.tofoo-com-chay.com/,,,San Jose,1,,,vietnamese,,none,,
+,,,Crema Coffee Roasting Company,,cremacoffeeco.com,https://www.cremacoffeeco.com/,,,San Jose,1,,,coffee_shop,,none,,
+,,,Mi Tierra,,mitierrasanjose.com,https://www.mitierrasanjose.com/,,,San Jose,1,,,mexican,,none,,
+,,,Spoonfish Poke,,direct.chownow.com,https://direct.chownow.com/order/40331/locations/61237,,,San Jose,1,,,seafood,,none,,
+,,,Whispers,,whisperscafe.com,https://whisperscafe.com/,,,San Jose,1,,,breakfast,,none,,
+,,,Thaibodia,,thaibodia.com,https://www.thaibodia.com/,,,San Jose,1,,,thai;cambodian,thaibodia88@gmail.com,freemail,Toast,high
+,,,Mosaic,,mosaicdowntown.com,http://www.mosaicdowntown.com/,,,San Jose,1,,,asian,,none,,
+,,,Gojo;ጎጆ,,gojoethiopianrestaurant.com,http://gojoethiopianrestaurant.com/,,,San Jose,1,,,ethiopian,,none,,
+,,,Scott’s Seafood,,scottsseafoodsj.com,https://www.scottsseafoodsj.com/,,,San Jose,1,,,seafood,,none,,
+,,,Angkor Chef,,angkorchef.square.site,https://angkorchef.square.site/,,,San Jose,1,angkorchef@angkorfood.com,+1 408-809-1639,cambodian,angkorchef@angkorfood.com,osm,Square,high
+,,,San Jose Bar and Grill,,sanjosebarandgrill.com,https://www.sanjosebarandgrill.com/,,,San Jose,1,,,burger,leon@sanjosebarandgrill.com,owner_direct,,
+,,,Dakao,,dakaosj.wix.com,http://dakaosj.wix.com/dakao,,,San Jose,1,,+1 408-286-7260,vietnamese,,none,,
+,,,Loft,,loftbarandbistro.com,https://loftbarandbistro.com/,,,San Jose,1,,,,,none,,
+,,,Jade Cathay,,jadecathay.com,http://www.jadecathay.com/,,,San Jose,1,,,chinese,,none,,
+,,,House of Genji,,houseofgenji.net,http://www.houseofgenji.net/,,,San Jose,1,,,japanese,,none,,
+,,,Bacalhau Grill,,bacalhaugrill.com,http://bacalhaugrill.com/,,,San Jose,1,,,portuguese,,none,,
+,,,Meow!,,meowtea.com,http://www.meowtea.com/,,,San Jose,1,,,tea,,none,,
+,,,Dry Creek Grill,,drycreekgrill.com,https://www.drycreekgrill.com/,,,San Jose,1,,+1-408-264-2011,american,,none,,
+,,,KoJa Kitchen,,kojakitchen.com,https://www.kojakitchen.com,,,San Jose,1,,,asian,,none,,
+,,,The Boiling Crab,,theboilingcrab.com,https://www.theboilingcrab.com/locations/view/san-jose-capitol-ca,,,San Jose,1,,,seafood,,none,,
+,,,8Elements,,eightelements.net,http://www.eightelements.net/,,,San Jose,1,,,indian,sanjaiganesh@yahoo.com,freemail,,
+,,,Señor Taco,,senortaco.net,http://www.senortaco.net/,,,San Jose,1,,+1-408-266-6342,mexican,senortaco1375@gmail.com,freemail,,
+,,,Hajis,,hajisrestaurant.com,https://hajisrestaurant.com,,,San Jose,1,,+1-408-294-2919,indian,info@hajisrestaurant.com,business,,
+,,,La Victoria Taqueria,,lavicsj.com,https://www.lavicsj.com/,,,San Jose,1,,+1-408-978-7666,mexican,,none,DoorDash,low
+,,,Voltaire Coffee House,,voltairecoffeehouse.com,http://www.voltairecoffeehouse.com,,,San Jose,1,,,,,none,,
+,,,William BBQ,,kkchinesesanjose.com,https://www.kkchinesesanjose.com/,,,San Jose,1,,+1 408-251-7693,asian;barbecue,,none,,
+,,,Phở Wagon,,phowagon.eat24hour.com,https://phowagon.eat24hour.com/,,,San Jose,1,,+1-408-440-0105,vietnamese,,none,Grubhub,low
+,,,Miyakko,,mymiyakkosj.com,https://mymiyakkosj.com/,,,San Jose,1,,,japanese,miyakkomiyu@gmail.com,freemail,,
+,,,Falafel Drive In,,falafelsdrivein.com,https://falafelsdrivein.com/,,,San Jose,1,,,mediterranean,,none,,
+,,,Go Fish Poke Bar,,gofishpokebar.com,https://www.gofishpokebar.com,,,San Jose,1,,+1 408-343-0988,japanese,info@gofishpokebar.com,business,Square,high
+,,,Le Crème Café,,le-creme-cafe.edan.io,https://le-creme-cafe.edan.io/,,,San Jose,1,,,donut,,none,,
+,,,Prem’s Curry,,indianrestaurantsanjose.com,https://www.indianrestaurantsanjose.com/,,,San Jose,1,,,indian,,none,,
+,,,Trạm Cream Coffee,,tramcreamcoffee.com,https://www.tramcreamcoffee.com/,,,San Jose,1,,,coffee_shop,franchise_inquiry@tramcreamcoffee.com,owner_direct,,
+,,,Famous Lao Papaya,,laopapayasj.com,https://www.laopapayasj.com/,,,San Jose,1,,,lao,,none,,
+,,,Nirvana Soul,,nirvanasoulcoffee.com,https://www.nirvanasoulcoffee.com/,,,San Jose,1,,,,priscilla@nirvanasoulcoffee.com,owner_direct,Square,high
+,,,Tomato Thyme,,tomato-thyme.com,https://www.tomato-thyme.com/,,,San Jose,1,,+1-408-723-7333,italian,,none,,
+,,,Phở 24,,pho24sanjose.com,https://www.pho24sanjose.com/,,,San Jose,1,,+1-408-248-2838,vietnamese,support@pho24sanjose.com\,business,,
+,,,Tomatina,,tomatina.com,https://www.tomatina.com/,,,San Jose,1,,,italian,,none,,
+,,,SimpleViet,,simpleviet.com,http://www.simpleviet.com/,,,San Jose,1,,,vietnamese,,none,,
+,,,Firehouse No. 1,,firehouse1.com,http://firehouse1.com/,,,San Jose,1,,,gastropub;burger,hello@firehouse1.com,business,,
+,,,Petiscos Adega,,petiscosadega.com,https://petiscosadega.com,,,San Jose,1,,,,info@petiscosadega.com,business,Square,high
+,,,Breaktime Tea,,breaktimetea.com,http://breaktimetea.com,,,San Jose,1,,,bubble_tea,,none,,
+,,,Power Bowl,,eatpowerbowl.com,https://www.eatpowerbowl.com/,,,San Jose,1,,,fruit,,none,,
+,,,Sushi Boat,,flysanjose.com,https://www.flysanjose.com/eats/sushi-boat,,,San Jose,1,,,sushi,,none,,
+,,,Smoking Pig BBQ,,smokingpigbbq.net,https://smokingpigbbq.net/,,,San Jose,1,,+1-408-289-1510,barbecue,,none,,
+,,,Phở Passion,,phopassion.com,https://phopassion.com/,,,San Jose,1,,,vietnamese;noodle;tea,,none,Clover,high
+,,,Shima Sushi,,shimasushisj.com,https://shimasushisj.com,,,San Jose,1,,+1-408-371-4702,sushi;japanese,,none,,
+,,,Chef Li,,chefli.com,http://www.chefli.com/,,,San Jose,1,,,chinese,,none,,
+,,,Paseo Fresh,,new.dineoncampus.com,https://new.dineoncampus.com/sjsu/campus-map/paseo-fresh-deli-coffee,,,San Jose,1,,,american;sandwich;salad;soup,,none,,
+,,,Krungthai,,originalkrungthai.com,http://www.originalkrungthai.com/,,,San Jose,1,,,thai,,none,,
+,,,Slice Poke Bar,,slicepokebar.com,http://www.slicepokebar.com/,,,San Jose,1,,,seafood,,none,,
+,,,Enjoy Seoul,,enjoyseoulrestaurant.com,http://www.enjoyseoulrestaurant.com/,,,San Jose,1,,,korean;tofu,,none,,
+,,,Sinceretea,,sinceretea.net,https://sinceretea.net/,,,San Jose,1,,+1 408-908-9469,bubble_tea,http://sincereteallc@gmail.com,freemail,Square,high
+,,,La Corona Taqueria,,sites.google.com,https://sites.google.com/site/taqueriacoronasanjose/,,,San Jose,1,,+1-408-925-9336,mexican,,none,,
+,,,Boba Bar,,boba-bar.com,https://boba-bar.com/,,,San Jose,1,,,bubble_tea;asian,,none,,
+,,,Café Rosalena,,caferosalenasanjose.com,https://caferosalenasanjose.com/,,,San Jose,1,,,,frankleamy@yahoo.com,freemail,DoorDash,low
+,,,Hunan Taste,,hunantaste.net,https://www.hunantaste.net/,,,San Jose,1,,,chinese,,none,,
+,,,Ziba Restaurant,,ww.sjziba.com,http://ww.sjziba.com,,,San Jose,1,,+1 408-267-1288,persian,,none,,
+,,,Beach Hut Deli,,beachhutdeli.com,https://beachhutdeli.com/,,,San Jose,1,,,sandwich,steve.brown@beachhutdeli.com,owner_direct,DoorDash,low
+,,,Honeyberry,,facebook.com,https://www.facebook.com/honeyberry.evergreen/,,,San Jose,1,,+1-408-223-1421,ice_cream;bubble_tea,,none,,
+,,,Silver Creek BBQ,,silvercreekbbq.com,https://silvercreekbbq.com/,,,San Jose,1,,+1-408-440-2536,barbecue,,none,Toast,high
+,,,The Breakfast Club at Midtown,,bcmidtown.com,https://www.bcmidtown.com/,,,San Jose,1,,+1-408-564-7150,breakfast,,none,BentoBox,low
+,,,Yummi Hotpot and Tea Cafe,,yummiteacafe.com,https://yummiteacafe.com/,,,San Jose,1,,+1 669-235-5688,bubble_tea,,none,,
+,,,Thai Grata,,thaigrata.com,https://thaigrata.com/,,,San Jose,1,,+1-408-224-8600,thai,,none,Clover,high
+,,,MoDak Korean Chicken,,modakkoreanchicken.com,https://modakkoreanchicken.com/,,,San Jose,1,,+1-408-490-4019,korean,,none,,
+,,,Rok Steakhouse and Grill,,roksteakhouse.com,https://www.roksteakhouse.com/,,,San Jose,1,,,steak_house,diego@roksteakhouse.com,owner_direct,,
+,,,Tasty Pot Taiwanese Cuisine,,tastypotusa.com,https://www.tastypotusa.com/,,,San Jose,1,tastypotusa@gmail.com,+1 408-257-7550,bubble_tea;chinese,tastypotusa@gmail.com,osm,DoorDash,low
+,,,Tai Kee Wonton;戴記扁食,,taikeewonton.com,https://taikeewonton.com/home,,,San Jose,1,,+1-408-432-8889,chinese,taikeewontonsj@gmail.com,freemail,,
+,,,Urban Momo,,urbanmomos.com,https://www.urbanmomos.com/,,,San Jose,1,,+1-408-971-1848,indian,,none,,
+,,,Master Shin's,,hylandsushi.com,https://hylandsushi.com/,,,San Jose,1,,,korean,,none,,
+,,,Recovery Café San José,,recoverycafesj.org,https://recoverycafesj.org/,,,San Jose,1,,,coffee_shop,info@recoverycafesj.com,business,,
+,,,La Catalana,,lacatalanatapas.com,https://www.lacatalanatapas.com/,,,San Jose,1,,+1-408-324-1321,spanish,info@lacatalanatapas.com,business,,
+,,,Cup & Saucer Restaurant,,cupandsaucersanjose.com,https://cupandsaucersanjose.com/,,,San Jose,1,,+1-408-266-0808,cafe;diner;american,milenabbrandao@gmail.com,freemail,DoorDash,low
+,,,Huynh Dining,,huynhdining.com,https://www.huynhdining.com/,,,San Jose,1,,+1-408-440-2146,vietnamese;noodle;bún_bò_giò_huế,,none,Square,high
+,,,Bibo’s New York Pizza,,bibosnypizza.com,https://www.bibosnypizza.com/,,,San Jose,1,,,pizza,fouad@bibosnypizza.com,owner_direct,Square,high
+,,,Pupusa Taco Mix The Delights,,pupusatacomix.online,https://www.pupusatacomix.online/,,,San Jose,1,,,mexican,,none,,
+,,,Shan,,shanrestaurant.com,https://shanrestaurant.com,,,San Jose,1,,,indian,,none,,
+,,,Devine Cheese and Wine,,devinecheeseandwine.com,https://www.devinecheeseandwine.com/,,,San Jose,1,,+1-408-924-0818,,,none,,
+,,,Voyager Craft Coffee,,voyagercraftcoffeeorders.com,https://www.voyagercraftcoffeeorders.com/home,,,San Jose,1,,,coffee_shop,voyagercraftcoffee@gmail.com,freemail,Square,high
+,,,Orchestria Palm Court Restaurant,,orchestriapalmcourt.com,www.orchestriapalmcourt.com/,,,San Jose,1,,+1-408-288-5606,,,none,,
+,,,Academic Coffee,,academiccoffee.com,https://www.academiccoffee.com/,,,San Jose,1,,,coffee_shop,,none,,
+,,,Shark Boy Fish and Chips,,sharkboyfishandchips.com,https://sharkboyfishandchips.com,,,San Jose,1,sharkboyfishandchips@gmail.com,+1-408-352-5330,fish_and_chips,sharkboyfishandchips@gmail.com,osm,,
+,,,Phở Liên Noodle House,,pholiensj.com,https://pholiensj.com/,,,San Jose,1,,,vietnamese;noodle,pholiencatering@gmail.com,freemail,,
+,,,Grace Deli & Cafe,,grace303.com,https://grace303.com/,,,San Jose,1,,,sandwich,,none,Square,high
+,,,Angry Chickz,,angrychickz.com,https://angrychickz.com/,,,San Jose,1,,+1-408-622-6969,chicken,,none,,
+,,,Sabor Asi,,saborasi.com,https://www.saborasi.com/,,,San Jose,1,,+1-408-440-2509,mexican,,none,,
+,,,Ginza Sushi,,sushimakesuhappy.com,https://sushimakesuhappy.com/,,,San Jose,1,,,sushi,ginzasushisj@gmail.com,freemail,Toast,high
+,,,Jack Holder's,,jackholders.com,https://jackholders.com/,,,San Jose,1,,,american,info@jackholders.com,business,Toast,high
+,,,iJAVA Cafe,,ijavacafe.com,https://ijavacafe.com/delmas,,,San Jose,1,info@ijavacafe.com,+1 408-753-9732,coffee_shop;breakfast,info@ijavacafe.com,osm,,
+,,,Giovanni’s Pizza,,giovannispizzasj.com,https://www.giovannispizzasj.com/,,,San Jose,1,,+1-408-295-4141,pizza,,none,,
+,,,Ristorante da Maria,,pizzadamaria.com,https://www.pizzadamaria.com,,,San Jose,1,,+1-408-371-3333,italian,,none,,
+,,,Souvlaki Greek Skewers,,souvlakiskewers.com,https://souvlakiskewers.com/,,,San Jose,1,,+1-408-289-1452,greek,,none,,
+,,,Küsan Uyghur Cuisine,,kusancuisine.com,https://www.kusancuisine.com,,,San Jose,1,order@kusancuisine.com,+1-855-695-8726,chinese;mediterranean,order@kusancuisine.com,osm,,
+,,,Music Tunnel KTV Cafe,,musictunnelktv.com,https://www.musictunnelktv.com/,,,San Jose,1,,+1 408-446-0888,,,none,,
+,,,Carnitas El Rincón,,carnitaselrincon.com,https://carnitaselrincon.com/,,,San Jose,1,,,mexican;carnitas,,none,,
+,,,Chromatic Coffee Co.,,chromaticcoffee.com,https://www.chromaticcoffee.com/,,,San Jose,1,,+1-408-217-8583,,info@chromaticcoffee.com,business,,
+,,,Trine's Cafe,,foodeist.com,https://foodeist.com/place/trinescafe,,,San Jose,1,,,,contact@foodeist.com,business,,
+,,,Faz Restaurant And Bar,,fazrestaurants.com,https://fazrestaurants.com/,,,San Jose,1,,+1 408-684-4002,international;mediterranean,,none,,
+,,,MacPark BBQ,,macparkbbq.com,https://macparkbbq.com/,,,San Jose,1,,+1 408-824-5961,barbecue,,none,,
+,,,Little Lamb Hotpot & BBQ,,mylittlelambhotpot.com,https://www.mylittlelambhotpot.com/,,,San Jose,1,,,hotpot,,none,Olo,low
+,,,Tea Lyfe Drinks,,tealyfe.us,https://tealyfe.us/,,,San Jose,1,,,bubble_tea,,none,,
+,,,OMEE J2,,omeej2.menu11.com,https://omeej2.menu11.com/sanjose,,,San Jose,1,,+1-408-320-2511,japanese;korean,,none,,
+,,,Shabuway San Jose,,shabuway.com,https://www.shabuway.com/,,,San Jose,1,,+1 408 252 9970,japanese,info@shabuway.com,business,Toast,high
+,,,Dan Izakaya Restaurant,,danizakayasanjose.com,https://www.danizakayasanjose.com,,,San Jose,1,danizakaya12@gmail.com,+1 408-249-6020,japanese;tapas,danizakaya12@gmail.com,osm,,
+,,,Tacos Al Pastor III,,tacosalpastorsj.com,https://www.tacosalpastorsj.com/,,,San Jose,1,,+1 408-926-6514,mexican,,none,,
+,,,City Diner,,citydiner-sanjose.com,https://citydiner-sanjose.com/,,,San Jose,1,,+1-408-269-5490,diner,,none,,
+,,,Lucy's Mexican Grill,,lucysmexicangrill.com,https://www.lucysmexicangrill.com/,,,San Jose,1,,,mexican,,none,Clover,high
+,,,Gunther's Restaurant & Catering,,guntherscatering.com,https://www.guntherscatering.com/,,,San Jose,1,,+1-408-266-9022,german;breakfast,,none,,
+,,,Black Sheep Brasserie,,bsbwillowglen.com,https://bsbwillowglen.com/,,,San Jose,1,,+1-408-816-7251,,imbiberjimmy@gmail.com,freemail,Toast,high
+,,,Khaosan Thai,,khaosanthaisj.com,https://www.khaosanthaisj.com,,,San Jose,1,,,thai,khaosanthai2062@gmail.com,freemail,Toast,high
+,,,Laksana Thai Cuisine,,laksanathaicuisine.weebly.com,https://laksanathaicuisine.weebly.com/,,,San Jose,1,,+1-669-284-3139,thai,,none,MenuFy,low
+,,,Pho Duoi Bo,,phoduoibo.com,https://www.phoduoibo.com/,,,San Jose,1,phoduoibosanjose@gmail.com,+1-408-300-1045,vietnamese;noodle,phoduoibosanjose@gmail.com,osm,,
+,,,Shincha Tea,,shinchatea.com,http://shinchatea.com/,,,San Jose,1,,,bubble_tea,,none,,
+,,,Red Chili,,redchilirestaurants.com,https://www.redchilirestaurants.com/,,,San Jose,1,,+1 408-937-8888,thai;vietnamese,,none,,
+,,,Best Desi Pizza,,bestdesipizzamenu.com,https://www.bestdesipizzamenu.com/,,,San Jose,1,,,pizza,,none,Slice,low
+,,,Everest Cuisine,,neweverestcuisine.com,https://neweverestcuisine.com/,,,San Jose,1,,+1-408-755-2125,indian,,none,,
+,,,Craving Pizza,,cravingpizzas.com,https://cravingpizzas.com,,,San Jose,1,,+1-408-622-8410,pizza,,none,,
+,,,Thai Orchid,,eatthaiorchid.com,https://www.eatthaiorchid.com/,,,San Jose,1,,+1 408-432-3229,thai,,none,,
+,,,Dr.ink,,dr-ink.space,https://www.dr-ink.space,,,San Jose,1,,,coffee_shop,,none,Square,high
+,,,Green Bites Cafe,,greenbitescafe.com,https://greenbitescafe.com/,,,San Jose,1,,,,,none,,
+,,,East Lake 東湖海鮮酒家,,eastlakechineseseafood.com,https://eastlakechineseseafood.com/menus-2/,,,San Jose,1,,+1-408-223-3288,chinese;seafood;dim_sum,,none,,
+,,,Myth Taverna,,mythloungesj.com,https://mythloungesj.com/,,,San Jose,1,,,greek,vip@mythloungesj.com,owner_direct,,
+,,,Slice of Homage,,sohpizza.com,https://sohpizza.com/,,,San Jose,1,,,pizza,info@sohpizza.com,business,,
+,,,Silicon Valley Capital Club,,club.clubcorp.com,https://club.clubcorp.com/Clubs/Silicon-Valley-Capital-Club/,,,San Jose,1,,,,,none,,
+,,,Lanna Thai Cuisine,,lannathaisj.com,https://lannathaisj.com,,,San Jose,1,lannathai.sj@yahoo.com,+1-408-626-7718,thai,lannathai.sj@yahoo.com,osm,,
+,,,Gombei,,gombei.com,http://gombei.com/,,,San Jose,1,,+1-408-279-4311,japanese,,none,,
+,,,Chop Stop,,chopstop.com,https://chopstop.com/,,,San Jose,1,,,salad;poke,,none,,
+,,,Back A Yard,,backayard.net,https://backayard.net/,,,San Jose,1,,,caribbean,cater@backayard.net,owner_direct,,
+,,,Mix Huevos,,mixhuevos.com,https://www.mixhuevos.com/,,,San Jose,1,,+1-408-269-1005,breakfast;brunch;american;mexican;lunch,,none,Toast,high
+,,,Umai Savory Hot Dogs Grill & Beer,,umaihotdogs.com,https://umaihotdogs.com/,,,San Jose,1,info@umaihotdogs.com,+1 408-493-5233,hot_dog;burger;sausage;wings,info@umaihotdogs.com,osm,Toast,high
+,,,Pho San Jose,,phosanjose.com,https://www.phosanjose.com/,,,San Jose,1,hello@phosanjose.com,+1-408-618-8860,noodle;vietnamese,hello@phosanjose.com,osm,,
+,,,Bona Pizza,,mybonapizza.com,https://mybonapizza.com/,,,San Jose,1,bonapizza@mybonapizza.com,+1-408-448-5050,pizza,bonapizza@mybonapizza.com,osm,,
+,,,Tee Nee Thai,,teeneethaisanjose.com,https://www.teeneethaisanjose.com/,,,San Jose,1,,+1-408-947-7927,thai;noodle;ice_cream,teeneethaiasiancuisine@gmail.com,freemail,DoorDash,low
+,,,Superuvian,,superuvian.perukitchens.com,https://superuvian.perukitchens.com/,,,San Jose,1,superuvian@perukitchens.com,+1-408-794-5834,peruvian;sandwich;fish;tacos;bowl,superuvian@perukitchens.com,osm,,
+,,,Cevichito,,cevichito.perukitchens.com,https://cevichito.perukitchens.com/,,,San Jose,1,cevichito@perukitchens.com,+1-408-794-5834,peruvian;seafood,cevichito@perukitchens.com,osm,DoorDash,low
+,,,Peruvian Wok,,peruvianwok.perukitchens.com,https://peruvianwok.perukitchens.com/,,,San Jose,1,peruvianwok@perukitchens.com,+1-408-794-5834,peruvian;chinese,peruvianwok@perukitchens.com,osm,,
+,,,Poké House,,poke.house,https://www.poke.house/home,,,San Jose,1,,,poke,info@poke.house,business,Olo,low
+,,,Teazu,,teazusj.com,https://teazusj.com/,,,San Jose,1,,,vietnamese;bubble_tea;sandwich,,none,,
+,,,Poorboy's Kitchen,,poorboys-kitchen.square.site,https://poorboys-kitchen.square.site/,,,San Jose,1,,,seafood;sandwich,,none,Square,high
+,,,Boiling Point,,bpgroupusa.com,https://www.bpgroupusa.com/,,,San Jose,1,,+1-408-600-3672,chinese;hotpot;taiwanese;dessert,,none,,
+,,,Itty Bitty Kitty Cafe,,"ibokrescue.or,","http://ibokrescue.or,",,,San Jose,1,,+1-408-694-8672,,,none,,
+,,,Fast Pizza Delivery,,fastpizzallc.com,https://www.fastpizzallc.com/,,,San Jose,1,,,pizza,,none,,
+,,,Greek Spot,,greek-spot.com,https://greek-spot.com/,,,San Jose,1,,+1-408-622-8664,greek,,none,Toast,high
+,,,Mexico Lindo,,mexicolindoatfoxworthy.com,https://www.mexicolindoatfoxworthy.com/,,,San Jose,1,,+1-408-978-7244,mexican,info@mexicolindoatfoxworthy.com,business,Toast,high
+,,,Ming's Garden Chinese Restaurant,,mingsgardenwillowglen.com,https://www.mingsgardenwillowglen.com/,,,San Jose,1,,+1-408-978-1969,chinese,,none,,
+,,,Naan & Curry,,naanandcurry.net,https://naanandcurry.net/,,,San Jose,1,,,indian,,none,,
+,,,Phở 21,,pho21.online,https://pho21.online,,,San Jose,1,,,vietnamese,,none,,
+,,,Taqueria El Abuelo,,elabuelotaqueria.com,https://elabuelotaqueria.com/,,,San Jose,1,,+1-408-293-4470,mexican,,none,Olo,low
+,,,Sammy G’s,,sammygspizza.com,https://www.sammygspizza.com/,,,San Jose,1,,,pizza,u003einfo@sammygspizza.com,owner_direct,,
+,,,Egglicious India,,eggliciousindia.com,https://eggliciousindia.com/,,,San Jose,1,,+1-669-301-3801,indian,hello@eggliciousindia.com,business,DoorDash,low
+,,,Saratoga SGD Tofu House / Bar•B•Q,,saratogatofuhouse.com,https://saratogatofuhouse.com/,,,San Jose,1,,+1-408-261-3255,korean,tofuhousefamily@gmail.com,freemail,,
+,,,Kumako Den,,kumakoramenden.com,https://www.kumakoramenden.com/,,,San Jose,1,,+1-408-352-5290,ramen,,none,,
+,,,Homey Skewer,,homeyskewersj.com,https://homeyskewersj.com/,,,San Jose,1,,+1-408-551-0058,asian,,none,,
+,,,The Crab Bay,,thecrabbay.com,https://www.thecrabbay.com/,,,San Jose,1,,,seafood;cajun,,none,,
+,,,Biko Ni Diko,,bikonidiko.com,https://www.bikonidiko.com/,,,San Jose,1,,+63 975 524 0611,,,none,,
+,,,Coffee and Water Lab,,coffeeandwaterlab.com,https://www.coffeeandwaterlab.com/,,,San Jose,1,info@coffeeandwaterlab.com,+1 408 839 1378,,info@coffeeandwaterlab.com,osm,Square,high
+,,,Takoyaki Yama-chan,,takoyakiyamachan.com,https://www.takoyakiyamachan.com/,,,San Jose,1,taisukey46@gmail.com,,japanese,taisukey46@gmail.com,osm,,
+,,,Venus Cafe,,venuscafe-sj.com,http://venuscafe-sj.com/,,,San Jose,1,,+1-408-573-1128,asian,,none,,
+,,,Von's Chicken,,vonschickensj.com,https://www.vonschickensj.com/,,,San Jose,1,,+1-408-816-8922,chicken,,none,,
+,,,Happiness Cafe,,happiness-cafe.com,https://www.happiness-cafe.com/,,,San Jose,1,,+1-408-573-8699,bubble_tea;ice_cream;smoothie;pasta;noodle;tea;coffee;juice;dessert,,none,,
+,,,Pizza My Heart,,pizzamyheart.com,https://www.pizzamyheart.com/location/san-jose-berryessa/,,,San Jose,1,,+1-669-284-9566,pizza,thebigcheese@pizzamyheart.com,owner_direct,BentoBox,low
+,,,Shihlin,,order.toasttab.com,https://order.toasttab.com/online/san-jose-berryessa,,,San Jose,1,,+1-408-490-4590,taiwanese,,none,,
+,,,Saapaaduu,,saapaaduu.com,https://www.saapaaduu.com/,,,San Jose,1,,,indian,letseat@saapaaduu.com,owner_direct,,
+,,,Gaku Yakitori,,gakurestaurant.com,https://www.gakurestaurant.com,,,San Jose,1,gakusanjose@gmail.com,+1 408 973 9144,japanese,gakusanjose@gmail.com,osm,ChowNow,low
+,,,Shawowrma Mediterranean Street Food,,shawowrma.us,https://shawowrma.us/,,,San Jose,1,,,mediterranean,,none,,
+,,,AJI Bar & Robata,,hilton.com,https://www.hilton.com/en/hotels/sjcsmhh-signia-san-jose/dining/aji-bar-and-robata/,,,San Jose,1,,+1 408 998 1900,japanese,,none,,
+,,,Jtown Pizza Company,,jtownpizza.com,https://jtownpizza.com/,,,San Jose,1,info@jtownpizza.com,+1 408-326-2910,pizza,info@jtownpizza.com,osm,,
+,,,Copita Tequileria y Comida,,copitarestaurant.com,https://www.copitarestaurant.com/willow-glen-home/,,,San Jose,1,,+1-415-331-7400,mexican,,none,,
+,,,King's Fish House,,kingsfishhouse.com,https://www.kingsfishhouse.com/sanjose,,,San Jose,1,,+1 669-699-3474,,,none,,
+,,,Vitaly Bowls Willow Glen,,vitalitybowls.com,https://vitalitybowls.com/locations/san-jose-willow-glen/?utm_source=google&utm_medium=gmb&utm_campaign=gmbweblink,,,San Jose,1,,,,willowglen@vitalitybowls.com,owner_direct,,
+,,,Tarah Thai Kitchen,,tarahthai.com,https://tarahthai.com/,,,San Jose,1,,+1-669-231-4113,thai,tarahthai_kitchen@hotmail.com,freemail,Toast,high
+,,,Taqueria Milagro,,taqueriamilagrosj.com,https://taqueriamilagrosj.com/,,,San Jose,1,,+1-408-978-3665,mexican,,none,DoorDash,low
+,,,Trifecta,,trifectaomakase.com,https://trifectaomakase.com/,,,San Jose,1,,+1-408-531-1628,japanese;sushi,info@trifectaomakase.com,business,,
+,,,Araujo’s Mexican Grill,,araujosmexicangrill.com,https://araujosmexicangrill.com/locations/,,,San Jose,1,,+1-669-500-8226,mexican,casper.nathan@gmail.com,freemail,DoorDash,low
+,,,Meso Modern Mediterranean,,mesorestaurant.com,https://mesorestaurant.com/,,,San Jose,1,,+1 408-800-0048,mediterranean,,none,,
+,,,Suspiro,,suspirosj.com,https://suspirosj.com/,,,San Jose,1,,+1 408-703-3886,spanish;peruvian,,none,Toast,high
+,,,Sanraku Sushi,,sanraku.com,https://www.sanraku.com/,,,San Jose,1,,+1 408-363-2110,sushi,info@sanraku.com,business,Square,high
+,,,Green Lotus,,greenlotusrestaurant.com,https://www.greenlotusrestaurant.com,,,San Jose,1,,+1 408-320-2778,vietnamese,,none,,
+,,,Strāta,,stratasj.com,https://www.stratasj.com/,,,San Jose,1,,,italian,,none,,
+,,,Havana on Wheels,,havanaonwheels.com,https://www.havanaonwheels.com/,,,San Jose,1,,,sandwich;cuban,,none,,
+,,,Ancora Vino,,san-jose.enotecalastoria.com,https://san-jose.enotecalastoria.com/,,,San Jose,1,,,italian,,none,,
+,,,Henry’s Hi-Life,,henryshilife.com,https://henryshilife.com/,,,San Jose,1,,,barbecue,dannavarro@hotmail.com,freemail,,
+,,,Sushi Arashi,,sushiarashi.com,https://www.sushiarashi.com/,,,San Jose,1,,+1-408-858-6669,sushi,,none,,
+,,,Locanda Ischia,,locandarestaurants.com,https://locandarestaurants.com/locanda-ischia---san-jose,,,San Jose,1,,+1-669-230-6169,italian,,none,,
+,,,Burma Roots,,burmarootssj.com,https://burmarootssj.com/,,,San Jose,1,,+1-669-242-7954,burmese,burmaroots@gmail.com,freemail,Toast,high
+,,,tōno coffee project,,tono.coffee,https://tono.coffee,,,San Jose,1,hello@tono.coffee,,coffee_shop,hello@tono.coffee,osm,Square,high
+,,,Jeonju,,jeonjufoods.com,https://www.jeonjufoods.com/,,,San Jose,1,,,,,none,,
+,,,Goku Sushi,,gokusushisj.com,https://www.gokusushisj.com/,,,San Jose,1,,,japanese;sushi,gokusushisj@gmail.com,freemail,,
+,,,MiMi's Kitchen,,order.online,https://order.online/store/25105409,,,San Jose,1,,,asian;ramen;sushi,,none,,
+,,,Moonwake Coffee Roasters,,moonwakecoffeeroasters.com,https://moonwakecoffeeroasters.com/,,,San Jose,1,,,,,none,,
+,,,RĀW Superfood Café,,raw.cafe,https://www.raw.cafe,,,San Jose,1,,,,hello@raw.cafe,business,,
+,,,Eos & Nyx,,opentable.com,https://www.opentable.com/r/eos-and-nyx-san-jose,,,San Jose,1,,,mediterranean,,none,,
+,,,Meimei Dumpling,,pos.chowbus.com,https://pos.chowbus.com/online-ordering/store/Meimei-Dumpling/21288,,,San Jose,1,,+1-408-858-7855,chinese,,none,,
+,,,Rangoli,,sanjoserangoli.com,https://sanjoserangoli.com/,,,San Jose,1,,+1-408-377-2222,indian,,none,,
+,,,Mylapore South Indian Westgate,,mylaporewestgate.withbites.com,https://mylaporewestgate.withbites.com/,,,San Jose,1,,+14088008411,indian,,none,Toast,high
+,,,Mumu Hot Pot,,mumuhotpot.com,https://mumuhotpot.com/,,,San Jose,1,help@mumuhotpot.com,,asian;oriental,help@mumuhotpot.com,osm,,
+,,,Chili Pizza,,chilipizzausa.com,https://www.chilipizzausa.com/,,,San Jose,1,sales.chilipizza@gmail.com,+1-669-265-8308,pizza;indian,sales.chilipizza@gmail.com,osm,,
+,,,Pizza Guys,,pizzaguys.com,https://pizzaguys.com,,,San Jose,1,,+1-408-592-2222,pizza,,none,,
+,,,Wing Xscape by Hot Potato 1.2.3. Express,,949rufffood.com,https://949rufffood.com/,,,San Jose,1,,+1-206-865-6298,,,none,,
+,,,Q-Pot Korean BBQ & Hot Pot,,qpotsanjose.com,https://www.qpotsanjose.com/,,,San Jose,1,,,korean,qpot.sanjose@gmail.com,freemail,,
+,,,The Barbeque Pit,,thebarbequepit.com,https://thebarbequepit.com,,,San Jose,1,,+1-408-440-2968,barbecue,,none,Toast,high
+,,,Kukar’s House of Pizza,,kukarshouseofpizza.com,https://kukarshouseofpizza.com/,,,San Jose,1,,,pizza,kukarshouseofpizza@gmail.com,freemail,,
+,,,South Winchester BBQ,,swinchesterbbq.com,https://swinchesterbbq.com/,,,San Jose,1,,,barbecue,,none,Toast,high
+,,,Mizu Sushi Bar & Grill,,mizusbg.com,https://mizusbg.com/sanjose/,,,San Jose,1,,,sushi,,none,,
+,,,Sushi [Confidential],,sushiconfidential.com,http://sushiconfidential.com/contact-san-jose-location-sushi.html,,,San Jose,1,,,sushi,,none,,
+,,,The Mynt,,themyntsj.com,https://www.themyntsj.com/,,,San Jose,1,,,indian,,none,DoorDash,low
+,,,El Buen Sazón,,elbuensazonsj.com,https://www.elbuensazonsj.com/,,,San Jose,1,,+1-408-320-2619,mexican,,none,,
+,,,Grande Pizzeria,,yelp.com,https://www.yelp.com/biz/grande-pizzeria-san-jose,,,San Jose,1,,,pizza,,none,,
+,,,Tpumps,,tpumps.com,https://www.tpumps.com,,,San Jose,1,,,bubble_tea,info@tpumps.com,business,Square,high
+,,,Golden Palace,,goldenpalacesanjose.com,https://goldenpalacesanjose.com,,,San Jose,1,,+1 408 257-8877,chinese,,none,,
+,,,Holder's Country Inn,,holderscountryinn.com,https://holderscountryinn.com/,,,San Jose,1,,,american,,none,,
+,,,Akita Sushi,,akitasushica.com,https://akitasushica.com/,,,San Jose,1,,,japanese,,none,,
+,,,Straits Restaurant,,straitsrestaurants.com,https://www.straitsrestaurants.com/,,,San Jose,1,,+1 408-246-6320,,,none,Toast,high
+,,,Pizza Antica,,pizzaantica.com,http://www.pizzaantica.com,,,San Jose,1,,+1 408-557-8373,pizza,info@pizzaantica.com,business,,
+,,,Momosan Ramen & Sake,,momosansantanarow.com,https://momosansantanarow.com/,,,San Jose,1,,+1 408-850-2822,ramen,info@momosansantanarow.com,business,DoorDash,low
+,,,EMC Seafood & Raw Bar,,emcseafood.com,https://www.emcseafood.com/,,,San Jose,1,,+1 408-296-6048,seafood,,none,,
+,,,Vegetarian House,,vegetarianhouse.us,https://vegetarianhouse.us/,,,San Jose,1,info@vegetarianhouse.com,+1 408 292 3798,international;chinese;vietnamese;thai;indian;asian;american,info@vegetarianhouse.com,osm,,
+,,,Taiwan Restaurant,,taiwanrestaurantsj.com,https://www.taiwanrestaurantsj.com/,,,San Jose,1,,+1-408-289-8800,taiwanese,,none,,
+,,,The Table,,thetablesj.com,https://www.thetablesj.com/,,,San Jose,1,,,regional,,none,Toast,high
+,,,Sam's Bar-B-Que,,samsbbq.com,https://www.samsbbq.com/,,,San Jose,1,,+1-408-297-9151,barbecue,webmaster@samsbbq.com,owner_direct,,
+,,,Luna Mexican Kitchen,,lunamexicankitchen.com,https://lunamexicankitchen.com/,,,San Jose,1,,,mexican,,none,,
+,,,Las Cazuelas,,lascazuelastaqueria.com,http://lascazuelastaqueria.com/,,,San Jose,1,,,mexican,,none,,
+,,,Vũng Tàu,,vungtaurestaurant.com,https://vungtaurestaurant.com/,,,San Jose,1,,,vietnamese,info@vungtaurestaurant.com,business,,
+,,,Roy’s Station,,roysstation.com,https://roysstation.com,,,San Jose,1,,+1 408-286-2236,coffee_shop,,none,Square,high
+,,,Jackie's Place,,jackiesplacesj.com,https://www.jackiesplacesj.com/,,,San Jose,1,,+1-408-490-4653,barbecue,,none,Toast,high
+,,,Cơm Gà Nam An,,comganaman.eat24hour.com,https://comganaman.eat24hour.com/,,,San Jose,1,,,chicken;vietnamese;chinese,,none,,
+,,,Taurinus,,taurinussteakhouse.com,https://www.taurinussteakhouse.com/,,,San Jose,1,,,steak_house,,none,,
+,,,Costa Alegre,,mariscoscostaalegre.com,https://mariscoscostaalegre.com/13th-street,,,San Jose,1,,+1-408-280-5014,mexican;seafood,,none,DoorDash,low
+,,,Taquería Lorena’s,,taquerialorenas.com,http://www.taquerialorenas.com/,,,San Jose,1,,,mexican,,none,,
+,,,Chiaramonte’s Market,,orderchiaramontesdeliandsausages.com,http://orderchiaramontesdeliandsausages.com/,,,San Jose,1,,+1-408-295-0943,italian;sandwich,,none,,
+,,,Peppertales,,peppertales.us,https://peppertales.us/,,,San Jose,1,,+1-408-947-2030,pakistani;indian,,none,,
+,,,Zona Rosa,,zonarosasj.com,http://zonarosasj.com/,,,San Jose,1,,,mexican,dine@zonarosasj.com,owner_direct,Toast,high
+,,,México Bakery #2,,mexicobakery.us,https://mexicobakery.us/,,,San Jose,1,,,mexican,bakerymexico@yahoo.com,freemail,,
+,,,Maiwand Kabob House,,maiwandkabob.net,http://maiwandkabob.net/,,,San Jose,1,,,afghan,,none,,
+,,,Campus Burgers,,campusburgers.com,https://campusburgers.com/places/san-jose---downtown,,,San Jose,1,,+1-408-352-5507,burger,,none,,
+,,,Sushi Kan,,sushikansanjose.com,http://sushikansanjose.com/,,,San Jose,1,,,sushi,,none,,
+,,,Burger Barn,,burgerbarn.co,https://www.burgerbarn.co/,,,San Jose,1,,,burger,,none,,
+,,,New Krungthai,,newkrungthai.com,http://www.newkrungthai.com/,,,San Jose,1,,,,,none,,
+,,,Island Taste,,islandtastegrill.com,https://www.islandtastegrill.com/,,,San Jose,1,,,jamaican;haitian;caribbean,info@islandtastegrill.com,business,Toast,high
+,,,Naglee Park Garage,,nagleeparkdining.com,https://www.nagleeparkdining.com/,,,San Jose,1,,+1-408-564-4111,,info@nagleeparkdining.com,business,,
+,,,Gobi Mongolian Grill,,gobibbq.com,https://gobibbq.com/,,,San Jose,1,,,mongolian_grill,,none,,
+,,,Super Taqueria,,super-taqueria.website,https://super-taqueria.website/,,,San Jose,1,,+1 408-272-7871,mexican,,none,,
+,,,Balai Lechon,,balailechon.com,http://www.balailechon.com,,,San Jose,1,,,filipino,,none,,
+,,,China Inn,,chinainnsanjose.com,https://www.chinainnsanjose.com/,,,San Jose,1,,+1-408-288-5339,chinese,,none,,
+,,,Ozumo,,ozumosantanarow.com,https://www.ozumosantanarow.com/,,,San Jose,1,,+1 408-886-3090,japanese;sushi,,none,,
+,,,Labyrinth Bar & Kitchen,,labyrinthsj.com,http://labyrinthsj.com/,,,San Jose,1,,,,,none,,
+,,,Taco Mania,,taco-mania.com,http://taco-mania.com/,,,San Jose,1,,,mexican,,none,,
+,,,Kafé del Alma,,kafedelalma.com,https://kafedelalma.com/,,,San Jose,1,,+57 300 3575710,coffee_shop,,none,,

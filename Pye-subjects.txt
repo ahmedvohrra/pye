@@ -1,0 +1,338 @@
+EVERY SUBJECT LINE GOING OUT
+787 leads, 316 distinct subjects
+
+Touches 2, 3 and 4 carry no subject of their own. They thread as
+"Re:" on touch 1, so every subject below is the only one each
+person ever sees.
+
+======================================================================
+D - opening a location   (161 leads, 1 distinct subjects)
+======================================================================
+  your new location   x161
+
+======================================================================
+E - we can see their POS   (243 leads, 7 distinct subjects)
+======================================================================
+  your Clover setup   x2
+  your Heartland setup   x4
+  your HungerRush setup   x4
+  your SkyTab setup   x8
+  your SpotOn setup   x10
+  your Square setup   x66
+  your Toast setup   x149
+
+======================================================================
+G - they pay for their own ordering   (79 leads, 6 distinct subjects)
+======================================================================
+  your BentoBox ordering   x20
+  your ChowNow ordering   x16
+  your Incentivio ordering   x14
+  your Olo ordering   x22
+  your Open Dining ordering   x2
+  your OrderExperience ordering   x5
+
+======================================================================
+H - they run several locations   (304 leads, 302 distinct subjects)
+======================================================================
+  the counter at 151 Coffee
+  the counter at 3CAT Handcrafted Beverage
+  the counter at Afters Ice Cream
+  the counter at Alfred Coffee Silverlake
+  the counter at Amici
+  the counter at Amici's Pizzeria
+  the counter at Anchorhead Coffee
+  the counter at Andiamo Italian Steakhouse
+  the counter at Angie's Lobster
+  the counter at Anna's House
+  the counter at Apollo Burgers
+  the counter at Arcade Coffee Roasters
+  the counter at Arden's Garden
+  the counter at Arooga's
+  the counter at Ay Papa Que Rico
+  the counter at Azzip Pizza
+  the counter at BLOC Coffee Company
+  the counter at Bad Daddy's Burger Bar
+  the counter at Barrio Queen
+  the counter at Bartolotta's Lake Park Bistro
+  the counter at Beach Hut Deli
+  the counter at Becks Prime
+  the counter at Bella Goose Coffee
+  the counter at Bellagios Pizza
+  the counter at Bennu Coffee
+  the counter at Big Daddy's Pizza
+  the counter at Big Shoulders Coffee
+  the counter at Bill's Cafe   x2
+  the counter at Biryani Pot
+  the counter at Biscuit Belly
+  the counter at Bitty & Beau's Coffee
+  the counter at Blenders in the Grass
+  the counter at Blind Barber
+  the counter at Boardwalk Cafe
+  the counter at Bodhi Leaf Coffee Traders
+  the counter at Books & Brews
+  the counter at Boon Boona Coffee
+  the counter at Bout Time Pub & Grub
+  the counter at Bowlology
+  the counter at Bravo Pizza
+  the counter at Breakfast Republic
+  the counter at BrickTop's
+  the counter at Brigs Great Beginnings
+  the counter at Bruxie
+  the counter at Buddha Bruddah
+  the counter at Buddy's Pizza
+  the counter at Burgermaster
+  the counter at Ca'Dario Ristorante
+  the counter at Cafe Brazil
+  the counter at Cafe Court
+  the counter at Cafe Mexicali
+  the counter at Caffe Umbria
+  the counter at Caffè Vita
+  the counter at Café Corazón
+  the counter at Calif Chicken Cafe
+  the counter at Cantina Laredo
+  the counter at Cap't Loui
+  the counter at Carbone's Pizzeria
+  the counter at Casa Ramos
+  the counter at Casita of Brooklyn
+  the counter at Castaway Cafe
+  the counter at Chengdu Impression Restaurant
+  the counter at Chicho's Shore Drive
+  the counter at Cholita Linda
+  the counter at Cibelli's
+  the counter at Coffee Rush
+  the counter at Colectivo Coffee
+  the counter at Corvus Coffee Roasters
+  the counter at Cosmo's Pizza
+  the counter at Cousin's Bar-B-Q
+  the counter at Cuzino's Family Kitchen
+  the counter at Da Vien Coffee
+  the counter at Dak Good
+  the counter at Davanni's Pizza & Hot Hoagies
+  the counter at Dick's Drive-In
+  the counter at Dinosaurs
+  the counter at Dion's
+  the counter at Dollop Coffee
+  the counter at Dos Toros Taqueria
+  the counter at Egg Tuck
+  the counter at El Pueblo
+  the counter at El Rodeo
+  the counter at Elway's
+  the counter at Energy Fuel
+  the counter at Fado Irish Pub
+  the counter at Falafel City
+  the counter at Farrelli's Pizza
+  the counter at Felice
+  the counter at Fentons Creamery
+  the counter at Fiorella Sunset
+  the counter at Five on Black
+  the counter at Flatbread Company
+  the counter at Flatstick Pub
+  the counter at Flying Star Cafe
+  the counter at Fresh Kitchen
+  the counter at Frost Gelato
+  the counter at Fuego Taqueria
+  the counter at Funky Monkeys Shaved Ice
+  the counter at Gelato Boy
+  the counter at George Howell Coffee
+  the counter at Georgio's Pizza
+  the counter at Glory Days Grill
+  the counter at Glory Days Pizza
+  the counter at Gordo Taqueria   x2
+  the counter at Grace Coffee Company
+  the counter at Green Eggs Cafe
+  the counter at Grumpy's Restaurant
+  the counter at Gus's World Famous Fried Chicken
+  the counter at Half & Half Tea Express
+  the counter at Hapa Sushi
+  the counter at Harvest Pizza
+  the counter at Hattie B's Hot Chicken
+  the counter at Hawkers Asian Street Food
+  the counter at Heavenly Donuts
+  the counter at High Point Creamery
+  the counter at Highwire Coffee Roasters
+  the counter at Hiroshi Teriyaki Grill
+  the counter at Hokkaido Ramen House
+  the counter at Hokkaido Ramen Santouka
+  the counter at How To Cook A Wolf
+  the counter at Huckleberry's
+  the counter at Idaho Pizza Company
+  the counter at Illegal Pete's
+  the counter at Inka Grill
+  the counter at J. Gumbo's
+  the counter at JOEY
+  the counter at Java Beanery & Bakery
+  the counter at Jeff's Bagel Run
+  the counter at Jerky Jerk
+  the counter at Jitter Bean Coffee
+  the counter at Joe Bean's
+  the counter at Joe Van Gogh Cedar West
+  the counter at Joyride Pizza
+  the counter at Juice Stop
+  the counter at Just Poké
+  the counter at K Brew
+  the counter at Kahwa Coffee
+  the counter at Kai Coffee
+  the counter at Kairos
+  the counter at Kaldi's Coffee
+  the counter at Kanela Breakfast Club
+  the counter at Kerby's Koney Island
+  the counter at Kiki's Wings & Tenders
+  the counter at Knightro's
+  the counter at Konditori
+  the counter at Kuppa Joy
+  the counter at L.A. Burdick Handmade Chocolates
+  the counter at La La Land Kind Cafe
+  the counter at La Provence
+  the counter at Ladybug Bikini Espresso
+  the counter at Land Of A Thousand Hills Coffee & Bar
+  the counter at Leoni's Pizzeria
+  the counter at Lick Honest Ice Creams
+  the counter at Liliha Bakery
+  the counter at Lily's Cafe
+  the counter at Lost Pizza Company
+  the counter at Lucile's Creole Cafe
+  the counter at Luke's Lobster
+  the counter at Lure Fish House
+  the counter at Mad Chicken
+  the counter at Mad for Chicken
+  the counter at Main Chick Hot Chicken
+  the counter at Makenna Koffee Company
+  the counter at Mama Pho
+  the counter at Maman
+  the counter at Mamoun's Falafel
+  the counter at Maria Empanada
+  the counter at Martha & Bros. Coffee
+  the counter at Maru Coffee
+  the counter at Meconi's Italian Subs
+  the counter at Meddys
+  the counter at Medium Rare
+  the counter at Mikey’s Late Night Slice
+  the counter at Milk Jar
+  the counter at Miss Shirley's Cafe
+  the counter at Mochiatsu
+  the counter at Moka & Co
+  the counter at Monty's Good Burger
+  the counter at Mountain Mudd
+  the counter at Nadeau's Subs
+  the counter at Native Foods
+  the counter at Nepal House
+  the counter at New York Gyro
+  the counter at Nishiki Ramen
+  the counter at Nomad Cafe
+  the counter at ON + ON Fresh Korean Kitchen
+  the counter at Occasionally Yours
+  the counter at PLNT Burger
+  the counter at Pacific Catch
+  the counter at Packhouse Coffee Company
+  the counter at Panna
+  the counter at Papa Chevo's Taco Shop
+  the counter at Paradise Park
+  the counter at Pepe's Mexican Restaurant
+  the counter at Pepper's Mexican Grill and Cantina
+  the counter at Picky Barista
+  the counter at Pig 'N Pancake
+  the counter at Piola Italian Restaurant
+  the counter at Piper’s River Falls Café
+  the counter at Pizza Antica
+  the counter at Pizza Luce
+  the counter at Portland Pie Company
+  the counter at Prime Italian
+  the counter at Protein Bar & Kitchen
+  the counter at Punch Bowl Social
+  the counter at Pura Vida Miami
+  the counter at Putter's Bar & Grill
+  the counter at Qahwah House
+  the counter at Quahog Republic Waterfront Eatery
+  the counter at Rainbow Cone
+  the counter at Rapid Fired Pizza
+  the counter at Rappahannock Oyster
+  the counter at ReAnimator Coffee
+  the counter at Redwhite Boneless Ramen
+  the counter at Rise Up
+  the counter at Rocco's Tacos & Tequila Bar
+  the counter at Rollin' Fresh
+  the counter at Roti Modern Mediterranean
+  the counter at Rotolo's Craft & Crust
+  the counter at Royal Roastery
+  the counter at Ruby Sunshine
+  the counter at SPIN! Pizza
+  the counter at Sakura Steak House
+  the counter at Savage Pizza
+  the counter at Serranos
+  the counter at Shane's Rib Shack
+  the counter at Simmzy's
+  the counter at Skinny Louie
+  the counter at Sliver Pizzeria
+  the counter at SloDoCo
+  the counter at Smitty's Pizza
+  the counter at Smokehouse BBQ
+  the counter at Snoopy's Famous Hot Dogs
+  the counter at Someburros
+  the counter at Song Tea & Poke
+  the counter at Spoon Fusion Korea Oh K-Dog
+  the counter at Springbone Kitchen
+  the counter at Stack 571 Burgers
+  the counter at Starwood Cafe
+  the counter at Stemistry
+  the counter at Stereoscope Coffee
+  the counter at Stevie's Famous
+  the counter at Stone Brewing World Bistro & Gardens
+  the counter at Street
+  the counter at Stumptown Coffee Roasters
+  the counter at Subculture Coffee Roasters
+  the counter at Summit
+  the counter at Sun King Brewery
+  the counter at Sunrise Bagel and Espresso
+  the counter at Sushi & Co
+  the counter at Sweet Maple
+  the counter at Swensons Drive-In
+  the counter at Taco Del Sol
+  the counter at Tailgate Brewery
+  the counter at Taim Mediterranean Kitchen
+  the counter at Tap 42
+  the counter at Taqueria Tsunami
+  the counter at Tasty Noodle House
+  the counter at Tasty Tacos
+  the counter at Te'amo Boba Bar
+  the counter at Tea Leaf & Creamery
+  the counter at Ted's Cafe Escondido
+  the counter at Teleferic Barcelona
+  the counter at The Beastro
+  the counter at The Chateau
+  the counter at The Flying Biscuit Cafe
+  the counter at The Friendly Toast
+  the counter at The Growler Guys
+  the counter at The Lost Cajun Restaurant
+  the counter at The Melt
+  the counter at The Mill Coffee and Tea
+  the counter at The Original Steve's Diner
+  the counter at The Rice Box
+  the counter at The Rock Wood Fired Pizza
+  the counter at The Smith
+  the counter at Thirsty Moose Taphouse
+  the counter at Tom Wahl's
+  the counter at Tom's Watch Bar
+  the counter at Truluck's
+  the counter at Un Bien
+  the counter at Upside Pizza
+  the counter at Urban Egg
+  the counter at Urbane Cafe
+  the counter at Venezia's Pizzeria
+  the counter at Viva Chicken
+  the counter at Walk-On's
+  the counter at Wet Willie's
+  the counter at Whidbey Coffee
+  the counter at Whiskey Cake Kitchen & Bar
+  the counter at Wich Doctor
+  the counter at William Oliver's Publick House
+  the counter at Williamsburg Pizza
+  the counter at Wing Snob
+  the counter at Wings
+  the counter at Winking Lizard Tavern
+  the counter at Wissota Chophouse
+  the counter at Wonderstate Coffee
+  the counter at World Traveler Coffee Roasters
+  the counter at Yoga-urt
+  the counter at Yogurt Beach
+  the counter at Zen Ramen & Sushi Burrito
+  the counter at Zorbaz

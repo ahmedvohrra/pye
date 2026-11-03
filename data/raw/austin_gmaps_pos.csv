@@ -1,0 +1,4 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine,rest_email,rest_email_grade,pos_vendor,pos_confidence,pos_evidence,pos_all
+,,,Discada,Discada,discadatx.com,https://discadatx.com,,,Austin,1,discadatx@gmail.com,,Taco restaurant,discadatx@gmail.com,freemail,SpotOn,high,"<a href=""https://order.spoton.com/so-discada-28488/au",SpotOn
+,,,Milano Cafe,Milano Cafe,milanoaustin.com,https://milanoaustin.com,,,Austin,1,cafemilanoaustin@gmail.com,(512) 428-6076,Italian restaurant,cafemilanoaustin@gmail.com,freemail,SpotOn,high,"estid=""linkElement"" href=""https://order.spoton.com/so-milano-cafe-2389",SpotOn
+,,,JuiceLand,JuiceLand,juiceland.com,https://juiceland.com,,,Austin,5,contact@juiceland.com,(512) 351-8439,Smoothie shop,contact@juiceland.com,business,,,,

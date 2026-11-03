@@ -1,0 +1,62 @@
+restaurant,website,email,first_name,last_name,title,city,state,employees,pos_vendor,pos_confidence,pos_evidence,pos_all
+Santiago's,https://eatatsantiagos.com,contact@eatatsantiagos.com,Edgar,Bejarano,OWNER,Denver,Colorado,300,SkyTab,high,"ss=""dropdown-item"" href=""https://online.skytab.com/02db8fb0e792257ed77",SkyTab
+Untamed Coffee Co,https://untamedcoffeeco.com,careers@untamedcoffeeco.com,,,,,,50,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/b2ade787b760c5923b7",SkyTab
+Philly Style Steaks & Subs,https://tidewaterdrivephillysteaks.com,order@tidewaterdrivephillysteaks.com,,,,,,6,SkyTab,high,"""view-menu-button"" href=""https://online.skytab.com/s/phillystylesteaks",SkyTab|Slice|DoorDash|UberEats|Grubhub
+Sauce & Suds,https://sauceandsuds.com,info@sauceandsuds.com,,,,Birmingham,Alabama,2,SkyTab,high,&quot;href&quot;: &quot;https://online.skytab.com/63b993738ded7d8a259,SkyTab|Shift4
+J CHRISTOPHERS,https://jchristophers.com,kpritchett@jchristophers.com,Kyle,Pritchett,Director,Kennesaw,Georgia,14,SkyTab,high,"menu-item-3617""><a href=""https://online.skytab.com/s/jchristophersbroo",SkyTab
+Ithaki,https://ithakicuisine.com,info@ithakicuisine.com,,,,,,10,SkyTab,high,"n=""false"" data-link-url=""https://online.skytab.com/53dfc404dbc5c2b8e16",SkyTab|SpotHopper
+The Fours,https://thefours.com,boston@thefours.com,,,,,,10,SkyTab,high,"<a href=""https://online.skytab.com/193c7a97b7b45979862",SkyTab
+Half Brothers Brewing Company,https://halfbrothersbrewing.com,chad@halfbrothersbrewing.com,Chad,Gunderson,Business Owner,Ferrisburgh,Vermont,3,SkyTab,high,"data-depth=""0""> <a href=""https://online.skytab.com/s/halfbrothers"" cla",SkyTab|Shift4
+Chefmeals LLC,https://chefjoeisonthego.com,neil@harvestmoonbrewery.com,Neil,Glass,OWNER,New Brunswick,New Jersey,,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/s/theshop"" target=""",SkyTab
+MySammys,https://mysammys.com,thedish@mysammys.com,,,,,,26,SkyTab,high,;order_url&quot;:&quot;https:\/\/online.skytab.com\/738a1868325ec29d49,SkyTab|DoorDash
+City Wok,https://citywok.com,kmunoz@citywok.com,Katrina,Munoz,Manager,Irvine,California,57,SkyTab,high,"ich-text__text""><a href=""https://online.skytab.com/20c88b75f57004c631e",SkyTab|ChowNow
+Herbs and Rye,https://herbsandrye.com,nmendoza@herbsandrye.com,Nectaly,Mendoza,Business Owner,Oklahoma City,Oklahoma,12,SkyTab,high,"Reservations</a><a href=""https://online.skytab.com/s/herbsandrye"" targ",SkyTab
+Showtown Bar and Grill,https://showtownusa.com,social@showtownusa.com,,,,Lyndon,Kansas,6,SkyTab,high,"on=""true"" data-link-url=""https://online.skytab.com/0b42ee7598a0141dfa0",SkyTab|SpotHopper|DoorDash|UberEats|Grubhub
+North Arrow Coffee,https://northarrowcoffee.co,northarrow@northarrowcoffee.co,,,,,,1,SkyTab,high,"<a href=""https://online.skytab.com/da8ffdc506e245edbd3",SkyTab
+Bull Moose Bar & Grille,https://bullmoosebar.com,info@bullmoosebar.com,,,,Ferrisburgh,Vermont,4,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/5c35d7f7e770c61b36e",SkyTab|Shift4
+Luxe Daqs,https://luxedaqs.com,info@luxedaqs.com,Kay,Williams,,,Texas,,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/2187a68cbed58955fe3",SkyTab|DoorDash|UberEats
+Hyde Park Restaurants,https://hydeparkgrille.com,rgaglione@hydeparkgrille.com,Robert,Gaglione,Chief Financial Officer,Ferrisburgh,Vermont,450,SkyTab,high,"<li> <a href=""https://online.skytab.com/ea865cea6b23a175a96",SkyTab|BentoBox
+The Watershed Tavern & Grill,https://thewatershedtavern.com,shed@thewatershedtavern.com,Mark,Fink,Owner Operator,Ferrisburgh,Vermont,1,SkyTab,high,&quot;href&quot;: &quot;https://online.skytab.com/c793b3be8f18731f2a4,SkyTab
+Beef House Restaurant,https://beefhouserolls.com,davidw@beefhouserolls.com,David,Woodrow,"Banquet Manager, Dinner Theatre Director",Ferrisburgh,Vermont,63,SkyTab,high,"=""btn btn-outline"" href=""https://online.skytab.com/356b87a1edab132531f",SkyTab
+Sailfish Brewing Co.,https://sailfishbrewingco.com,taylor@sailfishbrewingco.com,Taylor,Welchel,Director of Retail Operations,Ferrisburgh,Vermont,0,SkyTab,high,"elementor-size-xs"" href=""https://online.skytab.com/e37c58c401f4ea01dee",SkyTab
+RetroCorpus,https://retrocorpus.com,staff@retrocorpus.com,,,,,,67,SkyTab,high,"on=""true"" data-link-url=""https://online.skytab.com/65f1e8115cbd9d399b4",SkyTab|SpotHopper|DoorDash
+All Go Rhythms,https://gorhythms.com,bhaskar@gorhythms.com,Bhaskar,Burra,,Ferrisburgh,Vermont,2,SkyTab,high,"on=""true"" data-link-url=""https://online.skytab.com/b15d70e2deaddfd8387",SkyTab|SpotHopper
+"Uncork, Unwind",https://uncorkunwind.com,winelounge@uncorkunwind.com,,,,,Illinois,5,Shift4,high,"""HEADER_CTA_BTN"" href=""https://services.shift4.com/gc/UNCORKUNWIND"" ta",Shift4
+Scorecard Sports Bar and Grill,https://scorecardbar.com,info@scorecardbar.com,,,,Wind Gap,Pennsylvania,2,SkyTab,high,"</li> <li><a href=""https://online.skytab.com/s/scorecardbar"" tar",SkyTab
+Frankies Uptown,https://frankiesuptown.com,reservations@frankiesuptown.com,,,,,,5,Shift4,high,"item-depth-1""><a href=""https://services.shift4.com/gc/FRANKIESUPTOWN?n",Shift4
+McShane's Irish Pub,https://mcshanespub.com,bob.roberts@mcshanespub.com,,,,,,2,SkyTab,high,"der=""0""> <frame src=""https://online.skytab.com/s/mcshanesirishpubd",SkyTab
+Leoda's,https://leodas.com,info@leodas.com,Rosie,Robbins,GENERAL MGR,Lahaina,Hawaii,2,SkyTab,high,&quot;href&quot;: &quot;https://online.skytab.com/a1ce72f59f86e2d3318,SkyTab|Shift4
+centercourtpb.com,https://centercourtpb.com,julio@centercourtpb.com,Julio,Alamilla,Area Manager,Ferrisburgh,Vermont,,SkyTab,high,"do-default"" href=""https://online.skytab.com/s/centercourtlagoma",SkyTab
+Stats Sports Bar and Grill,https://statssportsbarandgrill.com,lamichoacanadesanjuanc@gmail.com,,,,Ferrisburgh,Vermont,18,SkyTab,high,"full size-full""><a href=""https://online.skytab.com/ed4aa44310f9bf99d1f",SkyTab
+Rafiki Tiki,https://rafikitiki.com,info@rafikitiki.com,,,,,,2,SkyTab,high,"-object-custom""><a href=""https://online.skytab.com/6ebef9752cba49a4051",SkyTab|Shift4|DoorDash
+Union Block Coffee,https://unionblockcoffee.com,info@unionblockcoffee.com,,,,,,6,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/e34cbb4e382b344831a",SkyTab
+OffShore Tavern,https://offshoretavern.com,leanne@offshoretavern.com,Leanne,Attianese,Owner,San Diego,California,8,SkyTab,high,"ss=""link-order-sh"" href=""https://online.skytab.com/6a84c082a1aa2e88fa3",SkyTab|SpotHopper
+Reveille Cafe,https://reveillecafe.com,acworth@reveillecafe.com,Nicole,McCann,OWNER,Ferrisburgh,Vermont,40,SkyTab,high,"menu-item-4484""><a href=""https://online.skytab.com/14ece547cac80a4d67a",SkyTab
+Cinotti's Bakery,https://cinottisbakery.com,info@cinottisbakery.com,,,,,Florida,6,SkyTab,high,"on""> <a href=""https://online.skytab.com/s/cinottisbakery"">",SkyTab
+Rocco's Bar & Grill,https://roccosbarandgrill.com,roccosbarandgrill@frontier.com,Carolee,Ornbaun,,,,4,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/s/roccosbarandgrill",SkyTab
+tolyspizzayarmouth.com,https://tolyspizzayarmouth.com,ameet.lilani@gmail.com,Ameet,Lilani,Enterprise Tech & Operations Strategy Consultant (Infrastructure Modernization & Transformation),Atlanta,Georgia,,SkyTab,high,"> <h3>&gt;&gt; <a href=""https://online.skytab.com/2893c8282c33706c94b",SkyTab|DoorDash
+Casa De Pasta,https://casa-de-pasta.com,jamnjellycafe@gmail.com,Ted,Maglaris,OWNER,Woodridge,Illinois,12,SkyTab,high,"-aid=""HEADER_CTA_BTN"" href=""https://pay.skytab.com/1776d3"" target=""_bl",SkyTab|Shift4
+Crabs To Go,https://crabstogo.com,info@crabstogo.com,,,,,,8,SkyTab,high,"<a href=""https://online.skytab.com/bee3e0fbb1e34f17294",SkyTab|Shift4
+Carolina Cafe,https://carolinacafeandcatering.com,info@carolinacafeandcatering.com,,,,,,5,SkyTab,high,"""urlTemplate"": ""https://online.skytab.com/124aaffc5c987eeb8a9",SkyTab|SpotHopper
+Village Inn Pizzeria,https://villageinnpizzeria.com,admin@villageinnpizzeria.com,,,,,,4,SkyTab,high,"<a target=""_blank"" href=""https://online.skytab.com/83fd0e3f18a38df8568",SkyTab
+Blue Heron Golf Club,https://blueherongolfny.com,info@blueherongolfny.com,,,,,,5,SkyTab,high,"6591"" file=""false"" href=""https://online.skytab.com/s/blueheronhills"" d",SkyTab
+Harpoonhannas,https://harpoonhannas.cafe,mgiunta@baywaycatering.com,Mike,Giunta,OWNER,Middletown,New Jersey,10,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/8df8297ceea06d14e33",SkyTab
+Breakaway Brewing Co,https://breakawaybrewing.us,info@breakawaybrewing.us,,,,San Antonio,Texas,5,SkyTab,high,"s-center gap-3""><a href=""https://online.skytab.com/3096266d3145fef6e40",SkyTab
+Dogfish Head Alehouse,https://dogfishalehouse.com,gaithersburg@dogfishalehouse.com,Cynthia,Lawrence,GENERAL MANAGER,Ferrisburgh,Vermont,16,SkyTab,high,"-button-center""><a href=""https://online.skytab.com/614014d230e7fea7f6f",SkyTab|Shift4
+Palio’s Pizza Cafe,https://palioscafe.com,dhoffman@palioscafe.com,Dave,Hoffman,OWNER,Mansfield,Texas,170,SkyTab,high,"zing: border-box;"" href=""https://online.skytab.com/s/ppcmansfield""> Ma",SkyTab
+Exchequer Pub,https://exchequerpub.com,events@exchequerpub.com,,,,Chicago,Illinois,10,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/a39cef3432ae7f1934c",SkyTab
+Teriyaki Grill,https://t-grill.com,mike@t-grill.com,Mike Keim,Mike Keim,Manager,Midvale,Utah,0,SkyTab,high,"11.5084688"" data-pickup=""https://online.skytab.com/s/teriyakigrillpark",SkyTab|Shift4|DoorDash
+Kravitz Deli,https://kravitzdeli.com,eat@kravitzdeli.com,Jack,Kravitz,OWNER,Ferrisburgh,Vermont,0,SkyTab,high,"elementor-size-md"" href=""https://online.skytab.com/d68ad9d3719676165cd",SkyTab
+Chiefy Cafe,https://chiefycafe.com,contact@chiefycafe.com,,,,,,1,SkyTab,high,"ss=""link-order-sh"" href=""https://online.skytab.com/6839c3c87b2558964b0",SkyTab|SpotHopper
+2nd Deli & Spirits,https://2nddelidurango.com,2nddelidurango@gmail.com,Zach,Williams,OWNER,Ferrisburgh,Vermont,1,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/4d5ca8676d2e037cec4",SkyTab
+Smileys on the Roxx,https://smileysroxx.com,heather@ontheroxxgreenville.com,Heather,Frechette,OWNER,Greenville,South Carolina,2,SkyTab,high,"class=""link-class"" href=""https://online.skytab.com/4d10f74b788cbcc176b",SkyTab|SpotHopper|DoorDash
+Tenders!,https://tenderschicken.com,mario.douglas@tenderschicken.com,Mario,Douglas,General Manager,Ferrisburgh,Vermont,0,SkyTab,high,"-2"" target=""_self"" href=""https://online.skytab.com/s/tendersholmes""><s",SkyTab
+Original RoadHouse,https://ontarioroadhouse.com,staff@ontarioroadhouse.com,,,,,,19,SkyTab,high,"-object-custom""><a href=""https://online.skytab.com/s/brownderbymansfie",SkyTab
+Leesburg Public House,https://the-lph.com,info@the-lph.com,,,,,,13,SkyTab,high,"</li> <li><a href=""https://online.skytab.com/05cf55ebf58424f5fad",SkyTab|BentoBox
+Beanchain Coffee,https://bchain.coffee,shannon.baxter@bchain.coffee,Shannon,Baxter,Co- Founder,,,5,SkyTab,high,"ack"">{""rules"":[{""match"":""https://online.skytab.com/"",""event"":""order_cl",SkyTab|Shift4
+Route 24 Ale House,https://route24alehouse.com,chjdavis@gmail.com,Mark,Davis,Business Development Executive,New York,New York,4,SkyTab,high,"> <a href=""https://online.skytab.com/6cbebedf0035bab02df",SkyTab|DoorDash
+Happy Mango Bakery,https://happymangobakery.com,admin@happymangobakery.com,,,,,,5,SkyTab,high,"href=""https://online.skytab.com/5e267b2d8613adab014",SkyTab
+Vivo Dolphin Mall,https://vivodolphinmall.com,lmontoya@vivodolphinmall.com,Lee,Montoya,OWNER,Johnstown,Colorado,1,SkyTab,high,"Link"":{""value"":{""href"":""https://online.skytab.com/8da1ba49ff59edc45c8",SkyTab
+Bistro @ The Porch,https://bistroporch.com,shawn@bistroporch.com,William,Waybourn,OWNER,The Plains,Virginia,5,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/f1034e5381a8555cee4",SkyTab
+Rivals,https://rivalseaston.com,info@rivalseaston.com,David,Madochick,Owner,Ferrisburgh,Vermont,7,SkyTab,high,"stid=""linkElement"" href=""https://online.skytab.com/32199a74b7a4e2bcbf3",SkyTab
+Frida Restaurant,https://fridaamericana.com,info@fridaamericana.com,,,,Glendale,California,0,SkyTab,high,"ss=""link-order-sh"" href=""https://online.skytab.com/b0ff8a82e1e02d53051",SkyTab|SpotHopper

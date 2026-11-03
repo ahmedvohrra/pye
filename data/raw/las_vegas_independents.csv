@@ -1,0 +1,632 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,state,unit_count,email,phone,cuisine
+,,,Jalisco Cantina,,jaliscocantina.com,http://jaliscocantina.com/,6450 South Durango Drive,89113,Las Vegas,NV,,,,bar
+,,,Famiglia Pizzaria,,familiapizzeria.com,https://www.familiapizzeria.com/,8090 South Durango Drive,89113,,NV,,,,restaurant
+,,,Public House,,publichouselv.com,https://www.publichouselv.com/,3325 South Las Vegas Boulevard,89109,,NV,,,,restaurant
+,,,Coo Coo's Gourmet Coffee Cafe,,coocooscafe.com,https://www.coocooscafe.com,19 West Pacific Avenue,89015,,NV,,,,cafe
+,,,Naga,,nagathaidining.com,https://www.nagathaidining.com/,"76 West Horizon Ridge Parkway, STE 150",89012,,NV,,,,restaurant
+,,,Streets of New York,,streetsofnewyork.com,https://www.streetsofnewyork.com/las-vegas-nv-norman-rockwell-lane,7570 Norman Rockwell Ln.,,,NV,,,,restaurant
+,,,Don't Tell Mama,,donttellmama.com,https://www.donttellmama.com/,517 Fremont Street,89101,Las Vegas,NV,,,,bar
+,,,Downtown Cocktail Room,,thedowntownlv.com,https://thedowntownlv.com/,,,,NV,,,,bar
+,,,Raku,,raku-grill.com,www.raku-grill.com,5030 W. Spring Mountain Road,89146,,NV,,,,restaurant
+,,,Paradise Cantina,,paradisecantinas.com,http://paradisecantinas.com/lasvegas.html,Paradise Rd,89169,,NV,,,,bar
+,,,RibCage,,ribcagelv.com,http://ribcagelv.com/,10890 S. Eastern Ave,89052,Henderson,NV,,,,restaurant
+,,,Roberto's Taco Shop,,robertostacoshop.com,https://robertostacoshop.com/,5780 East Sahara Avenue,89142,Las Vegas,NV,,,,restaurant
+,,,Aces & Ales,,acesandales.com,https://acesandales.com/,3740 South Nellis Boulevard,,Las Vegas,NV,,,,pub
+,,,Roadrunner,,roadrunner.com,http://www.roadrunner.com,921 North Buffalo Drive,89128,,NV,,,,restaurant
+,,,Andiamo Italian Steakhouse,,thed.com,https://www.thed.com/dining/andiamo-steakhouse/,301 Fremont Street Experience,89101,Las Vegas,NV,,,,restaurant
+,,,D Grill,,thed.com,https://www.thed.com/dining/the-d-grill/,301 Fremont Street Experience,89101,Las Vegas,NV,,,,restaurant
+,,,Sunset Pizzeria,,sunsetpizzeriatropicana.com,http://www.sunsetpizzeriatropicana.com,9730 West Tropicana Avenue,89147,Las Vegas,NV,,,,restaurant
+,,,Sushi Twister,,sushitwister.com,http://sushitwister.com/,5566 Boulder Highway,89122,Las Vegas,NV,,,,restaurant
+,,,Los Martinez Taqueria y Carniceria,,tacosycarne.com,http://www.tacosycarne.com/,3310 South Nellis Boulevard,,Las Vegas,NV,,,,fast_food
+,,,Hello Tokyo,,hellotokyolasvegas.com,hellotokyolasvegas.com,3870 East Flamingo Road,89121,Las Vegas,NV,,,,restaurant
+,,,Jackpot Joanie's,,winchellspub.com,https://www.winchellspub.com/,5406 Boulder Highway,89122,,NV,,,,bar
+,,,Luna Rossa,,lunarossa.com,http://www.lunarossa.com,10 Via Bel Canto,89011,,NV,,,,restaurant
+,,,Original Lindo Michoacan,,lindomichoacan.com,https://lindomichoacan.com/,2655 East Desert Inn Road,89121,Las Vegas,NV,,,,restaurant
+,,,Rivas Mexican Grill,,rivasmexicangrill.com,https://www.rivasmexicangrill.com/,3025 East Desert Inn Road,,,NV,,,,restaurant
+,,,Roma Pizza,,romapizzanv.com,https://www.romapizzanv.com/,4524 East Tropicana Avenue,89121,Las Vegas,NV,,,,restaurant
+,,,Thai Cuisine,,thaicuisine-nv.com,https://thaicuisine-nv.com/,601 North Nellis Boulevard,89110-5329,Las Vegas,NV,,,,restaurant
+,,,Boba King,,bobakinglasvegas.com,https://bobakinglasvegas.com/,111 North Nellis Boulevard,89110,Las Vegas,NV,,,,cafe
+,,,Mister Mama's,,mrmamaslv.com,https://mrmamaslv.com/,5693 South Jones Boulevard,,,NV,,,,restaurant
+,,,Tacos el Pastor,,tacoselpastor.com,https://tacoselpastor.com/contact.html,3049 South Las Vegas Boulevard,,,NV,,,,restaurant
+,,,Greens and Proteins,,greensandproteins.com,http://greensandproteins.com/,6375 South Rainbow Boulevard,89118,Las Vegas,NV,,,,cafe
+,,,Grand Lux Cafe,,locations.grandluxcafe.com,https://locations.grandluxcafe.com/,3355 South Las Vegas Boulevard,89109,,NV,,,,restaurant
+,,,New York Pizzeria,,wwwnewyorknewyork.com,http://wwwnewyorknewyork.com,,89109,,NV,,,,restaurant
+,,,Hecho En Vegas Mexican Grill & Cantina,,mgmgrand.com,https://www.mgmgrand.com/hechoenvegasmexicangrill,,89109,Las Vegas,NV,,,,restaurant
+,,,Ri Ra Irish Pub,,rira.com,https://rira.com/las-vegas/,3930,89119,,NV,,,,pub
+,,,Veranda,,fourseasons.com,http://fourseasons.com,3960,89119,,NV,,,,restaurant
+,,,Top of The World,,stratosphere.com,http://www.stratosphere.com,2000 South Las Vegas Boulevard,89104,,NV,,,,restaurant
+,,,CBar,,strat.com,https://strat.com/,,,,NV,,,,bar
+,,,Chicago brewing company,,chicagobrewinglv.com,http://www.chicagobrewinglv.com,2201 South Fort Apache Road,89117,,NV,,,,bar
+,,,PublicUs,,publicuslv.com,http://www.publicuslv.com/,1126 Fremont Street,89101,Las Vegas,NV,,,,restaurant
+,,,Balboa,,balboapizzalv.com,https://balboapizzalv.com,2265 Village Walk Drive,89052,Henderson,NV,,,,restaurant
+,,,Bella Vita,,bellavitalasvegas.com,https://www.bellavitalasvegas.com/,2225 Village Walk Drive,89052,Henderson,NV,,,,restaurant
+,,,Rachel's Kitchen,,rachelskitchen.com,https://www.rachelskitchen.com/,2265 Village Walk Drive,89052,Henderson,NV,,,,restaurant
+,,,El Burrito,,elburito.com,http://www.elburito.com,8505 Del Webb Boulevard,89134,,NV,,,,restaurant
+,,,Off The Strip,,offthestriplinq.com,https://www.offthestriplinq.com/,3545 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,restaurant
+,,,Virgil's real barbecue,,virgilsbbq.com,https://www.virgilsbbq.com/,3525 South Las Vegas blvd,89109,,NV,,,,bar
+,,,Carmines Italian restaurant,,carminesnyc.com,https://www.carminesnyc.com/,3500 South Las Vegas Boulevard,89109,,NV,,,,restaurant
+,,,The Lodge at Fort Apache,,thelodgetaverns.com,http://www.thelodgetaverns.com/fortapache,5790 South Fort Apache Road,89148,,NV,,,,bar
+,,,Roberto’s Taco Shop,,robertos.com,https://robertos.com/,10030 West Cheyenne Avenue,89129,,NV,,,,restaurant
+,,,China Gourmet,,chinagourmetlasvegasyolasite.com,http://www.chinagourmetlasvegasyolasite.com,9002 West Sahara Avenue,89117,Las Vegas,NV,,,,restaurant
+,,,Secret Pizza,,secretpizzalv.com,https://secretpizzalv.com,3708 South Las Vegas Boulevard,89109,,NV,,,,fast_food
+,,,Sunrise Coffee,,sunrisecoffeelv.com,https://www.sunrisecoffeelv.com/,3130 East Sunset Road,89120,,NV,,,,cafe
+,,,Bambino’s East Side Pizza,,bambinospizza.com,http://www.bambinospizza.com,2555 South Durango Drive,89117,,NV,,,,restaurant
+,,,Streets of New York,,streetsofnewyork.com,https://www.streetsofnewyork.com/,5135 South Fort Apache Road,89148,,NV,,,,restaurant
+,,,Bogey’s,,timbers.com,https://www.timbers.com/,3370 Novat Street,89129,Las Vegas,NV,,,,bar
+,,,Ping Pang Pong Chinese Kitchen,,goldcoastcasino.com,https://www.goldcoastcasino.com/dine/casualdining/,West Flamingo Road,,,NV,,,,restaurant
+,,,Noodle Exchange Chinese Restaurant,,goldcoastcasino.com,https://www.goldcoastcasino.com/dine/casualdining/,West Flamingo Road,,,NV,,,,restaurant
+,,,Pin Kaow Thai,,pinkaoweastern.com,https://pinkaoweastern.com/,9530 South Eastern Avenue,89123,Henderson,NV,,,,restaurant
+,,,Algoberto's Mexican Food,,algobertosmexicanfoodnv.com,https://algobertosmexicanfoodnv.com/,8899 South Eastern Avenue,89123,Las Vegas,NV,,,,fast_food
+,,,8 Noodle Bar,,redrock.com,https://www.redrock.com/,11011 West Charleston Boulevard,89135,,NV,,,,restaurant
+,,,Lucky Bar,,redrockstation.com,http://www.redrockstation.com,11011 West Charleston Boulevard,89135,,NV,,,,bar
+,,,Settebello Pizzeria Napoletana,,settebello.net,https://www.settebello.net/,140 South Green Valley Parkway,89012,,NV,,,,restaurant
+,,,Aces & Ales,,acesandales.com,https://www.acesandales.com/,2801 North Tenaya Way,89128,,NV,,,,pub
+,,,Casa Don Juan,,casadonjuanlv.com,https://www.casadonjuanlv.com/,1780 North Buffalo Drive,89128,,NV,,,,restaurant
+,,,The Cracked Egg,,thecrackedegglv.com,https://thecrackedegglv.com/,5570 Painted Mirage Road,89149-4577,Las Vegas,NV,,,,restaurant
+,,,Aware Coffee and Tea Lounge,,awarecoffee.com,https://awarecoffee.com/,5590 Painted Mirage Road,89149,Las Vegas,NV,,,,cafe
+,,,Skinny Fats,,skinnyfats.com,https://www.skinnyfats.com/,2010 Festival Plaza Drive,89135,,NV,,,,restaurant
+,,,CraftHaus Brewery,,crafthausbrewery.com,https://www.crafthausbrewery.com/,7350 Eastgate Road,89011,Henderson,NV,,,,pub
+,,,Robertos,,roberos.com,http://www.roberos.com,840 South Rancho Drive,89106,,NV,,,,restaurant
+,,,Dotty’s,,dottys.com,http://www.dottys.com,9004 West Sahara Avenue,89117-5744,,NV,,,,bar
+,,,Tony’s Mexican Food,,tonysmexicangrill.com,http://www.tonysmexicangrill.com,5752 South Fort Apache Road,89147,,NV,,,,restaurant
+,,,Buca de Pepo,,bucadibeppo.com,https://www.bucadibeppo.com/,3790 South Las Vegas Boulevard,89109,,NV,,,,restaurant
+,,,Cafe Sanuki,,cafesanuki.com,https://cafesanuki.com/,4821 Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,reBar,,rebarlv.com,https://rebarlv.com/,1225 South Main Street,89104,Las Vegas,NV,,,,bar
+,,,Bavette's Steakhouse & Bar,,bavettessteakhouse.com,https://bavettessteakhouse.com,3770 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,restaurant
+,,,The Pint,,thepint.com,https://www.thepint.com/,9941 West Charleston Boulevard,89117,,NV,,,,bar
+,,,Yama Sushi Spring Mountain,,yamasushilv.com,https://www.yamasushilv.com/,3909 West Spring Mountain Road,89103,Las Vegas,NV,,,,restaurant
+,,,Garionban,,garionbannv.com,https://www.garionbannv.com/,4545 Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,Fuego Mexican Kitchen,,fuegomk.com,https://fuegomk.com/,8060 Blue Diamond Road,89113,Las Vegas,NV,,,,restaurant
+,,,Putter's Bar & Grill,,puttersvegas.com,https://www.puttersvegas.com/,8945 South Las Vegas Boulevard,89123,Las Vegas,NV,,,,pub
+,,,Las Vegas Brewing Company,,lvbrewco.com,https://www.lvbrewco.com,3101 North Tenaya Way,89128,,NV,,,,pub
+,,,Juan's Flaming Fajitas,,juansflamingfajitas.com,https://juansflamingfajitas.com/,9640 West Tropicana Avenue,89147,Las Vegas,NV,,,,restaurant
+,,,Chuchote Thai Bistro & Desserts,,chuchotethaibistrodesserts.com,http://chuchotethaibistrodesserts.com,4105 West Sahara Avenue,89102-3718,Las Vegas,NV,,,,restaurant
+,,,The Phoenix Bar & Lounge,,thephoenixlv.com,https://www.thephoenixlv.com,4213 West Sahara Avenue,89102-3704,Las Vegas,NV,,,,bar
+,,,Osaka Japanese Bistro,,lasvegas-sushi.com,https://www.lasvegas-sushi.com,4205 West Sahara Avenue,89102-3704,Las Vegas,NV,,,,restaurant
+,,,Weera Thai,,weerathai.com,https://www.weerathai.com,3839 West Sahara Avenue,89102-0540,Las Vegas,NV,,,,restaurant
+,,,The Egg & I,,theeggworks.com,https://theeggworks.com,4533 West Sahara Avenue,89102-3636,Las Vegas,NV,,,,restaurant
+,,,born and raised bar,,bornandraised.com,https://www.bornandraised.com/,7260 South Cimarron Road,89113,,NV,,,,bar
+,,,Violette's Vegan,,violettesvegan.com,https://violettesvegan.com/,8560 West Desert Inn Road,89117,Las Vegas,NV,,,,restaurant
+,,,VegeNation,,vegenationlv.com,https://vegenationlv.com/,10075 South Eastern Avenue,89052,Henderson,NV,,,,restaurant
+,,,Rebertos Taco Shop,,robertostacoshop.com,https://robertostacoshop.com/,7155 Grand Montecito Parkway,89149,,NV,,,,restaurant
+,,,the lodge Hualapai,,whelodge.com,http://whelodge.com,3460 South Hualapai Way,89117,,NV,,,,bar
+,,,PTs pub,,pteglv.com,https://www.pteglv.com/,3770 South Hualapai Way,89147,,NV,,,,bar
+,,,Durango taco shop,,durangotacoshop.com,http://www.durangotacoshop.com,9360 West Flamingo Road,89147,,NV,,,,restaurant
+,,,PT’s pub,,pt'spub.com,http://www.pt'spub.com,,89104,,NV,,,,pub
+,,,Sweet Boba,,sweetbobalv.com,https://sweetbobalv.com/,4983 West Flamingo Road,89103,Las Vegas,NV,,,,cafe
+,,,Shàng Artisan Noodle,,shangartisannoodle.com,https://www.shangartisannoodle.com/,4983 West Flamingo Road,89103,Las Vegas,NV,,,,restaurant
+,,,pegs glorified ham and eggs,,pegslasvegas.com,https://www.pegslasvegas.com/,8465 West Sahara Avenue,89117,,NV,,,,restaurant
+,,,Black Bear Dinner,,blackbeard.com,http://www.Blackbeard.com,8565 West Sahara Avenue,89117,,NV,,,,restaurant
+,,,Terryaki Madness,,terryakimadness.com,http://www.terryakimadness.com,9151 suit 104 West Sahara Avenue,89117,,NV,,,,restaurant
+,,,Putters,,puttersvegas.com,https://www.puttersvegas.com/,5025 South Eastern Avenue,89119,,NV,,,,bar
+,,,Hussong’s Cantina,,husongsbocapark.com,http://www.husongsbocapark.com,740 South Rampart Boulevard,89145,Las Vegas,NV,,,,restaurant
+,,,Favorite Bistro Las Vegas,,thefavoritebistro.com,https://www.thefavoritebistro.com/,3545 S Las Vegas Blvd L13,89109,Las Vegas,NV,,,,restaurant
+,,,Greene St. Kitchen,,greenestkitchen.com,https://greenestkitchen.com/,4321 West Flamingo Road,89103,,NV,,,,restaurant
+,,,Mothership Coffee Roasters,,mothershipcoffee.com,https://mothershipcoffee.com/pages/henderson-green-valley,2708 North Green Valley Parkway,89014,,NV,,,,cafe
+,,,Gianna's Hand Tossed Pizza,,giannasbestpizza.com,https://giannasbestpizza.com/,3620 West Sahara Avenue,89102,Las Vegas,NV,,,,restaurant
+,,,Burnt Offerings,,burntofferingslv.com,https://www.burntofferingslv.com,3909 West Sahara Avenue,89102-3804,Las Vegas,NV,,,,restaurant
+,,,Island Style,,islandstylerestaurantnv.com,http://www.islandstylerestaurantnv.com,3909 West Sahara Avenue,89102-3804,Las Vegas,NV,,,,restaurant
+,,,Forte Tapas,,barforte.com,https://www.barforte.com,4180 South Rainbow Boulevard,89103-3135,Las Vegas,NV,,,,restaurant
+,,,Dee's Donuts,,dees-donuts.placejoys.com,https://dees-donuts.placejoys.com/,6401 North Durango Drive,89149,Las Vegas,NV,,,,fast_food
+,,,Mojave Brewing Company,,mojave-brewing.com,https://www.mojave-brewing.com/,107 South Water Street,89015,Henderson,NV,,,,bar
+,,,Sakana,,dragonfactories.com,https://www.dragonfactories.com/sakana,3949 South Maryland Parkway,89119,Las Vegas,NV,,,,restaurant
+,,,Curry Zen,,curryzen.com,https://www.curryzen.com/,5020 Spring Mountain,89146,Las Vegas,NV,,,,restaurant
+,,,Nakamura-ya,,nakamurayalv.com,https://www.nakamurayalv.com/,5040 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Kung Fu Tea,,kungfutea.com,https://kungfutea.com/,5030 Spring Mountain Road,89146,Las Vegas,NV,,,,cafe
+,,,Monta Ramen,,montaramen.com,https://www.montaramen.com/,5030 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Hwaro,,dragonfactories.com,https://www.dragonfactories.com/hwaro,5030 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Sagos Tavern,,sagostavern.com,https://sagostavern.com/,5020 Spring Mountain Road,89146,Las Vegas,NV,,,,bar
+,,,A Pizza Melody,,pizzamelodylv.com,https://www.pizzamelodylv.com/,5447 S Rainbow Blvd,89118,Las Vegas,NV,,,,restaurant
+,,,Don Tortaco Mexican Grill,,dontortaco.com,https://www.dontortaco.com/,8520 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Baguette Cafe,,baguettecafelv.com,https://www.baguettecafelv.com,8359 West Sunset Road,89113,Las Vegas,NV,,,,cafe
+,,,The X Pot,,thexpot.com,https://thexpot.com/,3327 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,restaurant
+,,,Soul Foo Young,,ordersoulfooyoung.com,http://ordersoulfooyoung.com/,1216 West Owens Avenue,89106,North Las Vegas,NV,,,,restaurant
+,,,Mustang Sally's Diner,,mustangsallysdiner.com,https://mustangsallysdiner.com/,280 North Gibson Road,89014,Henderson,NV,,,,restaurant
+,,,Angelina's Pizzeria,,angelinaspizzalv.com,https://www.angelinaspizzalv.com,6825 West Russell Road,89118,Las Vegas,NV,,,,restaurant
+,,,Banana Leaf Café,,bananaleafcafelasvegas.com,https://www.bananaleafcafelasvegas.com/,4276 Spring Mountain Road,,Las Vegas,NV,,,,restaurant
+,,,Naked Fish Sushi & Grill,,vegasnakedfish.com,https://vegasnakedfish.com/,3945 South Durango Drive,,,NV,,,,restaurant
+,,,Take it easy roastery,,easystreetlv.com,https://www.easystreetlv.com/,3540 Wynn Road,,,NV,,,,cafe
+,,,Hot n Juicy Crawfish,,hotnjuicycrawfish.com,https://www.hotnjuicycrawfish.com/,4810 West Spring Mountain Road,89102,,NV,,,,restaurant
+,,,Madhouse Coffee,,madhouse.coffee,https://www.madhouse.coffee,8470 West Desert Inn Road,89128,Las Vegas,NV,,,,cafe
+,,,Aspire Coffee House,,aspirecoffeehouse.com,https://www.aspirecoffeehouse.com/,10111 West Skye Canyon Park Drive,89166,Las Vegas,NV,,,,cafe
+,,,Greens and Proteins,,greensandproteins.com,https://www.greensandproteins.com,8675 West Rome Boulevard,89149,Las Vegas,NV,,,,cafe
+,,,Umami,,umamisushilv.com,https://www.umamisushilv.com,6640 North Durango Drive,89149,Las Vegas,NV,,,,restaurant
+,,,Babystacks Cafe,,babystackscafe.com,https://babystackscafe.com/,550 North Stephanie Street,89014,Henderson,NV,,,,restaurant
+,,,Cheba Hut,,chebahut.com,https://chebahut.com/,470 North Stephanie Street,89014,Henderson,NV,,,,fast_food
+,,,VeggiEAT,,veggieatonlineorder.com,https://www.veggieatonlineorder.com/,390 North Stephanie Street,89014,Henderson,NV,,,,restaurant
+,,,Mister Kim's Korean BBQ,,mrkimslv.com,https://mrkimslv.com/,560 Marks Street,89014,Henderson,NV,,,,restaurant
+,,,Wow Wow Lemonade Stand,,wowwowhawaiianlemonade.com,https://wowwowhawaiianlemonade.com/,711 Marks Street,89014,Henderson,NV,,,,fast_food
+,,,No. 1 Boba Tea,,no1bobatea.us,https://www.no1bobatea.us/,605 Mall Ring Circle,89014,Henderson,NV,,,,cafe
+,,,Kungfu Noodle,,kungfunoodlenv.com,https://www.kungfunoodlenv.com/,605 Mall Ring Circle,89014,Henderson,NV,,,,restaurant
+,,,Skimos Coffee Shop,,skimoscoffeeshop.com,https://skimoscoffeeshop.com/,1533 West Sunset Road,89014,Henderson,NV,,,,cafe
+,,,Chile Caliente,,chilecalientetym.com,https://www.chilecalientetym.com/,1017 Whitney Ranch Drive,89014,Henderson,NV,,,,restaurant
+,,,Manhattan Pizza III,,manhattanpizza3.com,https://www.manhattanpizza3.com/,1045 Whitney Ranch Drive,89014,Henderson,NV,,,,restaurant
+,,,The Chicken Shack,,mychickenshack.com,https://mychickenshack.com/,4606 West Sunset Road,89014,Henderson,NV,,,,fast_food
+,,,Top Sushi & Oyster,,topsushioyster.com,https://www.topsushioyster.com/,4500 East Sunset Road,89014,Henderson,NV,,,,restaurant
+,,,Joah Boba,,joahboba.com,https://joahboba.com/,4500 East Sunset Road,89014,Henderson,NV,,,,cafe
+,,,Meráki Greek Grill,,merakigreekgrill.com,https://www.merakigreekgrill.com/,249 North Stephanie Street,89074,Henderson,NV,,,,restaurant
+,,,Sushi Cafe Hibachi Grill,,sushi-las-vegas.com,https://www.sushi-las-vegas.com/,237 North Stephanie Street,89074,Henderson,NV,,,,restaurant
+,,,DJ's All-American Tavern,,henrysamericangrill.com,http://www.henrysamericangrill.com/,237 North Stephanie Street,89074,Henderson,NV,,,,restaurant
+,,,Carmine's Pizza Kitchen,,carminespizzakitchen.com,https://carminespizzakitchen.com/,1015 American Pacific Drive,89074,Henderson,NV,,,,restaurant
+,,,Woods Family Sandwiches,,wfsandwiches.com,https://www.wfsandwiches.com/,931 American Pacific Drive,89014,Henderson,NV,,,,fast_food
+,,,Urth Caffé,,urthcaffe.com,https://www.urthcaffe.com/,6820 Helen Toland Street,89113,Las Vegas,NV,,,,cafe
+,,,Sorellina Cucina Italia,,sorellinaitalian.com,https://www.sorellinaitalian.com/,9742 West Maule Avenue,89148,Las Vegas,NV,,,,restaurant
+,,,Il Chianti,,ilchianti.wine,https://ilchianti.wine/,72 West Horizon Ridge Parkway,89012,Henderson,NV,,,,restaurant
+,,,Island Frozen Yogurt,,islandfrozenyogurt.net,islandfrozenyogurt.net,76 West Horizon Ridge Parkway,89012,Henderson,NV,,,,ice_cream
+,,,Bad Owl Coffee Roasters,,badowlcoffee.com,https://www.badowlcoffee.com/,8035 South Rainbow Boulevard,89139,Las Vegas,NV,,,,cafe
+,,,The Martini,,themartinilv.com,https://www.themartinilv.com,1205 South Fort Apache Road,89117,Las Vegas,NV,,,,restaurant
+,,,Rachel's Kitchen,,rachelskitchen.com,https://www.rachelskitchen.com,3330 South Hualapai Way,89117,Las Vegas,NV,,,,restaurant
+,,,Mastrioni's,,mastrionis.com,https://www.mastrionis.com,3330 South Hualapai Way,89117,Las Vegas,NV,,,,restaurant
+,,,Via Brasil,,viabrasilsteakhouse.com,https://viabrasilsteakhouse.com,1225 South Fort Apache Road,89117,Las Vegas,NV,,,,restaurant
+,,,Rescued Treasures Cat Café,,palnv.org,https://www.palnv.org/,4155 North Rancho Drive,89130,Las Vegas,NV,,,,cafe
+,,,All'Antico Vinaio,,allanticovinaiousa.com,https://www.allanticovinaiousa.com/,8533 Rozita Lee Avenue,89113,Las Vegas,NV,,,,fast_food
+,,,Soru Ramen Sushi and Seafood,,soruramen.com,https://www.soruramen.com,1381 West Sunset Road,89014,Henderson,NV,,,,restaurant
+,,,Citizens Kitchen and Bar,,sbe.com,http://sbe.com,3950,89119,,NV,,,,restaurant
+,,,The Local,,drinkeatlocal.com,https://drinkeatlocal.com/,2240 Village Walk Drive,89052,Henderson,NV,,,,bar
+,,,Echo & Rig,,echoandrig.com,https://www.echoandrig.com/henderson,2270 Village Walk Drive,89052,Henderson,NV,,,,restaurant
+,,,Ritchie McNeely's,,ritchiemcneelys.com,https://www.ritchiemcneelys.com/,2235 Village Walk Drive,89052,Henderson,NV,,,,bar
+,,,Pkwy Tavern,,pkwytavern.com,https://www.pkwytavern.com/locations/district/,2235 Village Walk Drive,89052,Henderson,NV,,,,restaurant
+,,,Chanko Shabu & Bar,,chankoshabu.com,https://chankoshabu.com/,5808 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Hobak Korean BBQ,,hobakkoreanbbq.com,https://hobakkoreanbbq.com/,5808 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,CheeseTime Italian Fusion,,cheesetimelv.com,https://cheesetimelv.com,8125 West Sahara Avenue,89117,Las Vegas,NV,,,,restaurant
+,,,Lemongrass & Lime,,lemongrasslime.com,https://lemongrasslime.com/,8431 Farm Road,89131-8308,Las Vegas,NV,,,,restaurant
+,,,Madang Garden,,madanggarden.restaurants-us.com,https://madanggarden.restaurants-us.com/,953 East Sahara Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Nigerian Food,,nigerianfoodlv.com,https://www.nigerianfoodlv.com/,953 East Sahara Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Nacho Daddy,,nachodaddy.com,https://nachodaddy.com/,3663 Las Vegas Boulevard,,,NV,,,,restaurant
+,,,Makai Pacific Island Grill,,makaigrill.com,https://makaigrill.com,5165 South Fort Apache Road,89148,Las Vegas,NV,,,,restaurant
+,,,Honey Lush,,bluebubblelv.com,https://www.bluebubblelv.com/,5165 South Fort Apache Road,89148,Las Vegas,NV,,,,cafe
+,,,Pho Thanh,,pholasvegas.com,https://www.pholasvegas.com/,5150 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,888 Korean BBQ,,888koreanbbq.com,https://888koreanbbq.com,4215 Spring Mountain Rd,89102,Las Vegas,NV,,,,restaurant
+,,,Super Sushi,,supersushilv.com,https://www.supersushilv.com/,6160 West Tropicana Avenue,89103,Las Vegas,NV,,,,restaurant
+,,,Don Tortaco Mexican Grill,,dontortaco.com,https://www.dontortaco.com/,106 North Stephanie Street,89074,Henderson,NV,,,,fast_food
+,,,Poke Poku,,orderpokepoku.com,https://www.orderpokepoku.com/,116 North Stephanie Street,89074,Henderson,NV,,,,restaurant
+,,,Gabi Boutique Donut & Pastry,,gabiboutique.com,https://www.gabiboutique.com/,136 North Stephanie Street,89074,Henderson,NV,,,,fast_food
+,,,Ohana Hawaiian BBQ,,ohanahibbq.com,https://ohanahibbq.com/,4360 Blue Diamond Road,89139,Las Vegas,NV,,,,restaurant
+,,,Aloha Sunrise Cafe,,alohasunrisecafe.com,https://www.alohasunrisecafe.com,1205 West Sunset Road,89014,Henderson,NV,,,,restaurant
+,,,Parsley Modern Mediterranean,,parsleymediterranean.com,https://parsleymediterranean.com/,6420 South Pecos Road,89120,Las Vegas,NV,,,,restaurant
+,,,Umai Ramen,,umailasvegas.com,https://umailasvegas.com/,641 North Stephanie Street,89014,Henderson,NV,,,,restaurant
+,,,Trattoria Rustica,,trattoriarusticanv.com,https://trattoriarusticanv.com/,639 North Stephanie Street,89014,Henderson,NV,,,,restaurant
+,,,Gursha Ethiopian Restaurant,,gurshaethiopianrestaurantlasvegas.com,https://gurshaethiopianrestaurantlasvegas.com,3711 South Valley View Boulevard,89103,Las Vegas,NV,,,,restaurant
+,,,Weiss Deli,,weiss-restaurant-deli-bakery.restaurants-world.com,https://weiss-restaurant-deli-bakery.restaurants-world.com/,2744 North Green Valley Parkway,89014,Henderson,NV,,,,restaurant
+,,,Boba Society,,bobasocietyusa.com,https://www.bobasocietyusa.com/,1130 West Sunset Road,89014,Henderson,NV,,,,cafe
+,,,Napoli Pizzeria,,ordernapolipizza.com,https://www.ordernapolipizza.com/,1275 West Warm Springs Road,89014,Henderson,NV,,,,restaurant
+,,,Flame Kabob,,flamekabobvegas.com,https://www.flamekabobvegas.com/,1205 West Warm Springs Road,89014,Henderson,NV,,,,restaurant
+,,,Krazy Eat,,krazyeatlv.com,https://www.krazyeatlv.com/,663 North Stephanie Street,89014,Henderson,NV,,,,restaurant
+,,,Urbane Cafe,,urbanecafe.com,https://urbanecafe.com/location/las-vegas-henderson/,1321 West Sunset Road,89014,Henderson,NV,,,,fast_food
+,,,Connection Thai Sushi,,theconnectionthaisushi.com,https://theconnectionthaisushi.com/,2724 North Green Valley Parkway,89014,Henderson,NV,,,,restaurant
+,,,New York Teriyaki & Ramen,,newyorkteriyakiramen.com,https://www.newyorkteriyakiramen.com/,6475 South Pecos Road,89120,Las Vegas,NV,,,,restaurant
+,,,Bahama Buck's,,bahamabucks.com,https://bahamabucks.com,6315 Losee Road,89081,North Las Vegas,NV,,,,fast_food
+,,,Gäbi Coffee and Bakery,,gabicafe.com,https://gabicafe.com,5808 Spring Mountain Road,89146,Las Vegas,NV,,,,cafe
+,,,Romano Mercato Italiano,,romanomercatoitaliano.com,https://www.romanomercatoitaliano.com/,2016 Via Firenze,89044,Henderson,NV,,,,restaurant
+,,,Bad Owl Coffee Roasters,,badowlcoffee.com,https://www.badowlcoffee.com/,10575 South Eastern Avenue,89052,Henderson,NV,,,,cafe
+,,,Nielsen's Frozen Custard,,nielsensfrozencustard.com,https://nielsensfrozencustard.com/,9480 South Eastern Avenue,89123,Las Vegas,NV,,,,ice_cream
+,,,Brew Tea Bar,,thebrewteabar.com,https://thebrewteabar.com/,9480 South Eastern Avenue,89123,Las Vegas,NV,,,,cafe
+,,,Griddlecakes,,griddlecakeslv.com,https://griddlecakeslv.com/,9480 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Glaze Doughnuts,,glazedoughnutslv.com,https://glazedoughnutslv.com/,6545 South Fort Apache Road,89148,Las Vegas,NV,,,,fast_food
+,,,Shogun Ramen,,shogunramenhenderson.com,https://www.shogunramenhenderson.com/,9500 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Twisted Sourdough Pizza,,twistedsourdoughpizza.com,https://twistedsourdoughpizza.com/,9500 South Eastern Avenue,,,NV,,,,restaurant
+,,,Chickpeas,,chickpeaslv.com,https://chickpeaslv.com/,6110 West Flamingo Road,89103,Las Vegas,NV,,,,restaurant
+,,,Eight Turn Crepe,,order.snackpass.co,https://order.snackpass.co/eightturncrepelv,6520 Losee Road,89086,North Las Vegas,NV,,,,cafe
+,,,Greens and Proteins,,greensandproteins.com,https://greensandproteins.com/,353 East Bonneville Avenue,89101,Las Vegas,NV,,,,restaurant
+,,,Jong-Ro Chicken,,jongrochicken.com,https://jongrochicken.com/,5865 West Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Coffee Religion,,coffeereligionlv.com,https://coffeereligionlv.com/,5191 West Charleston Boulevard,89146-1345,Las Vegas,NV,,,,cafe
+,,,Hong Kong Garden,,hkgardenlasvegas.com,https://www.hkgardenlasvegas.com/,5300 West Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Roma Coffee,,romacoffeelv.com,https://www.romacoffeelv.com/,3700 South Hualapai Way,89147,Las Vegas,NV,,,,cafe
+,,,Ricon de Buenos Aires,,springmountain.rincondebuenosaires.com,https://springmountain.rincondebuenosaires.com/,5300 West Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Rasallie Le French Cafe,,rosallie.com,https://rosallie.com/,6090 South Rainbow Boulevard,,,NV,,,,restaurant
+,,,Cafe Lola,,ilovecafelola.com,https://www.ilovecafelola.com/,4280 South Hualapai Way,89135,Las Vegas,NV,,,,cafe
+,,,Tea Way Plus,,chinatownvegas.com,https://chinatownvegas.com/listing/tea-way-plus/,5300 West Spring Mountain Road,89146,Las Vegas,NV,,,,cafe
+,,,Viet Noodle Bar,,vietnoodlebarlv.com,http://www.vietnoodlebarlv.com,5288 West Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Yohama Noodles,,yohamanoodles.com,https://www.yohamanoodles.com/,5115 West Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Tim Ho Wan,,timhowanusa.com,https://timhowanusa.com/,4321 West Flamingo Road,89103,Las Vegas,NV,,,,restaurant
+,,,KJ Dim Sum,,riolasvegas.com,https://www.riolasvegas.com/restaurants/kj-dim-sum,3700 West Flamingo Road,89103,Las Vegas,NV,,,,restaurant
+,,,The Taco Stand,,letstaco.com,https://www.letstaco.com/location/las-vegas,3616 Spring Mountain Road,,,NV,,,,restaurant
+,,,Afterlife Tea and Boba Room,,veganfoodlasvegas.com,https://veganfoodlasvegas.com/,4568 West Spring Mountain Road,89102,Las Vegas,NV,,,,cafe
+,,,Pho Gia Lynh,,phogialynh.com,https://www.phogialynh.com/,5808 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Tora Katsu and Curry,,torakatsuandcurry.com,https://www.torakatsuandcurry.com/,5808 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Lucky Joe's Saloon,,luckyjoessaloon.com,https://www.luckyjoessaloon.com/,6250 South Mountain Vista Street,,,NV,,,,bar
+,,,Oodle Noodle,,oodle-noodle.com,https://oodle-noodle.com/,4449 West Flamingo Road,89103,Las Vegas,NV,,,,restaurant
+,,,Brew Tea Bar,,thebrewteabar.com,https://thebrewteabar.com/,4447 West Flamingo Road,89103,Las Vegas,NV,,,,cafe
+,,,Mothership Coffee Roasters,,mothershipcoffee.com,https://mothershipcoffee.com/pages/henderson-st-rose,2625 Saint Rose Parkway,89052,Henderson,NV,,,,cafe
+,,,Bluebei Sushi & Grill,,bluebeisushi.com,https://bluebeisushi.com,7825 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Honor BBQ,,honorbarbeque.com,https://honorbarbeque.com/,7825 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Chalong Thai Street Kitchen,,chalongthailv.com,https://chalongthailv.com,7815 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,China A Gogo,,chinaagogomenu.com,https://chinaagogomenu.com,7815 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,CrunCheese Korean Hot Dog,,cruncheeseusa.com,https://cruncheeseusa.com/,7815 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Soyo Flamingo,,soyoflamingo.com,https://soyoflamingo.com/,4433 West Flamingo Road,89103,Las Vegas,NV,,,,restaurant
+,,,Pho Bosa Kitchen,,phobosakitchen.com,https://www.phobosakitchen.com/,3711 South Valley View Boulevard,89103,Las Vegas,NV,,,,restaurant
+,,,The Olive,,theolivegrill.com,https://theolivegrill.com/,3850 East Sunset Road,89120,Henderson,NV,,,,restaurant
+,,,Humo Barbecue,,humobarbecue.com,https://www.humobarbecue.com/,3720 East Sunset Road,89120,Henderson,NV,,,,restaurant
+,,,US Fried Chicken,,usfriedchickenlasvegas.com,https://usfriedchickenlasvegas.com/,6420 South Pecos Road,89120,Las Vegas,NV,,,,restaurant
+,,,Thai Chili,,thaichilihenderson.com,https://www.thaichilihenderson.com/,2879 North Green Valley Parkway,89014,Henderson,NV,,,,restaurant
+,,,The Codfather,,thecodfatherlv.com,https://www.thecodfatherlv.com/,2895 North Green Valley Parkway,89014,Henderson,NV,,,,restaurant
+,,,Queen of Hearts,,queenofheartsvegas.com,https://www.queenofheartsvegas.com/,2895 North Green Valley Parkway,89014,Henderson,NV,,,,cafe
+,,,Win Kee HK BBQ & Noodle,,winkeehkbbqandnoodle.com,https://www.winkeehkbbqandnoodle.com/,7960 South Rainbow Boulevard,89139,Las Vegas,NV,,,,restaurant
+,,,Clove Indian Cuisine & Bar,,clovelasvegas.com,https://clovelasvegas.com/,7090 South Rainbow Boulevard,89118,Las Vegas,NV,,,,restaurant
+,,,To See Roll Poke Bar,,toseeroll.com,https://toseeroll.com/,7040 South Rainbow Boulevard,89118,Las Vegas,NV,,,,restaurant
+,,,808 Cafe,,808cafelasvegas.com,https://www.808cafelasvegas.com/,4011 South Buffalo Drive,89147,Las Vegas,NV,,,,restaurant
+,,,Más Por Favor,,masporfavorlv.com,https://www.masporfavorlv.com/,3879 West Spring Mountain Road,89103,Las Vegas,NV,,,,restaurant
+,,,Shokku Ramen,,shokkuramen.com,https://shokkuramen.com/,3889 West Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,Chengu Taste,,chengdutastevegas.com,https://www.chengdutastevegas.com/,3950 Schiff Drive,89103,Las Vegas,NV,,,,restaurant
+,,,Fuku Burger,,fukuburger.com,https://www.fukuburger.com/,7365 South Buffalo Drive,89113,Las Vegas,NV,,,,fast_food
+,,,Le Thai 2,,lethaivegas.com,https://lethaivegas.com/le-thai-2/,2202 West Charleston Boulevard,89102,Las Vegas,NV,,,,restaurant
+,,,Noodlehead,,noodleheadvegas.com,https://www.noodleheadvegas.com/,3419 South Jones Boulevard,89146,Las Vegas,NV,,,,restaurant
+,,,TIABI Coffee & Waffle,,iwanttiabi.com,https://www.iwanttiabi.com,3961 South Maryland Parkway,89119-7547,Las Vegas,NV,,,,cafe
+,,,Astra Café,,astracafelv.com,https://astracafelv.com/,3225 South Rainbow Boulevard,89146,Las Vegas,NV,,,,cafe
+,,,Mr. Tea,,mrtealv.com,https://mrtealv.com/,6120 West Tropicana Avenue,89103,Las Vegas,NV,,,,cafe
+,,,Fukumimi Ramen,,fukumimi-ramen.com,https://www.fukumimi-ramen.com/,4860 South Eastern Avenue,89119,Las Vegas,NV,,,,restaurant
+,,,The Real Crepe,,therealcrepe.com,https://www.therealcrepe.com/,7595 West Washington Avenue,89128,Las Vegas,NV,,,,restaurant
+,,,Kono's Northsore,,konosnorthshore.com,https://www.konosnorthshore.com/,7591 West Washington Avenue,89128,Las Vegas,NV,,,,restaurant
+,,,Pier 88 Boiling Seafood & Bar,,pier88seafood.com,https://www.pier88seafood.com/,5825 Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,T-Swirl Crepe,,t-swirlcrepe.com,https://t-swirlcrepe.com/,5845 West Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,PT's,,ptstaverns.com,https://www.ptstaverns.com/locations/pts-pub/pts-pub537,1331 South Boulder Highway,89015,Henderson,NV,,,,pub
+,,,The Coffee Class,,thecoffeeclass.com,https://thecoffeeclass.com/,709 East Horizon Drive,89015,Henderson,NV,,,,cafe
+,,,Fausto's,,faustosmexicangrill.com,https://www.faustosmexicangrill.com/,595 College Drive,89015,Henderson,NV,,,,fast_food
+,,,Boba King,,bobakinglasvegas.com,https://bobakinglasvegas.com/,595 College Drive,89015,Henderson,NV,,,,cafe
+,,,Mom's Kitchen,,momshenderson.com,https://www.momshenderson.com/,650 East Horizon Drive,89015,Henderson,NV,,,,restaurant
+,,,Hammers Grill & Bar,,hammersgrillandbar.com,https://www.hammersgrillandbar.com/,771 East Horizon Drive,89015,Henderson,NV,,,,restaurant
+,,,China Wan Wan,,chinawanwannv.com,https://www.chinawanwannv.com/,771 East Horizon Drive,89015,Henderson,NV,,,,fast_food
+,,,China A Go Go,,chinaagogonboulderhwy.com,https://www.chinaagogonboulderhwy.com/,170 North Boulder Highway,89015,Henderson,NV,,,,fast_food
+,,,Suha Bites,,suhabitesnv.com,https://www.suhabitesnv.com/,1780 North Buffalo Drive,89128,Las Vegas,NV,,,,restaurant
+,,,Buldogis,,buldogis.com,https://buldogis.com/,2291 South Fort Apache Road,89117,Las Vegas,NV,,,,fast_food
+,,,$5 Cafe,,5dollarcafe.com,https://5dollarcafe.com/,2200 South Las Vegas Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Fat Choy's,,eurekalasvegas.com,http://eurekalasvegas.com/fat-choy/,595 East Sahara Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Crazy Pita,,crazypita.com,https://crazypita.com/,8140 South Rainbow Boulevard,89139,Las Vegas,NV,,,,restaurant
+,,,Don Tortaco,,dontortaco.com,https://www.dontortaco.com/,,,,NV,,,,fast_food
+,,,Mura Japanese BBQ & Shabu,,murashabu.com,https://www.murashabu.com/,6415 South Fort Apache Road,89148,Las Vegas,NV,,,,restaurant
+,,,Leafs and Grounds,,leafsandgroundscoffee.com,https://leafsandgroundscoffee.com/,6415 South Fort Apache Road,89148,Las Vegas,NV,,,,cafe
+,,,World of Wings,,worldofwingslv.com,https://worldofwingslv.com/,3531 Volunteer Boulevard,89044,Henderson,NV,,,,restaurant
+,,,On Demand Sushi Southern Highlands,,ondemandsushi.com,https://ondemandsushi.com/southern-highlands/,11350 Southern Highlands Parkway,89141,Paradise,NV,,,,restaurant
+,,,Le Cafe Du Sud,,lecafeduvegas.com,https://lecafeduvegas.com/,11350 Southern Highlands Parkway,89141,Paradise,NV,,,,cafe
+,,,Mama Bird Southern Kitchen,,mamabirdsk.com,https://www.mamabirdsk.com/,10550 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,China A Go Go,,smorefood.com,https://www.smorefood.com/order-online/china-a-go-go-s-highlands-las-vegas-89141-s3n26jli,10550 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,Pineapple Park,,thepineapplepark.com,https://thepineapplepark.com/,10550 Southern Highlands Parkway,89141,Las Vegas,NV,,,,ice_cream
+,,,Hola Modern Mexican Cocina + Cantina,,vegas-hola.com,https://www.vegas-hola.com/,10530 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,DOMA The Korean BBQ,,domakbbq.com,https://domakbbq.com/,10640 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,Spaghetty Western,,spaghettywestern.com,http://www.spaghettywestern.com/,10690 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,Rise and Shine,,riseandshine-lv.com,https://riseandshine-lv.com/,10690 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,Prime 141 Steakhouse,,prime141.com,https://prime141.com/,10670 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,SO HI Bistro & Bar,,sohibistro.com,https://www.sohibistro.com/,10670 Southern Highlands Parkway,89141,Las Vegas,NV,,,,cafe
+,,,Kazuki Sushi,,kazukilv.com,https://kazukilv.com/,10670 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,Dragon Tiger Noodle Co.,,dragontigernoodle.com,https://www.dragontigernoodle.com,10650 Southern Highlands Parkway,89141,Las Vegas,NV,,,,restaurant
+,,,Don Tortaco,,dontortaco.com,https://www.dontortaco.com/,10450 South Decatur Boulevard,89141,Las Vegas,NV,,,,fast_food
+,,,Mi Chi Boba & Tea,,mrchibobateavegas.dine.online,https://mrchibobateavegas.dine.online/,4550 West Cactus Avenue,89141,Las Vegas,NV,,,,cafe
+,,,The Pho Spot,,thephospotlv.com,https://thephospotlv.com/,7995 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,The Locale Italian Kitchen,,localelv.com,https://www.localelv.com/,7995 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Meráki Greek Grill,,merakigreekgrill.com,https://www.merakigreekgrill.com/,8015 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Old School Pizzeria,,pizzaoldschool.com,https://pizzaoldschool.com/,8045 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Kabob Grill,,kabobgrill.top,https://kabobgrill.top/,9265 South Cimarron Road,89178,Las Vegas,NV,,,,restaurant
+,,,Oaka Sushi,,oakasushihouse.com,https://oakasushihouse.com/,9285 South Cimarron Road,89178,Las Vegas,NV,,,,restaurant
+,,,Poppy's Frozen Yogurt & Ice Cream,,poppysfroyo.com,https://www.poppysfroyo.com/,9345 South Cimarron Road,89178,Las Vegas,NV,,,,ice_cream
+,,,Soru Ramen Sushi Seafood,,soruramen.com,https://www.soruramen.com/Bluediamond/index.html,8180 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Xo Chinese Food,,xochinesefoodnv.com,https://xochinesefoodnv.com/,8090 Blue Diamond Road,89113,Las Vegas,NV,,,,restaurant
+,,,BabyStacks Cafe,,babystackscafe.com,https://babystackscafe.com/,8090 Blue Diamond Road,89113,Las Vegas,NV,,,,cafe
+,,,Jacky Chan Chinese Restaurant,,jackychanchinesefood.com,https://jackychanchinesefood.com/,8544 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Bowlology,,bowlology.com,https://www.bowlology.com/,8544 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Poppy's Donuts,,poppysdonutslv.com,https://www.poppysdonutslv.com,1811 West Charleston Boulevard,89102,Las Vegas,NV,,,,fast_food
+,,,Babystacks,,babystackslv.com,https://www.babystackslv.com/,500 South Main Street,89101,Las Vegas,NV,,,,restaurant
+,,,Lucky China Restaurant,,luckychinanv.com,https://www.luckychinanv.com/,180 South Stephanie Street,89012,Henderson,NV,,,,fast_food
+,,,La Strega,,lastregalv.com,https://www.lastregalv.com/,3555 South Town Center Drive,,,NV,,,,restaurant
+,,,Fine Company,,finecompanylv.com,https://www.finecompanylv.com/,10970 Rosemary Park Dr,89135,Las Vegas,NV,,,,restaurant
+,,,The Coffee Bean & Tea Leaf,,coffeebean.com,https://www.coffeebean.com/pages/locations,6115 S Rainbow Blvd,89118,Las Vegas,NV,,,,cafe
+,,,Double Zero Pie & Pub,,doublezeropie.com,https://www.doublezeropie.com/,3853 Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,Ada's Food+Wine,,adaslv.com,https://www.adaslv.com/,410 S Rampart Blvd,89145,Las Vegas,NV,,,,restaurant
+,,,The Golden Tiki,,thegoldentiki.com,https://www.thegoldentiki.com/,3939 Spring Mountain Road,89102,Las Vegas,NV,,,,bar
+,,,Bojangles,,locations.bojangles.com,https://locations.bojangles.com/nv/las-vegas/9250-rainbow-blvd-las-vegas.html,9250 South Rainbow Boulevard,89139,,NV,,,,fast_food
+,,,Great American Pub,,ptstaverns.com,https://www.ptstaverns.com/locations/great-american-pub/great-american-pub-1,9310 South Eastern Avenue,89123,Las Vegas,NV,,,,pub
+,,,Bazaar Meat by Josee Andreas,,thebazaar.com,https://www.thebazaar.com/location/las-vegas/,2535 South Las Vegas Boulevard,,,NV,,,,restaurant
+,,,Chino's Mexican Kitchen,,chinosburgers.com,https://chinosburgers.com/,5075 South Pecos Road,89120,Las Vegas,NV,,,,restaurant
+,,,Flower Child,,iamaflowerchild.com,https://www.iamaflowerchild.com/locations/las-vegas-nv/,1007 South Rampart Boulevard,89145-8504,Las Vegas,NV,,,,restaurant
+,,,Enjoy Thai Cafe,,enjoythailv.com,https://www.enjoythailv.com/,2605 Windmill Parkway,89074,Henderson,NV,,,,restaurant
+,,,The Sandwich Spot Henderson,,thesandwichspothenderson.com,https://thesandwichspothenderson.com/,2601 Windmill Parkway,89074,Henderson,NV,,,,fast_food
+,,,Foodie Fit,,foodiefit.com,https://foodiefit.com/location-green-valley/,2185 East Windmill Lane,89123,Las Vegas,NV,,,,restaurant
+,,,Pollo Mobile,,pollomobile.vegas,https://pollomobile.vegas/,3347 East Russell Road,89120,Las Vegas,NV,,,,fast_food
+,,,Smoke & Fire,,smokeandfirelv.com,https://smokeandfirelv.com/,3315 East Russell Road,89120,Las Vegas,NV,,,,restaurant
+,,,Soru Ramen & Asian Cousine,,soruramen.com,http://soruramen.com/7hill/index.html,3255 Saint Rose Parkway,89052,Henderson,NV,,,,restaurant
+,,,Kosher at Vegas,,kosheratvegas.com,https://www.kosheratvegas.com/,1261 Arville Street,89102,Las Vegas,NV,,,,restaurant
+,,,Cafe Americano | Paris,,cafeamericano.com,https://www.cafeamericano.com/paris-hotel/,3655 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,cafe
+,,,Havana 1957,,havana1957.com,https://www.havana1957.com/locations/las-vegas/,3555 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,restaurant
+,,,Cortadito Coffee House Las Vegas,,cortaditocoffeehouse.com,https://cortaditocoffeehouse.com/,3555 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,cafe
+,,,Mercato Della Pescheria Las Vegas,,mercatodellapescheria.com,https://www.mercatodellapescheria.com/las-vegas-locations/,3377 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,restaurant
+,,,Yogurtini,,yogurtini.com,https://www.yogurtini.com/,9795 West Charleston Boulevard,89117,Las Vegas,NV,,,,ice_cream
+,,,CJ's Italian Ice & Custard,,cjsitalianice.com,https://www.cjsitalianice.com/,6885 Aliante Parkway,89084,,NV,,,,ice_cream
+,,,Nana's Green Tea,,nanasgreentealasvegas.com,https://nanasgreentealasvegas.com/,6925 South Buffalo Drive,,,NV,,,,cafe
+,,,Hummus Republic,,thehummusrepublic.com,https://thehummusrepublic.com/restaurants-near-me/north-las-vegas-nv/,2546 East Craig Road,89030,North Las Vegas,NV,,,,restaurant
+,,,Shoo Long Kan,,shooloongkan.us,https://shooloongkan.us/locations/,4215 Spring Mountain Rd b203,,,NV,,,,restaurant
+,,,Broken Yolk Cafe,,thebrokenyolkcafe.com,https://www.thebrokenyolkcafe.com/location/fremont-street-las-vegas-nv/,201 S Las Vegas Blvd,,,NV,,,,restaurant
+,,,First Watch,,firstwatch.com,https://firstwatch.com,1020 East Craig Road,89081,,NV,,,,restaurant
+,,,China King,,chinakitchenlasvegasnv.com,https://www.chinakitchenlasvegasnv.com/,4570 East Tropicana Avenue,89121,Las Vegas,NV,,,,fast_food
+,,,Kopper Keg,,kopperkeglv.com,https://www.kopperkeglv.com/,4550 East Tropicana Avenue,89121,Las Vegas,NV,,,,bar
+,,,Donut Tyme,,donuttymellc.com,https://donuttymellc.com/,4268 East Charleston Boulevard,89104,Las Vegas,NV,,,,fast_food
+,,,El Birotazo,,elbirotazolasvegas.com,http://www.elbirotazolasvegas.com/,4262 East Charleston Boulevard,89104,Las Vegas,NV,,,,fast_food
+,,,Donutique,,donutique.com,https://www.donutique.com/,3327 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,fast_food
+,,,Stray Pirate,,straypirate.com,https://straypirate.com/,,,,NV,,,,bar
+,,,Casa Mia,,casamialv.com,https://casamialv.com/,7365 West Sahara Avenue,89117,Las Vegas,NV,,,,restaurant
+,,,Pretty Soul Kitchen,,prettysoulkitchen.info,https://prettysoulkitchen.info/,7365 West Sahara Avenue,89117,Las Vegas,NV,,,,restaurant
+,,,Filo Grill Mediterranean Restaurant,,filogrill.com,https://filogrill.com/,7365 West Sahara Avenue,89117,Las Vegas,NV,,,,restaurant
+,,,Boba All Day,,bobaallday.com,https://www.bobaallday.com/,2654 West Horizon Ridge Parkway,89052,Henderson,NV,,,,cafe
+,,,Coffee Religion,,coffeereligionlv.com,https://www.coffeereligionlv.com/,2654 West Horizon Ridge Parkway,89052,Henderson,NV,,,,cafe
+,,,Dom Demarco's,,domdemarcos.com,https://www.domdemarcos.com/,9785 West Charleston Boulevard,89117,Las Vegas,NV,,,,restaurant
+,,,Blue Ox Tavern,,blueoxtavern.com,www.blueoxtavern.com,5825 W Sahara Ave,89146,Las Vegas,NV,,,,bar
+,,,Blue Ox Tavern,,blueoxtavern.com,www.blueoxtavern.com,5825 W Sahara Ave,89146,Las Vegas,NV,,,,bar
+,,,La Vecindad Del Chavo Cantina,,lavecindadlv.com,https://lavecindadlv.com/,953 East Sahara Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Vickie’s Diner,,vickiesdiner.com,https://www.vickiesdiner.com/,953 East Sahara Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Gourmet China,,gourmetchina2.com,https://www.gourmetchina2.com/,2797 South Maryland Parkway,89109,Las Vegas,NV,,,,restaurant
+,,,La Vecindad Del Chavo,,lavecindadlv.com,https://lavecindadlv.com/,953 East Sahara Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Born and Raised,,bornandraisedlv.com,https://bornandraisedlv.com/,6470 Kevin Way,89149,Las Vegas,NV,,,,restaurant
+,,,Rustic House,,rustichouselv.com,https://rustichouselv.com,8820 West Charleston Boulevard,89117,Las Vegas,NV,,,,restaurant
+,,,Fed Up Kitchen,,shoelabworld.com,https://shoelabworld.com/,8700 West Charleston Boulevard,89117,Las Vegas,NV,,,,restaurant
+,,,Tiabi Coffee & Waffle,,iwanttiabi.com,https://iwanttiabi.com,4950 South Rainbow Boulevard,89118-1437,Las Vegas,NV,,,,cafe
+,,,The Landings Restaurant,,hnd.aero,https://hnd.aero/Dining,3500 Executive Airport Drive,89052,Henderson,NV,,,,restaurant
+,,,Hot N Juicy Crawfish,,hotnjuicycrawfish.com,https://www.hotnjuicycrawfish.com/,9560 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Original Sunrise Cafe,,originalsunrisecafe.com,https://www.originalsunrisecafe.com/,8975 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,888 Japanese BBQ Encore,,888japanesebbqencore.com,https://888japanesebbqencore.com/,8955 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Havana Grill,,havanagrill.us,https://havanagrill.us/,8878 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Truffles N Bacon,,trufflesnbacon.com,https://www.trufflesnbacon.com/,8872 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Rincón de Buenos Aires,,easternavenue.rincondebuenosaires.com,https://easternavenue.rincondebuenosaires.com/,8820 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,R Burgers,,eatrburgers.com,https://www.eatrburgers.com/las-vegas,7215 South Eastern Avenue,89119,Las Vegas,NV,,,,fast_food
+,,,EGGscellent,,eggscellentlv.com,https://eggscellentlv.com/,7425 South Eastern Avenue,89119,Las Vegas,NV,,,,restaurant
+,,,Chopstix,,chopstixlasvegasnv.com,https://www.chopstixlasvegasnv.com/,2381 East Windmill Lane,89123,Las Vegas,NV,,,,restaurant
+,,,IDK Pizza,,idkpizza.com,https://www.idkpizza.com/,2381 East Windmill Lane,89123,Las Vegas,NV,,,,restaurant
+,,,Tups' Sandwiches,,tupslv.com,https://tupslv.com/,2381 East Windmill Lane,89123,Las Vegas,NV,,,,fast_food
+,,,Winnie & Ethel's Downtown Diner,,winnieandethels.com,https://winnieandethels.com/,1130 East Charleston Boulevard,89104,Las Vegas,NV,,,,cafe
+,,,Yukon Pizza,,yukonpizza.com,https://yukonpizza.com/,,,,NV,,,,restaurant
+,,,Sammy's Pastrami and Burgers,,sammyspastramiburgers.com,https://sammyspastramiburgers.com,2191 East Tropicana Avenue,89119,Las Vegas,NV,,,,restaurant
+,,,Neon Desert Brewing,,neondesertbrewing.com,https://neondesertbrewing.com/,7380 Eastgate Road,89011,Henderson,NV,,,,pub
+,,,Tacos Los Barrios,,tacoslosbarrios.com,https://www.tacoslosbarrios.com/,4950 South Rainbow Boulevard,89118-1433,Las Vegas,NV,,,,restaurant
+,,,Tacos Los Barrios,,tacoslosbarrios.com,https://www.tacoslosbarrios.com/,4343 North Rancho Drive,89130-3421,Las Vegas,NV,,,,restaurant
+,,,Tacos Los Barrios,,tacoslosbarrios.com,https://www.tacoslosbarrios.com/,7660 West Cheyenne Avenue,89129-6755,Las Vegas,NV,,,,restaurant
+,,,Tacos Los Barrios,,tacoslosbarrios.com,https://www.tacoslosbarrios.com/,1570 West Cheyenne Avenue,89032-7700,North Las Vegas,NV,,,,fast_food
+,,,Tailgate Beach Club,,tailgatebeachclub.com,https://www.tailgatebeachclub.com,3950 South Las Vegas Boulevard,89119,Las Vegas,NV,,,,bar
+,,,Jeff's Bagel Run,,jeffsbagelrun.com,https://jeffsbagelrun.com/locations/las-vegas-nv/,9400 South Eastern Avenue,89123,Las Vegas,NV,,,,fast_food
+,,,Island Sushi & Grill,,islandsushiandgrill.com,https://islandsushiandgrill.com/,9400 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Poke Poku Hawaiian Poke Bar,,pokepokueastern.com,https://pokepokueastern.com/,9310 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Ole Churros,,olechurro.com,https://olechurro.com/,9310 South Eastern Avenue,89123,Las Vegas,NV,,,,cafe
+,,,Hot Potato 1.2.3. Express | Wing Xscape,,hotpotato123express.com,https://www.hotpotato123express.com/,333 West Saint Louis Avenue,89102-4709,Las Vegas,NV,,,,restaurant
+,,,The Boiling Crab,,theboilingcrab.com,http://theboilingcrab.com,4025 South Decatur Boulevard,89103,,NV,,,,restaurant
+,,,Poke and Boba Street,,pokeandbobastreet.com,https://www.pokeandbobastreet.com/,1131 East Tropicana Avenue,89119,Las Vegas,NV,,,,cafe
+,,,Twist by Pierre Gagnaire,,waldorfastorialasvegas.com,https://www.waldorfastorialasvegas.com/dining/,3752 South Las Vegas Boulevard,89158,Las Vegas,NV,,,,restaurant
+,,,Hofbräuhaus Las Vegas,,hofbrauhauslasvegas.com,https://www.hofbrauhauslasvegas.com/,4510 Paradise Road,89169,Las Vegas,NV,,,,restaurant
+,,,Broadway Burger Bar & Grill,,newyorknewyork.com,https://www.newyorknewyork.com/broadwayburgerbarandgrill,South Las Vegas Boulevard,89109,Las Vegas,NV,,,,restaurant
+,,,Gallagher's Steakhouse,,newyorknewyourk.com,http://www.newyorknewyourk.com/gallagherssteakhouse,South Las Vegas Boulevard,89109,Las Vegas,NV,,,,restaurant
+,,,PT's Gold,,ptstaverns.com,https://www.ptstaverns.com/locations/pts-gold/lake-mead-and-highway-95/,7200 West Lake Mead Boulevard,89128-8301,Las Vegas,NV,,,,bar
+,,,El Jimador,,eljimadorrestaurantgrill.com,https://www.eljimadorrestaurantgrill.com/vegas,2040 North Rainbow Boulevard,89108,Las Vegas,NV,,,,restaurant
+,,,Sweet Tomatoes,,sweettomattoes.com,http://www.sweettomattoes.com,2080 North Rainbow Boulevard,89108-7049,Las Vegas,NV,,,,restaurant
+,,,Peppermill,,peppermilllasvegas.com,https://www.peppermilllasvegas.com/,2985 South Las Vegas Boulevard,89109,,NV,,,,restaurant
+,,,Nacho Daddy,,nachodaddy.com,https://nachodaddy.com/,113 Las Vegas Boulevard North,89101,,NV,,,,restaurant
+,,,Commonwealth,,commonwealthlv.com,https://commonwealthlv.com/,525 Fremont Street,89101,,NV,,,,bar
+,,,Backstage & Billiards Lounge,,backstagebarandbilliards.com,https://www.backstagebarandbilliards.com/,601 Fremont Street,89101,Las Vegas,NV,,,,bar
+,,,Vanguard Lounge,,vanguardlv.com,https://www.vanguardlv.com/,516 Fremont Street,,Las Vegas,NV,,,,bar
+,,,Evel Pie,,evelpie.com,https://www.evelpie.com/,508 Fremont Street,89101,,NV,,,,restaurant
+,,,Broken Yolk Café,,thebrokenyolkcafe.com,https://www.thebrokenyolkcafe.com/location/fremont-street-las-vegas-nv/,201 South Las Vegas Boulevard,89101,Las Vegas,NV,,,,restaurant
+,,,Pizza Rock - Downtown,,pizzarocklasvegas.com,https://www.pizzarocklasvegas.com,201 North 3rd Street,89101,,NV,,,,restaurant
+,,,The Laundry Room,,laundryroomlv.com,https://www.laundryroomlv.com/,525 Fremont Street,89101,,NV,,,,bar
+,,,Balkan Bar and Grill,,balkanbarandgrill.com,https://www.balkanbarandgrill.com/,953 East Sahara Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Sista Kim's Kitchen,,sistakimskitchenlv.com,https://sistakimskitchenlv.com/,900 Karen Avenue;Liberace Avenue,89109,Las Vegas,NV,,,,fast_food
+,,,Taco Y Taco,,tacoytacolv.com,https://www.tacoytacolv.com/,9470 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,Better Buzz Coffee Roasters,,betterbuzzcoffee.com,https://betterbuzzcoffee.com/,71 North Nellis Boulevard,89110,Las Vegas,NV,,,,cafe
+,,,Tacos El Gordo,,tacoselgordobc.com,https://tacoselgordobc.com/,3049 South Las Vegas Boulevard,89109,,NV,,,,fast_food
+,,,Pepe's Tacos,,pepestacos.com,http://www.pepestacos.com,4814 Boulder Highway,89121,,NV,,,,restaurant
+,,,Kirin Buffet,,kirinbuffet.net,https://kirinbuffet.net,1518 East Flamingo Road,89119-5253,Las Vegas,NV,,,,restaurant
+,,,Viva Las Arepas,,vivalasarepas.com,https://vivalasarepas.com/,1616 South Las Vegas Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Harlo Steakhouse & Bar,,harlosteak.com,https://www.harlosteak.com/,1720 Festival Plaza Drive,89135,Las Vegas,NV,,,,restaurant
+,,,Blueberry Hill Family Restaurants,,blueberryhillrestaurants.com,https://www.blueberryhillrestaurants.com/,3790 East Flamingo Road,89121,,NV,,,,restaurant
+,,,Bajamar,,bajamarlv.com,https://bajamarlv.com/,1615 South Las Vegas Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Carnitas y Tortas Ahogadas Guadalajara #2,,tortasahogadasguadalajara.com,https://tortasahogadasguadalajara.com/,1601 South Las Vegas Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Luv-It Frozen Custard,,luvitfrozencustard.com,https://luvitfrozencustard.com/,505 East Oakey Boulevard,89104,Las Vegas,NV,,,,ice_cream
+,,,After Hours Pizza,,afterhourpizza.com,https://afterhourpizza.com/,603 South Las Vegas Boulevard,89101,Las Vegas,NV,,,,restaurant
+,,,Dona Maria tamales,,doñamariatemales.com,http://www.doñamariatemales.com,910 South Las Vegas Boulevard,89101,,NV,,,,restaurant
+,,,Chapala's Mexican Restaurant,,chapalasmexicanrestaurant.com,https://chapalasmexicanrestaurant.com/,3331 East Tropicana Avenue,89121,Las Vegas,NV,,,,restaurant
+,,,Pinches Tacos,,pinchestacos.com,http://www.pinchestacos.com,707 East Fremont Street,89101-5615,Las Vegas,NV,,,,restaurant
+,,,La Mojarra Loca,,lamojarralasvegas.com,https://lamojarralasvegas.com/,2797 South Maryland Parkway,89109,Las Vegas,NV,,,,restaurant
+,,,Pepe's Tacos,,pepestacoslasvegas.com,http://pepestacoslasvegas.com,2490 Fremont Street,89104-2202,Las Vegas,NV,,,,restaurant
+,,,Mulligans Pub & Grill,,mulliganspubandgrill.com,https://mulliganspubandgrill.com/,6471 Boulder Highway,89122-7432,Las Vegas,NV,,,,pub
+,,,Omelet House,,omelethouse.com,http://www.omelethouse.com,2520 Boulder Highway,89122-7451,,NV,,,,restaurant
+,,,Lotus of Siam,,lotusofsiamlv.com,https://www.lotusofsiamlv.com/,620 East Flamingo Road,89119,,NV,,,,restaurant
+,,,PKWY Tavern,,pkwytavern,http://www.pkwytavern,450 South Rampart Boulevard,89145,,NV,,,,restaurant
+,,,Al Solito Posto,,alsolito.com,https://alsolito.com/,420 South Rampart Boulevard,89145,Las Vegas,NV,,,,restaurant
+,,,El Dorado Cantina,,eldoradocantina.com,https://eldoradocantina.com/,430 South Rampart Boulevard,89149,Las Vegas,NV,,,,restaurant
+,,,Leone Cafe,,leonecafe.com,https://leonecafe.com/,400 South Rampart Boulevard,89145,Las Vegas,NV,,,,cafe
+,,,Siena Italian authentic trattoria & deli,,sienaitalian.com,https://www.sienaitalian.com/,9500 West Sahara Avenue,89117,,NV,,,,restaurant
+,,,Cap't Loui,,captloui.com,https://captloui.com/,9430 West Sahara Avenue,89117,,NV,,,,restaurant
+,,,Charlie's Lakeside,,beckergaming.com,https://www.beckergaming.com/,8603 West Sahara Avenue,89117,Las Vegas,NV,,,,bar
+,,,Bin 702,,bin702.com,https://bin702.com,707 East Fremont Street,89101,Las Vegas,NV,,,,bar
+,,,Tommy Rocker’s,,tommyrockers.com,https://tommyrockers.com/,4275 Dean Martin Drive,89103,Paradise,NV,,,,restaurant
+,,,Firefly*,,firefly.com,https://firefly.com,335 Hughes Center Drive,89169,Las Vegas,NV,,,,restaurant
+,,,District 7 Pho,,district7pho.com,https://district7pho.com/,4343 North Rancho Drive,89130,Las Vegas,NV,,,,restaurant
+,,,Battista's Hole in the Wall,,battistaslasvegas.com,https://battistaslasvegas.com/,4041 LINQ Lane,89109,Las Vegas,NV,,,,restaurant
+,,,McCall’s Heartland Grill,,mccallsheartandgrill.com,http://www.mcCallsheartandgrill.com,,89104,,NV,,,,restaurant
+,,,Sean Patrick's Pub & Grill,,ptstaverns.com,https://www.ptstaverns.com/locations/sean-patricks/deer-springs-5th-st/,6788 North 5th Street,89084,North Las Vegas,NV,,,,pub
+,,,Amore Taste of Chicago,,amoretasteofchicago.com,https://amoretasteofchicago.com/,4330 East Sunset Road,89014,Henderson,NV,,,,restaurant
+,,,Angry Crab Shack,,angrycrabshack.com,https://www.angrycrabshack.com/sunset-rd-henderson-nv/,4250 East Sunset Road,89014,Henderson,NV,,,,restaurant
+,,,Hog & Tradition,,hogandtradition.com,https://www.hogandtradition.com/,221 North Stephanie Street,89074,Henderson,NV,,,,restaurant
+,,,Storming Crab,,stormingcrabhenderson.com,https://www.stormingcrabhenderson.com/,573 North Stephanie Street,89014,,NV,,,,restaurant
+,,,Callifornia Pizza Kichen,,californiapizzakechen.com,http://www.californiapizzakechen.com,10945 Oval Park Drive,89135,,NV,,,,restaurant
+,,,Islands Restaurant,,islandsresurants.com,http://www.islandsresurants.com,10810 West Charleston Boulevard,89135,Las Vegas,NV,,,,restaurant
+,,,Mang Felix Kitchen,,mangfelix.com,https://mangfelix.com/,7080 South Rainbow Boulevard,89118,Las Vegas,NV,,,,restaurant
+,,,West Texas Chophouse,,westtexaschophouse.com,https://westtexaschophouse.com/,651 Mall Ring Circle,89014,Henderson,NV,,,,restaurant
+,,,Pho Sing Sing,,skiplinow.com,https://www.skiplinow.com/shop/9oT4P5Wdq/,2550 South Rainbow Boulevard,,,NV,,,,restaurant
+,,,Pho OC,,phooclasvegas.com,https://www.phooclasvegas.com/,7875 West Sahara Avenue,89117,Las Vegas,NV,,,,restaurant
+,,,XiaoLong Dumpling,,xiaolongdumplings.com,https://www.xiaolongdumplings.com/,4275 Spring Mountain Road,89102,,NV,,,,restaurant
+,,,Hamburger Mary's,,hamburgermarys.com,https://www.hamburgermarys.com/lasvegas/,1700 East Flamingo Road,89119,,NV,,,,restaurant
+,,,Más Takos,,ordermastakosauthenticmexicangrill.com,http://ordermastakosauthenticmexicangrill.com/,4425 East Sunset Road,89014,Henderson,NV,,,,fast_food
+,,,Village Pub,,villagepubvegas.com,https://www.villagepubvegas.com/,4563 East Sunset Road,89014,Las Vegas,NV,,,,pub
+,,,Chef's Roma Kitchen,,chefsromakitchen.com,https://chefsromakitchen.com/,1550 West Horizon Ridge Parkway,89012,Henderson,NV,,,,restaurant
+,,,Thailicious,,thailiciousvegas.com,http://www.thailiciousvegas.com,19 South Stephanie Street,89012,Henderson,NV,,,,restaurant
+,,,Olocuilta Restaurant,,olocuilta.top,https://olocuilta.top/,1756 East Charleston Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Tacos El Gordo,,tacoselgordobc.com,https://tacoselgordobc.com/,1724 East Charleston Boulevard,89104,,NV,,,,restaurant
+,,,Los Tacos,,lostacos.top,https://lostacos.top/,1710 East Charleston Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Las Vegas Brewing Company,,lvbrewco.com,https://lvbrewco.com/,1226 South 3rd Street,89104,,NV,,,,bar
+,,,Vegas Vegan Culinary School & Eatery,,vegasveganculinary.com,https://vegasveganculinary.com/,1310 South 3rd Street,89104,Las Vegas,NV,,,,restaurant
+,,,YU-OR-MI Sushi Bar;Cornerstone Furniture,,yuormisushibar.com,https://yuormisushibar.com/,100E East California Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Jammyland,,jammy.land,https://www.jammy.land/,1121 South Main Street,89104,Las Vegas,NV,,,,bar
+,,,Cornish Pastry Co.,,cornishpastyco.com,https://www.cornishpastyco.com/,10 East Charleston Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Makers & Finders,,makerslv.com,https://www.makerslv.com/,1120 South Main Street,89104,Las Vegas,NV,,,,cafe
+,,,Hop Nuts Brewing,,hopnutsbrewing.com,https://www.hopnutsbrewing.com/,1120 South Main Street,89104,Las Vegas,NV,,,,pub
+,,,Casa Don Juan,,casadonjuanmain.com,https://www.casadonjuanmain.com/,1204 South Main Street,89104,Las Vegas,NV,,,,restaurant
+,,,Streets of New York,,streetsofnewyork.com,https://www.streetsofnewyork.com/,5135 South Fort Apache Road,89148,,NV,,,,restaurant
+,,,Mt. Everest India's Cuisine,,mteverestcuisine.com,https://www.mteverestcuisine.com/,3641 West Sahara Avenue,89102-5870,Las Vegas,NV,,,,restaurant
+,,,Los Tacos,,lostacoslv.com,https://lostacoslv.com/,4001 West Sahara Avenue,89102-3722,Las Vegas,NV,,,,fast_food
+,,,Herbs & Rye,,herbsandrye.com,https://www.herbsandrye.com/,3713 West Sahara Avenue,89102-3849,Las Vegas,NV,,,,bar
+,,,Founders Coffee,,founderscoffeeco.com,https://founderscoffeeco.com,3512 Saint Rose Parkway,89052,Henderson,NV,,,,cafe
+,,,Ole Red,,olered.com,https://olered.com/lasvegas/,3627 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,bar
+,,,Letty's de Leticia's Cocina,,lettysdeleticias.com,https://lettysdeleticias.com/,807 Main Street,89101,Las Vegas,NV,,,,restaurant
+,,,The Sparklings,,sparklingsvegas.com,https://www.sparklingsvegas.com,8310 South Rainbow Boulevard,89113,Las Vegas,NV,,,,restaurant
+,,,Rounders Volunteer,,rounderslv.com,https://www.rounderslv.com/,3480 Volunteer Boulevard,89044,Henderson,NV,,,,restaurant
+,,,Taqueria Casa del Sabor,,casadelsaborlv.com,https://casadelsaborlv.com/tropicana.html,4935 Palo Verde Road,89119,Las Vegas,NV,,,,restaurant
+,,,Bagelmania,,bagelmanialv.com,https://bagelmanialv.com/,252 Convention Center Drive,89109,Las Vegas,NV,,,,restaurant
+,,,Putter's Bar & Grill,,puttersvegas.com,https://www.puttersvegas.com/,8945 South Las Vegas Boulevard,89123,Las Vegas,NV,,,,pub
+,,,Pepe's Tacos,,pepestacos4rainbow.com,https://www.pepestacos4rainbow.com,4190 South Rainbow Boulevard,89103-3108,Las Vegas,NV,,,,restaurant
+,,,Double Down Saloon,,doubledownsaloon.com,https://doubledownsaloon.com/,4640 Paradise Road,89169,Las Vegas,NV,,,,bar
+,,,Market Grill Café,,market grill cafe.com,http://www.market grill cafe.com,7070 North Durango Drive,89149,,NV,,,,restaurant
+,,,China Star of Vegas,,chinastarlasvegas.com,http://www.chinastarlasvegas.com,,,,NV,,,,restaurant
+,,,FreeZone,,freezonelv.com,https://freezonelv.com,610 East Naples Drive,89119,Las Vegas,NV,,,,bar
+,,,Palomino Las Vegas Gentlemen's Club,,palominolv.com,https://palominolv.com/,1848 North Las Vegas Boulevard,89030,North Las Vegas,NV,,,,bar
+,,,AYCE Sushi Seafood & Asian Fusion,,aycevegas.com,https://www.aycevegas.com,414 South Pecos Road,89121,Las Vegas,NV,,,,restaurant
+,,,Jose’s Flaming Fajitas & Cantina,,juansflamingfajitas.com,https://juansflamingfajitas.com/,16 South Water Street,89015,Henderson,NV,,,,restaurant
+,,,Lou's Diner,,lousdinerlv.com,https://lousdinerlv.com/,431 South Decatur Boulevard,89107,,NV,,,,restaurant
+,,,Black and Blue Diner,,blackandbluedinerlv.com,https://blackandbluedinerlv.com/,315 South Decatur Boulevard,89107,Las Vegas,NV,,,,restaurant
+,,,Pho Ga Bac Bac,,bestchickenpho.com,https://bestchickenpho.com/,3775 Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,Hafez Persian Cuisine,,hafezpersianrestaurant.com,https://hafezpersianrestaurant.com/,3900 West Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,Mr. BBQ,,mrbbqlasvegas.com,https://www.mrbbqlasvegas.com/,4240 Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,Ramen Sora,,ramensoralasvegas.com,https://www.ramensoralasvegas.com/,4490 West Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,ITs Sushi,,itssushi.org,https://itssushi.org,4815 West Spring Mountain Road,89103,Las Vegas,NV,,,,restaurant
+,,,888 Japanese BBQ,,888japanesebbq.net,https://888japanesebbq.net,3550 S Decatur Blvd,89103,Las Vegas,NV,,,,restaurant
+,,,Jessie Rae's BBQ,,jessieraesbbq.com,https://www.jessieraesbbq.com,308 North Boulder Highway,89015,Henderson,NV,,,,restaurant
+,,,Don Tortaco,,dontortaco.com,https://www.dontortaco.com/,590 South Boulder Highway,89015,Henderson,NV,,,,fast_food
+,,,Sunset Bar,,sunsetpizzeriaonline.com,https://www.sunsetpizzeriaonline.com/,869 South Boulder Highway,89015,Henderson,NV,,,,bar
+,,,E-Jo Korean Restaurant,,ejokorean.com,http://www.ejokorean.com/,700 East Sahara Avenue,89104,Las Vegas,NV,,,,restaurant
+,,,Sweet Mong,,sweetmonglv.com,https://www.sweetmonglv.com/,5980 Spring Mountain Road;West Spring Mountain Road,89146-8833;89146,Las Vegas,NV,,,,cafe
+,,,PT's Gold,,ptstaverns.com,https://www.ptstaverns.com/locations/pts-gold/568-bue-diamond-el-capitan/,8985 Blue Diamond Road,89178,Las Vegas,NV,,,,restaurant
+,,,Kinnara Thai,,kinnarathairestaurants.com,https://kinnarathairestaurants.com/,2680 South Maryland Parkway,89169,Las Vegas,NV,,,,restaurant
+,,,Moobongri Soondae,,moobongrilv.com,https://moobongrilv.com/,218 South Decatur Boulevard,89102,Las Vegas,NV,,,,restaurant
+,,,Off the Hook,,offthehookbbqlv.com,https://offthehookbbqlv.com/,10591 South Rainbow Boulevard,89141,Las Vegas,NV,,,,restaurant
+,,,Sammy’s Woodfired Pizza & Grill,,sammyspizza.com,https://www.sammyspizza.com/,6500 West Sahara Avenue,89146,,NV,,,,bar
+,,,Hash House A Go Go West Sahara,,westsahara.hashhouseagogo.com,https://westsahara.hashhouseagogo.com/,6800 West Sahara Avenue,89146,Las Vegas,NV,,,,restaurant
+,,,Taqueria Casa Del Sabor,,casadelsabarolv.com,http://casadelsabarolv.com,6840 West Sahara Avenue,,,NV,,,,restaurant
+,,,Noodle King,,noodlekingnv.com,https://www.noodlekingnv.com/,6820 West Sahara Avenue,89146,Las Vegas,NV,,,,restaurant
+,,,Limoncello,,limoncellolv.com,https://limoncellolv.com,8245 West Sahara Avenue,89117,Las Vegas,NV,,,,restaurant
+,,,Jake's Bar,,jakesbarvegas.com,https://jakesbarvegas.com/,2301 s eastern ave,89104-4111,Las Vegas,NV,,,,bar
+,,,VegeNation,,vegenationlv.com,https://vegenationlv.com,616 E. Carson Avenue,89101,Las Vegas,NV,,,,restaurant
+,,,The Legends Oyster Bar & Grill,,thelegendsoysterbar.com,https://www.thelegendsoysterbar.com/,1450 West Horizon Ridge Parkway,89012,Henderson,NV,,,,restaurant
+,,,Hawaiian BBQ,,willshawaiianbbq.com,https://willshawaiianbbq.com,55 South Valle Verde Drive,89012,Henderson,NV,,,,restaurant
+,,,Hi-Coffee Cafe,,hicoffeecafe.com,https://hicoffeecafe.com/,90 South Stephanie Street,89012,Henderson,NV,,,,cafe
+,,,Prince Street Pizza,,locations.princestreetpizza.com,https://locations.princestreetpizza.com/serene,2390 South Eastern Avenue,89123,Las Vegas,NV,,,,restaurant
+,,,German Bread Bakery,,germanbreadbakerylasvegas.com,https://germanbreadbakerylasvegas.com/,,,,NV,,,,restaurant
+,,,Tacos Los Barrios,,tacoslosbarrioslv.com,https://tacoslosbarrioslv.com/,50 North Valle Verde Drive,89074,Henderson,NV,,,,restaurant
+,,,Chatos Tacos,,chatostacoslv.com,https://chatostacoslv.com/,,,,NV,,,,fast_food
+,,,Griddlecakes,,griddlecakeslv.com,https://griddlecakeslv.com/,4010 South Rainbow Boulevard,89103,Las Vegas,NV,,,,restaurant
+,,,El Pollo Loco,,restaurants.elpolloloco.com,https://restaurants.elpolloloco.com/nv/las-vegas/2401-s-decatur-blvd,2401 South Decatur Boulevard,89102-5522,Las Vegas,NV,,,,fast_food
+,,,Fresh Kabob,,freshkabob.com,https://www.freshkabob.com/,1405 East Sunset Road,89119,Las Vegas,NV,,,,restaurant
+,,,Nashville Hot Chicken,,lightning.hotchicken.org,https://lightning.hotchicken.org/,4860 West Desert Inn Road,89102,Las Vegas,NV,,,,restaurant
+,,,Roberto's Taco Shop,,robertostacoshop.com,https://robertostacoshop.com/,1530 West Sunset Road,89014,Henderson,NV,,,,fast_food
+,,,Gambit,,gambithenderson.com,https://gambithenderson.com/,2031 West Sunset Road,89014,Henderson,NV,,,,bar
+,,,Houston TX Hot Chicken,,hhc.ooo,https://www.hhc.ooo/location/7155-west-ann-rd-las-vegas-nevada-89130,7155 West Ann Road,89130,Las Vegas,NV,,,,fast_food
+,,,Top Sushi & Oyster 2,,topsushi.top,https://topsushi.top/,9830 South Las Vegas Boulevard,89183,Las Vegas,NV,,,,restaurant
+,,,PKWY Tavern,,pkwytavern.com,https://www.pkwytavern.com/locations/volunteer/,511 West Dale Avenue,89044,Henderson,NV,,,,pub
+,,,Village Pub Moutains Edge,,villagepubvegas.com,https://www.villagepubvegas.com/,10150 South Rainbow Boulevard,89178,Las Vegas,NV,,,,pub
+,,,Makino Japanese Buffet,,makinobuffet.com,http://www.makinobuffet.com,5 South Decatur Boulevard,,,NV,,,,restaurant
+,,,The Pepper Club,,thepepperclub.com,https://www.thepepperclub.com/,921 South Main Street,89101,Las Vegas,NV,,,,restaurant
+,,,Berlin,,berlinlv.com,https://www.berlinlv.com/,201 East Charleston Boulevard,89104,Las Vegas,NV,,,,bar
+,,,Nacho Daddy,,nachodaady.com,http://www.nachodaady.com,9560 West Sahara Avenue,89117,Las Vegas,NV,,,,restaurant
+,,,Apache Taco Shop,,apachietacoshop.com,http://www.apachietacoshop.com,2521 South Fort Apache Road,89117-8701,Las Vegas,NV,,,,restaurant
+,,,HO-HO-HO Chinese gourmet express,,hohoholasvegas.com,https://www.hohoholasvegas.com/,10217 West Charleston Boulevard,89135,,NV,,,,restaurant
+,,,Thai BBQ,,thaibbqnv.com,https://thaibbqnv.com/,4180 South Jones Boulevard,89103,Las Vegas,NV,,,,restaurant
+,,,Nora's Cuisine,,norascuisine.com,https://norascuisine.com/,5780 West Flamingo Road,89103,Las Vegas,NV,,,,restaurant
+,,,Carl & Martin's Bar,,carlandmartinsbar.com,https://carlandmartinsbar.com/,2920 North Green Valley Parkway,89014,Henderson,NV,,,,bar
+,,,Real Donut #2,,realdonutsnlv.com,https://www.realdonutsnlv.com/,3005 East Charleston Boulevard,,,NV,,,,fast_food
+,,,Tap House,,taphouselv.com,https://www.taphouselv.com/,5589 West Charleston Boulevard,89146,Las Vegas,NV,,,,bar
+,,,Farm Basket,,farmbasket.restaurant,https://farmbasket.restaurant/,6148 West Charleston Boulevard,89146,Las Vegas,NV,,,,fast_food
+,,,Bad Ass Coffee,,locations.badasscoffee.com,https://locations.badasscoffee.com/nv/las-vegas/6150-w-charleston-boulevard/,6150 West Charleston Boulevard,89146,Las Vegas,NV,,,,cafe
+,,,Rivas Mexican Grill,,rivasmexicangrill.com,https://rivasmexicangrill.com/,1654 West Warm Springs Road,89014,Henderson,NV,,,,restaurant
+,,,Pinkbox Doughnuts,,pinkboxdoughnuts.com,https://www.pinkboxdoughnuts.com/,3990 East Sunset Road,89014,Henderson,NV,,,,fast_food
+,,,Blue Fin Sushi & Roll,,bluefinsushiroll.com,https://www.bluefinsushiroll.com/,3980 East Sunset Road,,,NV,,,,restaurant
+,,,PT's,,ptstaverns.com,https://www.ptstaverns.com/locations/pts-pub/sunset-pecos/,3470 East Sunset Road,89120,Las Vegas,NV,,,,pub
+,,,Carl's Donuts,,carlsdonuts.com,https://carlsdonuts.com/,3170 East Sunset Road,,,NV,,,,fast_food
+,,,Egg Works,,theeggworks.com,https://theeggworks.com/,2490 East Sunset Road,89120,Las Vegas,NV,,,,restaurant
+,,,Bentley's,,bentleyslv.com,https://bentleyslv.com/,2640 East Sunset Road,89120,Las Vegas,NV,,,,restaurant
+,,,Archi's Thai Las Vegas,,archisthailv.com,https://archisthailv.com/,6360 West Flamingo Road,89103-2250,Las Vegas,NV,,,,restaurant
+,,,Orchids Garden,,orchidsgardenrestaurant.com,https://www.orchidsgardenrestaurant.com/,5485 West Sahara Avenue,89146,Las Vegas,NV,,,,restaurant
+,,,Johnny fontanes Bar and Grill,,johnnyfontane.com,https://www.johnnyfontane.com/,5310 West Sahara Avenue,89146,Las Vegas,NV,,,,bar
+,,,China Mama,,chinamama1.com,https://www.chinamama1.com/,3420 South Jones Boulevard,89146,Las Vegas,NV,,,,restaurant
+,,,Mollys,,mollyslasvegas.com,https://www.mollyslasvegas.com/,4970 South Fort Apache Road,89148,,NV,,,,bar
+,,,Hǎo Chī,,haochibychinamama.com,https://www.haochibychinamama.com,5247 West Charleston Boulevard,89146,Las Vegas,NV,,,,restaurant
+,,,La Belle Terre French Bakery,,labelleterre.com,https://www.labelleterre.com/,8390 West Sahara Avenue,89117,,NV,,,,restaurant
+,,,Putter,,puttersvegas.com,https://www.puttersvegas.com/,4140 South Durango Drive,89147,,NV,,,,bar
+,,,Freudenberger's Original Pancake House,,pancakeshouseofnevada.com,http://www.pancakeshouseofnevada.com,4170 South Fort Apache Road,89147,,NV,,,,restaurant
+,,,Biaggio's Pizzeria,,biaggiospizzeria.com,https://www.biaggiospizzeria.com/,4235 South Fort Apache Road,89147,,NV,,,,restaurant
+,,,Pier 88,,pier88seafood.com,https://www.pier88seafood.com/location/north-las-vegas-nv/,865 West Craig Road,89032,North Las Vegas,NV,,,,restaurant
+,,,Chaska Indian Street Food,,chaskalv.com,https://chaskalv.com,7686 South Las Vegas Boulevard,89123,Las Vegas,NV,,,,restaurant
+,,,Aracely's Sazón Colombian Restaurant,,sazoncolombianorestaurant.com,https://www.sazoncolombianorestaurant.com/,3650 South Jones Boulevard,89103,Las Vegas,NV,,,,restaurant
+,,,Italian American Club,,iacvegas.com,https://www.iacvegas.com/,2333 East Sahara Avenue,89104-4110,Las Vegas,NV,,,,restaurant
+,,,Pinkbox Doughnuts,,pinkboxdoughnuts.com,https://www.pinkboxdoughnuts.com,7531 West Lake Mead Boulevard,89128,Las Vegas,NV,,,,fast_food
+,,,Habaneros Taco Grill #2,,habanerostacogrill.com,https://habanerostacogrill.com/,604 North Rainbow Boulevard,89107-1101,Las Vegas,NV,,,,restaurant
+,,,Molly's Tavern,,mollyslasvegas.com,https://www.mollyslasvegas.com/,1021 South Buffalo Drive,89145,,NV,,,,restaurant
+,,,Kneaders Bakery & Cafe,,kneaders.com,https://www.kneaders.com,7100 West Craig Road,89129,Las Vegas,NV,,,,restaurant
+,,,Don Tortaco,,dontortaco.com,https://www.dontortaco.com/,3085 North Rainbow Boulevard,89108-4577,Las Vegas,NV,,,,restaurant
+,,,PT's pub,,pteglv.com,https://www.pteglv.com/,3085 North Rainbow Boulevard,89108,Las Vegas,NV,,,,bar
+,,,Krazy Buffet,,crazybuffetvegas.com,http://www.crazybuffetvegas.com,3131 North Rainbow Boulevard,89108-4578,,NV,,,,restaurant
+,,,Samurai Japanese Steakhouse & Sushi,,samurailv.com,https://samurailv.com/,1199 West Sunset Road,89014,Henderson,NV,,,,restaurant
+,,,Montana Meat Company - Durango,,montanameatco.com,https://www.montanameatco.com/,,,,NV,,,,restaurant
+,,,Makai Island Grill,,makaigrill.com,https://makaigrill.com/las-vegas-makai-island-grill-1-locations,3851 West Charleston Boulevard,89102,Las Vegas,NV,,,,restaurant
+,,,Angie's Lobster,,angieslobster.com,https://www.angieslobster.com/nevada-locations,4835 Blue Diamond Road,89139,Las Vegas,NV,,,,restaurant
+,,,The Lodge Cactus,,places.singleplatform.com,http://places.singleplatform.com/the-lodge-cactus,4660 West Cactus Avenue,89141,Las Vegas,NV,,,,bar
+,,,Don Tortaco Mexican Grill,,dontortaco.com,https://dontortaco.com/,3500 Volunteer Boulevard,89044,Henderson,NV,,,,fast_food
+,,,PT's Gold,,ptstaverns.com,https://ptstaverns.com,9363 South Buffalo Drive,89178,Las Vegas,NV,,,,bar
+,,,Sean Patrick’s,,ptspub.com,http://www.ptspub.com,8255 West Flamingo Road,89147,,NV,,,,bar
+,,,CaliBombs,,calibombs.com,https://calibombs.com/,,,,NV,,,,fast_food
+,,,Bullet Train Restaurant,,bullettrainlv.com,https://www.bullettrainlv.com,1520 Railroad Pass Casino Road,89002,Henderson,NV,,,,restaurant
+,,,Mothership Coffee Roasters,,mothershipcoffee.com,https://mothershipcoffee.com,1028 Fremont Street,89101,Las Vegas,NV,,,,cafe
+,,,American Coney Island,,thed.com,https://www.thed.com/dining/american-coney-island-2/,301 Fremont Street Experience,89101,Las Vegas,NV,,,,restaurant
+,,,Smash and Slice,,smashandslice.co,https://smashandslice.co/,9845 South Maryland Parkway,89183,Las Vegas,NV,,,,restaurant
+,,,Don Tortaco,,dontortaco.com,https://www.dontortaco.com/,6425 McLeod Drive,89120,Las Vegas,NV,,,,fast_food
+,,,Putter's Bar & Grill,,puttersvegas.com,https://www.puttersvegas.com/horizon,646 East Horizon Drive,89015,Henderson,NV,,,,pub
+,,,Oscar's Steakhouse,,oscarslv.com,https://www.oscarslv.com,,,,NV,,,,restaurant
+,,,Super Swirl Frozen Yogurt & Boba Teas,,superswirlyogurt.com,http://www.superswirlyogurt.com,1263 East Silverado Ranch Boulevard,89183,Las Vegas,NV,,,,ice_cream
+,,,Bungalow Coffee Co.,,bungalowcoffeeco.com,https://bungalowcoffeeco.com/,201 East Charleston Boulevard,89104,Las Vegas,NV,,,,cafe
+,,,Boba King,,bobakinglasvegas.com,https://bobakinglasvegas.com/home/,1829 West Craig Road,89032,North Las Vegas,NV,,,,cafe
+,,,The Bar @ Bermuda & St. Rose,,thebarlv.com,https://thebarlv.com/,11624 Bermuda Road,89052,Henderson,NV,,,,bar
+,,,Govinda's Buffet / Cafe,,iskconlasvegas.com,https://www.iskconlasvegas.com/govindasveganbuffet.html,8825 Escondido Street,89123,,NV,,,,restaurant
+,,,Pinkbox,,pinkboxdoughnuts.com,https://www.pinkboxdoughnuts.com/,,,,NV,,,,fast_food
+,,,The Goodwich,,thegoodwich.com,https://thegoodwich.com/,900 South Las Vegas Boulevard,89101,,NV,,,,restaurant
+,,,Millennium Fandom Bar,,fandombar.com,https://fandombar.com/,900 South Las Vegas Boulevard,89101,Las Vegas,NV,,,,bar
+,,,Rick's Rollin Smoke BBQ & Tavern,,rrsbbq.com,https://rrsbbq.com/,725 South Las Vegas Boulevard,89101,Las Vegas,NV,,,,restaurant
+,,,The Donut Bar,,donutbarvegas.com,https://donutbarvegas.com/,,,,NV,,,,fast_food
+,,,Carson Kitchen,,carsonkitchen.com,https://carsonkitchen.com/,124 South 6th Street,89101,Las Vegas,NV,,,,restaurant
+,,,Heart Attack Grill,,heartattackgrill.com,https://www.heartattackgrill.com/,450 Fremont Street,89101,Las Vegas,NV,,,,restaurant
+,,,The Underground Speakeasy and Distillery,,themobmuseum.org,https://themobmuseum.org/,300 Stewart Avenue,89101,Las Vegas,NV,,,,bar
+,,,7th & Carson,,7thandcarson.com,https://www.7thandcarson.com/,616 E. Carson Avenue,89101,Las Vegas,NV,,,,restaurant
+,,,Don Tortaco,,dontortaco.com,https://www.dontortaco.com/,10475 South Rainbow Boulevard,89139,Las Vegas,NV,,,,fast_food
+,,,Johnny Mac's,,johnnymacswings.com,https://johnnymacswings.com/,842 South Boulder Highway,89015,Henderson,NV,,,,restaurant
+,,,Sunset Pizzeria,,sunsetpizzeriaonline.com,https://www.sunsetpizzeriaonline.com/,869 South Boulder Highway,89015,Henderson,NV,,,,restaurant
+,,,Taqueria Ktrina,,ordertaqueriaktrina.com,http://ordertaqueriaktrina.com/,725 South Las Vegas Boulevard,89101,Las Vegas,NV,,,,restaurant
+,,,Mama Chai's,,mamachais.com,https://www.mamachais.com/,4240 Spring Mountain Road,89102,Las Vegas,NV,,,,cafe
+,,,Taiwan Deli,,taiwandeli.com,https://taiwandeli.com/,4300 Spring Mountain Road,89102,Las Vegas,NV,,,,restaurant
+,,,La Bocce Pizza,,laboccepizza.com,http://www.laboccepizza.com/,310e East Warm Springs Road,89119,Las Vegas,NV,,,,restaurant
+,,,Catchers Fish House,,catchersfishhouse.com,https://www.catchersfishhouse.com,6300 West Charleston Boulevard,89146,Las Vegas,NV,,,,restaurant
+,,,Jackson's Bar & Grill,,jacksonsbarandgrill.com,https://jacksonsbarandgrill.com/,6020 West Flamingo Road,89103,Las Vegas,NV,,,,bar
+,,,Fuku Burger,,fukuburger.com,https://www.fukuburger.com/,3429 South Jones Boulevard,89146,Las Vegas,NV,,,,fast_food
+,,,Urban Matcha,,matchalv.com,https://www.matchalv.com/,3400 South Jones Boulevard,89146,Las Vegas,NV,,,,cafe
+,,,Ramen Tatsu,,ramen-tatsu.com,https://ramen-tatsu.com/,3400 South Jones Boulevard,89146,Las Vegas,NV,,,,restaurant
+,,,District One Kitchen & Bar,,districtonelv.com,https://www.districtonelv.com/,3400 South Jones Boulevard,89146,Las Vegas,NV,,,,restaurant
+,,,Q Bistro,,qbistrovegas.com,https://www.qbistrovegas.com/,3400 South Jones Boulevard,89146,Las Vegas,NV,,,,restaurant
+,,,Chubby Cattle,,chubbycattle.com,https://www.chubbycattle.com/chubby-cattle-las-vegas/,3400 South Jones Boulevard,89146,Las Vegas,NV,,,,restaurant
+,,,Xiang Wei Xuan,,xiangweixuanlasvegas.com,https://www.xiangweixuanlasvegas.com/,6000 West Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Tang Tang Tang,,tangtangtangvegas.com,https://www.tangtangtangvegas.com/,6000 West Spring Mountain Road,89146,Las Vegas,NV,,,,restaurant
+,,,Aqua Bar & Grill Las Vegas,,aquabarandgrilllv.com,https://www.aquabarandgrilllv.com,1401 South Las Vegas Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Kung Fu Thai & Chinese Restaurant,,kungfuplaza.com,http://www.kungfuplaza.com/;https://www.kungfuplaza.com/,3505 South Valley View Boulevard,89103,Las Vegas,NV,,,,restaurant
+,,,The Charleston Tavern,,thecharlestontavern.com,https://thecharlestontavern.com/,906 South 6th Street,89101,Las Vegas,NV,,,,bar
+,,,Tea Maison,,theteamaison.com,https://www.theteamaison.com,9770 South Maryland Parkway,89183,Las Vegas,NV,,,,cafe
+,,,Carmine's Pizza Kitchen,,carminespizzakitchen.com,https://carminespizzakitchen.com/,6565 South Fort Apache Road,89148,Las Vegas,NV,,,,restaurant
+,,,Vitos Tacos,,vitostacos.com,https://www.vitostacos.com/fort-apache,6565 South Fort Apache Road,89148,Las Vegas,NV,,,,fast_food
+,,,mcayo,,mcayo.com,http://www.mcayo.com,1741 East Charleston Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,Hanaramen,,hanaramenlv.com,https://www.hanaramenlv.com/,5715 South Eastern Avenue,89119,,NV,,,,restaurant
+,,,Four Kegs,,fourkegs.com,https://www.fourkegs.com/,276 North Jones Boulevard,89107,Las Vegas,NV,,,,bar
+,,,Xiao Long Dumplings,,xiaolongdumplings.com,https://www.xiaolongdumplings.com,6945 South Buffalo Drive,89113,,NV,,,,restaurant
+,,,Pāʻina Café,,painacafe.com,https://www.painacafe.com,6870 Spring Mountain Road,89146,Las Vegas,NV,,,,cafe
+,,,El Segundo Sol,,elsegundosol.com,https://www.elsegundosol.com/,,,Las Vegas,NV,,,,restaurant
+,,,Happy Camper Las Vegas,,happycamper.pizza,https://happycamper.pizza/las-vegas/,3200 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,restaurant
+,,,Frijoles & Frescas,,frijolesandfrescas.com,https://www.frijolesandfrescas.com,4811 South Rainbow Boulevard,89103,Las Vegas,NV,,,,restaurant
+,,,Beer Park,,beerpark.com,https://www.beerpark.com/,3655 South Las Vegas Boulevard,89109,Las Vegas,NV,,,,bar
+,,,Ocha Thai Cuisine,,ochacuisine.com,https://www.ochacuisine.com/,1201 South Las Vegas Boulevard,89104,Las Vegas,NV,,,,restaurant
+,,,eat.,,eatdowntownlv.com,eatdowntownlv.com,707 East Carson Avenue,89101-5528,Las Vegas,NV,,,,restaurant

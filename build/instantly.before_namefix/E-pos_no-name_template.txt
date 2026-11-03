@@ -1,0 +1,62 @@
+CAMPAIGN: E-pos_no-name  (298 leads)
+Paste each step into Instantly. Delays: step 2 +3 days, step 3 +4 days, step 4 +7 days.
+Steps 2-4: leave the subject EMPTY so they send as replies in the same thread.
+
+SUBJECT: your {{POS}} setup
+
+----- STEP 1 -----
+Hi there,
+
+You're running {{POS}} at {{Restaurant}}.
+
+Pye's kiosk takes walk-in orders at the counter, cash or card. You don't pay for the hardware. We do.
+
+{{Proof}}
+
+We have a limited number of free kiosks left. Worth ten minutes?
+
+Best,
+{{sendingAccountFirstName}}
+
+--
+Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
+Not for you? Reply and I'll stop.
+
+----- STEP 2 -----
+The cash part is the bit most kiosks skip. Card only, so anyone paying cash is back at the counter.
+
+Pye takes the notes and gives the change at the kiosk itself, and the sale lands in {{POS}} the same as any other. We cover the hardware cost.
+
+Want me to show how it sits alongside {{POS}}?
+
+Best,
+{{sendingAccountFirstName}}
+
+--
+Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
+Not for you? Reply and I'll stop.
+
+----- STEP 3 -----
+You don't replace {{POS}}. Pye runs on top of it, so your menu, reporting and back office stay where they are.
+
+It fits where you have room: wall, countertop or free standing, on a curved touchscreen you can colour to match the brand. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/
+
+Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil
+
+Best,
+{{sendingAccountFirstName}}
+
+--
+Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
+Not for you? Reply and I'll stop.
+
+----- STEP 4 -----
+I'll leave it here. If cash at the counter ever becomes the bottleneck, reply and I'll pick it back up.
+
+Best,
+{{sendingAccountFirstName}}
+
+--
+Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
+Not for you? Reply and I'll stop.
+

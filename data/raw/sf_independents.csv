@@ -1,0 +1,121 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine
+Sergio,Campos,,Cochinita,SERGIO ALBORNOZ CAMPOS,cochinitasf.com,https://cochinitasf.com/food-truck,523 Grand Ave Apt 2,94080,San Francisco,5,,,mexican
+Savor,Limited,,Savor,SAVOR FOODS LIMITED,savor.menu,https://savor.menu,1227 8th Ave,94122,San Francisco,4,,+1 415-702-6048,arab
+Bowld,Acai,,Bowl'd Acai,BOWLD ACAI,bowldacai.com,https://www.bowldacai.com/,510 Derby Ave,94601,San Francisco,4,,,smoothie;poke
+Steven,Weiss,,Mel's Drive In,STEVEN B WEISS,melsdrive-in.com,https://melsdrive-in.com/restaurant/mels-lombard-street/,833 Mission St O & N,94103,San Francisco,4,,+1-415-921-2867,diner
+Molly,Welton,,California Kahve,MOLLY WELTON,californiakahve.com,https://www.californiakahve.com/,1234 Great Hwy,94122,San Francisco,3,californiakahve@gmail.com,+1-415-254-5388,coffee_shop
+Houk,A,,All Good Pizza,HOUK KRISTIN A,allgoodpizza.com,https://www.allgoodpizza.com/,912 Newhall St,94124,San Francisco,3,,+1 415-933-9384,pizza
+Dontaye,Ball,,Gumbo Social,DONTAYE BALL,gumbosocial.com,https://gumbosocial.com,124 Kirkwood Ave,94124,San Francisco,3,,+1 415 822-1517,
+Sextant,Roasters,,Sextant Coffee Roasters,SEXTANT COFFEE ROASTERS,sextantcoffee.com,https://sextantcoffee.com/,1415 Folsom St,94103,San Francisco,3,,+1-415-355-1415,coffee_shop
+Herzallah,A,,Pork Store Cafe Valencia,HERZALLAH ARAFAT A,porkstorecafe.com,http://porkstorecafe.com,3128 16th St,94103,San Francisco,3,,,
+Tejeda,Paula,,Chile Lindo,TEJEDA PAULA,chilelindo.com,https://chilelindo.com/,2943 Se 16 St,94103,San Francisco,2,,,empanada;chilean
+Chow,S,,Marco Polo Italian Ice Cream Inc.,CHOW BING S,facebook.com,https://www.facebook.com/pages/Marco-Polo-Italian-Ice-Cream/111697748858718,3886 Noriega St,94122,San Francisco,2,,,ice_cream
+St,Center,,The Ramp,ST FRANCIS MARINE CENTER,rampsf.com,https://www.rampsf.com/,855 Terry A. Francois Blvd,94158,San Francisco,2,,+1-415-621-2876,
+Fourbarrel,Coffee,,The Mill,FOURBARREL COFFEE,themillsf.com,http://themillsf.com/,736 Divisadero St,94117,San Francisco,2,,,coffee_shop
+Euisung,Kim,,Izakaya Yoki,EUISUNG KIM,izakayayoki.com,https://izakayayoki.com/,900 Bush St,94109,San Francisco,2,,+1 415 9231141,japanese
+Dumpling,Corporation,,Dumpling Story,DUMPLING STORY CORPORATION,dumplingstoryvalencia.com,https://www.dumplingstoryvalencia.com,694 Valencia St,94110,San Francisco,2,,+1-415-757-0890,chinese
+Hot,Cookie,,Hot Cookie,HOT COOKIE,hotcookie.com,https://hotcookie.com/,407 Castro,94114,San Francisco,2,,+1 415-621-2350,cookie
+The,Mexican,,Aydea,THE WHITE MEXICAN,aydeasf.com,https://aydeasf.com,799 Bryant St,94107,San Francisco,2,,+1 4158759029,tatar;russian
+Raymundo,Luna,,Santeria,RAYMUNDO LUNA,santeria-sf.com,https://santeria-sf.com/,2251 Market St,94114,San Francisco,2,,+1 415-896-4496,mexican
+Souvenir,Corporation,,Souvenir Coffee,SOUVENIR COFFEE CORPORATION,souvenir-coffee.com,https://www.souvenir-coffee.com/,262 Divisadero St,94117,San Francisco,2,,,coffee_shop
+Heydi,Baltazar,,Restaurante Guatemalteco Ebenezer,HEYDI ELIZABETH GOMEZ BALTAZAR,restauranteguatemaltecoebenezerca.com,https://restauranteguatemaltecoebenezerca.com/,3263 Mission St,94110,San Francisco,2,,+1 415-915-6426,guatemalan
+Alexander,Hwang,,"Kiss My Seoul, LLC",ALEXANDER HWANG,kissmyseoul.com,https://www.kissmyseoul.com/,1080 Howard St,94103,San Francisco,2,order@kissmyseoul.com,+1 415 510 2734,burger;korean
+Azar,Khalaid,,5th Ave Deli Market,AZAR KHALAID,5thavesf.com,https://5thavesf.com,4 Embarcadero Ctr Bldg R41,94111,San Francisco,2,,+1 415-757-0950,
+Clarence,Mahabir,,Cafe La Tazita,CLARENCE MAHABIR,cafelatazita.com,https://cafelatazita.com/,470 Post St Bldg,94102,San Francisco,2,,+1 415-872-9067,coffee_shop;sandwich
+Appam,Corporation,,Apna Chulha,APPAM SF CORPORATION,apnachulhasf.com,https://www.apnachulhasf.com/,550 Valencia St,94110,San Francisco,2,,+1-415-400-4774,indian
+Bri,Incorporated,,Heist Inc,BRI PRODUCTION INCORPORATED,heistsf.com,https://www.heistsf.com/,1305 18th St,94107,San Francisco,2,,,breakfast;sandwich;burger
+Muela,P,,Picaro Cafe,MUELA LUIS P,picarocafe.com,https://picarocafe.com/,3120 16th St,94103,San Francisco,2,,,spanish;tapas
+Parker,H,,Mercury Cafe,PARKER NICHOLAS H,mercurycafe.net,https://www.mercurycafe.net/,201 Octavia St,94102,San Francisco,2,,,coffee_shop;sandwich
+Underdogs,Cantina,,Underdogs Cantina,UNDERDOGS CANTINA,underdogscantina.com,https://underdogscantina.com/,128 King St,94107,San Francisco,2,,+1-415-416-6873,tacos;bar_and_grill;mexican
+D'Amico,Michele,,Noeteca,D'AMICO MICHELE,noeteca.com,https://noeteca.com/,1551 Dolores St,94110,San Francisco,1,,+1-415-824-5524,
+Tamang,B,,Cuisine Of Nepal,TAMANG PREM B,cuisineofnepal.com,https://cuisineofnepal.com/,3486 B Mission St,94110,San Francisco,1,,+1 415 647 2222,nepalese
+Bella,Incorporated,,Marnee Thai Restaurant,BELLA AND BOONYA INCORPORATED,marneethaisf.com,https://www.marneethaisf.com/,1243 9th Ave,94122,San Francisco,1,,+1 415-731-9999,thai
+Yucateca,Corporation,,Poc-Chuc Restaurant,YUCATECA FOOD CORPORATION,poc-chuc.com,http://www.poc-chuc.com,2886 16th St,94103,San Francisco,1,,+1 415-558-1583,
+Alzagha,Almotasem,,Bean Bag Cafe,ALZAGHA ALMOTASEM,beanbag.cafe,https://beanbag.cafe/,601 Divisadero St,94117,San Francisco,1,,+1 415-563-3634,coffee_shop;american;mexican;juice
+Guerrero,J,,Martha & Bros Coffee Co,GUERRERO JAIME J,marthabros.com,https://www.marthabros.com/,1551 Church St,94131,San Francisco,1,,+1-415-641-4433,coffee_shop
+Gumshu,Howa,,Oishinbo Sushi,GUMSHU HOWA,oishinbosushi.menu11.com,https://oishinbosushi.menu11.com/,202 Clement St,94118,San Francisco,1,,,sushi
+Silverman,Etal,,The Nob Hill Company,SILVERMAN CHARLES ETAL,nobhillcafe.com,https://www.nobhillcafe.com/,1338 Larkin St,94109,San Francisco,1,,+1 415 7766500,italian
+Oscar,Guerra,,The Salad Place,OSCAR SAUL LOPEZ GUERRA,thesaladplace.weebly.com,https://thesaladplace.weebly.com/,400 London St,94112,San Francisco,1,,+1-415-333-4030,salad;sandwich
+Tsui,Lok,,Fish In The Box,TSUI KING LOK,fishinthebox-sf.com,https://www.fishinthebox-sf.com/,800 Masonic Ave,94117,San Francisco,1,,+1-415-563-2828,japanese;sushi;poke;donburi
+Tina,Haddad,,The House Of Hummus,TINA HADDAD,houseofhummusca.com,https://houseofhummusca.com/,5 Masonic Ave,94118,San Francisco,1,,+1-415-374-7803,mediterranean
+Fremi,Corporation,,Chouquet's,FREMI CORPORATION,chouquets.com,https://www.chouquets.com/,2500 Washington St,94115,San Francisco,1,,,french
+Kurita-Ditz,Ken,,The Little Spot Cafe,KURITA-DITZ KEN,littlespotcafe.com,https://littlespotcafe.com/,1199 S Van Ness Ave,94110,San Francisco,1,,,
+Zughaiyer,A,,Oasis Grill,ZUGHAIYER MOHAMMAD A,oasisgrill.com,https://oasisgrill.com/,91 Drumm St,94111,San Francisco,1,,+1 415 2404291,mediterranean;kebab
+Inu,Corporation,,Izakaya Sozai,INU CORPORATION,izakayasozai.com,https://www.izakayasozai.com/,1500 Irving St,94122,San Francisco,1,,+1 415-742-5122,japanese
+Hummus,Bodega,,Hummus Bodega,HUMMUS BODEGA,hummusbodega.com,https://hummusbodega.com,5549 Geary Blvd,94121,San Francisco,1,,,
+Aguilar,Francisco,,Francisco,AGUILAR JUAN FRANCISCO,cafefrancisco.com,http://www.cafefrancisco.com/,20 Dublin St,94112,San Francisco,1,cafe@cafefrancisco.com,+1-415-397-2602,sandwich
+Tony,Reyes,,Cybelle's Front Room,TONY DE LOS REYES,cybellesfrontroom.com,https://cybellesfrontroom.com,1385 9th Ave,94122,San Francisco,1,,+1 415-665-8088,regional;pizza
+Chicken,G'S,,Chicken G's,CHICKEN G'S,chickengs.com,https://chickengs.com/,346 Kearny St,94108,San Francisco,1,,,chicken
+Balboa,Ptrshp,,Balboa Cafe,BALBOA CAFE PTRSHP,balboacafesf.com,https://www.balboacafesf.com/,3199 Fillmore St,94123,San Francisco,1,,,
+Elshawa,R,,Sam's,ELSHAWA MARWA R,samsgrill-sf.com,https://samsgrill-sf.com/,618 Broadway St,94133,San Francisco,1,,+1 415-421-0594,seafood
+Amornrit,Sirirat,,Sri Thai Cuisine,AMORNRIT S CHITKLAEW SIRIRAT,srithaisf.com,https://www.srithaisf.com/,4621 Lincoln Way,94122,San Francisco,1,,+1-415-682-7700,thai
+Playa,Restaurant,,Playa Azul Restaurant,PLAYA AZUL RESTAURANT,playaazulsf.com,https://playaazulsf.com/,85 Woodland Ave,94901,San Francisco,1,,,mexican
+Ss,Corporation,,Bite,SS SF CORPORATION,bitesandwiches.com,https://www.bitesandwiches.com/,912 Sutter St,94109,San Francisco,1,contact@bitesandwiches.com,+1 415 5632483,sandwich
+Wu,Chaoyuan,,Golden Horse Restaurant,WU CHAOHUA WU CHAOYUAN,goldenhorsesfca.com,https://www.goldenhorsesfca.com/,1060 Hyde St,94109,San Francisco,1,,+1 415 4418889,chinese
+Mongol,Cafe,,Mongol Cafe,MONGOL CAFE,mongol.cafe,http://mongol.cafe/,842 Geary St,94109,San Francisco,1,,,mongolian
+Khalili,H,,Cafe Mystique,KHALILI SAMER H,cafe-mystique.com,http://www.cafe-mystique.com,464 Castro St,94114,San Francisco,1,,+1-415-865-9963,
+Ning,Huang,,By Me Boba Tea,NING HUANG,bymebobatea.com,https://www.bymebobatea.com/,22 Ross Aly,94108,San Francisco,1,,+1 415 7993850,bubble_tea
+Falafel,City,,Falafel City,FALAFEL CITY,fcorner.com,https://fcorner.com,425 Ellis St,94102,San Francisco,1,falafelcitysf@gmail.com,+1-415-655-3285,mediterranean
+Warren,Associates,,Big Lantern,WARREN LI ASSOCIATES,biglanternsf.com,https://www.biglanternsf.com/,3170 16th St,94103,San Francisco,1,,+1 415 8638100,chinese
+Sw,Corporation,,Joy's Place,SW JEON LIMITED CORPORATION,joysplacecafe.com,https://joysplacecafe.com/,611 Post St,94109,San Francisco,1,joysplacecafe@gmail.com,+1 415 8171391,coffee_shop
+Mangrove,Kitchen,,Mangrove Kitchen,MANGROVE KITCHEN,mangrovekitchensf.com,https://mangrovekitchensf.com/,312 Divisadero St,94117,San Francisco,1,,+1-415-552-6881,thai
+Gulistan,Yuksel,,Geary Kebab House,GULISTAN YUKSEL,gearykebabhouse.com,https://www.gearykebabhouse.com/,3809 Geary Blvd,94118,San Francisco,1,,+1 415 941 7285,kebab
+Echeverria,Angel,,Taqueria El Buen Sabor,ECHEVERRIA MIGUEL ANGEL,taqueriaelbuensabor.com,https://www.taqueriaelbuensabor.com,699 Valencia St,94110,San Francisco,1,,+1 415 552 8816,mexican
+Saru,Bar,,Saru Handroll Bar,SARU HANDROLL BAR,saruhandroll.com,https://saruhandroll.com/,2206 Polk St,94109,San Francisco,1,info@saruhandroll.com,+1-415-801-0348,sushi;japanese
+Uppal,Incorporated,,Star India Restaurant,UPPAL INCORPORATED,starindiasf.com,https://starindiasf.com/,3721 Geary Blvd,94118,San Francisco,1,,+1 415-668-4466,indian
+Jaber,Dahoud,,Primo Pizza,JABER JOSEPH DAHOUD,primopizzasf.com,https://www.primopizzasf.com/,1064 1064 Divisadero,94115,San Francisco,1,,+1 415-359-9300,pizza
+True,Oakland,,United Dumplings,TRUE NORTHERN OAKLAND,uniteddumplings.com,https://www.uniteddumplings.com/,2015 Chestnut St,94123,San Francisco,1,,+1 415-757-0008,chinese;dumpling
+Ibrahim,R,,Pizza Zone N Grill,IBRAHIM YUSUF R,pizzazonegrill.com,https://www.pizzazonegrill.com/,178 Valencia St,94103,San Francisco,1,,,pizza
+Nazzal,Omar,,Metro Caffe,NAZZAL OMAR,metrocaffe.com,https://metrocaffe.com/,247 Fillmore St,94117,San Francisco,1,eat@metrocaffe.com,+1 415 6219536,burger
+Kim,Sakpraneth,,Royal Ground Coffee,KIM SAKPRANETH,royalgroundcoffee.net,http://www.royalgroundcoffee.net/,5301 Geary Blvd,94121,San Francisco,1,,,cafe
+Clinton,Tan,,Noodle In A Haystack,CLINTON TAN,exploretock.com,https://www.exploretock.com/noodleinahaystack,4601 Geary Blvd,94118,San Francisco,1,,,noodle
+Awadalla,Ala,,Pizzelle Di North Beach,AWADALLA ALA,pizzelle314.com,https://www.pizzelle314.com/,314 Columbus Ave,94133,San Francisco,1,,+1-415-398-3555,pizza;italian
+Baiano,Sunset,,Baiano Pizzeria,BAIANO SUNSET,baianopizzeria.com,https://www.baianopizzeria.com/,1330 9th Ave,94122,San Francisco,1,,+1 415-621-1401,
+Jesse,Corporation,,North India Restaurant,JESSE SF CORPORATION,northindiasf.com,https://northindiasf.com/,123 2nd St,94105,San Francisco,1,,+1 415 348 1234,indian
+Delucca,John,,Tazaki Sushi,DELUCCA JOHN,tazakisushisf.com,https://tazakisushisf.com,3420 Judah St,94122,San Francisco,1,,,sushi
+Sasa,Restaurant,,Sasa Japanese Restaurant,SASA JAPANESE RESTAURANT,sasasf.com,https://www.sasasf.com/,22 Peace Plz Ste 530,94115,San Francisco,1,,+1 628 6006945,japanese
+Sanyou,Partners,,Mandarin House SF,SANYOU INVESTMENT PARTNERS,mandarinhouseca.com,https://www.mandarinhouseca.com/,3452 Mission St,94110,San Francisco,1,,+1-415-282-6898,chinese
+Win,Garden,,Win Garden,WIN GARDEN,wingardensanfrancisco.com,https://www.wingardensanfrancisco.com/,2794 Diamond St,94131,San Francisco,1,,,chinese
+Papartassee,Corporation,,Vanida Thai Kitchen,PAPARTASSEE CORPORATION,vanidataraval.com,http://www.vanidataraval.com/,3050 Taraval St,94116,San Francisco,1,vthaikitchen@gmail.com,+1-415-564-6766,thai
+Shureih,I,,Phillies,SHUREIH MARWAN I,philliessf.square.site,https://philliessf.square.site/,932 Geneva Ave,94112,San Francisco,1,philliessf@gmail.com,+1-415-334-9606,burger;cheesesteaks;hoagies
+Elsakar,Ahmed,,Bursa,ELSAKAR AHMED,bursasf.com,https://bursasf.com/,60 West Portal Ave,94127,San Francisco,1,,,mediterranean
+Dilsa,Lugo,,Los Cilantros,DILSA LUGO,loscilantrossf.com,http://loscilantrossf.com/,101 Hyde St,94102,San Francisco,1,dilsalugo@loscilantrossf.com,,mexican
+April,Restaurant,,Kio Ramen,APRIL CALF CAFE RESTAURANT,kioramen.com,https://www.kioramen.com,3528 Balboa St,94121,San Francisco,1,,,japanese
+Twisted,Cafe,,Twisted St. Cafe,TWISTED ST. CAFE,twistedstcafe.com,https://www.twistedstcafe.com,2322 Lombard St,94129,San Francisco,1,info@twistedstcafe.com,+1-415-579-5950,
+Swanco,Partnership,,Swan Oyster Depot,SWANCO PARTNERSHIP,swanoysterdepot.net,https://swanoysterdepot.net/,1517 Polk St,94109,San Francisco,1,,,
+Susana,Solis,,Estela's Fresh Sandwiches,SUSANA ALONDRA LEPE SOLIS,orderestelasfreshsandwiches.com,http://orderestelasfreshsandwiches.com,250 Fillmore St,94117,San Francisco,1,,+1-415-553-6068,sandwich
+Rashid,I,,Napoli Pizza,RASHID BADIY I,napolipizzaofsf.com,https://www.napolipizzaofsf.com/,1045 Polk St,94109,San Francisco,1,,+1-415-578-5286,italian
+Leesunhee,Corporation,,Nara Sushi,LEESUNHEE NARA CORPORATION,sfnarasushi.com,https://www.sfnarasushi.com/,1515 Polk St,94109,San Francisco,1,,+1-415-567-1515,
+Kathleen,Kaewprasert,,Thai Curry Restaurant & Bar,KATHLEEN KAEWPRASERT,thaicurrysf.com,https://www.thaicurrysf.com/,96 Mcallister St,94102,San Francisco,1,,+1 415-874-9929,thai
+Maria,Cardenas,,Andina,MARIA LOZANO CARDENAS,andinasf.square.site,https://andinasf.square.site/,2948 Folsom St,94110,San Francisco,1,,,sandwich;venezuelan
+Xu,Xi,,Wang Wah Restaurant,XU BING XI,wangwahsf.com,https://www.wangwahsf.com/,1612 Ocean Ave,94112,San Francisco,1,,+1-415-585-4953,chinese;asian;seafood
+Sun,Internationalllc,,Kusakabe,SUN GATHERING INTERNATIONALLLC,kusakabe-sf.com,https://kusakabe-sf.com/,584 Washington St,94111,San Francisco,1,,,sushi
+Hua,Chi,,Hard Knox Cafe,HUA TONY CHI,hardknoxcafe.com,https://www.hardknoxcafe.com/,475 6th St #K15,94103,San Francisco,1,,+1 415-752-3770,american;southern
+American,Corporation,,Tower Burger,AMERICAN YUE FAMILY CORPORATION,towerburgersf.com,http://www.towerburgersf.com/,729 Portola Dr,94127,San Francisco,1,,+1-415-504-6340,burger
+Julie,Huang,,Big Fish House,JULIE GUO HUANG,39miles.com,https://www.39miles.com/p/00338241,2109 Clement St,94121,San Francisco,1,,,japanese
+Shatara,Elias,,Another Cafe,SHATARA ELIAS,anothercafesf.com,https://www.anothercafesf.com/,1191 Pine St,94109,San Francisco,1,info@anothercafesf.com,+1 415 8575770,coffee_shop
+Kjv,Hospitality,,Inovino,KJV HOSPITALITY,inovinosanfrancisco.com,https://www.inovinosanfrancisco.com,108 Carl B,94117,San Francisco,1,,+1 415-681-3770,italian
+Benjamin,Sapone,,Flying Pig Bistro,BENJAMIN SAPONE,flyingpigbistropub.com,https://flyingpigbistropub.com/,433 S Van Ness Ave,94103,San Francisco,1,TheFlyingPigBistro@gmail.com,+1-415-934-1234,sandwich
+Lands,Hospitality,,Dalida,LANDS HOSPITALITY,dalidasf.com,https://www.dalidasf.com/,101 Montgomery St Ste 100,94129,San Francisco,1,,,
+Downonthebayou,Productions,,Scopo Divino,DOWNONTHEBAYOU PRODUCTIONS,scopodivino.com,https://www.scopodivino.com/,2800 California St Unit 101,94115,San Francisco,1,,+1-415-928-3728,
+Xan,Devoss,,Fox And Lion Bread Co,XAN DEVOSS,foxandlionbread.com,https://www.foxandlionbread.com/,3352 18th St,94110,San Francisco,1,info@foxandlionbread.com,+1 415 872 9789,
+Telescope,Coffee,,Telescope Coffee,TELESCOPE COFFEE,telescopecoffee.com,https://www.telescopecoffee.com/,345 6th St,94103,San Francisco,1,telescopecoffee@gmail.com,,coffee_shop;pastry
+Circolo,Taverna,,Villa Taverna,CIRCOLO LA TAVERNA,villataverna.org,https://villataverna.org/,27 Hotaling Pl,94111,San Francisco,1,,,italian
+Lai,Billy,,Hang Ah Tea Room,LAI BILLY,hangahtearoom.com,https://hangahtearoom.com/,1 Pagoda Pl,94108,San Francisco,1,,+1-415-982-5686,chinese;dim_sum;cantonese
+Old,Cafe,,Old Skool Cafe,OLD SKOOL CAFE,oldskoolcafe.org,https://www.oldskoolcafe.org/,1429 Mendell St,94124,San Francisco,1,,,american
+Alhakim,S,,Milan Pizza,ALHAKIM HUSNI S,milanpizzasf.com,http://milanpizzasf.com/,606 Geary St,94102,San Francisco,1,,+1 415 6741011,pizza
+Kim,Tsang,,Teazzert Pho You,KIM TSANG,enjoyteazzert.com,https://enjoyteazzert.com/,880 Geneva Ave,94112,San Francisco,1,,+1-415-508-9306,vietnamese
+Mesopotamia,Kitchen,,Mesopotamia Kitchen,MESOPOTAMIA KITCHEN,ordermesopotamiakitchen.com,https://www.ordermesopotamiakitchen.com/,3915 24th St Bldg,94114,San Francisco,1,,+1 415-923-8545,mediterranean
+Dumpling,Sf,,Dumpling House,DUMPLING HOUSE SF,dumplinghouse.us,http://www.dumplinghouse.us,335 Noe St,94114,San Francisco,1,,+1 415-829-2789,chinese
+Valdes,Isabel,,El Salvador Restaurant,VALDES ELSA ISABEL,elsalvadorestaurant.com,https://elsalvadorestaurant.com/menu/,2278 Mission St,94110,San Francisco,1,,,salvadoran
+Bassam,Yousef,,Sam's Panini,BASSAM A YOUSEF,samspanini.com,https://samspanini.com/,519 Columbus Ave,94133,San Francisco,1,,,sandwich;mediterranean
+Kim,Kyung,,Garden House Cafe,KIM IN KYUNG,foodeist.com,https://foodeist.com/place/garden-house-cafe,3117 Clement St,94121,San Francisco,1,,+1-415-668-1640,
+Sirina,Pornphannukun,,Ping & Yang,SIRINA PORNPHANNUKUN,pingyangthaigrilldessert.com,https://www.pingyangthaigrilldessert.com/,955 Larkin St,94109,San Francisco,1,,+1 415 7926899,thai
+Liu,Corporation,,Dumpling Home,LIU SHEN CORPORATION,dumplinghome.com,https://www.dumplinghome.com/,298 Gough St,94102,San Francisco,1,,+1 415 5031666,chinese;dumpling
+Josue,Lara,,Citrus Club The,JOSUE DE LEON LARA,citrusclubsf.com,http://www.citrusclubsf.com/index.html,1790 Haight St,94117,San Francisco,1,,+1 415-387-6366,asian;noodle
+Amber,Corporation,,Amber India Restaurant,AMBER INDIA CORPORATION,amber-india.com,https://www.amber-india.com/Indian-Restaurant-San-Francisco/,25 Yerba Buena Ln,94103,San Francisco,1,,,indian
+Roadside,Iii,,Hi-Way,ROADSIDE BBQ III,hi-wayburger.com,https://www.hi-wayburger.com/,3853 24th St,94114,San Francisco,1,,+1-415-641-6000,burger;fries;american
+Kyi,Aung,,Deja Vu Pizza & Pasta,KYI AUNG,dejavupizzaandpasta.com,https://dejavupizzaandpasta.com/,3227 16th St,94103,San Francisco,1,,,pizza;pasta
+Almuhtadi,Mohamed,,Diamond Cafe LLC,ALMUHTADI MOHAMED,diamondbeans.com,https://www.diamondbeans.com/,751 Diamond St,94114,San Francisco,1,,+1-628-226-9139,coffee_shop
+Hafeez,Zafar,,Masala Dosa,HAFEEZ ZAFAR,masaladosasf.com,https://masaladosasf.com/,1375 Ninth Ave,94122,San Francisco,1,,,indian
+Hoa,Nguyen,,Jijime,HOA NGUYEN,jijime.com,https://www.jijime.com/,5524 Geary Blvd,94121,San Francisco,1,,+1 415 2215353,korean

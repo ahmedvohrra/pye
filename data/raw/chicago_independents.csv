@@ -1,0 +1,1078 @@
+first_name,last_name,title,dba,company_name,domain,website,address,zip,city,unit_count,email,phone,cuisine
+Michael,Klong,MEMBER,River Roux,"Infuse Hospitality, LLC",riverrouxbistro.com,https://riverrouxbistro.com,110 N WACKER DR LL,60606,Chicago,14,,,
+John,Addis,OTHER,FOXTROT MARKET,FURTHER POINT ACQUISITIONS LLC,foxtrotco.com,https://www.foxtrotco.com/locations,935 W WEBSTER AVE  UNIT A,60614,Chicago,9,,,coffee_shop
+Eduardo,Fleury,MANAGER,DEEP PURPL,PEGABLO LLC,deeppurplchicago.com,https://deeppurplchicago.com/,162 N ELIZABETH ST GROUND FLOOR,60607,Chicago,8,,,juice
+Dimitra,Zervas,VICE PRESIDENT,THE GREAT AMERICAN BAGEL,"EFIE'S CANTEEN, INC.",greatamericanbagel.com,https://www.greatamericanbagel.com/,11601 W TOUHY AVE  ROTUNDA,60666,Chicago,7,,+1-312-763-3970,american
+Lincoln,Fowler,SECRETARY,COLECTIVO COFFEE,"COLECTIVO COFFEE ROASTERS, INC.",colectivocoffee.com,https://colectivocoffee.com/cafes/lincoln-park-cafe/,1831 W LAWRENCE AVE 1 & MEZZANINE,60640,Chicago,6,,+1-773-687-8078,
+Yi Mei,Wan,MANAGING MEMBER,TE'AMO BOBA BAR,"TE'AMO, LLC",teamobobabar.com,https://www.teamobobabar.com/,36 S MICHIGAN AVE 1ST,60603,Chicago,6,,+1-773-947-6547,
+Ana,Vila,OTHER,THE DEARBORN,"CHICAGO HOSPITALITY PARTNERS, LLC",thedearborntavern.com,https://www.thedearborntavern.com/,11601 W TOUHY AVE TERM 5 575,60666,Chicago,5,,+1-312-384-1242,american
+Kim,Rector,TREASURER,LA COLOMBE,LCT OPCO LLC,lacolombe.com,https://www.lacolombe.com/,1552 N DAMEN AVE 1ST,60622,Chicago,5,,+1-773-942-7090,coffee_shop
+Andrew,Pillman,MANAGER,Willow Cafe and Bistro,NEIGHBORHOOD TAPROOMS LLC - SERIES LLC,willowcafeandbistro.com,https://willowcafeandbistro.com/,4729 N LINCOLN AVE 1ST,60625,Chicago,5,,+1-773-754-0341,american;coffee_shop;dessert
+Ngan,Dao,SECRETARY,LOTUS BANH MI,"DK LOTUS, INC.",lotusbanhmi.com,https://www.lotusbanhmi.com/,222 W MERCHANDISE MART PLZ 2ND FC-3,60654,Chicago,4,,+1-312-733-7595,vietnamese
+Thomas,Tunney,PRESIDENT,ANN SATHER RESTAURANT,"THOMAS M. TUNNEY ENTERPRISE, LTD.",annsather.com,http://annsather.com/,1819 W DIVISION ST 1 300,60622,Chicago,4,,+1-773-305-0024,
+Timothy,Taylor,MANAGING MEMBER,PEDESTRIAN COFFEE,PEDESTRIAN COFFEE LLC,drinkpedestrianstore.com,https://www.drinkpedestrianstore.com/s/order?location=11ee20f495eac362a1743cecef6db0ec,939 W BELMONT AVE 1ST,60657,Chicago,4,,+12245449648,coffee_shop
+Gregory,Majewski,MANAGING MEMBER,BUDLONG HOT CHICKEN,THE BUDLONG FRANCHISE LLC,thebudlong.com,https://www.thebudlong.com/,1008 W ARMITAGE AVE,60614,Chicago,4,,+1-773-270-9005,chicken
+Jeffrey,Poersch,SECRETARY,THE DEARBORN,"HOST AIR ORD FB, LLC",thedearborntavern.com,https://www.thedearborntavern.com/,11601 W TOUHY AVE  575,60666,Chicago,4,,+1-312-384-1242,american
+Brianna,Banks,PRESIDENT,WAKE-N-BAKERY,"WAKENBAKERY, INC.",wakenbakery.net,https://wakenbakery.net/locations/chicago-wicker-park/,38 E ONTARIO ST,60611,Chicago,4,,+1-312-363-3005,coffee_shop
+Juan,Ramirez,MANAGER,PENELOPE'S VEGAN TAQUERIA,VEGAN STREET FOOD CHICAGO LLC,penelopesvegantaqueria.com,https://penelopesvegantaqueria.com/pilsen-18th-st,230 W CHICAGO AVE 1ST,60654,Chicago,4,,+1-872-342-3851,mexican
+Angel,Mcdonald,PRESIDENT,JORDYN'S SOUL CAFE INC.,JORDYN'S SOUL CAFE INC.,jordynssoulcafe.com,https://jordynssoulcafe.com/,1160 W GRAND AVE 1ST,60642,Chicago,3,,+1-312-285-2737,southern
+Kristen,Harper,MANAGING MEMBER,CLEO'S SOUTHERN CUISINE,"K.A.H. LEGACY ENTERPRISES, LLC",cleossoutherncuisine.com,http://www.cleossoutherncuisine.com/,190 N WELLS ST 1ST,60606,Chicago,3,,+1-773-575-7120,southern
+Robert,Kistler,SECRETARY,SEOULSPICE,"SEOULSPICE, INC",seoulspice.com,https://seoulspice.com/,20 N MICHIGAN AVE  100,60602,Chicago,3,,,korean
+Michelle,Martinez,MANAGING MEMBER,HERO COFFEE BAR,HERO COFFEE VENTURES LLC,herocoffeebars.com,https://www.herocoffeebars.com/,439 S DEARBORN ST 1ST,60605,Chicago,3,,+1-773-661-1254,
+Mary,Diaz,MANAGING MEMBER,First Slice Pie Cafe,"PIE CAFE, LLC",firstslice.org,https://firstslice.org,1969 W MONTROSE AVE 1ST,60613,Chicago,3,info@firstslice.org,+1-773-275-4297,
+Tariq,Farid,MANAGING MEMBER,ROTI,"ROTI RESTAURANT GROUP, LLC",roti.com,https://roti.com/location/chicago-hyde-park/,310 W ADAMS ST 1ST FLOOR,60606,Chicago,3,,+1-773-906-5582,middle_eastern;mediterranean
+Anthony,Parente,PRESIDENT,PIZZA NOVA  INC,PIZZA NOVA INC,lapizzanova.com,https://www.lapizzanova.com/,1842 W 18TH ST,60608,Chicago,3,,+1 312 666-3500,pizza
+Tariq,Farid,MANAGING MEMBER,ROTI,"ROTI RESTAURANT GROUP, LLC",roti.com,https://roti.com/location/chicago-hyde-park/,1000 W NORTH AVE 1ST FLOOR SUITE C,60642,Chicago,3,,+1-773-906-5582,middle_eastern;mediterranean
+Francesca,Barraco,SHAREHOLDER,BARRACO'S PIZZA,"BARRACO'S PIZZA, INC.",barracos.com,https://www.barracos.com/,3043-3047 W 111TH ST 1ST,60655,Chicago,3,,,pizza
+Tracy,Powell,SECRETARY,MOMENTUM COFFEE,MOMENTUM COFFEE HOLDINGS INC.,momentumcoffee.org,https://momentumcoffee.org/,1900 S STATE ST 1ST,60616,Chicago,3,,+1 312-285-2808,coffee_shop
+Alexandra,Evangelou,MEMBER,ELEVATE COFFEE,ELEVATE COFFEE LLC,elevatecoffee.us,https://elevatecoffee.us/,3344 N HALSTED ST  1N,60657,Chicago,2,,,
+Kamala,Ghimire,SECRETARY,NEPAL HOUSE,"ANNAPURNA, INC.",thenepalhouse.net,https://www.thenepalhouse.net/,1301 S MICHIGAN AVE 1ST,60605,Chicago,2,Nepalhousedevonave@gmail.com,+1 773 681 0200,indian
+Lawrence,Swibel,OTHER,The Oakville Grill & Cellar,GREEN STREET KITCHEN LLC,theoakville.com,https://www.theoakville.com/,163 N GREEN ST 1-2,60607,Chicago,2,,,american
+Kamontip,Keawmookdar,PRESIDENT,C'EST BIEN THAI,RAPSUP INC.,cestbienthaichicago.com,https://www.cestbienthaichicago.com,3900 N LINCOLN AVE 1ST,60613,Chicago,2,,+1-773-327-8818,thai
+Jale,Erkoca,MEMBER,Maison Parisienne,"DOUGH DOUGH, LLC",maison-parisienne.com,https://www.maison-parisienne.com/,2562-2564 N CLARK ST,60614,Chicago,2,,+1-773-904-0777,
+Michael,Buonavolanto,MANAGING MEMBER,RAINBOW CONE LLC,RAINBOW CONE LLC,rainbowcone.com,https://www.rainbowcone.com/,9233 S WESTERN AVE,60620,Chicago,2,,,ice_cream
+Paul,Kahan,SECRETARY,BIG STAR,PONTIAC PRODUCE COMPANY,bigstarchicago.com,https://www.bigstarchicago.com/,1531 N DAMEN AVE 1,60622,Chicago,2,,+1-773-235-4039,mexican
+Xian Liang,Mo,SECRETARY,STRINGS RAMEN,"STRINGS & MOS RAMEN, INC.",stringsramenhydepark.com,https://www.stringsramenhydepark.com/,919 W BELMONT AVE 1ST,60657,Chicago,2,,+1-773-633-2797,asian;japanese
+Margaret,Glazer,MANAGER,BRIGHTWOK KITCHEN,MEGALEGALAMB LLC,brightwok.com,https://brightwok.com,21 E ADAMS ST STOREF,60603,Chicago,2,,+1-312-366-2999,asian
+Joseph,Scroggs,MANAGING MEMBER,Roost Biscuit Co.,ROOST 494 LLC,roostbiscuitco.com,https://roostbiscuitco.com,455 N MILWAUKEE AVE 1 N/A,60654,Chicago,2,,,
+Eleazar,Delgado,SECRETARY,L CAFECITO JUMPING BEAN,"CAFE JUMPING BEAN, INC.",cafejumpingbean.wordpress.com,https://cafejumpingbean.wordpress.com/menu-2/,2010 S DAMEN AVE 1ST,60608,Chicago,2,,+1-312-366-2930,
+Tyris,Bell,SECRETARY,BELL HEIRS BBQ,BELL HEIRS BBQ INC.,frenchmarketchicago.com,https://frenchmarketchicago.com/vendor/bell-heirs-bbq/,131 N CLINTON ST 1ST 16,60661,Chicago,2,,,barbecue
+Carlos,Pascual,MANAGER,BIG BOWL,AREAS RHHG ORD JV LLC,bigbowl.com,https://bigbowl.com/,11601 W TOUHY AVE,60666,Chicago,2,,+1-312-951-1888,asian
+Mary,Tobias,MEMBER,MIMI'S ON LINCOLN,LINCOLN CAFE AND MARKET LLC,mimisonlincoln.com,https://mimisonlincoln.com/,3801 N LINCOLN AVE,60613,Chicago,2,,,coffee_shop;sandwich
+Shawn,Rogers,MANAGING MEMBER,COWABUNGA PIZZA PIES LLC,COWABUNGA PIZZA PIES LLC,cowabungapizzapies.com,https://cowabungapizzapies.com/,1117 W 31ST ST 1ST 1F,60608,Chicago,2,,+1-773-234-4819,pizza
+Ratchapol,Treedamrongrit,SECRETARY,Green Tea Japanese Restaurant,"LADA SUSHI, INC.",greentea-chicago.com,https://greentea-chicago.com/,2336 N CLARK ST,60614,Chicago,2,,+1773 883 8812,japanese
+Albino,Rendon,SECRETARY,D'NUEZ,D'NUEZ CORPORATION,dnuez.com,https://www.dnuez.com,4125 S ARCHER AVE 1ST,60632,Chicago,2,,+1-773-475-6245,mexican
+Jeff,Drake,MANAGING MEMBER,PROTEIN BAR & KITCHEN,"PB HOSPITAL , LLC",theproteinbar.com,https://www.theproteinbar.com/,250 E SUPERIOR ST LOBBY,60611,Chicago,2,,+1-312-527-0450,american
+Frank,Duncan,MEMBER,KATHERINE ANNE CONFECTIONS,"KATHERINE ANNE CONFECTIONS, LLC",katherine-anne.com,https://www.katherine-anne.com/,2745 W ARMITAGE AVE,60647,Chicago,2,,+1-773-245-1630,
+Emmanuel,Nony,MEMBER,SEPIA,F SQUARE RESTAURANT LLC,sepiachicago.com,https://www.sepiachicago.com/,135 N JEFFERSON ST,60661,Chicago,2,,+1-312-441-1920,american
+Greg,Schulson,MEMBER,BURRITO BEACH,BURRITO BEACH L. L. C.,burritobeach.com,https://www.burritobeach.com/location/burrito-beach-lincoln-park/,500 W MADISON ST,60661,Chicago,2,,+1 312 846 6460,mexican
+Mary,Aregoni,MEMBER,SAIGON SISTERS,SAIGON SISTERS LLC,saigonsisters.com,https://www.saigonsisters.com/,567 W LAKE ST 1ST A,60661,Chicago,2,,+1-312-496-0090,vietnamese;asian
+Donald,Gianfrancisco,PRESIDENT,AVEC,"TERROIR RESTAURANT, INC.",avecrestaurant.com,https://www.avecrestaurant.com/,615 W RANDOLPH ST LL-3RD FL,60661,Chicago,2,,+1-312-377-2002,mediterranean
+Ratchapol,Treedamrongrit,PRESIDENT,TUK TUK THAI ISAN STREET FOOD,MPH999 INC.,tuktukthai-isan.com,https://www.tuktukthai-isan.com/,2852 N CLARK ST,60657,Chicago,2,,+1-773-770-3698,thai
+Richard,Melman,OTHER,PIZZERIA PORTOFINO,321 RESTAURANT LLC,pizzeriaportofino.com,https://www.pizzeriaportofino.com,317 N CLARK ST LL2,60654,Chicago,2,,+1-312-900-9018,italian;pizza
+Michelle,Feuer,SECRETARY,TWEET,"BIG CHICKS, INC.",tweet.biz,http://tweet.biz/,5020 N SHERIDAN RD,60640,Chicago,2,,+1-773-728-5576,
+Vicente,Ferrer,MANAGING MEMBER,LEON'S BBQ,FERRER BROTHERS LLC,theoriginalleonsbbq.com,https://www.theoriginalleonsbbq.com/,4550 S ARCHER AVE 1,60632,Chicago,2,,,barbecue
+Isaac,Bloom,MANAGING MEMBER,BACKLOT COFFEE,BC IRVING PARK LLC,backlotcoffee.com,https://backlotcoffee.com/,2424 W MONTROSE AVE,60618,Chicago,2,,+1-773-657-3797,coffee_shop
+Huoxin,Lin,SHAREHOLDER,HANABUSA CAFE,WINDDOT CORPORATION,hanabusacafechicago.com,https://www.hanabusacafechicago.com,29 E MADISON ST G 180,60602,Chicago,2,,+1 312-584-0455,
+Adam,Mizrachi,MANAGING MEMBER,SLIGHTLY TOASTED,"540 WEST MADISON HOSPITALITY GROUP, LLC",slightlytoasted.com,https://slightlytoasted.com/,540 W MADISON ST 1 140,60661,Chicago,2,,+1-312-967-2830,pub;sandwich;american
+Jared,Cohen,MANAGING MEMBER,PROTEIN BAR & KITCHEN,"PBK DCGG BTE, LLC",theproteinbar.com,https://www.theproteinbar.com/,10000 W OHARE ST O'HARE AIRPORT T5 GATE M24,60666,Chicago,2,,+1-312-527-0450,american
+Nicholas,Novotny,MANAGING MEMBER,PRINTER'S ROW COFFEE COMPANY,PRINTER'S ROW COFFEE COMPANY LLC,printersrowcoffeeco.com,https://www.printersrowcoffeeco.com/,1400 N KINGSBURY ST 1,60642,Chicago,2,,+1-773-666-5394,
+Jorge,Ferreyra-Varela,MANAGING MEMBER,THIMI'S EMPANADAS,"THIMI'S EMPANADAS, LLC",frenchmarketchicago.com,https://frenchmarketchicago.com/vendor/thimis-empanadas/,1247 S WESTERN AVE,60608,Chicago,2,,,empanada
+Vincent,Colombet,MANAGING MEMBER,Retro Pizza,"RETRO RESTAURANT GROUP, LLC",frenchmarketchicago.com,https://frenchmarketchicago.com/vendor/retro-pizza/,3600 N WESTERN AVE,60618,Chicago,2,,,pizza
+Bridgette,Flagg,PRESIDENT,Soule To Soule Chicago,SOULE' CHICAGO CORP.,souletosoule.com,https://www.souletosoule.com/,1931 W CHICAGO AVE 1ST,60622,Chicago,2,,+1-312-526-3825,southern
+Richard,Melman,MANAGER,SUSHI-SAN,SUSHI-SAN RIVER NORTH LLC,sushisanrestaurant.com,http://sushisanrestaurant.com/,233 S WACKER DR LL L1-119D,60606,Chicago,2,,+1-312-828-0575,sushi;japanese
+Gregory,Mohr,MEMBER,WEST TOWN BAKERY,FIFTY190 LASALLE LLC,westtownbakery.com,https://www.westtownbakery.com/lakeview,190 S LASALLE ST 1 LOBBY,60603,Chicago,2,,+1-773-269-5415,
+Charmaine,Rickette,MANAGING MEMBER,UNCLE REMUS,UNCLE REMUS SFC 1 LLC,uncleremususa.com,https://uncleremususa.com/,5611 W MADISON ST,60644,Chicago,2,,,chicken
+Frederick,Latsko,MANAGING MEMBER,BLUE DOOR FARM STAND,"BLUE DOOR FARM ARMITAGE, LLC",bluedoorfarmstand.com,https://bluedoorfarmstand.com/,2010 N HALSTED ST 1ST & 2ND,60614,Chicago,2,,+1-312- 265-0259,
+Jeff,Drake,MANAGING MEMBER,Protein Bar & Kitchen,"PB RESTAURANTS, LLC",theproteinbar.com,https://www.theproteinbar.com/,37 S LA SALLE ST 1ST,60603,Chicago,2,,+1-312-527-0450,american
+Sarah,Weitz,MANAGING MEMBER,THE FAT SHALLOT,SMASHED RADISH LLC,thefatshallot.com,https://thefatshallot.com/,222 W MERCHANDISE MART PLZ 2 FC7,60654,Chicago,2,,+1-773-893-0826,
+Richard,Bayless,PRESIDENT,XOCO,"FRONTERA GRILL, INC.",rickbayless.com,https://www.rickbayless.com/restaurants/xoco/,65 W ILLINOIS ST 1ST,60654,Chicago,2,,+1-312-661-1434,mexican
+Catherine,Waldek,SHAREHOLDER,Ceres Cafe,AXION CORPORATION,cerescafechicago.com,https://www.cerescafechicago.com/,141 W JACKSON BLVD 1 A105,60604,Chicago,2,,,american
+Tanya,Reeves-Richardson,MANAGING MEMBER,BATTER & BERRIES LLC,BATTER & BERRIES LLC,batterandberries.com,https://batterandberries.com/,2748 N LINCOLN AVE 1ST,60614,Chicago,2,,,brunch
+Eugene,Wilson,MANAGING MEMBER,Gallery Cafe,WILSON BROTHERS LLC,gallerycafechicago.com,https://www.gallerycafechicago.com/,734 N MILWAUKEE AVE GROUND,60642,Chicago,2,gallerycafechi@gmail.com,+1 773-252-8228,
+Aco,Lazarevski,PRESIDENT,Express Grill Inc.,"EXPRESS GRILL, INC.",yelp.com,https://www.yelp.com/biz/express-grill-chicago,1730 S HALSTED ST 1,60608,Chicago,2,,,burger;hot_dog
+Jeffrey,Greenfield,MANAGING MEMBER,Redhot Ranch,35TH STREET REDHOTS LLC,redhotranchchicago.com,https://redhotranchchicago.com/,2449 W ARMITAGE AVE,60647,Chicago,2,,,hot_dog;burger
+Andres,Reyes,PRESIDENT,"BIRRIERIA OCOTLAN, INC.","BIRRIERIA OCOTLAN, INC.",birrieriaocotlan.com,https://birrieriaocotlan.com/,4007 E 106TH ST,60617,Chicago,2,,+1-773-374-0384,mexican
+James,Brooks,CEO,GREEN TOMATO CAFE,LAWNDALE CHRISTIAN HEALTH CENTER,greentomatocafe.org,https://www.greentomatocafe.org/,3750 W OGDEN AVE 1ST,60623,Chicago,2,,+1-872-588-3380,
+Douglas,Dunlay,MANAGING MEMBER,CROSBY'S KITCHEN,"SOUTHPORT GRILL, LLC",crosbyschicago.com,https://crosbyschicago.com/,3455-3457 N SOUTHPORT AVE 1ST,60657,Chicago,2,,+1-773-883-2525,american
+Lawrence,Cerf,SECRETARY,RIVERS,THE GRANDMA GEBHARD COMPANY,riversrestaurant.com,https://www.riversrestaurant.com/,30 S WACKER DR 1ST,60606,Chicago,1,,+1-312-559-1515,
+Stephen,Gillanders,MANAGER,VALHALLA,FLORINIA D LLC,valhallachicago.com,http://valhallachicago.com,2020 W DIVISION ST 1ST,60622,Chicago,1,hello@valhallachicago.com,+1-708-222-7971,fine_dining
+Jason,Chan,MANAGING MEMBER,Gavroche,"Maison Elan, LLC",gavrochechi.com,https://www.gavrochechi.com/,1529 N WELLS ST 1,60610,Chicago,1,,+1 312-898-8925,french
+Nicole,Fryison,SOLE PROPRIETOR,Doughboy's Chicago,NICOLE FRYISON,doughboyschicago.com,https://www.doughboyschicago.com/contact,352 E 71ST ST,60619,Chicago,1,,+1-773-571-9426,
+Edward,Stone,MANAGER,GODDESS AND THE BAKER,"GODDESS AND THE BAKER WACKER, LLC",goddessandthebaker.com,https://www.goddessandthebaker.com/,121 W WACKER DR,60601,Chicago,1,,+1-312-877-5176,
+Sandy,Chen,MANAGING MEMBER,LE SUD,2301 ROSCOE HOSPITALITY LLC,lesudchicago.com,https://lesudchicago.com/,2301 W ROSCOE ST 1-2,60618,Chicago,1,,+1-773-857-1985,
+Uriah,Hose,PRESIDENT,ARTURO EXPRESS,ARTURO COFFEE INC,arturoexpress.com,https://arturoexpress.com/,130 S CANAL ST,60606,Chicago,1,,+1-312-474-9289,italian
+Steven,Andres,OTHER,SEOUL TACO,SEOUL TACO WICKER PARK LLC,seoultaco.com,https://www.seoultaco.com/,1422 N MILWAUKEE AVE,60622,Chicago,1,,+1-312-265-1607,korean;mexican
+Jesus,Sandoval,PRESIDENT,EL PESCADOR RESTAURANT,EL PESCADOR INC.,elpescadorrestaurant.negocio.site,https://elpescadorrestaurant.negocio.site/,4056 S WESTERN AVE 1,60609,Chicago,1,,+17735238777,mexican
+Omar,Dweydari,PRESIDENT,FALAFEL KEBAB,1133 GRANVILLE INC.,falafelkebab.com,https://falafelkebab.com/,1133 W GRANVILLE AVE 1ST,60660,Chicago,1,,+1-773-754-8569,middle_eastern
+January,Overton,SOLE PROPRIETOR,JACKALOPE COFFEE & TEA HOUSE,JANUARY E. OVERTON,jackalopecoffee.com,https://www.jackalopecoffee.com/,753-755 W 32ND ST 1ST,60616,Chicago,1,,+1-312-888-3468,coffee_shop;sandwich
+Kaylee,Cong,SECRETARY,CAFE HOANG,"CAFE HOANG 1, INC.",cafe-hoang.com,https://www.cafe-hoang.com/,1063-1065 W ARGYLE ST 1,60640,Chicago,1,,+1 773 878 9943,vietnamese;thai
+Adi,Halimi,MANAGING MEMBER,PAZZA PIZZA,PAZZA PIZZA LLC,pazzapizza.net,https://pazzapizza.net,1543 N SEDGWICK ST FIRST,60610,Chicago,1,,+1-312-774-0303,pizza
+Kathy,Yim An,MANAGING MEMBER,OIISTAR,KATHY YIM LLC,oiistar.com,https://www.oiistar.com/,1385 N MILWAUKEE AVE 1,60622,Chicago,1,,+1-773-360-8791,ramen
+Ruby,Tucker,MANAGER,SUN REY CAFE,CANCER GIRL LLC,sunreycafe.com,https://sunreycafe.com,1357 N WESTERN AVE 1ST,60622,Chicago,1,,+1 773-770-9080,
+David,Mackenzie,SHAREHOLDER,WILLOW ROOM,AMDB RESTAURANT INC,willowroomchicago.com,https://www.willowroomchicago.com/,1800 N HALSTED ST,60614,Chicago,1,,+1-312-982-2151,
+Michael,Simpson,MANAGING MEMBER,BLACKWOOD BBQ,BLACKWOOD BBQ ILLINOIS CENTER LLC,blackwoodbbq.com,https://www.blackwoodbbq.com/,233 N MICHIGAN AVE 1,60601,Chicago,1,,+1-312-621-9663,barbecue
+Taylor,Hammond,PRESIDENT,THE STOPALONG,"CH FOOD & DRINK, INC.",thestopalong.com,https://www.thestopalong.com/,1812 N MILWAUKEE AVE,60647,Chicago,1,,+1-773-394-4694,pizza;burger;american
+Bradley,Parker,MANAGING MEMBER,THE HAMPTON SOCIAL,THE HAMPTON SOCIAL STREETERVILLE LLC,hamptonsocial.com,https://www.hamptonsocial.com,164 E GRAND AVE 1-2,60611,Chicago,1,,+1-312-414-1861,
+David,Flom,MANAGING MEMBER,CHICAGO CUT STEAKHOUSE,"CHICAGO CUT STEAKHOUSE, LLC",chicagocutsteakhouse.com,https://www.chicagocutsteakhouse.com/,300 N LA SALLE DR 2 150,60654,Chicago,1,,+1-312-329-1800,steak_house;steak;seafood;fine_dining
+Jeff,Drake,MANAGING MEMBER,PROTEIN BAR,"PB FRANKLIN, LLC",theproteinbar.com,https://www.theproteinbar.com/,235 S FRANKLIN ST 1 1,60606,Chicago,1,,+1-312-527-0450,american
+Kevin,Vaughan,PRESIDENT,EMERALD LOOP BAR & GRILL,"35 EAST WACKER RESTAURANT, LLC",emeraldloop.com,https://emeraldloop.com/,216 N WABASH AVE 1,60601,Chicago,1,,+1-312-263-0200,
+Lisa,Di Diana,PRESIDENT,BACCI CAFE & PIZZERIA LTD,"BACCI CAFE & PIZZERIA, LTD.",baccipizza.com,https://baccipizza.com/,2301 W TAYLOR ST,60612,Chicago,1,,+1-312-455-9000,pizza
+Emmanuel,Mejia,SECRETARY,BRYN MAWR BREAKFAST CLUB,WHISK CORPORATION,brynmawrbreakfastclub.net,http://www.brynmawrbreakfastclub.net/q,3348 - 3352 W BRYN MAWR AVE 1ST,60659,Chicago,1,,+1-872-208-7079,
+Terrance,Alexander,MEMBER,DOVE'S LUNCHEONETTE,"1543 N. DAMEN, LLC",doveschicago.com,http://doveschicago.com/,1543-1545 N DAMEN AVE,60622,Chicago,1,,+1-773-645-4060,mexican;tex-mex
+Matthew,Aiyash,MEMBER,PAZZO'S,KERRY NO. 5 LLC.,pazzoschicago.com,https://pazzoschicago.com/,311 S WACKER DR LL,60606,Chicago,1,,,italian
+Luis,Toledo,PRESIDENT,SAZON CUBANO INC,"SAZON CUBANO, INC.",paladarchicago.com,https://paladarchicago.com/,5422 W FULLERTON AVE,60639,Chicago,1,,+1-773-252-4747,cuban
+Mei-Ling,Abou Assali,MANAGING MEMBER,The Bakehouse Chicago,ELEVEN SB LLC,thebakehousechicago.com,https://thebakehousechicago.com/,3915 N SHERIDAN RD,60613,Chicago,1,,,
+Josh,Iachelli,MANAGER,PARADISE PARK,1913 NORTHCO LLC,happycamper.pizza,https://happycamper.pizza/paradise-park/,1913-1917 W NORTH AVE 1,60622,Chicago,1,,+1-773-687-9117,pizza
+Isaac,Holmes,MANAGING MEMBER,MOVE ALONG COFFEE LLC,MOVE ALONG COFFEE LLC,movealongcoffee.com,https://www.movealongcoffee.com,1223 W GRAND AVE 1ST FRONT,60642,Chicago,1,info@movealongcoffee.com,,
+Robert Katz,Trust Dated 11/29/2005,OTHER,GINGIE,"GT PRIME, LLC",gingiechicago.com,https://www.gingiechicago.com/,705-707 N WELLS ST,60654,Chicago,1,,,
+James,Radek,SOLE PROPRIETOR,MOON'S SANDWICH SHOP,JAMES R. RADEK,moonschicago.com,https://www.moonschicago.com/,16 S WESTERN AVE 1ST,60612,Chicago,1,,+1-312-226-5094,
+Ali,Dewjee,PRESIDENT,BOMBAY WRAPS,BOMBAY WRAPS 3 CO.,bombaywraps.com,https://bombaywraps.com/,3149-1/2 N BROADWAY  1ST,60657,Chicago,1,,+1-773-799-8989,indian;fast_food
+Michael,Schulson,VICE PRESIDENT,BURRITO BEACH,BB 9 LLC,burritobeach.com,https://www.burritobeach.com/location/burrito-beach-lincoln-park/,233 N MICHIGAN AVE CONCOURSE,60601,Chicago,1,,+1 312 846 6460,mexican
+Tilman,Fertitta,PRESIDENT,PALM RESTAURANT,CHICAGO PALM INC,thepalm.com,https://www.thepalm.com/location/the-palm-chicago/,323 E WACKER DR 1,60601,Chicago,1,,,steak_house
+Steven,Jarczyk,MANAGING MEMBER,SFERA SICILIAN STREET FOOD,SFERA SICILIAN STREET FOOD LLC,sferachicago.com,https://www.sferachicago.com/,5757-5759 N BROADWAY,60660,Chicago,1,info@sferachicago.com,+1 773 739 9128,italian;pizza;sandwich
+Maria,Uzcategui,PRESIDENT,RICA AREPA,RICA AREPA VENEZUELAN RESTAURANT LLC,ricaarepachicago.com,https://www.ricaarepachicago.com/,7534-7536 W ADDISON ST,60634,Chicago,1,,+1-773-543-3000,colombian
+Phil,Stefani,MANAGER,Tavern on Rush,1015 TOR LLC,tavernonrush.com,https://www.tavernonrush.com/,1015 N RUSH ST 1-2,60611,Chicago,1,,+1-312-664-9600,
+Damian,Nunez,MANAGING MEMBER,CAFE COLAO,SANSE ROOTS LLC,cafecolaochicago.com,https://www.cafecolaochicago.com/,2638 W DIVISION ST,60622,Chicago,1,,+1-773-799-8454,
+Mohammed,Bozai,PRESIDENT,GHAREEB NAWAZ,"GHAREEB NAWAZ LP, INC.",ghareebnawazonline.com,https://ghareebnawazonline.com/,2364 N LINCOLN AVE 1,60614,Chicago,1,,+1-773-761-5300,indian;pakistani
+Martin,Tan,MEMBER,Cebu Chicago,"CB AND G, LLC",cebuchicago.com,https://www.cebuchicago.com/,3120 N LINCOLN AVE 1ST,60657,Chicago,1,,+17737099153,filipino
+Sherif,Dosunmu,OTHER,MOMOTARO,"BOKA JAPAN, LLC",momotarochicago.com,https://www.momotarochicago.com/,"820 W LAKE ST LL, 1 & 2",60607,Chicago,1,,+1-312-733-4818,japanese
+Maria,Lourdes Garcia,SECRETARY,PEPE'S MEXICAN RESTAURANT,"LUFRAN, INC.",pepes.com,https://pepes.com/131/pepes-mexican-food-restaurants-Chicago-IL.php,131 E 79TH ST,60619,Chicago,1,,,mexican
+Francisco,Garcia,SECRETARY,PEPE'S MEXICAN RESTAURANT,JAL-ZAC INC,pepes.com,https://pepes.com/131/pepes-mexican-food-restaurants-Chicago-IL.php,8313 -8325 S COTTAGE GROVE AVE 1ST,60619,Chicago,1,,,mexican
+Steven,Salm,PRESIDENT,Planta Queen,Planta River North LLC,plantarestaurants.com,https://www.plantarestaurants.com/,413 N CLARK ST 1,60654,Chicago,1,,+1-630-691-7238,
+Barbara,Glunz-Donovan,MEMBER,THE GLUNZ TAVERN,THE GLUNZ TAVERN LLC,glunztavern.com,http://www.glunztavern.com,1202 N WELLS ST 1ST,60610,Chicago,1,,+1-312-642-3001,english
+Peater,Jeon,MEMBER,DEL SEOUL,DEL SEOUL LLC,delseoul.com,https://delseoul.com/,2568-2570 N CLARK ST 1ST,60614,Chicago,1,,+1-773-248-4227,korean
+Matthew,O'Malley,MEMBER,THE CHICAGO FIREHOUSE RESTAURANT,"MAINSTAY MANAGEMENT, LLC",chicagofirehouse.com,https://www.chicagofirehouse.com/,"1401 S MICHIGAN AVE BSMT, 1ST & 2ND",60605,Chicago,1,,+1-312-786-1401,
+Emily,Bloom,PRESIDENT,HALF SOUR,"THOMAS LIQUORS, INC.",halfsourchicago.com,https://halfsourchicago.com/,755 S CLARK ST 1ST,60605,Chicago,1,,+1-312-224-1772,
+Trez,Pugh Iii,SECRETARY,SIP & SAVOR,"APWB GROUP, INC.",sipandsavorchicago.com,https://www.sipandsavorchicago.com/,5301 S HYDE PARK BLVD 1ST,60615,Chicago,1,,+1-773-952-4532,coffee_shop
+Vasilis,Kosmopoulos,SECRETARY,OLD CHICAGO PIZZA CO,OLD CHICAGO PIZZA CO,oldchicagopizzacompany.com,https://www.oldchicagopizzacompany.com/,742 E 79TH ST,60619,Chicago,1,,,pizza
+Carmen,Lemons,SECRETARY,LEM'S BAR-B-Q,LEMONS ENTERPRISES INC.,lemsbarbq.com,http://www.lemsbarbq.com/,311 E 75TH ST,60619,Chicago,1,,,barbecue
+Aaron,Patten,MEMBER,Pompette,"CAFE 2252, LLC",pompettechicago.com,https://www.pompettechicago.com/,1960 N DAMEN AVE,60647,Chicago,1,,+1-773-799-8072,
+Christos,Lardakis,MANAGING MEMBER,Kanela breakfast club,KANELA IV LLC,kanelabreakfastclub.com,https://www.kanelabreakfastclub.com/,1408 N MILWAUKEE AVE 1ST,60622,Chicago,1,,+1-312-380-0071,
+Kori,Crockett,MANAGING MEMBER,GASLIGHT COFFEE ROASTERS,GASLIGHT COFFEE ROASTERS LLC,gaslightcoffee.com,https://gaslightcoffee.com/,2385 N MILWAUKEE AVE,60647,Chicago,1,,,
+David,Schneider,SECRETARY,TAXIM,"SAAJ CAFE, INC.",taximchicago.com,http://www.taximchicago.com/,1558 N MILWAUKEE AVE 1,60622,Chicago,1,,+1-773-252-1558,
+Kevin,Heisner,MEMBER,PIZZA LOBO,PIZZA LOBO ANDERSONVILLE LLC,pizzalobo.com,https://www.pizzalobo.com,5457 N CLARK ST 1,60640,Chicago,1,,+1-312-265-1745,pizza
+Saleh,Asmar,SECRETARY,RED SNAPPER,"67TH STREET RED SNAPPER INC.,",redsnapperchicago.com,https://www.redsnapperchicago.com/hyde-park/,2804 W MARQUETTE RD 1ST,60629,Chicago,1,,+1-773-241-6666,chicken;seafood;fish;fast_food
+James,Christopoulos,SECRETARY,JIM'S ORIGINAL,JIM'S ORIGINAL INCORPORATED,jimsoriginal.com,http://jimsoriginal.com/,1250 S UNION AVE,60607,Chicago,1,,,hot_dog
+Todd,Colonna,MANAGING MEMBER,Angry Octopus,"C6, LLC",angry-octopus.square.site,https://angry-octopus.square.site/,2100 N CLARK ST,60614,Chicago,1,angryoctopus36@gmail.com,+1-773-296-9600,american
+Eduardo,Venegas,SECRETARY,LA LAGARTIJA,GAMA RESTAURANT INC.,lalagartijainc.com,https://www.lalagartijainc.com,132 S ASHLAND AVE 1,60607,Chicago,1,,,mexican
+Zhentao,Huang,PRESIDENT,LAO SZE CHUAN,"CHILICHILI GROUP, INC.",pos.chowbus.com,https://pos.chowbus.com/online-ordering/store/lao-sze-chuan-Chinatown/21378,4832 N BROADWAY,60640,Chicago,1,,+1-312-326-5040,chinese
+Lucia,Herrejon,SECRETARY,XOCHIMILCO MEXICAN RESTAURANT,XOCHIMILCO MEXICAN RESTAURANT INC.,xochimilco-mexican-restaurant-restaurant.business.site,https://xochimilco-mexican-restaurant-restaurant.business.site/,2030-2032 W MONTROSE AVE 1ST,60618,Chicago,1,,+1-773-661-1534,mexican
+Rogelio,Guevara Lopez,SECRETARY,LA AMISTAD INC.,LA AMISTAD INC.,laamistadchicago.com,https://www.laamistadchicago.com/,1914 W MONTROSE AVE 1ST,60613,Chicago,1,,+1-773-878-5800,mexican
+Michael,Mastellone,MANAGING MEMBER,Barcocina,"W CHICAGO AVE. CHICAGO, LLC",barcocinachicago.com,https://barcocinachicago.com,1814 W CHICAGO AVE 1,60622,Chicago,1,,+1-773-687-9949,mexican
+Gabriel,Ayala,PRESIDENT,WAKE 'N BACON,"SEACHANGE HOSPITALITY, INC.",eatwakenbacon.com,https://eatwakenbacon.com/,420 W BELMONT AVE 1,60657,Chicago,1,info@eatwakenbacon.com,+1 773 880 5100,brunch
+Taki,Kastanis,PRESIDENT,YOLK,"KPOKOS, INC.",eatyolk.com,https://www.eatyolk.com/,1120 S MICHIGAN AVE 1ST,60605,Chicago,1,,+1-312-822-9655,breakfast
+Sergio,Lamas,SECRETARY,Taco Burrito King,"TACO BURRITO KING 11, INC.",tacoburritoking.com,https://www.tacoburritoking.com/,5601 S HARLEM AVE 1ST,60638,Chicago,1,,,mexican
+Boyu,Zhang,MANAGING MEMBER,NOODLEVERSE,BZ RESTAURANT MANAGEMENT LLC,noodleverseil.com,http://noodleverseil.com,2002 S WENTWORTH AVE  FC 7,60616,Chicago,1,,,chinese
+Patricia,Laskaris,SECRETARY,GRIDDLE 24,"GRIDDLE 24, INC.",griddle24.com,https://griddle24.com/,334 W CHICAGO AVE 1,60654,Chicago,1,,+1-312-943-2424,american;breakfast
+Hossein,Jamali,MEMBER,TAPAS VALENCIA,TAPA TAPA LLC,tapasvalencia.com,https://www.tapasvalencia.com/,1530 S STATE ST 1ST,60605,Chicago,1,,+1-312-842-4444,
+Lawrence,Letrero,MANAGER,BAYAN KO,SPOON & PORK HOSPITALITY LLC,bayankochicago.com,https://www.bayankochicago.com,1810 W MONTROSE AVE 1ST,60613,Chicago,1,,+1-773-698-6373,filipino
+Philip,Ghantous,SECRETARY,CAFECITO,PHILMANIE'S CAFECITO INC.,iheartcafecito.com,https://iheartcafecito.com,26 E CONGRESS PKWY 1,60605,Chicago,1,,+1 312-922-2233,cuban
+Esam,Hani,PRESIDENT,Mucho Gusto Barra Cocina,CORNER ONE INC.,muchogustochicago.com,https://muchogustochicago.com,2700-2704 N MILWAUKEE AVE 1,60647,Chicago,1,,,mexican
+Gregory,Majewski,PRESIDENT,FLAT TOP GRILL,DK FLAT TOP GRILL LLC,flattopgrill.com,https://www.flattopgrill.com/,30 S WABASH AVE,60603,Chicago,1,,+1-312-726-8400,asian
+Darko,Arandjelovic,PRESIDENT,METRIC COFFEE CAFE,"METRIC WEST FULTON SHOP, INC.",metriccoffee.com,https://metriccoffee.com/pages/metric-west-fulton,2021 W FULTON ST  K101B,60612,Chicago,1,,+1-312-982-2196,
+Raul,Camacho,PRESIDENT,TAQUERIA EL CHORRITO,"EL CHORRITO, INC.",elchorrito.com,https://www.elchorrito.com/,6404 N CLARK ST,60626,Chicago,1,,+1-773-381-0902,
+Michele,Boglio,SECRETARY,GIANNA'S PIZZA,"GIANNA'S PIZZA, INC.",giannaspizzachicago.com,http://www.giannaspizzachicago.com/,1519 E 87TH ST,60619,Chicago,1,,,pizza
+Richard,Leim,VICE PRESIDENT,MASTRO'S STEAKHOUSE,"MASTRO'S RESTAURANTS, LLC",mastrosrestaurants.com,https://www.mastrosrestaurants.com/,520 N DEARBORN ST 1 & 2,60654,Chicago,1,,+1-312-521-5100,steak_house;seafood;fine_dining
+Evan,Muellner,SECRETARY,PIE-EYED PIZZERIA,ZWP ENTERPRISES LTD.,pie-eyedpizzeria.com,https://www.pie-eyedpizzeria.com/,1111 W CHICAGO AVE 1,60642,Chicago,1,,+1-312-243-3735,pizza
+David,Bouhadana,MANAGING MEMBER,Sushi By Bou,SUSHI BY BOU EMILY HOTEL LLC,sushibybou.com,https://sushibybou.com/,311-319 N MORGAN ST 1ST,60607,Chicago,1,,+1-312-818-1156,sushi
+Sergio,Disapio,PRESIDENT,FOLKLORE,MORFE INC.,folklorechicago.com,https://folklorechicago.com/,2100 -2102 W DIVISION ST,60622,Chicago,1,,+1-773-292-1600,argentinian
+Yannis,Dimoulis,SECRETARY,IGUANA CAFE,"IGUANA CAFE, INC.",iguanacafe.com,https://www.iguanacafe.com/,517-519 N HALSTED ST,60642,Chicago,1,,+1-312432-0663,
+Sergio,Barbone,MANAGING MEMBER,The Bakehouse Chicago,The Bakehouse Group LLC,thebakehousechicago.com,https://thebakehousechicago.com/,3706 N SOUTHPORT AVE STORE,60613,Chicago,1,,,
+William,Federighi,MANAGING MEMBER,Pizz'amici,Pizza Friends LLC,pizz-amici.com,https://www.pizz-amici.com,1215 W GRAND AVE,60642,Chicago,1,holler@pizz-amici.com,+1-312-285-2382,pizza
+John,Latino,PRESIDENT,THE BONGO ROOM,BONGO ROOM INC.,thebongoroom.com,https://www.thebongoroom.com/,1470 N MILWAUKEE AVE 1ST,60622,Chicago,1,,+1-773-489-0690,
+Abraham,Hansaputra,MANAGING MEMBER,TANOSHII,CRAZYRICHASIAN LLC,tanoshiisushi.com,https://www.tanoshiisushi.com/,5547 N CLARK ST 1ST,60640,Chicago,1,,+1-312-207-8894,japanese;sushi;asian
+William,Carroll,PRESIDENT,COALFIRE,"COALFIRE, INC.",coalfirechicago.com,https://coalfirechicago.com/,1321 W GRAND AVE 1,60642,Chicago,1,,+1 773-477-2625,pizza
+Michael,Ghantous,VICE PRESIDENT,CAFECITO,PHILMANIE'S CAFECITO 3 INC.,iheartcafecito.com,https://iheartcafecito.com,215 E CHESTNUT ST 1,60611,Chicago,1,,+1 312-922-2233,cuban
+Travis,Schaffner,MANAGING MEMBER,The Wormhole,"Time Bandits, LLC",thewormhole.us,https://www.thewormhole.us/,1462 N MILWAUKEE AVE 1,60622,Chicago,1,,+1-773-661-2468,
+Mark,Giannini,PRESIDENT,PASTA D'ARTE,"SHRIMP SHOP, INC.",pastadarte.com,https://pastadarte.com/,6305-6311 N MILWAUKEE AVE 1 AND BSMT,60646,Chicago,1,,,italian
+Edward,Leenheer,PRESIDENT,AZUL,"1177 N. ELSTON, INC.",azulchi.com,https://www.azulchi.com,1177 N ELSTON AVE 1,60642,Chicago,1,,+1 773-770-3766,seafood
+Veronica,Prieto De Michi,MEMBER,RICCARDO ENOTECA,"RICCARDO ENOTECA, LLC",riccardoenoteca.com,https://www.riccardoenoteca.com/,2116 N CLARK ST 1ST,60614,Chicago,1,,+1-773-549-5010,italian
+Kendall,Griffin,MANAGER,AFRO JOE'S COFFEE & TEA,AFRO JOE'S LLC,afrojoes.com,https://www.afrojoes.com,1818 W 99TH ST,60643,Chicago,1,,,coffee_shop
+George,Liapis,MANAGER,CAFE DEKO,"CAFE DEKO, LLC",cafedeko.com,https://cafedeko.com/,800 W DIVERSEY PKWY,60614,Chicago,1,,+1-773-661-6425,coffee_shop
+Nicholas,Drivas,PRESIDENT,Backyard Grill,"1 Pulaski, Inc.",chicagobyg.com,https://chicagobyg.com/,6355 N PULASKI RD,60646,Chicago,1,,,greek
+Joe,Lin,SECRETARY,BOURBON ON DIVISION,REAL SIMPLE INC.,bourbonondivision.com,https://bourbonondivision.com/,2050 W DIVISION ST 1ST & 2ND,60622,Chicago,1,jun@bourbonondivision.com,+1-773-796-5879,american
+Guillermo,Avila,PRESIDENT,BURRITO HOUSE,CASA NUEVA INC.,burritohouse.com,https://www.burritohouse.com/,3547 N LINCOLN AVE 1,60657,Chicago,1,,,mexican
+Fredy,Sumba,SECRETARY,FEED,"FEED, INC.",feedrestaurantchicago.com,https://feedrestaurantchicago.com/,2803 W CHICAGO AVE 1,60622,Chicago,1,,+1-773-489-4600,chicken
+Kate,Mora,SECRETARY,PUNTA CANA RESTAURANT INC.,PUNTA CANA RESTAURANT INC.,puntacanadominicanrestaurant.com,http://www.puntacanadominicanrestaurant.com/,2200 N KIMBALL AVE 1 1,60647,Chicago,1,,+1-773-292-7400,dominican
+Michael,Grayewski,PRESIDENT,UNCLE MIKE'S PLACE,UNCLE MIKE'S PLACE INC,unclemikesplace.com,https://www.unclemikesplace.com/,1700 W GRAND AVE 1ST,60622,Chicago,1,,,filipino
+Peter,Iatrides,PRESIDENT,COZY CORNER RESTAURANT,"GOOD TASTE TWO, INC.",cozycornerrestaurant.com,https://www.cozycornerrestaurant.com/,6349-6353 N CLARK ST 1ST,60660,Chicago,1,,+1 773 274 1100,american;breakfast
+Victor,Garcia,SECRETARY,PAPA'S CACHE SABROSO INC,"PAPA'S CACHE SABROSO, INC.",papascache.com,http://www.papascache.com/,2517 W DIVISION ST,60622,Chicago,1,,+1-773-862-8313,
+Michael,Carlson,PRESIDENT,SCHWA,CBC I CORP.,schwarestaurant.com,https://schwarestaurant.com/,1466 N ASHLAND AVE,60622,Chicago,1,,+1-773-252-1466,
+Lilia,Alegria,MANAGING MEMBER,ALEGRIAS SEAFOOD,CHRISJOAN LLC,alegriasseafoodchicago.com,http://alegriasseafoodchicago.com,1024 N ASHLAND AVE 1ST,60622,Chicago,1,,+1-773-252-7200,mexican
+Ryan,Bair,MANAGING MEMBER,Ada Street,Letter Wall LLC,adastreetchicago.com,https://www.adastreetchicago.com/,1664 N ADA ST 1ST,60642,Chicago,1,,+1-773-697-7069,
+Gregory,Schulson,PRESIDENT,BURRITO BEACH,BB 10 LLC,burritobeach.com,https://www.burritobeach.com/location/burrito-beach-lincoln-park/,251 E HURON ST F02 515,60611,Chicago,1,,+1 312 846 6460,mexican
+Michael,Banaszak,MANAGING MEMBER,TILLY BAGEL SHOP,TILLY BAGEL LLC,tillybagelshop.com,https://tillybagelshop.com,34 E BALBO AVE,60605,Chicago,1,,,bagel
+Sandra,Meek,MEMBER,Silk Road of Chicago,IWINE LLC,silkroadchi.com,https://silkroadchi.com/,300 W ADAMS ST 1+MEZZ,60606,Chicago,1,,+1-224-404-1999,chinese
+Bernard,Higgins,SECRETARY,CLUB LUCKY,"CLUB LUCKY, INC.",clubluckychicago.com,https://www.clubluckychicago.com/,1822-1824 W WABANSIA AVE,60622,Chicago,1,,+1-773-227-2300,italian
+Anthony,Ngo,MEMBER,PHODEGA,MODERN ASIAN KITCHEN LLC,phodega.com,https://phodega.com/,1924 W DIVISION ST 1ST,60622,Chicago,1,,,vietnamese
+Donna,Knelek,SECRETARY,Pizza Friendly Pizza,BITE INC,pizzafriendlypizza.com,https://www.pizzafriendlypizza.com/,1039 N WESTERN AVE 1ST,60622,Chicago,1,,+1 773 395 2483,pizza
+Mark,Domitrovich,SECRETARY,THE FRONTIER,CHR CORPORATION,thefrontierchicago.com,https://www.thefrontierchicago.com/,1072 N MILWAUKEE AVE,60642,Chicago,1,,+1-773-772-4322,
+Joel,Nickson,MANAGING MEMBER,WISHBONE RESTAURANT,WISHBONE CHICAGO LLC,wishbonechicago.com,https://www.wishbonechicago.com/,161 N JEFFERSON ST,60661,Chicago,1,,+1-312-850-2663,american
+Angelo,Karras,PRESIDENT,WINDY CITY CAFE,"KARRAS & ASSC., INC.",windycity-cafe.com,https://windycity-cafe.com/,1060-1062 W CHICAGO AVE 1ST,60642,Chicago,1,,+1-312-492-8010,
+Karyn,Cooney,MANAGING MEMBER,WALDO COONEY'S PIZZA,"WALDO GROUP 8541, LLC",waldocooneyspizza.com,https://waldocooneyspizza.com/,8541 S PULASKI RD,60652,Chicago,1,,,pizza
+Basem,Ali,PRESIDENT,FALAFEL GRILL,CLARK 1433 INC,falafelngrill.com,https://falafelngrill.com/,1433 W MONTROSE AVE,60613,Chicago,1,,+1-773-292-8888,middle_eastern
+Anthony,Priolo,MEMBER,PICCOLO SOGNO,"PICCOLO SOGNO, LLC",piccolosognorestaurant.com,https://www.piccolosognorestaurant.com/,462-464 N HALSTED ST,60642,Chicago,1,,+1-312-421-0077,italian
+George,Marks,MEMBER,AVLI TAVERNA,"AVLI TAVERNA, LLC",avli.us,https://www.avli.us/,1335 W WRIGHTWOOD AVE 1,60614,Chicago,1,,+1-773-857-5577,greek
+Thomas,Disanto,MEMBER,BUB CITY,CLARK HUBBARD LLC,bub-city.com,http://bub-city.com/,435-437 N CLARK ST 1,60654,Chicago,1,,+1-312-610-4200,barbecue
+Rene,Tan,MEMBER,SUSHI,WABI LLC,cafesushiwells.com,https://www.cafesushiwells.com/,1136 W CHICAGO AVE,60642,Chicago,1,,+1-312-337-0700,sushi;japanese
+Ommid,Bavarian,MANAGING MEMBER,THE MARQ,BLACK ROCK RESTAURANTS LLC,themarqchicago.com,https://www.themarqchicago.com/,60 W ADAMS ST 1,60603,Chicago,1,,+1-312-600-4434,burger;sandwich;american;salad
+Hua,Chen,SECRETARY,Nikko Sushi Izakaya,"BRAVO TAPAS & LOUNGE, INC.",nikkosushi.shop,https://nikkosushi.shop/,2047 W DIVISION ST,60622,Chicago,1,,+1-312-847-1888,japanese;sushi
+Vincent,Colombet,MANAGER,La Boulangerie & Co,"LB HYDE PARK, LLC",laboulangeriechicago.com,http://www.laboulangeriechicago.com/,1550-1552 E 55TH ST,60615,Chicago,1,,+1-773-666-5880,
+Adrienne,Lo,MANAGING MEMBER,NoodleBird,LoCo Food LLC,noodlebird.com,https://www.noodlebird.com/,2951-2957 W DIVERSEY AVE 1ST,60647,Chicago,1,,,
+Mark,Domitrovich,SECRETARY,"INA MAE TAVERN & PACKAGED GOODS, INC.","INA MAE TAVERN & PACKAGED GOODS, INC.",inamaetavern.com,https://www.inamaetavern.com/,1415 N WOOD ST LL & 1,60622,Chicago,1,,+1-773-527-1335,southern
+Emma,Rios,MEMBER,ALLIANCE BAKERY,"CHOCOLAT, LLC",alliancebakery.com,https://alliancebakery.com/,1736 W DIVISION ST 1 1,60622,Chicago,1,info@alliancebakery.com,+1-773-278-0366,
+Felippa,Janik,PRESIDENT,JANIK'S CAFE,JANIK'S SUBS INC.,janikscafe.com,https://janikscafe.com/,2011 W DIVISION ST,60622,Chicago,1,,+1-773-276-7930,mexican
+James,Finnegan Iii,PRESIDENT,BOEUFHAUS,"MITCH'S & JANINA RESTAURANT, INC.",boeufhaus.com,http://www.boeufhaus.com/,1012 N WESTERN AVE,60622,Chicago,1,,+1-773-661-2116,american;burger;french;steak_house
+Vijal,Patel,MEMBER,Americanos,"Americanos Edison Park, LLC",americanosrestaurant.com,https://www.americanosrestaurant.com/,6666 N NORTHWEST HWY,60631,Chicago,1,,,mexican
+Nicholas,Sideris,PRESIDENT,PAPA CHRIS PLACE INC,PAPA CHRIS. INC.,papachrisplace.com,http://papachrisplace.com/,6235 W TOUHY AVE  1ST,60646,Chicago,1,,,burger
+Lamon,Eichelberger,PRESIDENT,GOOSE ISLAND SHRIMP HOUSE INC,"GOOSE ISLAND SHRIMP HOUSE, INC.",gooseislandshrimphouse.com,https://gooseislandshrimphouse.com/,1013 W DIVISION ST,60642,Chicago,1,,+1-312-642-3640,seafood
+Michael,Salvatore,MANAGER,HERITAGE OUTPOST,HERITAGE 300 S WACKER LLC,heritagebicycles.com,https://www.heritagebicycles.com,300 S WACKER DR LOBBY,60606,Chicago,1,,+1-312-709-1775,coffee_shop;coffee
+Martin,Kam,PRESIDENT,SUNRISE CAFE RESTAURANT,KAMBAR LIMITED,sunrisecafechicago.com,https://www.sunrisecafechicago.com/,2012 W CHICAGO AVE,60622,Chicago,1,,+1-773-276-8290,american
+Jennifer,Kim,SHAREHOLDER,MOTT ST.,MAI CHI CORPORATION,mottstreetchicago.com,http://www.mottstreetchicago.com/,1401 N ASHLAND AVE 1ST,60622,Chicago,1,,+1-773-687-9977,korean
+Luis,Balaguera,SECRETARY,PIZZA Y PAN PA' YA CORP.,PIZZA Y PAN PA' YA CORP.,pizzaypanpayachicago.com,https://www.pizzaypanpayachicago.com/,3123-3125 W MONTROSE AVE 1ST,60618,Chicago,1,,+17736471176,bakery;colombian
+Sam,Louckes,PRESIDENT,BURGER BARON,G & L RESTAURANT INC,burgerbarontogo.com,https://burgerbarontogo.com/,1381 W GRAND AVE,60642,Chicago,1,,,burger
+Rebecca,Shabaz,VICE PRESIDENT,THE BREAKFAST CLUB INC,THE BREAKFAST CLUB INC,thebreakfastclubchicago.com,https://thebreakfastclubchicago.com/,1381 W HUBBARD ST,60642,Chicago,1,,+1-312-666-2372,american;breakfast
+Karyn,Cooney,MANAGING MEMBER,WALDO COONEY'S PIZZA,"WALDO GROUP 2640, LLC",waldocooneyspizza.com,https://waldocooneyspizza.com/,2640 W 51ST ST,60632,Chicago,1,,,pizza
+Jin,Liu,PRESIDENT,"YUMMY YUMMY NOODLES, INC.","YUMMY YUMMY NOODLES, INC.",yummyyummynoodles.com,https://www.yummyyummynoodles.com/,2334 S WENTWORTH AVE 1 105,60616,Chicago,1,,+1-312-842-9880,chinese
+Sanjeev,Karmacharya,MEMBER,CUMIN RESTAURANT,"KANTIPUR GROUP, LLC",cumin-chicago.com,https://www.cumin-chicago.com/,1414 N MILWAUKEE AVE 1,60622,Chicago,1,,+1-773-342-1414,nepalese;indian
+Arthur,Man,PRESIDENT,THE HOUSE OF BING,"BOB YON, INC DBA HOUSE OF OF BING",hobsouthshore.com,https://www.hobsouthshore.com/,6930 S SOUTH SHORE DR  1,60649,Chicago,1,,,chinese
+Jay,Stieber,MANAGER,DO-RITE DONUTS & CHICKEN,DO-RITE ADDISON LLC,doritedonuts.com,http://doritedonuts.com/,1027 W ADDISON ST 1,60613,Chicago,1,,+1-312-344-1374,
+Jamila,Ismail,MANAGING MEMBER,Italian Express,Italian Express Chicago,italianexpresshalal.com,https://italianexpresshalal.com/,2447 W DEVON AVE 1,60659,Chicago,1,info@italianexpresshalal.com,+17737617700,italian;pizza;burger
+Steven,Zaleski,MANAGING MEMBER,il Carciofo,SANCERRE HOSPITALITY 3 LLC,ilcarciofochicago.com,https://www.ilcarciofochicago.com/,1043-1057 W FULTON MARKET   1,60607,Chicago,1,,+1-872-274-5862,italian
+Racquel,Fields,MANAGING MEMBER,14 PARISH,14 PARISH LLC,14parish.com,https://www.14parish.com/,1644 E 53RD ST 1,60615,Chicago,1,,+1-312-291-8379,caribbean;jamaican
+Jose,Rivero,PRESIDENT,LA NONNA,LA NONNA CORP.,lanonnail.com,https://www.lanonnail.com/,3400 N LAWNDALE AVE 1,60618,Chicago,1,,+1-773-253-4741,argentinian
+Juan,Barajas,PRESIDENT,EL TEJADO MEXICAN GRILL,"EL TEJADO MEXICAN GRILL, INC.,",eltejadomexicangrillchicago.com,http://eltejadomexicangrillchicago.com/,6411 N CENTRAL AVE 1ST,60646,Chicago,1,,,mexican
+Michael,Gonzalez,MEMBER,MOE'S CANTINA,"MOE'S RIVER NORTH, LLC",moescantina.com,https://www.moescantina.com/,153-155 W KINZIE ST 1-2,60654,Chicago,1,,+1-312-245-2000,mexican
+Reginaldo,Hernandez Gonzalez,MANAGING MEMBER,FALCON'S HANDCRAFTED SANDWICHES,FALCON'S HANDCRAFTED SANDWICHES LLC,falconshandcraftedsandwiches.com,https://www.falconshandcraftedsandwiches.com/,1968 W LAWRENCE AVE,60640,Chicago,1,,+1-773-657-2124,american
+Alfredo,Ramos,MEMBER,BAR ROMA,5101 HOSPITALITY LLC,barromachicago.com,https://www.barromachicago.com/,5101 N CLARK ST 1,60640,Chicago,1,,+1-773-942-7572,italian
+Adrienne,Bell,PRESIDENT,RECLAIMED BAR AND RESTAURANT,"KIRCH-LO, INC.",reclaimedbarandrestaurant.com,https://www.reclaimedbarandrestaurant.com/,3655 N WESTERN AVE 1 1ST,60618,Chicago,1,,+1-773-857-0943,
+Brendan,Sodikoff,MANAGING MEMBER,Small Cheval,1352 W. Lake Restaurant LLC,smallcheval.com,https://smallcheval.com/hyde-park/,1352 W LAKE ST 1,60607,Chicago,1,,,burger
+Kei Han,Yeung,SECRETARY,LAWRENCE FISH MARKET CHINATOWN,LAWRENCE FISH CHINATOWN CORPORATION,ct.lawrencefish.com,https://ct.lawrencefish.com/,234-236 W 31ST ST 1,60616,Chicago,1,,,japanese;sushi
+Jeannette,Gacharna,SECRETARY,BRASA ROJA RESTAURANT,"BRASA ROJA RESTAURANT, CORP.",brasarojarestaurant.com,http://brasarojarestaurant.com,3120 W MONTROSE AVE 1ST,60618,Chicago,1,,+1 773 866 2252,spanish;colombian
+Benjamin,Choi,OTHER,SEOUL TACO,SEOUL TACO HYDE PARK LLC,seoultaco.com,https://www.seoultaco.com/,1321 E 57TH ST 1ST,60637,Chicago,1,,+1-312-265-1607,korean;mexican
+Brijesh,Sheth,MANAGING MEMBER,MR. SUBMARINE,S K SUBS LLC,mrsubmarine.com,https://mrsubmarine.com/lincolnpark/,3924 N CICERO AVE 1ST,60641,Chicago,1,,,sandwich
+Brendan,Byrne,SECRETARY,The Wolfhound Bar and Kitchen,DRAGON LADY LOUNGE CORPORATION,wolfhoundchicago.com,https://wolfhoundchicago.com/,3188 N ELSTON AVE 1ST,60618,Chicago,1,Brendan@wolfhoundchicago.com,+1-847-420-1468,
+Chang Hyun,Park,OTHER,MISTER TIGER,MISTER TIGER LLC,mistertigerchicago.com,https://www.mistertigerchicago.com,1132-1138 W GRAND AVE 1,60642,Chicago,1,,,korean
+David,Posey,MANAGING MEMBER,ELSKE,"ELSKE, LLC",elskerestaurant.com,https://elskerestaurant.com/,1350 W RANDOLPH ST 1 & 2,60607,Chicago,1,,+1-312-733-1314,american
+Timothy,Hendricks,MANAGER,PARLOR PIZZA BAR,RN PIZZA VENTURES LLC,parlorchicago.com,https://parlorchicago.com/,405 N DEARBORN ST 1 AND MEZZ,60654,Chicago,1,,+1-312-392-2356,pizza;american
+Adrian,Orzel,SECRETARY,STAROPOLSKA RESTAURANT,OZ CORPORATION,staropolskarestaurant.com,https://staropolskarestaurant.com/,3028-3030 N MILWAUKEE AVE 1,60618,Chicago,1,,+1-773-342-0779,polish
+Mark,Chiang,SECRETARY,HOUSE OF WAH SUN,"MARK CHIANG, INC.",houseofwahsunchicago.com,https://www.houseofwahsunchicago.com/,3234 W IRVING PARK RD,60618,Chicago,1,,+1-773-267-0801,chinese
+Jonathan,Martin,OTHER,PARSON'S CHICKEN & FISH,"PARSON'S LINCOLN PARK, LLC",parsonschickenandfish.com,https://www.parsonschickenandfish.com/,2435-2439 N HALSTED ST 1,60614,Chicago,1,,+1-773-384-3333,american
+Arthur,Holmer,MANAGING MEMBER,FATPOUR TAP WORKS,ONION CERMAK ENTERPRISES LLC,fatpourmccormick.com,https://www.fatpourmccormick.com/,"2206 S INDIANA AVE MEZZ, 1, & 2",60616,Chicago,1,,+1-312-878-9292,
+Cholavee,Imsaeng,MANAGING MEMBER,COCOA & CO,THE SWEET MOMENTUM LLC,cocoaandco.com,https://cocoaandco.com/,1651 N WELLS ST,60614,Chicago,1,,+1-312-624-8540,
+Kevin,Hickey,MANAGING MEMBER,THE DUCK INN,"THE DUCK INN, LLC",theduckinnchicago.com,https://www.theduckinnchicago.com/,2701 S ELEANOR ST 1,60608,Chicago,1,,+1-312-724-8811,american
+Sandeep,Gali,MANAGER,FRANKLIN ROOM,"FRANKLIN ROOM, LLC",franklinroom.com,https://franklinroom.com/,675 N FRANKLIN ST LWR LVL,60654,Chicago,1,,+1-312-445-4686,
+Virginia,Ponce-Gonzalez,PRESIDENT,VICKY'S,V S 6632 INC.,vickyschicago.com,https://www.vickyschicago.com/,6632 N CLARK ST 1ST,60626,Chicago,1,,,burger
+Michelle,Barnet,PRESIDENT,ATWOOD,PINEAPPLE RESTAURANT GROUP LLC,atwoodrestaurant.com,https://atwoodrestaurant.com/,1 W WASHINGTON ST 1,60602,Chicago,1,,+1-312-368-1900,
+Mia,Cirrincione,SECRETARY,PETE'S PIZZA,SUPAROSSA ON WESTERN INC.,pizzapetes.com,https://www.pizzapetes.com/,3737 N WESTERN AVE 1,60618,Chicago,1,,+1-773-262-4040,pizza
+Kevin,Schuder,PRESIDENT,FANCY PLANTS CAFE,FANCY PLANTS CATERING LTD.,fancyplantscatering.com,https://fancyplantscatering.com/,613 W BRIAR PL,60657,Chicago,1,,+1-773-857-1588,
+Byung,Park,MANAGER,JUNO,AME LLC,junosushichicago.com,http://junosushichicago.com/,2638 N LINCOLN AVE,60614,Chicago,1,,+1-773-935-2000,
+Rosa,Ortiz,SECRETARY,STAR OF SIAM,EDGAR AND ROSA ORTIZ CORP.,starofsiamchicago.com,https://www.starofsiamchicago.com/,11 E ILLINOIS ST 1 & BSMT,60611,Chicago,1,,+1-312-670-0100,thai;asian
+Jeff,Carlin,MANAGING MEMBER,DEVIL DAWGS,"DEVIL DAWGS WICKER PARK, LLC",devildawgs.com,https://www.devildawgs.com/location/gold-coast/,1431 N MILWAUKEE AVE 1,60622,Chicago,1,,,hot_dog
+Jodi,Fyfe,OTHER,EDEN,"EDEN IN CHICAGO, LLC",edeninchicago.com,https://edeninchicago.com/,2734 W ROSCOE ST 1,60618,Chicago,1,,+1-312-366-2294,
+Lacey,Irby,MANAGING MEMBER,DEAR MARGARET,EVER YOURS HOSPITALITY LLC,dearmargaretchi.com,https://www.dearmargaretchi.com,2965 N LINCOLN AVE,60657,Chicago,1,,,french_canadian
+Yogendra,Dhawle,MEMBER,ADDA INDIAN CUISINE,SHREE GAJA LLC,addachicago.com,https://www.addachicago.com/,1400 W TAYLOR ST 1,60607,Chicago,1,,+1-312-829-2828,indian
+Albion,Gjinika,MEMBER,5800 NORTH CAFE,"RISE 'N SHINE CAFE, LLC",5800cafe.com,https://www.5800cafe.com,5800-5802 N MILWAUKEE AVE,60646,Chicago,1,,+1-773-657-3316,pancake
+Thomas,Ifergan,MANAGING MEMBER,DAYGLOW,DAYGLOW CHICAGO LLC,dayglow.coffee,https://dayglow.coffee,1757 N KIMBALL AVE,60647,Chicago,1,,,
+Brendan,Sodikoff,MEMBER,SMALL CHEVAL,2156 W MONTROSE SMALL CHEVAL LLC,smallcheval.com,https://smallcheval.com/hyde-park/,"2156 W MONTROSE AVE 1, MEZZ, AND PATIO",60618,Chicago,1,,,burger
+Dan,Weiss,MEMBER,Dollop Coffee Company,Nice Coffee LLC,dollop.coffee,https://dollop.coffee/,345 E OHIO ST GROUND LEVEL,60611,Chicago,1,,+1-773-360-1366,
+Jaime,Jara,SOLE PROPRIETOR,BREAKFAST HOUSE RESTAURANT INC.,BREAKFAST HOUSE RESTAURANT INC.,breakfasthousechicago.com,https://www.breakfasthousechicago.com/,1800 W GRAND AVE 1ST,60622,Chicago,1,,+17735649620,diner
+Marcos,Carbajal,MANAGING MEMBER,LAS CARNITAS URUAPAN,LAS CARNITAS URUAPAN 26 ST. LLC,carnitas.biz,http://carnitas.biz,3801 W 26TH ST,60623,Chicago,1,,+1-773-940-2770,
+Lucas,Stoioff,MEMBER,SIENA TAVERN,THE ITALIAN JOB LLC,sienatavern.com,https://www.sienatavern.com/,51 W KINZIE ST,60654,Chicago,1,,+1-312-595-1322,pasta;italian;pizza
+Omar,Cadena,PRESIDENT,OMARCITO'S LATIN CAFE,OMARCITOS LLC,omarcitos.com,https://omarcitos.com/,2350 N HAMLIN AVE  COURTYARD,60647,Chicago,1,,+1-773-698-6955,
+Kanwal,Singh,PRESIDENT,BASANT,BASANT COMPANY,basantchicago.com,https://www.basantchicago.com/,1939-1943 W BYRON ST 1 UNIT 1,60613,Chicago,1,BasantChicago@gmail.com,+1-773-770-3616,indian
+Quang,Nguyen,MANAGING MEMBER,OUTDOOR CAFE,OUTDOOR CAFE LLC,outdoorgrillchicago.com,http://www.outdoorgrillchicago.com,3257 W BRYN MAWR AVE,60659,Chicago,1,,+1 773 202 9980,hot_dog;sandwich
+Hye,Won,PRESIDENT,"DANCEN GRILL RESTAURANT, INC.","DANCEN GRILL RESTAURANT, INC.",dancengrill.com,https://dancengrill.com/,5114 N LINCOLN AVE,60625,Chicago,1,,+1-773-878-2400,korean
+Nicholas,Kam,MANAGING MEMBER,Sunrise Cafe Chicago,Cooper Hospitality LLC,sunrisecafechicago.com,https://www.sunrisecafechicago.com/,2012 W CHICAGO AVE 1,60622,Chicago,1,,+1-773-276-8290,american
+Jee,Kim,MEMBER,MENYA GOKU,2207 W MONTROSE LLC,menyagoku.com,https://www.menyagoku.com/,2207 W MONTROSE AVE 1,60618,Chicago,1,shoyuhospitalitychicago@gmail.com,+1-773-942-6701,noodle;ramen;japanese
+Hala,Asmar,SECRETARY,RED SNAPPER,RED SNAPPER DIVISION INC.,redsnapperchicago.com,https://www.redsnapperchicago.com/hyde-park/,5601 W DIVISION ST 1,60651,Chicago,1,,+1-773-241-6666,chicken;seafood;fish;fast_food
+Madhuker,Talari,SECRETARY,RANGOLI,"CJA, INCORPORATED",rangolitogo.com,https://www.rangolitogo.com/,2421 W NORTH AVE 1,60647,Chicago,1,,+1-773-697-7114,indian
+Peter,Longo,SECRETARY,COFFEE & TEA EXCHANGE,LONGO & SIEFER INC,coffeeandtea.com,https://coffeeandtea.com/,3311 N BROADWAY   1,60657,Chicago,1,,+1-773-528-2241,
+Jian Jin,Chen,MANAGING MEMBER,SUMO SUSHI AND HIBACHI,SUMO CUISINE INC.,sumosushichicago.com,http://www.sumosushichicago.com/,2936 N BROADWAY,60657,Chicago,1,,+1-773-477-8510,sushi
+Kristin,Christian,SECRETARY,CHICAGO FRENCH PRESS,CHICAGO FRENCH PRESS COFFEE & TEA INC.,chicagofrenchpress.com,https://chicagofrenchpress.com/pages/chicago-french-press-retail-locations,1021 S DELANO CT  WEST,60605,Chicago,1,,,coffee_shop
+Pongpeera,Khamnanta,PRESIDENT,UMAI,"UMAI, INC.",umaichicago.com,https://www.umaichicago.com/,730 S CLARK ST 1 100,60605,Chicago,1,,+1-312-986-8888,sushi
+Philip,Ghantous,PRESIDENT,CAFECITO,"PHILMANIE'S CAFECITO 4, INC.",iheartcafecito.com,https://iheartcafecito.com,401-403 W FULLERTON PKWY 1 101,60614,Chicago,1,,+1 312-922-2233,cuban
+Amanda,Harth,MANAGING MEMBER,Monday Coffee,"Monday Coffee Company, LLC",mondaycoffee.co,https://www.mondaycoffee.co/,3243 W 16TH ST,60623,Chicago,1,,,
+Angelica,Acebedo Frint,MEMBER,MAGNIFICO COFFEE,"MAR DISTRIBUTION, LLC",magnificocoffee.com,https://www.magnificocoffee.com,3063 N MILWAUKEE AVE,60618,Chicago,1,,+1-312-783-4755,
+Wuze,Li,SHAREHOLDER,MIKU SUSHI,"MIKU SUSHI, INC.",mikuchicago.com,https://www.mikuchicago.com/,4514 N LINCOLN AVE 1,60625,Chicago,1,,+1-773-654-1277,sushi
+Pablo,Ramirez,PRINCIPAL OFFICER,SLICE FACTORY,PISTOLERO PIZZA INC.,slicefactory.com,https://www.slicefactory.com/locations/bridgeport-chicago-il/,3435 1/2 W 26TH ST STORE FRONT,60623,Chicago,1,,+1 773-453-8700,
+Inocencio,Carbajal,SECRETARY,LAS CARNITAS URUAPAN,"LAS CARNITAS URUAPAN, LLC",carnitas.biz,http://carnitas.biz,2813-15 W 55TH ST 1,60632,Chicago,1,,+1-773-940-2770,
+Alfredo,Gonzalez,TREASURER,CASA TULUM,"CASA TULUM, INC.",casatulumchicago.com,https://www.casatulumchicago.com/,1700 S MICHIGAN AVE  1,60616,Chicago,1,,+1-773-759-1429,mexican
+Aimee,Farrell,MEMBER,Egg Harbor Cafe,"River North Egg Harbor, LLC",eggharbor.cafe,https://eggharbor.cafe/river-north,800 N WELLS ST,60610,Chicago,1,,,breakfast
+Jincun,He,PRESIDENT,TASTE OF CANTON,TASTE OF CANTON INC,tasteofcantonchicago.com,https://www.tasteofcantonchicago.com/,3324 S ARCHER AVE 1ST A & B,60608,Chicago,1,,+17738010491,chinese;cantonese
+Martin,Flores,SECRETARY,Chicago's Pizza,"Chicago's Pizza, Inc.",chicagos-pizza.com,https://www.chicagos-pizza.com/,3114 N LINCOLN AVE,60657,Chicago,1,,,pizza
+Angelo,Velliotis,SECRETARY,THE CLARK STREET DOG,"NEW VELLIOTIS, INC.",clarkstdog.com,https://www.clarkstdog.com/,3040 N CLARK ST,60657,Chicago,1,,,hot_dog
+Darnell,Reed,MANAGING MEMBER,LUELLA'S SOUTHERN KITCHEN,LUELLA'S SOUTHERN KITCHEN LLC,luellassouthernkitchen.com,https://www.luellassouthernkitchen.com/,4114 N KEDZIE AVE 1,60618,Chicago,1,,+1-773-961-8196,southern
+Waroon,Kovitsophon,MEMBER,TANUKI,AT EAZE LLC,tanukichicago.com,https://www.tanukichicago.com,3006 N SHEFFIELD AVE 1 1,60657,Chicago,1,,+1-773-360-1950,sushi;japanese;thai
+Rosaria,Battaglia,PRESIDENT,"MARTINO'S ITALIAN CUISINE & PIZZERIA, INC.","MARTINO'S ITALIAN CUISINE & PIZZERIA, INC.",martinoschicago.com,http://www.martinoschicago.com/,3431 W PETERSON AVE,60659,Chicago,1,,,pizza
+Su,Lee,SECRETARY,AHJOOMAH' S APRON CORP.,AHJOOMAH' S APRON CORP.,ahjoomahchicago.com,https://www.ahjoomahchicago.com/,218 W CERMAK RD 1ST,60616,Chicago,1,,+1 312-326-2800,korean
+Diana,Gevondyan,PRESIDENT,GREAT AMERICAN BAGEL,"K & D BAGELS, INC.",greatamericanbagel.com,https://www.greatamericanbagel.com/,1248 W BELMONT AVE,60657,Chicago,1,,+1-312-763-3970,american
+Ryan,O'Donnell,MANAGING MEMBER,ANDROS TAVERNA,"LOGAN HOSPITALITY RESTAURANT, LLC",androstaverna.com,https://androstaverna.com/index.html#about,2480 - 2542 N MILWAUKEE AVE,60647,Chicago,1,,+1-773-365-1900,greek
+Dennis,Sheahan,PRESIDENT,WILDE,"MUNSTER TAVERNS, INC.",wildechicago.com,https://wildechicago.com/restaurant/wilde,3130 N BROADWAY  1,60657,Chicago,1,,+1-773-244-0404,
+Dean,Badruddin,PRESIDENT,UNION SUSHI & BARBEQUE BAR,IKEA LLC,eatatunion.com,https://eatatunion.com/,230 W ERIE ST,60654,Chicago,1,,+1-312-662-4888,sushi;barbecue
+Soraya,Rendon,PRESIDENT,CHILAM BALAM,"CHILAM BALAM, INC.",chilambalamchicago.com,https://www.chilambalamchicago.com/,3023 N BROADWAY  BASEMENT,60657,Chicago,1,,+17732966901,mexican
+Oksana,Douglas,SECRETARY,CHICAGO DIPLOMAT CAFE,ASAL INC.,chicago-diplomat-cafe.business.site,https://chicago-diplomat-cafe.business.site/,3134 N LINCOLN AVE 1,60657,Chicago,1,,+1-773-262-2722,coffee_shop
+Arthur,Shabez,PRESIDENT,THE ART OF PIZZA INC,THE ART OF PIZZA INC,artofpizzaonstate.com,http://artofpizzaonstate.com/,3033 N ASHLAND AVE,60657,Chicago,1,,,pizza
+Paul,Boidy,PRESIDENT,Lincoln Park Corner Kitchen,Lincoln Park Corner Kitchen LLC,lpcornerkitchen.com,https://www.lpcornerkitchen.com/,2200-2202 N CLYBOURN AVE,60614,Chicago,1,paultedboidy@gmail.com,+1-773-270-6991,
+Kirti,Sheth,SECRETARY,ARYA BHAVAN,"ARYA BHAVAN, INC.",aryabhavan.com,https://aryabhavan.com/,2508 W DEVON AVE 1ST,60659,Chicago,1,,,indian
+Jagdish,Khatwani,SECRETARY,UDUPI PALACE RESTAURANT,INDIA SARI PALACE,udupichicago.com,https://udupichicago.com/,2543 W DEVON AVE,60659,Chicago,1,,+1-773-338-2152,indian;south_indian
+Laura,Cruz,SECRETARY,CAFE CENTRAL,"R.N.R. CORPORATION, INC.",cafecentralchicago.com,https://cafecentralchicago.com/,1437 W CHICAGO AVE 1 1,60642,Chicago,1,micafecentral@gmail.com,+1-312-243-6776,puerto_rican
+Gang,Chen,PRESIDENT,SUSHI WORLD,SUSHI WORLD 168 INC,sushiworldchicago.com,http://sushiworldchicago.com/,6251 N MCCORMICK RD  A,60659,Chicago,1,,+1 773 977 7189,sushi
+Jaun,Sarabia,PRESIDENT,"TONY'S BURRITO MEX, INC","TONY'S BURRITO MEX, INC",foodeist.com,https://foodeist.com/place/tonysburritomex,1957 W BELMONT AVE,60657,Chicago,1,,,mexican
+Julius,Tacadena,MEMBER,KANIN,KANIN LLC,eatkanin.com,https://eatkanin.com/,5131 N DAMEN AVE,60625,Chicago,1,,,
+Sam,Giarratano,INDIVIDUAL,FLUB A DUB CHUB'S,SAMUEL L GIARRATANO,flubadubchub.com,https://www.flubadubchub.com/,3021 N BROADWAY  GARDEN GARDEN,60657,Chicago,1,,+1 773-857-6500,american
+Christos,Lardakis,MANAGING MEMBER,Kanela Breakfast Club,KANELA II LLC,kanelabreakfastclub.com,https://www.kanelabreakfastclub.com/,1549 N WELLS ST 1,60610,Chicago,1,,+1-312-380-0071,
+Heiu,Tran,PRESIDENT,HOANH LONG RESTAURANT,"HOANH LONG RESTAURANT, INC.",hoanhlongrestaurant.com,https://www.hoanhlongrestaurant.com/,6148-6150 N LINCOLN AVE 1ST,60659,Chicago,1,,,vietnamese
+Peter,Iatrides,PRESIDENT,Cozy Corner,Good Taste Four LLC,cozycornerrestaurant.com,https://www.cozycornerrestaurant.com/,4048-4056 N PULASKI RD 1,60641,Chicago,1,,+1 773 274 1100,american;breakfast
+Damaso,Espino,OTHER,MIA FRANCESCA,MIA FRANCESCA CORPORATION,miafrancesca.com,https://www.miafrancesca.com/,3311 N CLARK ST 1-2,60657,Chicago,1,,+1-773-281-3310,
+Michael,Gonzalez,SHAREHOLDER,Moe's Cantina,3518-22 Clark Corporation,moescantina.com,https://www.moescantina.com/,3518-3522 N CLARK ST,60657,Chicago,1,,+1-312-245-2000,mexican
+Sergio,Velazquez,SECRETARY,EL NUEVO MEXICANO,"ELFEGO RODRIGUEZ, INC.",elnuevomexicano.net,https://www.elnuevomexicano.net/,2914 N CLARK ST 1ST,60657,Chicago,1,,+1-773-528 2131,mexican
+Amina,Bozai,PRESIDENT,GHAREEB NAWAZ RESTAURANT,"AJMER GHAREEB NAWAZ, INC.",ghareebnawazonline.com,https://ghareebnawazonline.com/,2032-2036 W DEVON AVE 1,60659,Chicago,1,,+1-773-761-5300,indian;pakistani
+Jaime,Jara,SECRETARY,BREAKFAST HOUSE,BREAKFAST HOUSE BELMONT INC.,breakfasthousechicago.com,https://www.breakfasthousechicago.com/,4725 W BELMONT AVE,60641,Chicago,1,,+17735649620,diner
+Hansa,Chhabria,PRESIDENT,URU-SWATI,BROTHERS FOOD INC.,uruswationline.com,https://uruswationline.com/,2629 W DEVON AVE,60659,Chicago,1,,+1-773-381-1010,indian
+Cemal,Yalcin,SECRETARY,KUBO,"DOUBLE F F & B, INC.",kubochicago.com,https://www.kubochicago.com/,1232 W BELMONT AVE 1,60657,Chicago,1,,+1-773-857-1408,
+Jae,Lee,MANAGING MEMBER,CRISP,CRISP LLC,crisponline.com,https://www.crisponline.com/crisp.aspx,2940 N BROADWAY  GROUND,60657,Chicago,1,,+1 773 697 7610,korean
+Mohammad,Memon,PRESIDENT,SPINZER RESTAURANT,"SPINZER RESTAURANT, INC",spinzerchicago.com,https://spinzerchicago.com/,2331 W DEVON AVE,60659,Chicago,1,,,indian
+Asana,Nakornchai,MEMBER,BITES,"JLJ RESTAURANT GROUP, LLC",biteskitchen.com,https://biteskitchen.com/,3313 N CLARK ST 1,60657,Chicago,1,,+1 773 270 5972,asian
+Namhee,Kim,MANAGING MEMBER,DAEBAK KOREAN BBQ,KIMCHI LLC,daebakwp.com,https://www.daebakwp.com,2017 S WELLS ST 1 & 2,60616,Chicago,1,info@daebakwp.com,+1 312-722-6923,korean
+Neeranooch,Suttanu,PRESIDENT,KIN SUSHI & THAI CUISINE,"KIN SUSHI & THAI CUISINE, INC.",kinsushiandthai.com,https://kinsushiandthai.com/,1132 N MILWAUKEE AVE 1 C-1,60642,Chicago,1,,+1 773-772-2722,sushi;thai
+Joseph,Berry,MANAGING MEMBER,LIFE LLC,LIFE LLC,lifetime.life,https://www.lifetime.life/locations/il/river-north-one-chicago/dining.html,3858 W MADISON ST 1ST,60624,Chicago,1,,,
+Riccardo,Michi,MANAGER,IL MILANESE,RICAMO HOSPITALITY LLC,ilmilanesechicago.com,https://ilmilanesechicago.com,4356 N LEAVITT ST GROUND,60618,Chicago,1,,+1 773-360-8262,
+Harish,Gadapa,PRESIDENT,THE SPICE ROOM,"HARISH AND SURESH, INC.",thespiceroomchicago.com,http://thespiceroomchicago.com/,2906 W ARMITAGE AVE 1ST,60647,Chicago,1,,+1-773-360-8689,
+Christian,Moreno,MEMBER,THE ART OF CHICKEN,CMV MORENO LLC,theartofchickenrestaurant.com,https://theartofchickenrestaurant.com/,2041 N WESTERN AVE 1,60647,Chicago,1,,+1 773-661-2774,chicken
+Ahmad,Awad,PRESIDENT,OLD JERUSALEM RESTAURANT,"OLD JERUSALEM RESTAURANT, INC.",oldjerusalemrestaurant.net,https://www.oldjerusalemrestaurant.net/,1411 N WELLS ST  1,60610,Chicago,1,,+1-312-944-0459,middle_eastern
+Jee,Kim,MEMBER,RAMEN WASABI,"SHOYU HOSPITALITY, LLC",wasabichicago.com,http://www.wasabichicago.com/,819 W FULTON MARKET  1 & BSMT,60607,Chicago,1,,+1-773-227-8180,ramen
+Ibrahim,Fattah,PRINCIPAL OFFICER,SINYA MEDITERRANEAN,SINYA MEDITERRANEAN GRILL INC,eatsinya.com,https://www.eatsinya.com/,3224 N DAMEN AVE  CS402,60618,Chicago,1,,+1-773-897-5700,mediterranean
+Philip,Ghantous,PRESIDENT,CAFECITO,PHILMANIE'S CAFECITO 2 INC.,iheartcafecito.com,https://iheartcafecito.com,7 N WELLS ST 1ST,60606,Chicago,1,,+1 312-922-2233,cuban
+Arun,Sharma,MEMBER,THE INDIAN GARDEN RESTAURANT,"ONTARIO & CASS, L.L.C.",indiangardenchicago.com,https://www.indiangardenchicago.com/,247 E ONTARIO ST 2,60611,Chicago,1,,+1 312-280-4910,indian
+Brendan,Sodikoff,MANAGING MEMBER,Small Cheval,CHEVAL HALSTED LLC,smallcheval.com,https://smallcheval.com/hyde-park/,1959 N HALSTED ST,60614,Chicago,1,,,burger
+Youngyouth,Onthuam,PRESIDENT,AMARIT RESTAURANT,"STAR OF SUPERSTARS, INC.",amaritthai.com,https://amaritthai.com,600 S DEARBORN ST 1,60605,Chicago,1,,,thai;sushi
+Stephen,Gillanders,MANAGER,Apolonia,"Helen Clare, LLC",apoloniachicago.com,https://www.apoloniachicago.com/,105 E CERMAK RD 1ST,60616,Chicago,1,,,mediterranean
+Zachary,Lucchese-Soto,MANAGING MEMBER,BLUEBIRD,"BLUEBIRD RESTAURANT GROUP, LLC",bluebirdchi.com,https://bluebirdchi.com/,2863 N CLARK ST 1ST,60657,Chicago,1,,+1-773-661-1531,
+Adam,Paronto,MANAGING MEMBER,THE AVONDALE COFFEE CLUB,"REPRISE COFFEE, LLC",avondalecoffeeclub.com,https://www.avondalecoffeeclub.com/,3185 N ELSTON AVE,60618,Chicago,1,,+1-773-754-8140,
+Jessica,Kontos,SECRETARY,TEMPO CAFE,TEMPO CAFE LIMITED,tempochicago.com,https://tempochicago.com/,6 E CHESTNUT ST,60611,Chicago,1,,+1-312-943-4373,
+Esra,Adigozel,MEMBER,MAKO,"OMAKASE, LLC",makochicago.com,https://www.makochicago.com,731 W LAKE ST 1,60661,Chicago,1,,+1-312-988-0687,sushi;japanese
+Xingshan,Mei,PRESIDENT,LITTLE WOK,LITTLE WOK INC,little-wok.com,https://www.little-wok.com/wicker-park,103 E 51ST ST 1ST,60615,Chicago,1,,,chinese;sushi
+Danielle,Holtz,MANAGING MEMBER,Ridman's Coffee,HAYNES & HOLTZ COMPANY LLC,ridmanscoffee.com,https://www.ridmanscoffee.com/,4756 N CLARK ST,60640,Chicago,1,,+1-773-293-6033,
+Miles,Mitchell,MANAGING MEMBER,OCEAN PRIME,"CAMERON MITCHELL RESTAURANTS, LLC",ocean-prime.com,https://www.ocean-prime.com/locations-menus/chicago,87 E WACKER DR 2,60601,Chicago,1,,+1-312-428-4344,seafood;fine_dining
+Roupen,Demirdjian,SECRETARY,Sayat Nova,157 OHIO GRILL INC.,sayatnovachicago.com,https://sayatnovachicago.com/,157 E OHIO ST 1ST,60611,Chicago,1,,+1 312-644-9159,armenian
+Mallika,Wongpanich,PRESIDENT,FRIENDS SUSHI,"ABSOLUTE GLOBAL INTEGRATION, CORP.",friendssushi.com,https://www.friendssushi.com/,710 N RUSH ST 1,60611,Chicago,1,,+1-312-787-8998,asian;sushi
+Chung,Mui,MEMBER,JIEYI SUSHI,FLYING DRAGON LLC,jieyisushichicagoil.com,https://www.jieyisushichicagoil.com/,1178 N MILWAUKEE AVE 1,60642,Chicago,1,,+1-773-292-5885,sushi;thai
+Quijin,Wu,PRESIDENT,UKAI SUSHI,L & S ASIAN FOOD INC.,ukai-japaenase-restaurant-onlinle-ordering.securebrygid.com,https://ukai-japaenase-restaurant-onlinle-ordering.securebrygid.com/zgrid/themes/10649/intro/index.jsp,1059 W BELMONT AVE,60657,Chicago,1,,+1-773-868-9900,sushi;japanese
+Andres,Clavero,MANAGING MEMBER,CAFE YAYA,"SECOND WAVE RESTAURANT, LLC",cafeyaya.com,https://www.cafeyaya.com/,2431 N LINCOLN AVE FIRST AND SECOND,60614,Chicago,1,,,mediterranean;french
+Michael,Lombarddo,OTHER,LUXBAR,"BELLRUSH RESTAURANT, LLC",luxbar.com,https://www.luxbar.com/,18-20 E BELLEVUE PL,60611,Chicago,1,,+1-312-642-3400,
+Thomas,Wahlstedt,SECRETARY,LE COLONIAL,OAK STREET HOSPITALITY LLC,lecolonialchicago.com,http://www.lecolonialchicago.com/,57 E OAK ST 3-4,60611,Chicago,1,,+1-312-255-0088,
+Donna,Bremer,MANAGER,BROWN BAG SEAFOOD CO.,BBSC #5 LLC,brownbagseafood.com,https://www.brownbagseafood.com/home/,150 N RIVERSIDE PLZ 1ST,60606,Chicago,1,,+1-312-496-3999,seafood
+Tanapa,Wuttigamonchai,MANAGING MEMBER,MAMMOTH POKE & RAMEN,MAMMOTH KITCHEN WEST LOOP LLC,mammothpoke.com,https://www.mammothpoke.com/,28 S CLINTON ST 1,60661,Chicago,1,,+1-312-564-4466,ramen
+Nooshin,Sadeghi,SECRETARY,KING CRAB HOUSE,KING CRAB HOUSE INC,kingcrabchicago.com,https://kingcrabchicago.com/,1816 N HALSTED ST,60614,Chicago,1,,+1-312-280-8990,seafood
+Damaso,Espino,OTHER,FRANCESCA'S ON CHESTNUT,FRANCESCA'S ON CHESTNUT LLC,miafrancesca.com,https://www.miafrancesca.com/location/mia-francesca-chestnut/,200 E CHESTNUT ST 1ST AND BSMT,60611,Chicago,1,,+1 312 4828800,italian
+Priti,Nazar,MANAGING MEMBER,BLAZE N GRILL,"ZW GROUP, LLC",blazengrill.com,https://blazengrill.com/,6400-6406 N MILWAUKEE AVE 1ST,60631,Chicago,1,,,burger;hot_dog
+John,Seo,MANAGER,HOUND DOG'S BURGER & FUSION ASIAN,"SEO GROUP HAYDEN, LLC",hounddogs.smartonlineorder.com,https://hounddogs.smartonlineorder.com,2257 W GRAND AVE STOREFRONT,60612,Chicago,1,,+1-312-666-5797,
+John,Bruce,MEMBER,JEONG,"SPICY RICE CAKES, LLC",jeongchicago.com,https://jeongchicago.com/,1460 W CHICAGO AVE  B-1,60642,Chicago,1,,+1-312-877-5016,korean
+Canute,Barrett,PRESIDENT,"MR. B'S CARIBBEAN GRILL, INC.","MR. B'S CARIBBEAN GRILL, INC.",mrbscaribbean.com,https://www.mrbscaribbean.com/,4801 N MILWAUKEE AVE 1,60630,Chicago,1,MrBscaribbeanGrill@gmail.com,+1 708-967-2387,caribbean
+William,Marino,MANAGING MEMBER,LEONA'S PIZZERIA,LEONA'S RESTAURANTS LLC SERIES ELSTON,leonas.com,https://leonas.com/wicker-park,175 N FRANKLIN ST 1ST 106,60606,Chicago,1,,+1-773-888-1950,pizza
+Marija,Zivanovic-Smith,MEMBER,Ambar Chicago,Eat Balkan LLC,ambarrestaurant.com,https://ambarrestaurant.com,700 N CLARK ST 1,60654,Chicago,1,,,balkan
+Rosi,Zacarias-Sanchez,MANAGING MEMBER,Rice and Noodles,ROSI&RUBY LLC,riceandnoodlepilsen.shopsettings.com,https://riceandnoodlepilsen.shopsettings.com/,2018 S BLUE ISLAND AVE,60608,Chicago,1,riceandnoodlepilsen@gmail.com,+1 312 888 9148,thai
+Stephan,Outrequin,SECRETARY,BISTRONOMIC,"FLAPJAWS' SALOON, LTD.",bistronomic.net,https://www.bistronomic.net,840 N WABASH AVE 1ST,60611,Chicago,1,,+1-312-944-8400,french
+Lizhi,Xu,MANAGING MEMBER,TAMASHII RAMEN,ZKW2 LLC,tamashiiramenchicago.com,https://www.tamashiiramenchicago.com/,1104 W GRANVILLE AVE,60660,Chicago,1,,+1 312-526-3166,japanese
+Alex,Dana,SECRETARY,CARMINE'S,"CARMINE'S CLAM HOUSE, INC.",rosebudrestaurants.com,https://rosebudrestaurants.com/,1037 N RUSH ST 2ND,60611,Chicago,1,,+1-312-988-7676,steak_house
+Stephen,O'Brien,SHAREHOLDER,BRGRBELLY,LEADBELLY INC.,brgrbellyrestaurant.com,https://brgrbellyrestaurant.com/,5739 W IRVING PARK RD 1ST,60634,Chicago,1,,+1-773-283-7880,burger
+Leigh,Omlinsky,OTHER,Daisies,STOP & SMELL THE LLC,daisieschicago.com,https://www.daisieschicago.com,2375-2377 N MILWAUKEE AVE 1,60647,Chicago,1,,,pasta
+David,Rekhson,MANAGER,Fioretta,"The Sangamon Syndicate, LLC",fiorettasteak.com,https://www.fiorettasteak.com/,310-318 N SANGAMON ST 1ST AND 13TH,60607,Chicago,1,,+1-312-897-5011,steak_house
+Thomas,Bongiorno,MEMBER,BONGIORNO'S ITALIAN DELI & PIZZERIA,"CUSTER RESTAURANT GROUP, LLC",bongiornoschicago.com,http://www.bongiornoschicago.com/,405 N WABASH AVE 1ST,60611,Chicago,1,,+1-312-755-1255,
+Adan,Moreno,PRESIDENT,MAS ALLA DEL SOL,"MAS ALLA DEL SOL, INC.",masalladelsolchi.com,https://www.masalladelsolchi.com/,5848 N BROADWAY  1,60660,Chicago,1,info@masalladelsolrestaurant.com,+1 773 654 1900,mexican
+John,Fehr,MANAGING MEMBER,Bistro Monadnock,"Bar Monadnock, LLC",bistromonadnock.com,https://www.bistromonadnock.com,"53 W JACKSON BLVD 1 100, 160",60604,Chicago,1,,+1-312-945-7040,french
+Phillip,Lee,MANAGER,NADC BURGER,"NADC-CHICAGO, LLC",nadcburger.com,https://www.nadcburger.com/locations/chicago-wicker-park,1426 N MILWAUKEE AVE LL-1,60622,Chicago,1,,,burger
+Reynaldo,Moreno,SECRETARY,TAQUERIA LA OAXAQUENA,TAQUERIA LA OAXAQUENA INC.,taqueriaoaxaquena.com,https://taqueriaoaxaquena.com,3380-3382 N MILWAUKEE AVE 1,60641,Chicago,1,,+1-773-545-8585,
+Lori,Seay,PARTNER,Soul Veg City,"OSV, LLLP",soulvegcity.com,https://www.soulvegcity.com,201-209 E 75TH ST 1ST,60619,Chicago,1,,+1-773-224-0104,
+Felix,Friedman,MANAGER,CHICAGO WAFFLES,FIGARO FOODS LLC,chicagowaffles.com,https://www.chicagowaffles.com/south-loop/,1400 S MICHIGAN AVE 1ST A,60605,Chicago,1,,+1 312-854-8572,
+Shadi,Ramli,PRESIDENT,SULTAN'S MARKET,MASADA LTD.,chicagofalafel.com,https://chicagofalafel.com/,2521 N CLARK ST 1,60614,Chicago,1,,+1-773-235-3072,middle_eastern
+Phillip,Foss,MANAGING MEMBER,EL IDEAS,"THE PICKLED TONGUE, LLC",elideas.com,http://www.elideas.com/,2419 W 14TH ST 1 F1,60608,Chicago,1,,+1-312-226-8144,american
+Yan Feng,Hu,PRESIDENT,CHENGDU IMPRESSION RESTAURANT,JIA'S ORIENTAL CORP,chengduimpression.com,https://www.chengduimpression.com/,2545 N HALSTED ST,60614,Chicago,1,cdir.chicago@gmail.com,+1 773-477-6256,chinese
+Vinod,Kalathil,MANAGING MEMBER,Thattu,"MARZLET, LLC",thattu.com,https://thattu.com/,2601 W FLETCHER ST,60618,Chicago,1,,+1-773-754-0199,indian
+Andres,Clavero,MANAGER,GALIT RESTAURANT,"FIRST WAVE RESTAURANT, LLC",galitrestaurant.com,https://www.galitrestaurant.com,2427-2429 N LINCOLN AVE 1,60614,Chicago,1,,+1-773-360-8755,mediterranean
+Marco,Gomez,SECRETARY,EL ASADERO COLOMBIANO,EL ASADERO COLOMBIANO CORP.,elasaderocolombiano.com,https://www.elasaderocolombiano.com/,4800-4802 N CENTRAL AVE 1ST,60630,Chicago,1,,+1 773-283-8323;+1 773-283-7588,colombian
+Nuttawut,Waijorhor,PRESIDENT,Lao Der,Mi Xai LLC,laoderchicago.com,https://laoderchicago.com/,3922 N ELSTON AVE,60618,Chicago,1,,+1 872-241-4879,asian;thai;lao
+Scott,Stahnke,SECRETARY,EVERYBODY'S COFFEE,"JP SPECIALTIES, LLC",everybodyscoffee.com,https://everybodyscoffee.com/,935-937 W WILSON AVE 1ST,60640,Chicago,1,,+1-773-303-6220,coffee_shop
+Zehui,Zhang,SECRETARY,SUSHI TAKU,SUSHI TAKU INC,sushitaku.com,https://www.sushitaku.com/,1904-1906 W DIVISION ST,60622,Chicago,1,,+1-773-252-8258,sushi
+Otto,Stephani Iii,PRESIDENT,PASTA PALAZZO,"PASTA PAZZIA, INC.",pastapalazzo.com,https://pastapalazzo.com/,1966 N HALSTED ST,60614,Chicago,1,,+1-773-248-1400,italian
+Emily,Kraszyk,MANAGING MEMBER,Warlord,Diamond Hands LLC,warlordchicago.com,https://warlordchicago.com/,3198 N MILWAUKEE AVE,60618,Chicago,1,,,
+Fengli,Chen,SECRETARY,HUAFENG INC.,HUAFENG INC.,huafengrestaurant.com,http://huafengrestaurant.com,208 W 24TH ST 1ST,60616,Chicago,1,,,chinese
+Brendan,Sodikoff,MANAGING MEMBER,Small Cheval,1119 W Waveland Small Cheval LLC,smallcheval.com,https://smallcheval.com/hyde-park/,1119 W WAVELAND AVE 1-2,60613,Chicago,1,,,burger
+Guadalupe,Lopez,PRESIDENT,EL PRESIDENTE RESTAURANT,EL PRESIDENTE RESTAURANT INC,elpresidenterestaurante.shop,https://elpresidenterestaurante.shop/,2558 N ASHLAND AVE 1ST,60614,Chicago,1,,,mexican
+John,Nicolaides,MANAGING MEMBER,MOLLY'S CUPCAKES LLC,MOLLY'S CUPCAKES LLC,mollyscupcakes.com,https://mollyscupcakes.com/,2536-2540 N CLARK ST 1ST,60614,Chicago,1,,+1-312-285-2979,coffee_shop
+John,Georges,TREASURER,CUPITOL COFFEE & EATERY,"CUPITOL II, INC.",cupitol.com,https://cupitol.com/,455 E ILLINOIS ST 1ST,60611,Chicago,1,,+1-312-414-1400,
+Ralph,Gesualdo,MANAGING MEMBER,PRIME & PROVISIONS,"DINEAMIC STEAK, LLC",primeandprovisions.com,https://www.primeandprovisions.com,222 N LA SALLE ST 1-2,60601,Chicago,1,,+1-312-726-7777,steak_house
+Ithichai,Damprapa,SECRETARY,ROCK WRAP & ROLL,ITTI & KIT CORPORATION,rockwrapandroll.com,https://rockwrapandroll.com/,2187 N CLYBOURN AVE 1 1,60614,Chicago,1,,+1-773-472-2800,sushi
+Anthony,Denizman,PRESIDENT,HALF SHELL INC,"HALF SHELL, INC.",halfshellchicago.com,https://halfshellchicago.com/,676 W DIVERSEY PKWY,60614,Chicago,1,,+1-773-549-1773,
+Poomam,Budhathoki,SECRETARY,THE MOMO WORLD,THE MOMO WORLD INC.,themomoworld.com,https://themomoworld.com/,727 W MAXWELL ST,60607,Chicago,1,,,nepalese;indian
+Annabel,Medina,PRESIDENT,MARISCOS LA COSTA,MEDINA STAR INC.,lacostachicago.com,https://www.lacostachicago.com/,1132 N ASHLAND AVE 1ST,60622,Chicago,1,,+1-773-360-1226,mexican
+Allehandros,Poulakis,OTHER,ATHENIAN ROOM RESTAURANT,ALEHANDROS POULAKIS,athenianroom.net,https://www.athenianroom.net/,807 W WEBSTER AVE,60614,Chicago,1,,+1-773-348-5155,greek
+Robert,Katz,SECRETARY,BOKA,"BOHEMIAN KAT RESTAURANT, LLC",bokachicago.com,https://www.bokachicago.com/,1727-1729 N HALSTED ST 1,60614,Chicago,1,,+1-312-337-6070,
+Uwapat,Vasunirachorn,MEMBER,NORI CHICAGO,"MMSG, LLC",norichicago.com,https://www.norichicago.com/,954 W DIVERSEY PKWY 1,60614,Chicago,1,,+1 773-292-9992,sushi
+Se,Yim,MANAGER,BIGSUDA,BIGSUDA YS LLC,bigsuda.com,https://www.bigsuda.com/,1362 N MILWAUKEE AVE 1ST,60622,Chicago,1,,+1 872-206-8678,korean;chinese
+Adi,Halimi,SECRETARY,PAZZA PIZZA,"PAZZA ON TAYLOR, INC.",pazzapizza.net,https://pazzapizza.net,1158 W TAYLOR ST 1ST,60607,Chicago,1,,+1-312-774-0303,pizza
+Joseph,Grossman,ASST. SECRETARY,LINCOLN STATION,"IRIDIAN,INC",lincolnstation.com,https://www.lincolnstation.com/,2430-2432 N LINCOLN AVE 1ST,60614,Chicago,1,,+1-773-472-8100,american
+Md,Islam,MANAGING MEMBER,MR. SUBMARINE,"MILON, LLC",mrsubmarine.com,https://mrsubmarine.com/lincolnpark/,1525 W FULLERTON AVE 1,60614,Chicago,1,,,sandwich
+Stephen,Bernacki,MEMBER,ALINEA RESTAURANT LLC,ALINEA RESTAURANT LLC,alinearestaurant.com,https://www.alinearestaurant.com/,1723 N HALSTED ST 1-2,60614,Chicago,1,,+1-312-867-0110,fine_dining
+Jaron,Baker,PRESIDENT,CAN'T BELIEVE IT'S NOT MEAT,CAN'T BELIEVE IT'S NOT MEAT INC.,cantbelieveitsnotmeat.com,https://cantbelieveitsnotmeat.com/,1368 1/2 E 53RD ST,60615,Chicago,1,,+17736758208,
+Taki,Kastanis,PRESIDENT,YOLK,KPOKOS X INC.,eatyolk.com,https://www.eatyolk.com/,340 N STATE ST 1ST,60654,Chicago,1,,+1-312-822-9655,breakfast
+Jeffrey,Lawler,SECRETARY,GEJA'S CAFE,"GEJA'S INTERNATIONAL FOODS, INC.",gejascafe.com,https://gejascafe.com/,340-344 W ARMITAGE AVE LOWER LEVEL,60614,Chicago,1,,+1-773-281-9101,
+Katerina,Paolisso,MANAGING MEMBER,Capriccio,Paolisso & Company LLC,capricciochicago.com,https://capricciochicago.com/,4771 N LINCOLN AVE,60625,Chicago,1,,+1-773-970-7372,italian
+Arthur,Holmer,MANAGING MEMBER,Centre Street Kitchen,"ONION WEBSTER ENTERPRISES, LLC",centrestreetchicago.com,https://www.centrestreetchicago.com/,1224 W WEBSTER AVE,60614,Chicago,1,,,burger;ice_cream
+Greg,Gibbs,PRESIDENT,CHICAGO BAGEL AUTHORITY,CHICAGO BAGEL AUTHORITY,eatcba.com,https://eatcba.com/,953 W ARMITAGE AVE,60614,Chicago,1,,+1-773-248-9606,bagel
+Arthur,Mendoza,MANAGING MEMBER,COPPER CLUB,TOASTED 70WM LLC,copperclubchicago.com,https://copperclubchicago.com,70 W MADISON ST  55,60602,Chicago,1,,+1 312-265-1867,
+Riccardo,Michi,MANAGER,RICCARDO OSTERIA,RICCARDO OSTERIA LLC,riccardoosteria.com,https://riccardoosteria.com/,1023 W LAKE ST 1,60607,Chicago,1,,+1-312-291-8620,italian
+Chris,Mcdermott,MANAGING MEMBER,The Pasta Bowl,"Pasta Bowl 101, LLC",pastabowl.com,https://www.pastabowl.com/,1852 W NORTH AVE 1,60622,Chicago,1,,+1-773-935-2695,italian
+John,Kelliher,SECRETARY,BECK'S,"FLOUNDERS, INC.",beckschicago.com,https://beckschicago.com/,2201 N CLYBOURN AVE,60614,Chicago,1,,+1-773-661-1573,
+George,Liapis,MANAGING MEMBER,CAFE DEKO,CAFE DEKO II LLC,cafedeko.com,https://cafedeko.com/,715 S DEARBORN ST 1,60605,Chicago,1,,+1-773-661-6425,coffee_shop
+Richard,Mott,MEMBER,NORTH POND CAFE,"PARK RESTAURANT, LLC",northpondrestaurant.com,https://northpondrestaurant.com/,2610 N CANNON DR  1,60614,Chicago,1,,+1-773-477-5845,american
+Bin,Xu,PRESIDENT,TANAKA RAMEN,SHINOBU INC.,tanakaramen.com,https://tanakaramen.com/,553-555 W DIVERSEY PKWY 1ST,60614,Chicago,1,,+1-773-857-5140,japanese
+Juan,Shi,SECRETARY,AUTEA SWEETS & EATS,QIQI DAGUOZAO INC.,auteasweets.com,https://www.auteasweets.com/,2026 S CLARK ST 1 A&B,60616,Chicago,1,,,bubble_tea;dessert
+Kevin,O'Hare,MANAGER,THE BAD APPLE,"RED BRANCH HOSPITALITY, LLC",badapplebar.com,https://www.badapplebar.com/,4300-4304 N LINCOLN AVE 1,60618,Chicago,1,,+1-773-360-8406,
+Lisa,Mongiat,SECRETARY,CHICAGO PIZZA AND OVEN GRINDER COMPANY,CHICAGO PIZZA AND OVEN GRINDER COMPANY,chicagopizzaandovengrinder.com,https://chicagopizzaandovengrinder.com/,2121 N CLARK ST 1,60614,Chicago,1,,+1 773 248 2570,pizza
+Edward,Stone,MANAGER,GODDESS AND THE BAKER,"THE GODDESS AND BAKER WABASH, LLC",goddessandthebaker.com,https://www.goddessandthebaker.com/,33 S WABASH AVE 1ST,60603,Chicago,1,,+1-312-877-5176,
+Samuel,Barron,MANAGER,THE FAT SHALLOT,"THE FAT SHALLOT, LLC",thefatshallot.com,https://thefatshallot.com/,2468 N CLARK ST 1,60614,Chicago,1,,+1-773-893-0826,
+Daniel,Sweis,PRESIDENT,A PIZZA PIE,JACKS A PIZZA PIE CORP.,apizzapie.com,https://www.apizzapie.com/,4449 N BROADWAY  1ST,60640,Chicago,1,,+1 773-961-7653,pizza
+Benjamin,Glazer,MANAGING MEMBER,WG PIZZAS,WG PIZZA LLC,wgpizzas.com,https://wgpizzas.com/,2819 N SOUTHPORT AVE 1ST,60657,Chicago,1,,+1-872-315-3179,pizza
+Nicholas,Hynes,MANAGING MEMBER,THE DOCK AT MONTROSE BEACH,"BIALYNIA PARTNERS, LLC",thedockatmontrosebeach.com,https://www.thedockatmontrosebeach.com/,4400 N SIMONDS DR 1ST,60640,Chicago,1,,,american
+Chiraphorn,Lindsey,SECRETARY,RYOTA,RYOTA RAMEN INC.,ryotachicago.com,https://ryotachicago.com,1131 W MADISON ST 1,60607,Chicago,1,,+1-312-997-9988,sushi
+Prakash,Patel,PRESIDENT,TACO PROS,JANU 17 INC.,tacopros.com,https://www.tacopros.com/,1515 E 87TH ST 1ST,60619,Chicago,1,,,mexican
+Charles,Gavzer,SECRETARY,Carnivale Restaurant,FULTON CATERING CORP.,carnivalechicago.com,https://www.carnivalechicago.com/,702 W FULTON MARKET  1ST & 2ND FLR,60661,Chicago,1,,+1-312-850-5005,brazilian
+Kareem Mohmmed,Syed Shah,MANAGING MEMBER,SERAI,AYA INVESTMENT LLC,seraichicago.com,http://www.seraichicago.com/,2342 N CLARK ST,60614,Chicago,1,,+1-872-206-8368,
+Autumn,Williams,PRESIDENT,URBAN TABLES,"URBAN TABLES, INC.",urbantableschicago.com,https://www.urbantableschicago.com/,6958 N CLARK ST,60626,Chicago,1,,+1-773-807-1366,
+Richard,Melman,MANAGER,"Joe's Seafood, Prime Steak & Stone Crab","JOE'S STONE CRAB OF CHICAGO, LLC",joes.net,https://www.joes.net/,60 E GRAND AVE 1 + MEZZ,60611,Chicago,1,,+1-312-379-5637,steak;seafood;fine_dining
+Michael,Kelley,SECRETARY,COMMONWEALTH TAVERN,"ROSCOE-DAMEN, CORP.",commonwealthchicago.com,https://www.commonwealthchicago.com/,2000 W ROSCOE ST 1,60618,Chicago,1,,+1-773-697-7965,american
+Sherif,Dosunmu,OTHER,JAKE MELNICK'S CORNER TAP,SUPERIOR LIMITED PARTNERSHIP,jakemelnicks.com,https://www.jakemelnicks.com/,41 E SUPERIOR ST,60611,Chicago,1,,+1-312-266-0400,
+Decha,Sungkawan,OTHER,CHAROEN KRUNG BY SATHORN,SATHORN GROUP LLC,charoenkrungchicago.com,https://charoenkrungchicago.com/,2100 N HALSTED ST 1,60614,Chicago,1,,,asian;thai
+Richard,Melman,PRESIDENT,CAFE BA BA REEBA,"GABE'S PLACE, INC.",cafebabareeba.com,https://cafebabareeba.com/,2024-2028 N HALSTED ST,60614,Chicago,1,,+1-773-935-5000,spanish
+Richard,Ortiz,PRESIDENT,ANTIQUE TACO,SIYAR VICTORY INC.,antiquetaco.com,https://www.antiquetaco.com/wickerpark,1360 N MILWAUKEE AVE LL-2,60622,Chicago,1,,+1-773-687-8697,mexican
+Gigi,Ho,SECRETARY,B.I. TEA & DIM SUM,SSEK INC.,frenchmarketchicago.com,https://frenchmarketchicago.com/vendor/b-i-tea-and-dim-sum/,131 N CLINTON ST GROUND 30,60661,Chicago,1,,,bubble_tea;dim_sum
+Theodora,Bournas,DIRECTOR,GREEK ISLANDS RESTAURANT,"GREEK ISLANDS RESTAURANT, INC.",greekislands.net,https://greekislands.net/,200 S HALSTED ST,60661,Chicago,1,,+1-312-782-9855,greek
+Christina,Palivos,PRESIDENT,BUST OUTS,BUST OUTS LLC,bustoutschicago.com,https://bustoutschicago.com/,5200 N ELSTON AVE,60630,Chicago,1,,+1-773-993-0391,burger
+Yvette,Cruz,SECRETARY,Mr Submarine,JYAKA CORPORATION,mrsubmarine.com,https://mrsubmarine.com/lincolnpark/,47 N WELLS ST,60606,Chicago,1,,,sandwich
+Stephanie,Bian,PRESIDENT,LUCKYCAT,LUCKYCAT LLC,luckycat.cafe,http://luckycat.cafe,2806 N CLARK ST,60657,Chicago,1,,,coffee_shop
+Jason,Sharps,OTHER,LOU MITCHELL'S,LOU MITCHELL'S INC,loumitchellsrestaurant.com,http://www.loumitchellsrestaurant.com/,565 W JACKSON BLVD,60661,Chicago,1,,,american
+Raoul,Adwan,MANAGING MEMBER,"THRD COFFEE COMPANY, LLC","THRD COFFEE COMPANY, LLC",thrdcoffee.com,https://www.thrdcoffee.com/,1816 N MILWAUKEE AVE 1,60647,Chicago,1,,+1 312-685-4584,coffee_shop
+Robert,Cost,LIMITED PARTNER,WILDFIRE,159 LIMITED PARTNERSHIP,wildfirerestaurant.com,http://www.wildfirerestaurant.com/chicago/,159 W ERIE ST,60610,Chicago,1,,+1-312-787-9000,steak_house;seafood
+Josh,Rutherford,MANAGING MEMBER,REMINGTON'S,4 STAR 20 NORTH LLC,remingtonschicago.com,https://www.remingtonschicago.com/,20 N MICHIGAN AVE,60602,Chicago,1,,+1-312-782-6000,steak_house;american
+Peter,Vitogiannis,SECRETARY,MR. GREEK GYROS,"MR. GREEK GYROS, LTD.",mrgreekgyroschicago.com,https://www.mrgreekgyroschicago.com,234 S HALSTED ST,60661,Chicago,1,mrgreekgyros!@gmail.com,+1 312-906-8731,greek;burger;hot_dog
+William,Von Hartz,SECRETARY,SAME DAY CAFE,FLIPSIDE CAFE INC.,samedaycafe.com,http://www.samedaycafe.com/,2651 N KEDZIE AVE 1ST 1,60647,Chicago,1,,+1-773-342-7040,
+Stephen,Ottmann,OTHER,MON AMI GABI,"LA CREME, INC.",monamigabi.com,http://www.monamigabi.com/chicago/,2300 N LINCOLN PARK WEST,60614,Chicago,1,,+1-773-348-8886,french
+Hira,Khan,MEMBER,SABRI NIHARI,AJB VENTURES LLC,sabrinihari.com,https://www.sabrinihari.com/,2500-2502 W DEVON AVE 1,60659,Chicago,1,,+1 773 465 3272,indian;pakistani
+Sol,Ashbach,MANAGING MEMBER,Wolf & Company Chicago,Wolf & Company Chicago LLC,wolfandcompanychicago.com,https://wolfandcompanychicago.com/,1752 N WESTERN AVE 1-2,60647,Chicago,1,,,pizza
+Sahar,Rizvi,SECRETARY,HALAL BURGER,MUSA & SONS INC.,thehalalburgerchicagoil.com,https://thehalalburgerchicagoil.com/,6234 N CALIFORNIA AVE 1,60659,Chicago,1,,+1 773 856 6663,burger
+Abdelmutalib,Yasin,SECRETARY,WINDY CITY INC,WINDY CITY INC,windycity-cafe.com,https://windycity-cafe.com/,324-326 S CICERO AVE,60644,Chicago,1,,+1-312-492-8010,
+Fred,Barbara,MANAGING MEMBER,The Bellevue,"The Bellevue, LLC",thebellevuechicago.com,https://thebellevuechicago.com/,1031 N RUSH ST 1ST AND 2ND,60611,Chicago,1,,,american
+Qing,Li,OTHER,LAO SZE CHUAN,LAO SZE CHUAN USA L.L.C.,pos.chowbus.com,https://pos.chowbus.com/online-ordering/store/lao-sze-chuan-Chinatown/21378,2172 S ARCHER AVE 1ST FL,60616,Chicago,1,,+1-312-326-5040,chinese
+Allyson,Kim,MANAGING MEMBER,SUSHI MURA CHICAGO,SILKROAD HINSDALE LLC,sushimurachicago.com,https://www.sushimurachicago.com,3647 N SOUTHPORT AVE 1,60613,Chicago,1,,+1 773-281-9155,sushi
+Jose,Barajas,SECRETARY,LA JOSIE,SOLAZO ON RANDOLPH INC.,lajosie.com,https://www.lajosie.com/,740 W RANDOLPH ST 1,60661,Chicago,1,,+1-312-929-2900,mexican
+Jeff,Carlin,MANAGING MEMBER,DEVIL DAWGS,"DEVIL DAWGS BELMONT, LLC",devildawgs.com,https://www.devildawgs.com/location/gold-coast/,939 W BELMONT AVE  B,60657,Chicago,1,,,hot_dog
+George,Bumbaris,MANAGING MEMBER,GEORGE'S DEEP DISH,GEORGE'S DEEP DISH LLC,georgesdeepdish.com,https://georgesdeepdish.com/,6221 N CLARK ST  1,60660,Chicago,1,,,pizza
+Julie,Kilzer,MANAGING MEMBER,TASTE OF PERU,TASTE OF PERU LLC,tasteofperu.com,https://tasteofperu.com/,6545 N CLARK ST 1ST,60626,Chicago,1,,+1-773-381-4540,peruvian
+Loannis,Theoharis,TREASURER,9 MUSES BAR & GRILL,"MUSES FOOD & LIQUOR, INC.",9museschicago.com,https://www.9museschicago.com/,315 S HALSTED ST 1ST,60661,Chicago,1,,+1-312-902-9922,greek;drinks
+Nemanja,Golubovic,MANAGING MEMBER,Kale My Name -,Kale My Name LLC,kalemyname.com,https://www.kalemyname.com/,3300 W MONTROSE AVE 1,60618,Chicago,1,,+1-872-208-7125,
+David,Digregorio,MEMBER,Osteria Via Stato,OVS LLC,osteriaviastato.com,http://osteriaviastato.com/,620 N STATE ST,60610,Chicago,1,,+1-312-642-8450,italian
+Raul Christopher,Roldan Pinon,MANAGING MEMBER,MOMENTO CANTINA,MOMENTO CANTINA LLC,momentocantina.com,https://www.momentocantina.com,44 S WABASH AVE 1ST FLOOR,60603,Chicago,1,,,mexican
+Tony,Chiba,MANAGING MEMBER,PITA EXPRESS LLC,PITA EXPRESS LLC,eatpitaexpress.com,https://www.eatpitaexpress.com/,4649 N DAMEN AVE 1ST,60625,Chicago,1,,+1-773-654-1453,middle_eastern;mediterranean
+Foruzan,Namdari,MANAGING MEMBER,CRUSHED PIZZERIA,CREW PIZZERIA LLC,crushedpizzeria.com,https://www.crushedpizzeria.com/,1607 W MONTROSE AVE 1ST,60613,Chicago,1,,+1 773-327-9200,pizza
+Bruce,Menin,OTHER,BODEGA TAQUERIA Y TEQUILA,"BODEGA CHICAGO, LLC",bodegataqueria.com,https://www.bodegataqueria.com,912 W RANDOLPH ST,60607,Chicago,1,,,mexican;tacos
+Manish,Mallick,MANAGING MEMBER,ROOP CHICAGO,SHINDIG HOSPITALITY GROUP LLC,roohchicago.com,https://www.roohchicago.com/,736 W RANDOLPH ST LL-2,60661,Chicago,1,info@roohchicago.com,+1-312-267-2323,indian
+Stephen,Stone,TRUSTEE,SHAW'S CRAB HOUSE,"JUST ""B"" CLAWS, INC.",shawscrabhouse.com,http://shawscrabhouse.com/chicago/,21 E HUBBARD ST,60611,Chicago,1,,+1-312-527-2722,
+Jonathan,Martin,MEMBER,PARSON'S CHICKEN & FISH,PARSON'S CHICKEN & FISH LLC,parsonschickenandfish.com,https://www.parsonschickenandfish.com/,2946-2952 W ARMITAGE AVE 1,60647,Chicago,1,,+1-773-384-3333,american
+Samuel,Sake,SECRETARY,TESFA ETHIOPIAN CUISINE,PEARL'S SOUTHERN COMFORT INC.,tesfacuisine.com,https://www.tesfacuisine.com/,5352 N BROADWAY,60640,Chicago,1,tesfa.ec@gmail.com,+13126984481,ethiopian
+Farzad,Shahsavarani,MANAGER,MAMAN ZARI,CLCSN LLC,mamanzari.com,https://www.mamanzari.com,4639-4641 N KEDZIE AVE 1,60625,Chicago,1,,,persian
+Jeff,Drake,MANAGING MEMBER,PROTEIN BAR,"PB RIVER NORTH, LLC",theproteinbar.com,https://www.theproteinbar.com/,352 N CLARK ST 1ST,60654,Chicago,1,,+1-312-527-0450,american
+Rudong,Fan,MANAGING MEMBER,RUDY'S RAMEN,FUTURE CIRCLE LLC,rudysramen.com,https://www.rudysramen.com/,1146 N MILWAUKEE AVE 1ST,60642,Chicago,1,,,ramen
+Kevin,Brown,MANAGING MEMBER,DO-RITE DONUTS,DO-RITE FULTON MARKET LLC,doritedonuts.com,http://doritedonuts.com/,181 N MORGAN ST 1,60607,Chicago,1,,+1-312-624-8878,donut;coffee;chicken;sandwich
+Joseph,Fontana,MEMBER,Fry The Coop,"Fry The Coop Lincoln Park, LLC",frythecoop.com,https://www.frythecoop.com/west-town,2404 N LINCOLN AVE,60614,Chicago,1,,+1-312-600-6198,chicken
+Susan,Weaver,MEMBER,BEATRIX,CLARK LOFT LLC,beatrixrestaurants.com,http://beatrixrestaurants.com/,519 N CLARK ST 1,60654,Chicago,1,,+1-312-284-1377,american
+Syed,Shah,MEMBER,Superkhana International,"ON THE FLY HOSPITALITY, LLC",superkhanachicago.com,https://www.superkhanachicago.com/,3059 W DIVERSEY AVE 1,60647,Chicago,1,,+1-773-661-9028,indian
+Paul,Heinen,OTHER,MARSHALL'S LANDING,THEMART TOTS LLC,marshallslanding.com,https://www.marshallslanding.com,222 W MERCHANDISE MART PLZ 2 225,60654,Chicago,1,,,
+Dan,Winters,MANAGING MEMBER,BIG WIG,"BIG WIG 0001, LLC",bigwigtacos.com,https://www.bigwigtacos.com/location/logan-square/,770 N LA SALLE DR,60654,Chicago,1,,,mexican
+Xavier,Moody,MANAGING MEMBER,Southern Chicago LLC,Southern Chicago LLC,southernchicagorestaurant.com,https://www.southernchicagorestaurant.com/,2000 S WABASH AVE,60616,Chicago,1,,+1 312-818-2000,
+Ankur,Joshi,MANAGING MEMBER,LITTLE BAD WOLF,THE BURGER PHILOSOPHY LLC,littlebadwolfchicago.com,https://www.littlebadwolfchicago.com/,1541 W BRYN MAWR AVE 1,60660,Chicago,1,,+1-773-942-6399,
+Sarah,Russo,MANAGING MEMBER,PLENTY GOODS,"LOVE YOUR FAT PERSONAL CHEFS, LLC",plentygoods.com,https://www.plentygoods.com/,1000 N DAMEN AVE 1,60622,Chicago,1,info@plentygoods.com,+1 773 904 8398,coffee_shop;soup;salad
+Maricela,Alaniz,PRESIDENT,TACOS EL PASTOR 53,TACOS EL PASTOR 53 INC,tacoselpastor53.business.site,https://tacoselpastor53.business.site/,5319 S HYDE PARK BLVD 1,60615,Chicago,1,,+1-872-244-7498,mexican
+Dean,Kasal,MANAGING MEMBER,JUICERX,JUICERX CLEANSE LLC,drinkjuicerx.com,https://www.drinkjuicerx.com/,211 E ONTARIO ST 1ST 1,60611,Chicago,1,,+1-312-252-4938,
+Ishan,Sehgal,MEMBER,SIFR,INDIGO HOSPITALITY LLC,sifrchicago.com,https://www.sifrchicago.com/,"660 N ORLEANS ST BSMT, 1ST, AND ROOF",60654,Chicago,1,,+1-464-204-8711,middle_eastern
+Frank,Callero,MANAGING MEMBER,BLVD CHICAGO,SANCERRE HOSPITALITY I  LLC,blvdchicago.com,https://blvdchicago.com/,817-819 W LAKE ST 1 & 2,60607,Chicago,1,,+1-312-526-3116,steak_house
+Vanessa,Rodriguez,MANAGING MEMBER,11 DEGREES NORTH,"VRT HOLDINGS, LLC",11degreenorth.com,https://www.11degreenorth.com/,824 W BELMONT AVE 1ST,60657,Chicago,1,,+1-773 904-7284,american;coffee_shop;coffee
+Harish,Gadapa,PRESIDENT,CURRY ON FIRE,CURRY ON FIRE INC.,curryonfirechicago.com,https://www.curryonfirechicago.com,1030 W TAYLOR ST 1,60607,Chicago,1,,,indian
+Gus,Tzoumas,EXECUTIVE DIRECTOR,Mr. Submarine,"Scottsdale Subs, Inc.",mrsubmarine.com,https://mrsubmarine.com/lincolnpark/,8502 S PULASKI RD,60652,Chicago,1,,,sandwich
+Juan,Pena,SECRETARY,SU TAQUERIA EL REY DEL TACO,TAQUERIA EL REY DEL TACO FASHION 1676 INC.,sutaqueriaelreydeltaco.com,https://www.sutaqueriaelreydeltaco.com,1676 W OGDEN AVE 1ST,60612,Chicago,1,,+1-312-526-3161,mexican
+Melissa,Basilone,PRESIDENT,Perkolator,"THRIFT & THRIVE, INC.",perkolatorcoffee.com,https://perkolatorcoffee.com/,6032 W IRVING PARK RD 1,60634,Chicago,1,,+1-773-853-2261,
+Nick,Georgelos,MEMBER,KLEIN'S BAKERY & CAFE,SWEET TULIPS LLC,kleinsbakerycafe.com,https://www.kleinsbakerycafe.com/,4155 N BROADWAY,60613,Chicago,1,,+1-773-857-0525,
+Susan,Thompson,MANAGING MEMBER,Yokocho,The 167 Green Project LLC,yokochochicago.com,https://www.yokochochicago.com/,167 N GREEN ST,60607,Chicago,1,,,japanese
+Frank,Ruffolo,SECRETARY,JAM 'N HONEY,JAM 'N HONEY,jamnhoney.com,https://www.jamnhoney.com,958 W WEBSTER AVE 1,60614,Chicago,1,,+1- 773-327-5266,breakfast;brunch;american
+Jintana,Charernsook,MANAGING MEMBER,JIN THAI CUISINE,JIN'S THAI EATERY LLC,jinthaicuisine.com,https://www.jinthaicuisine.com/,5458 N BROADWAY AVE 1 1,60640,Chicago,1,,+1 773 681 0555,thai
+Brian,Tondryk,PRESIDENT,BARTOLI'S PIZZERIA,BARTOLI'S PIZZERIA CORP,bartolispizzeria.com,https://www.bartolispizzeria.com/,1955 W ADDISON ST 1ST,60613,Chicago,1,,,pizza
+Andrew,Zimmerman,MEMBER,PROXI,CHOUETTE RESTAURANT LLC,proxichicago.com,https://www.proxichicago.com/,565 W RANDOLPH ST 1,60661,Chicago,1,,+1-312-466-1950,tapas;small_plates
+Jonathan,Martin,MANAGER,Parson's Chicken & Fish,"PARSON'S ANDERSONVILLE, LLC",parsonschickenandfish.com,https://www.parsonschickenandfish.com/,5721-5723 N CLARK ST,60660,Chicago,1,,+1-773-384-3333,american
+Anlerney,Garcia,MANAGING MEMBER,TWO HEARTED QUEEN,"TWO HEARTED QUEEN, LLC",twoheartedqueen.com,https://www.twoheartedqueen.com/,1201 W ROSCOE ST  1W,60657,Chicago,1,,+1-773-360-8189,breakfast;coffee_shop
+Bryan,Choi,SECRETARY,MARKET CREATIONS,INGRACE'S COMPANY VII INC.,marketcreationscafe.com,http://marketcreationscafe.com,625 W ADAMS ST 1 100,60661,Chicago,1,,,
+Allen,Sternweiler,MEMBER,SAL'S TRATTORIA,2834 SOUTHPORT LLC,salstrattoria.com,https://salstrattoria.com/,2834 N SOUTHPORT AVE,60657,Chicago,1,,+1-773-857-1401,
+Lyudmyla,Harkiv,SECRETARY,THE GREAT AMERICAN BAGEL,"SUPER CHOICE, INC.",greatamericanbagel.com,https://www.greatamericanbagel.com/,1154 W MADISON ST 1ST,60607,Chicago,1,,+1-312-763-3970,american
+David,Carlins,OTHER,THE DRUNKEN BEAN,LAKESHORE CAFE LLC,drunkenbeancafe.com,https://www.drunkenbeancafe.com/,400 E SOUTH WATER ST 1 3,60601,Chicago,1,,+1-312-549-8000,
+Zhenhuang,Feng,SECRETARY,CHENGDU BISTRO CHICAGO,CHENGDU BISTRO CHICAGO INC.,chengdubistro.com,https://www.chengdubistro.com,731-733 S DEARBORN ST,60605,Chicago,1,,+1-872-315-2926,sichuan;chinese
+Jian Xuan,Chen,PRESIDENT,MOLLY TEA,ICE MAX COMPANY,mollyteausa.com,https://mollyteausa.com,2227 S WENTWORTH AVE,60616,Chicago,1,,,bubble_tea
+Oliver,Badgio,MEMBER,STEAK 48,STEAK 48 CHICAGO LLC,steak48.com,https://steak48.com/,615 N WABASH AVE 1 & 2,60611,Chicago,1,,+1 312-266-4848,steak_house;steak
+Donna,Bremer,MANAGING MEMBER,BROWN BAG SEAFOOD CO.,BBSC #4 LLC,brownbagseafood.com,https://www.brownbagseafood.com/home/,3400 N LINCOLN AVE 1,60657,Chicago,1,,+1-312-496-3999,seafood
+Bhagyeshkumar,Patel,MANAGER,Taco Pros,Damen Taco Brothers LLC,tacopros.com,https://www.tacopros.com/,1959 W CHICAGO AVE,60622,Chicago,1,,,mexican
+Jimmy,Kang,SECRETARY,JIMMY'S PIZZA CAFE,JIMMY'S PIZZA CAFE INC.,jimmyspizzacafe.weborder.net,https://jimmyspizzacafe.weborder.net,2434-2436 W MONTROSE AVE 1,60618,Chicago,1,,+1-773-293-6992,pizza
+Nicolai,Mlodinow,OTHER,Class Act,"Class Act Restaurant I, LLC",classactchicago.com,https://classactchicago.com/,1737 N DAMEN AVE 1,60647,Chicago,1,,,
+Michelle,Leung,MEMBER,Sweet Bean,PMCAL LLC,sweetbeanchicago.com,https://www.sweetbeanchicago.com/,1152 S WABASH AVE,60605,Chicago,1,,+1-312-248-1881,taiwanese
+Dan,Mccauley,SOLE PROPRIETOR,A TASTE OF HEAVEN,DAN MCCAULEY,atohchicago.com,https://www.atohchicago.com/,5401 N CLARK ST,60640,Chicago,1,,+1-773-989-0151,bakery;american
+Frank,Ruffolo,SECRETARY,IL CULACCINO,FRANKIE BLUE'S INC.,ilculaccino.com,https://ilculaccino.com/,2138 S INDIANA AVE 1,60616,Chicago,1,,,italian
+Alexander,Theoharis,MANAGING MEMBER,GROUND UP CAFE,THEOHARIS COFFEE COMPANY LLC,groundupchicago.com,https://groundupchicago.com,900 W VAN BUREN ST 1,60607,Chicago,1,,+1-312-374-1348,coffee_shop
+Gus,Tzoumas,PRESIDENT,MR.SUBMARINE,G D T WESTERN INC,mrsubmarine.com,https://mrsubmarine.com/lincolnpark/,10509 S WESTERN AVE,60643,Chicago,1,,,sandwich
+Vivek,Kunwar,MEMBER,HIMALAYAN RESTAURANT,HIMALAYAN LLC,himalayanrestaurant.com,https://himalayanrestaurant.com/,606 S WABASH AVE 1ST,60605,Chicago,1,,+1-312-877-5999,indian
+Tigist,Reda,MANAGING MEMBER,DEMERA ETHIOPIAN RESTAURANT,"DEMERA ETHIOPIAN RESTAURANT, LLC",demerachicago.com,https://www.demerachicago.com/,4801 N BROADWAY  1,60640,Chicago,1,,+1-773-334-8787,ethiopian
+Lucas,Stoioff,MANAGING MEMBER,BAR SIENA,"BAR SIENA, LLC",barsiena.com,https://www.barsiena.com/,832 W RANDOLPH ST 1 & 2,60607,Chicago,1,,+1-312-492-7775,
+Christos,Lardakis,MANAGING MEMBER,KANELA BREAKFAST CLUB,KANELA III LLC,kanelabreakfastclub.com,https://www.kanelabreakfastclub.com/,502 E ILLINOIS ST 1ST,60611,Chicago,1,,+1-312-380-0071,
+Austin,Battaglia,MANAGING MEMBER,Stunod's Pizzeria,"BATTCO, LLC",stunodspizza.com,https://stunodspizza.com/,6535 W 63RD ST,60638,Chicago,1,,+1-773-586-7373,pizza
+Johnny,Hernandez,SECRETARY,EL AZTECA,"EL AZTECA, INC.",orderelaztecaarmitage.com,https://www.orderelaztecaarmitage.com/,4154-4158 W ARMITAGE AVE,60639,Chicago,1,,+1-773-917-0762,mexican
+Jamal,Dababneh,PRESIDENT,PIZZERIA AROMA,THREE CROWN ENTERPRISES INC,pizzeriaaroma.com,https://pizzeriaaroma.com/,5350 N BROADWAY  1,60640,Chicago,1,pizzeriaaroma@GMAIL.COM,+1 773 769 4900,pizza
+Juvenal,Espino,PRESIDENT,GOLDEN HOUSE RESTAURANT,"GOLDEN HOUSE RESTAURANT, INC.",golden-house-restaurant.wusaw.com,https://golden-house-restaurant.wusaw.com/,4742-4744 N RACINE AVE,60640,Chicago,1,,,diner
+Juan,Zaragoza,PRESIDENT,BIRRIERIA ZARAGOZA,"BROADWAY GRILL, INC.",birrieriazaragoza.com,https://www.birrieriazaragoza.com/,4800 N BROADWAY,60640,Chicago,1,,+1-773-523-3700,mexican
+Tyler,Simpkins,TREASURER,TRAVELLE,PACIFIC CHICAGO SERVICE CORPORATION,travellechicago.com,https://www.travellechicago.com/,330 N WABASH AVE 2,60611,Chicago,1,,+1-312-923-7705,american
+Hoi Ying,Yuen,SECRETARY,OVERLAY,"LUCKY ORANGES, INC.",overlaycoffee.com,https://www.overlaycoffee.com/,1411 W TAYLOR ST 1ST,60607,Chicago,1,overlayallblue@gmail.com,+1 773-732-1413,bubble_tea;coffee_shop;oriental
+Paul,Fehribach,MANAGING MEMBER,BIG JONES,"ROCHAMBEAU, LLC",bigjoneschicago.com,https://bigjoneschicago.com,5347 N CLARK ST,60640,Chicago,1,,+1-773-275-5725,southern
+Anthony,Mantuano,MEMBER,THE PURPLE PIG,"PIG PRODUCTIONS, LLC",thepurplepigchicago.com,https://thepurplepigchicago.com/,444 N MICHIGAN AVE 1,60611,Chicago,1,,+1-312-464-1744,american
+Kyom,Bae,MANAGING MEMBER,SEOUL STICK,SEOULINUS LLC,seoulstick.com,https://www.seoulstick.com/,1571 N MILWAUKEE AVE,60622,Chicago,1,,,korean
+Joann,Baker,MANAGING MEMBER,Soul Vibez,GOOD MEASURE LLC,soulvibezinc.com,https://soulvibezinc.com/,226 W CHICAGO AVE 1ST,60654,Chicago,1,,,american
+Ashley,Wright,MANAGING MEMBER,Hamburger Mary's Chicago,ChiTown Mary's LLC,chicago.hamburgermarys.com,https://chicago.hamburgermarys.com/,1055 W BRYN MAWR AVE  E,60660,Chicago,1,Chicago@HamburgerMarys.com,+1-773-754-0524,burger
+Ashok,Hirpara,MEMBER,PAT'S PIZZA,RIKITA HIRPARA GROUP LLC,patspizzasouthloop.com,https://www.patspizzasouthloop.com/,628 S CLARK ST,60605,Chicago,1,,,
+Zubair,Mohajir,MANAGING MEMBER,Sarima Cafe,SARIMA CAFE LLC,sarimacafe.com,https://sarimacafe.com,1924 W NORTH AVE,60622,Chicago,1,,,
+Carmen,Vasilas,PRINCIPAL OFFICER,Greek Prime,Greek Prime Inc,greekprime.com,https://greekprime.com/,901-903 W 35TH ST 1,60609,Chicago,1,,,greek;american
+Serena,Tan,MEMBER,Union Dumpling House,Union Dumplings LLC,uniondumpling.com,https://www.uniondumpling.com/,4539 N LINCOLN AVE,60625,Chicago,1,,+1 773-754-0852,dumplings
+Jessica,Neal,MANAGER,BOCADILLO MARKET,BROKENSPANISH LLC,cafecorbel.com,https://www.cafecorbel.com/,1117 W GRAND AVE 1ST 1,60642,Chicago,1,,+1-773-857-2600,spanish
+Michael,Schultz,MEMBER,FAIRGROUNDS,"FAIRGROUNDS 3, LLC",fairgrounds.cafe,https://www.fairgrounds.cafe/,12 S MICHIGAN AVE 1,60603,Chicago,1,,+1-872-244-7270,coffee_shop
+Francisco,Bolanos Leon,PRESIDENT,LITTLE MADRID TAPAS-CAFE CHICAGO,F DE BOLANOS CORP.,littlemadridtapascafe.com,https://littlemadridtapascafe.com/,5663-5665 N CLARK ST,60660,Chicago,1,,,tapas
+Xavier,Alexander,MANAGING MEMBER,Milli by Metric,METRIC KEDZIE LLC,metriccoffee.com,https://metriccoffee.com/pages/milli,3110-3116 N KEDZIE AVE,60618,Chicago,1,,,
+Kimberly,Phung,PRESIDENT,"HING WANG, INC","HING WANG, INC",hingwang-restaurant.com,http://www.hingwang-restaurant.com/,1120 W WILSON AVE 1ST,60640,Chicago,1,,,chinese
+Andres,Rangel,MANAGING MEMBER,HUARACHES MEXICAN RESTAURANT,HUARACHES MEXICAN RESTAURANT LLC,55thst.huaracheschicago.com,https://55thst.huaracheschicago.com/,6107 W ADDISON ST 1ST,60634,Chicago,1,,+1 773 363-1515,mexican
+Amy,Nguyen,SOLE PROPRIETOR,LITTLE VIETNAM RESTAURANT,AMY NGUYEN,orderlittlevietnam.com,http://orderlittlevietnam.com/,1132 W BRYN MAWR AVE,60660,Chicago,1,,,vietnamese
+Derek,Cortelyou,MANAGING MEMBER,ROBUST COFFEE LOUNGE LLC,ROBUST COFFEE LOUNGE LLC,robustcoffeelounge.com,http://robustcoffeelounge.com/,6300 S WOODLAWN AVE 1ST,60637,Chicago,1,,+1-773-891-4240,coffee_shop
+Martin,Fosse,MANAGING MEMBER,ANTEPRIMA,5316 CLARK FOOD AND BEVERAGE LLC,anteprimachicago.net,https://anteprimachicago.net,5316 N CLARK ST 1,60640,Chicago,1,,+1-773-506-9990,italian
+Zuoda,Wang,SECRETARY,UME TEA,UMETEACHICAGO INC.,umeteaca.com,https://umeteaca.com,2002 S WENTWORTH AVE  101 & 102,60616,Chicago,1,,,bubble_tea
+Miguel,Tenesaca,MEMBER,AMARU,"DEL ALMA RESTAURANT GROUP, LLC",amaruchicago.com,https://www.amaruchicago.com,1904 W NORTH AVE 1,60622,Chicago,1,,+1-773-687-9790,latin_american
+Joseph,Messner,MANAGER,GIDEON WELLES,"4500 NORTH LINCOLN, LLC",gideonchicago.com,https://gideonchicago.com/,4500 N LINCOLN AVE,60625,Chicago,1,,+1-773-907-2226,
+Giulia,Sindler,PRESIDENT,KAMEHACHI,"KONISAN (OLD TOWN), INC.",kamehachi.com,https://www.kamehachi.com/,1531 N WELLS ST 1-2,60610,Chicago,1,,+1-312-664-3663,
+Kevin,Salinas,PRESIDENT,BURRITO HOUSE,6249 MIL INC.,burritohouse.com,https://www.burritohouse.com/,6249 N MILWAUKEE AVE 1,60646,Chicago,1,,,mexican
+Maria,Padilla,MANAGING MEMBER,Oggi Trattoria,OGGI TRATTORIA LLC,oggitrattoria.org,https://www.oggitrattoria.org/,1461 W CHICAGO AVE 1ST,60642,Chicago,1,,+1-312-733-0442,italian
+Jeffrey,Appelbaum,PRESIDENT,MOONBOWLS,SALTED INC.,moonbowls.com,https://www.moonbowls.com/,2464 N CLARK ST,60614,Chicago,1,,+1-312-940-1790,korean
+Kathy,Poland,MEMBER,A Taste of the Philippines,A TASTE OF THE PHILIPPINES LLC,atasteofthephilippines.com,https://www.atasteofthephilippines.com/,5914 W LAWRENCE AVE,60630,Chicago,1,atasteofthephilippines@gmail.com,+1 720-746-8880,filipino
+David,Posey,MANAGER,CREEPIES,"1358 W. RANDOLPH, LLC",creepieschicago.com,https://www.creepieschicago.com,1358-1360 W RANDOLPH ST LL-1,60607,Chicago,1,info@creepieschicago.com,+1 312-579-2727,
+Patricia,Coonan,MANAGER,BIG SHOULDERS COFFEE,BSC CAFE 5 LLC,bigshoulderscoffee.com,https://bigshoulderscoffee.com/pages/locations,311 S WACKER DR 1ST 110,60606,Chicago,1,,+1-312-888-3042,
+Daniel,Weiss,MANAGING MEMBER,Dollop coffee bar,DOLLOP GC LLC,dollop.coffee,https://dollop.coffee/,866 N DEWITT PL 1,60611,Chicago,1,,+1-773-360-1366,
+Mike,Mcdermott,MEMBER,SMOQUE BBQ,"Q SMOKESHACK, LLC",smoquebbq.com,https://www.smoquebbq.com/,3800 N PULASKI RD,60641,Chicago,1,,+1-773-545-7427,barbecue
+Bhagyesh,Patel,MANAGING MEMBER,Taco Pros,TP Howard LLC,tacopros.com,https://www.tacopros.com/,2321 W HOWARD ST,60645,Chicago,1,,,mexican
+Anne,Kostroski,MANAGING MEMBER,Sauce and Bread Kitchen,Sauce and Bread Kitchen LLC,sauceandbread.com,https://www.sauceandbread.com/,6338-6340 N CLARK ST 1ST STOREFRONT,60660,Chicago,1,,+1-773-942-6384,
+Michael,Hartman,PRESIDENT,ROYAL GROCER & CO.,CHARLESTON & DAMEN CORP.,royalgrocer.com,https://royalgrocer.com/,2118 N DAMEN AVE 1,60647,Chicago,1,,+1-773-904-7805,
+Daniel,Weiss,MANAGING MEMBER,Dollop Coffee Co.,Dollop Wacker LLC,dollop.coffee,https://dollop.coffee/,300 S WACKER DR 1 LOBBY,60606,Chicago,1,,+1-773-360-1366,
+Miguel,Flores,SECRETARY,CHICAGO'S PIZZA,"BEST CHI PIE, INC.",chicagos-pizza.com,https://www.chicagos-pizza.com/,4520 W IRVING PARK RD 1,60641,Chicago,1,,,pizza
+Anthony,Dreyfuss,MEMBER,METROPOLIS COFFEE COMPANY,METROPOLIS COFFEE COMPANY LLC,metropoliscoffee.com,https://www.metropoliscoffee.com/,1039-1041 W GRANVILLE AVE,60660,Chicago,1,,+1-773-764-0400,coffee_shop
+Brian,Denicolo,MEMBER,TANTA,TPE CHICAGO LLC,tantachicago.com,https://www.tantachicago.com/,118 W GRAND AVE,60654,Chicago,1,,+1-312-222-9700,
+Efigenia,Rodriguez,SECRETARY,POZOLERIA EL MEXICANO INC.,POZOLERIA EL MEXICANO INC.,pozoleria-el-mexicano.square.site,https://pozoleria-el-mexicano.square.site/,5037-5039 W DIVERSEY AVE 1,60639,Chicago,1,elmexicanofam@gmail.com,,mexican
+Frank,Pullen,MEMBER,THE WATERFRONT CAFE,"THE WATERFRONT CAFE, LLC",waterfrontcafechicago.com,http://waterfrontcafechicago.com/,6219 N SHERIDAN RD,60660,Chicago,1,,,
+Khalid,Kamal,PRESIDENT,SHOKRAN,K N S ENTERPRISES INC.,shokranchicago.com,https://shokranchicago.com/,4027 W IRVING PARK RD,60641,Chicago,1,,+1 773 427 9130,moroccan
+Lois,Lee,SECRETARY,HOT WOKS COOL SUSHI,"HOT WOKS, CORP.",hotwokscoolsushi.com,https://www.hotwokscoolsushi.com/,3930 N PULASKI RD 1 1,60641,Chicago,1,,+13123451234,sushi
+Minhkhan,Le,SECRETARY,MK NOODLE,MK NOODLE CORPORATION,mknoodle.com,https://mknoodle.com/,3341 N LINCOLN AVE 1,60657,Chicago,1,,+1-773-645-1998,vietnamese
+Christopher,Castrova,MANAGING MEMBER,Candor,CANDOR COFFEE LLC,candorchicago.com,https://www.candorchicago.com/,1745 W DIVISION ST 1,60622,Chicago,1,,,coffee_shop
+Manasanun,Jiradateprapai,PRESIDENT,Asian station,"MAMA LUCK, INC.",asianstationchicago.com,https://asianstationchicago.com,1343 W MORSE AVE 1ST,60626,Chicago,1,,+1 773-942-7196,asian
+Edward,Mcnally,MEMBER,Old Pueblo Cantina,"Old Pueblo Chicago, LLC",oldpueblochicago.com,https://oldpueblochicago.com/,1200-1202 W WEBSTER AVE 1,60614,Chicago,1,,+1-773-697-3727,mexican
+Miguel,Hernandez,MANAGING MEMBER,POCHOS,POCHOS LLC,pochoschicago.com,https://www.pochoschicago.com/,1727 W 18TH ST STOREFRONT,60608,Chicago,1,,,mexican
+Soraya,Campos,MANAGING MEMBER,LAS TABLAS,"LAS TABLAS ON IRVING, LLC",lastablaschicago.com,https://www.lastablaschicago.com/,4920 W IRVING PARK RD,60641,Chicago,1,,,steak_house;colombian
+Chen,Yu,SECRETARY,"MIN'S NOODLE HOUSE, LTD.","MIN'S NOODLE HOUSE, LTD.",minsnoodlehouse.business.site,https://minsnoodlehouse.business.site/,3235 S HALSTED ST 1ST,60608,Chicago,1,,+1-312-465-2999,
+Joseph,Angelastri,SECRETARY,City News Cafe,CITY NEWS INC,citynewsstand.com,https://citynewsstand.com/,4018 N CICERO AVE 1ST,60641,Chicago,1,,+1-773-545-7377,
+Yajaira,Vargas,SECRETARY,CASA YARI,CASA YARI INC.,facebook.com,https://www.facebook.com/casayari2013,2743 W DIVISION ST FIRST,60622,Chicago,1,,+1-773-661-9546,latin_american
+William,Goodwin,MANAGING MEMBER,"Spoken, Chicago",NOT TOO SHABBY CYCLES LLC,spokenchicago.com,https://spokenchicago.com/spoken/,1812 W MONTROSE AVE 1ST,60613,Chicago,1,,+1-773-769-2000,
+Mark,Chwajol,MANAGING MEMBER,COBBLESTONE,"4337 NORTH LINCOLN PROPERTY, LLC",cobblestone-chicago.com,https://cobblestone-chicago.com/,4337 N LINCOLN AVE 1,60618,Chicago,1,,+1-773-935-2255,
+Zubair,Mohajir,MEMBER,Lilac Tiger,Lilac Tiger LLC,lilac-tiger-chicago.com,https://www.lilac-tiger-chicago.com/,1742 W DIVISION ST,60622,Chicago,1,,,south_asian
+Roman,Semeniv,SECRETARY,KAZKA,MDM BEST SOLUTIONS INC.,kazkacitycafe.com,https://kazkacitycafe.com/,3056 N LINCOLN AVE 1 1,60657,Chicago,1,,+1-773-431-3511,
+Agostino,Fiasche,MANAGING MEMBER,PEANUT PARK TRATTORIA,SAUCE BROS. LLC,peanutpark.com,https://peanutpark.com,1359 W TAYLOR ST 1ST,60607,Chicago,1,,+1-312-929-4188,italian
+Manubhai,Patel,SECRETARY,DOSBROS FRESH MEXICAN GRILL,Manohar Corporation,dosbros.com,https://dosbros.com/chicago-il-milwaukee-ave/,637 N WELLS ST,60654,Chicago,1,,+1-312-285-2156,mexican
+Xue,Chen,PRESIDENT,WOK CUISINE,"WOK CUISINE, INC.",wokcuisineil.com,http://wokcuisineil.com,4554 N KEDZIE AVE,60625,Chicago,1,,+1-708-637-0364,chinese
+Jay,Lin,MANAGING MEMBER,NOBLE THAI,NOBLE THAI LLC,noblethai.com,https://www.noblethai.com/,1371 W CHICAGO AVE,60642,Chicago,1,,+1-312-846-1867,thai
+Man,Rana,PRESIDENT,MOMO FACTORY,GURKHA INC.,momofactoryusa.com,https://momofactoryusa.com/,3202 N BROADWAY,60657,Chicago,1,,,indian;nepalese
+William,Song,SHAREHOLDER,BOPNGRILL,"WSONG, INC.",bopngrill.com,https://www.bopngrill.com,6604 N SHERIDAN RD 1ST,60626,Chicago,1,,+1-773-654-3224,korean
+Violeta,Djukic,MEMBER,FAT CHRIS'S PIZZA AND SUCH,J MOSS LLC,fatchrispizza.com,https://www.fatchrispizza.com/,1706-1708 W FOSTER AVE 1ST,60640,Chicago,1,,,pizza
+Jared,Cohen,MANAGING MEMBER,PROTEIN BAR,"PB WASHINGTON, LLC",theproteinbar.com,https://www.theproteinbar.com/,221 W WASHINGTON ST 1ST,60606,Chicago,1,,+1-312-527-0450,american
+Ahmed,Saleh,PRESIDENT,Cairo Kebab,Saleh Five Inc,cairokebab.com,https://cairokebab.com/,730 W MAXWELL ST,60607,Chicago,1,,+1 224-521-0649,egyptian;middle_eastern
+Andrew,Gloor,MEMBER,BENCHMARK BAR & GRILL,"WELLS HOLDINGS, LLC",benchmarkchicago.com,https://benchmarkchicago.com,1508-1510 N WELLS ST 1ST AND 2ND FLOORS,60610,Chicago,1,,+1-312-649-9640,grill
+Marat,Bilimbekov,PRESIDENT,JIBEK JOLU,"WORLD FOOD AND BEVERAGE, INC.",jibekjolu.us,https://jibekjolu.us/,5047 N LINCOLN AVE 1ST,60625,Chicago,1,,+1 773 878 8394,asian
+Meiling,Zheng,SECRETARY,MCCB,MCCB INC,mccbchicago.com,https://www.mccbchicago.com/,2138 S ARCHER AVE 1-2,60616,Chicago,1,,+1-312-881-0168,chinese
+Daniel,Snowden,MEMBER,PIZZA LOBO,PIZZA LOBO LLC,pizzalobo.com,https://www.pizzalobo.com,3000-3004 W FULLERTON AVE,60647,Chicago,1,,+1-312-265-1745,pizza
+Marlon,Reid,CEO,Jerky Jerk,Jerky Jerk Co,jerkyjerk.net,https://www.jerkyjerk.net/,7300 N WESTERN AVE  L,60645,Chicago,1,jerkyjerkrareform@gmail.com,+1-872-328-5139,jamaican
+Bruna,Morrison,SECRETARY,DINO'S PIZZA,"B - J RESTAURANTS, INC.",dinospizzachicago.com,https://www.dinospizzachicago.com/,7004-7006 W HIGGINS AVE 1ST #,60656,Chicago,1,,,pizza
+Andrew,Gloor,MANAGING MEMBER,FEDERALES,"1001 W. LAKE OPCO, LLC",federaleschicago.com,https://federaleschicago.com/,180 N MORGAN ST 1ST,60607,Chicago,1,,+1-773-831-9696,mexican;barbecue;tacos
+Edward,John,MEMBER,ROANOKE,"ROANOKE HOSPITALITY, LLC",theroanokerestaurant.com,https://www.theroanokerestaurant.com/,135 W MADISON ST 1 & 2,60602,Chicago,1,,+1-312-940-3760,
+Anthony,Spatara,MEMBER,Cafe L'Appetito,"Trapani Foods, LLC",lappetito.com,https://www.lappetito.com/,251 E HURON ST 2ND FLOOR FEINBERG,60611,Chicago,1,,+1-312-787-9881,italian;sandwich
+Andrew,Gloor,PRESIDENT,KIRKWOOD BAR & GRILL,"SHEF AT OAK, INC.",kirkwoodbar.com,https://kirkwoodbar.com/,2934-36 N SHEFFIELD AVE 1ST,60657,Chicago,1,,+1-773-770-0700,american;pub
+Satya,Das,PRESIDENT,ESSENCE OF INDIA,"SBDTIMESTWO, INC.",essenceofindiachicago.com,https://www.essenceofindiachicago.com/,4601 N LINCOLN AVE,60625,Chicago,1,,+1-773-506-0002,indian
+Peter,Li,MANAGER,GATHERS TEA BAR,GATHERS TEA BAR LLC,gathersteabar.com,https://www.gathersteabar.com/,1214 W TAYLOR ST 1ST,60607,Chicago,1,,,bubble_tea
+John,Lawson,MANAGING MEMBER,ITHAKI ESTIATORIO,FORTE HOSPITALITY LLC,ithakichicago.com,https://www.ithakichicago.com,314 S HALSTED ST 1,60661,Chicago,1,,,greek
+Dean,Kasal,MANAGING MEMBER,JUICERX,JUICERX LAKEVIEW LLC,drinkjuicerx.com,https://www.drinkjuicerx.com/,3241 N BROADWAY,60657,Chicago,1,,+1-312-252-4938,
+Ian,Rusnak,MANAGING MEMBER,ELINA'S,"NO RULES HOSPITALITY, CHICAGO LLC",elinaschicago.com,https://elinaschicago.com,1202 W GRAND AVE 1,60622,Chicago,1,,+1-312-929-2249,italian
+Denise,Salinas,MEMBER,BURRITO HOUSE,"BURRITO HOUSE 4, LLC",burritohouse.com,https://www.burritohouse.com/,3718 N ELSTON AVE 1ST,60618,Chicago,1,,,mexican
+Reynel,Mendoza Mendoza,MANAGING MEMBER,KIE-GOL-LANEE,APTK LLC,kiegol.com,https://kiegol.com/,2901 W DIVERSEY AVE,60647,Chicago,1,,+18722419088,mexican
+Analynn,Nuqui,SECRETARY,THE PERFECT CUP INC,THE PERFECT CUP INC,perfectcupchicago.com,http://perfectcupchicago.com/,4700 N DAMEN AVE,60625,Chicago,1,,+1-773-989-4177,
+Matthew,Menna,MEMBER,RANALLI'S,"ROCCO'S, LLC",ranalliswestloop.com,https://www.ranalliswestloop.com/,1925 N LINCOLN AVE,60614,Chicago,1,,+1-312-981-7100,pizza
+Jonathan,Gillespie,OTHER,Adalina Prime,360 N Green Restaurant LLC,adalinaprime.com,https://www.adalinaprime.com,360 N GREEN ST 1ST,60607,Chicago,1,,,steak_house
+Scott,Weiner,MANAGING MEMBER,WEST TOWN BAKERY & DINER,"BHB & CAFE MANAGEMENT COMPANY, LLC.",westtownbakery.com,https://www.westtownbakery.com/,1916-1920 W CHICAGO AVE 1&2 1 & 2,60622,Chicago,1,,+1-773-904-1414,american
+David,Weissner,PRESIDENT,MONTI'S,ARES CAFE CORPORATION,ilovemontis.com,https://www.ilovemontis.com/,4757 N TALMAN AVE 1,60625,Chicago,1,,+1-773-942-6012,
+Andris,Balodis,PRESIDENT,COFFEE JOINT,COFFEE JOINT INC.,coffeejoint.com,https://coffeejoint.com/,2059 W IRVING PARK RD 1ST,60618,Chicago,1,,+1-773-629-1725,
+Leticia,Lawas,SECRETARY,TACO BURRITO KING,"TACO BURRITO KING 4, INC",tacoburritoking.com,https://www.tacoburritoking.com/,5501 N HARLEM AVE 1,60656,Chicago,1,,,mexican
+Christine,Cikowski,MEMBER,HONEY BUTTER FRIED CHICKEN,HONEY BUTTER FRIED CHICKEN LLC,honeybutter.com,https://www.honeybutter.com/,3355-3361 N ELSTON AVE 1,60618,Chicago,1,,+1-773-478-4000,chicken
+Eric,Lundgren,MEMBER,Southport Grocery & Cafe,"SOUTHPORT G & C, LLC",southportgrocery.com,https://southportgrocery.com/,3552 N SOUTHPORT AVE LL-2,60657,Chicago,1,,+1-773-665-0100,
+Saleh,Asmar,PRESIDENT,RED SNAPPER,RED SNAPPER 47TH INC.,redsnapperchicago.com,https://www.redsnapperchicago.com/hyde-park/,815 - 821 E 47TH ST 1,60653,Chicago,1,,+1-773-241-6666,chicken;seafood;fish;fast_food
+Laurent,Lambert-Vadish,PRESIDENT,MAISON MARCEL,LA RESERVE CO.,maison-marcel.com,https://www.maison-marcel.com/,3114 N BROADWAY  1,60657,Chicago,1,,+1-773-661-6942,
+Fatemeh,Naghavi,SECRETARY,NOON O KABAB,NIMA CORP.,noonokabab.com,https://www.noonokabab.com/,4707-4713 N KEDZIE AVE 1,60625,Chicago,1,,+1-773-279-8899,persian;middle_eastern;kebab
+Arshad,Javid,PRESIDENT,CAFE DESCARTES,"CAFE' DESCARTES COMPANY,""",neiu.edu,https://www.neiu.edu/university-life/dining-and-campus-life,5500 N ST LOUIS AVE 1ST,60625,Chicago,1,,,coffee_shop
+Parker,Slade,MANAGER,HEXE COFFEE,HEXE COFFEE COMPANY L.L.C.,hexecoffee.com,https://www.hexecoffee.com,2832 N CLYBOURN AVE 1,60618,Chicago,1,,,
+Ayah,Suleiman,MANAGER,KAMA,BANWAIT RESTAURANT GROUP LLC,kamabistro.com,https://www.kamabistro.com/location/kama-wicker-park/,1560 N MILWAUKEE AVE 1ST,60622,Chicago,1,kamawp@kamabistro.com,+1 773-904-7640,indian
+Jeffrey,Williams,MANAGING MEMBER,THE PRESS ROOM,"THE PRESS ROOM, LLC",pressroomchicago.com,https://www.pressroomchicago.com/,1134 W WASHINGTON BLVD LL,60607,Chicago,1,,+1-331-240-1914,
+Cesare,D'Ortenzi,VICE PRESIDENT,HIMMEL'S CHICAGO,PIZZA D.O.C. COMPANY,himmelschicago.com,https://himmelschicago.com/,2251 W LAWRENCE AVE 1ST,60625,Chicago,1,info@himmelschicago.com,+1 773-784-8777,german
+Xiuming,Liu,PRESIDENT,UNI UNI BUBBLE TEA,"SING'S NOODLE, INC.",uniuni.us,https://uniuni.us,2171 S CHINA PL,60616,Chicago,1,,+1-512-412-1188,bubble_tea
+Chong,Kim,PRESIDENT,SAN SOO GAB SAN CORP,SAN SOO GAB SAN CORP,sansoogabsan.com,https://sansoogabsan.com/,5247- 5251 N WESTERN AVE  1,60625,Chicago,1,,+1-773-334-1589,korean
+Patricia,Rasmussen,SECRETARY,TRE KRONOR RESTAURANT,TRE KRONOR INC,trekronorrestaurant.com,https://www.trekronorrestaurant.com/,3258 W FOSTER AVE,60625,Chicago,1,,+1-773-267-9888,swedish
+Jonathan,Altenberg,SECRETARY,BISTRO CAMPAGNE,THE IMMORTAL TEACUP COMPANY,bistrocampagne.com,https://www.bistrocampagne.com/,4518 N LINCOLN AVE 1ST,60625,Chicago,1,,+1-773-271-6100,french
+Peter,Toader,MANAGING MEMBER,THE CREPE SHOP,THE CREPE SHOP LLC,thecrepeshopchicago.com,https://www.thecrepeshopchicago.com/,2934 N BROADWAY  1ST,60657,Chicago,1,,+1-773-857-0018,
+Celia,Gomez,SECRETARY,QUESADILLA LA REINA DEL SUR INC.,QUESADILLA LA REINA DEL SUR INC.,orderquesadillalareinadelsur.com,http://www.orderquesadillalareinadelsur.com/,2237 N WESTERN AVE,60647,Chicago,1,,+1-773-235-8807,mexican
+Margo,Strotter,MANAGING MEMBER,AIN'T SHE SWEET CAFE,"AIN'T SHE SWEET CAFE, LLC",aintshesweetcafe.com,https://aintshesweetcafe.com/,526 E 43RD ST 1,60653,Chicago,1,,+1-773-373-3530,
+Donna,Bremer,MANAGER,BROWN BAG SEAFOOD CO.,BBSC #6 LLC,brownbagseafood.com,https://www.brownbagseafood.com/home/,233 S WACKER DR LEVEL 1 L1-140,60606,Chicago,1,,+1-312-496-3999,seafood
+Richard,Gray,MANAGING MEMBER,POPPIN DOUGH,"POPPIN DOUGH, LLC",poppindough.wix.com,http://poppindough.wix.com/poppindough,1235 W 95TH ST 1ST,60643,Chicago,1,,+1-773-366-3110,
+Kathleen,Vrijmoet,PRESIDENT,necessary & sufficient coffee,NECESSARY+SUFFICIENT LLC,necessary-coffee.com,https://www.necessary-coffee.com/menu-lgnsq,3624 W WRIGHTWOOD AVE,60647,Chicago,1,,,coffee_shop
+Robert,Melman,MEMBER,SUMMER HOUSE SANTA MONICA,HALSTED KITCHEN LLC,summerhousesm.com,http://summerhousesm.com,1954 N HALSTED ST 1,60614,Chicago,1,,+1-773-634-4100,american;californian
+Zarya,Mustafa,MANAGING MEMBER,Nubar Cafe,Nubar Cafe LLC,thenubar.com,https://www.thenubar.com,3200 W LAWRENCE AVE,60625,Chicago,1,,,
+Brian,Jenkins,MANAGING MEMBER,THE COMMON CUP,COMMON CUP CHICAGO LLC,commoncupchicago.com,https://commoncupchicago.com/,1501-1503 W MORSE AVE,60626,Chicago,1,,+1-773-338-0256,coffee_shop
+Agnieszka,Kalusiewicz,MEMBER,KAMA,KAMA WEST LOOP LLC,kamabistro.com,https://www.kamabistro.com/location/kama-wicker-park/,812-816 W RANDOLPH ST MAIN & LOWER,60607,Chicago,1,kamawp@kamabistro.com,+1 773-904-7640,indian
+Michael,Lombardo,OTHER,GIBSONS ITALIA,"RP RESTAURANT, LLC",gibsonsitalia.com,https://gibsonsitalia.com/,233 N CANAL ST 2-4,60606,Chicago,1,,+1-312-414-1100,italian
+Gerardo,Martinez,PRESIDENT,MESON DEL TACO,"MESON DEL TACO, INCORPORATED",mesondeltacoinc.com,https://www.mesondeltacoinc.com/,3144 N NARRAGANSETT AVE 1,60634,Chicago,1,,+1 773-237-5049,mexican
+Gregory,Shulson,MANAGING MEMBER,Burrito Beach,Burrito 11 LLC,burritobeach.com,https://www.burritobeach.com/location/burrito-beach-lincoln-park/,1000 W NORTH AVE  D-102,60642,Chicago,1,,+1 312 846 6460,mexican
+Fred,Latsko,MEMBER,LA STORIA,LA STORIA LLC,lastoriachicago.com,https://lastoriachicago.com/,1154-1156 N DEARBORN ST 1-2,60610,Chicago,1,,+1-312-915-5950,
+Erin,Batchelder,PRESIDENT,LASCHET'S INN,VON FASS INC.,laschetsinn.com,https://www.laschetsinn.com/,2119 W IRVING PARK RD 1,60618,Chicago,1,,,german
+Marc,Jacobs,MEMBER,BEATRIX,NWH BEATRIX LLC,beatrixrestaurants.com,http://beatrixrestaurants.com/,671 N ST CLAIR ST 1,60611,Chicago,1,,+1-312-284-1377,american
+Jiranya,Thosatheppitak,PRESIDENT,JJ THAI STREET FOOD,JING JAI CORP.,jjthaistreetfood.com,https://www.jjthaistreetfood.com/,1715 W CHICAGO AVE 1ST,60622,Chicago,1,,+1-312-929-4435,thai
+Peter,Rios,PRESIDENT,ALLIANCE BAKERY,"ALLIANCE BAKERY, LLC",alliancebakery.com,https://alliancebakery.com/,1837 W GRAND AVE 1 & 2,60612,Chicago,1,info@alliancebakery.com,+1-773-278-0366,
+Lina,Martinez,PRESIDENT,LITTLE BRANCH CAFE,LALO'S CAFE INC,littlebranchcafe.com,https://www.littlebranchcafe.com/,1251 S PRAIRIE AVE,60605,Chicago,1,,+1-312-360-0101,
+Jay,Stieber,MANAGER,BEATRIX MARKET,155 MARKET LLC,beatrixrestaurants.com,http://beatrixrestaurants.com/beatrix-market/loop/,155 N WACKER DR 1ST 102,60606,Chicago,1,,+1-312-629-0025,
+Jay,Stieber,OTHER,DO-RITE DONUTS & CHICKEN,DO-RITE WT LLC,doritedonuts.com,http://doritedonuts.com/,233 S WACKER DR 1 L1-18,60606,Chicago,1,,+1-312-344-1374,
+Ning,Ding,MANAGING MEMBER,TE'AMO BOBA BAR,OMA SWEETS LLC,teamobobabar.com,https://www.teamobobabar.com/,2497 N MILWAUKEE AVE 1,60647,Chicago,1,,+1-773-947-6547,
+Daisy,Martinez,SECRETARY,CENTRAL GYROS CORP,"CENTRAL GYROS, CORP.",centralgyros.com,http://centralgyros.com/,3127 N CENTRAL AVE 1ST,60634,Chicago,1,,+1-773-545-1276,kebab;greek
+Murat,Selcuk,MANAGING MEMBER,DOPPIO COFFEE HOUSE,DOPPIO COFFEE HOUSE LLC,doppiocoffeehouse.com,https://www.doppiocoffeehouse.com/,3054 N GREENVIEW AVE 1,60657,Chicago,1,doppioch@gmail.com,+1-773-666-5129,coffee_shop
+Munazzah,Jabeen,MANAGER,CAFE DESCARTES COMPANY,"KAFEIN CHICAGO, LLC",neiu.edu,https://www.neiu.edu/university-life/dining-and-campus-life,66 W WASHINGTON ST PEDWAY CL170,60602,Chicago,1,,,coffee_shop
+Fadi,Hindo,MANAGING MEMBER,Hiro Izakaya,"ASHLAND AVE HOSPITALITY, LLC",hiroizakaya.com,https://hiroizakaya.com/,1600 W CHICAGO AVE 1,60622,Chicago,1,,+1-312-600-6336,japanese
+Mohammad,Mansour,PRESIDENT,Rainbow Cone,AMG Cones LLC,rainbowcone.com,https://www.rainbowcone.com/,163 N MICHIGAN AVE 1 0,60601,Chicago,1,,,ice_cream
+Emani,Roberts,MANAGING MEMBER,Brulee,THE BANQ LLC,bruleechicago.com,https://bruleechicago.com/,2036 S MICHIGAN AVE,60616,Chicago,1,,,
+Sara,Phillips,SOLE PROPRIETOR,CHEF SARA'S CAFE,SARA LOUISE PHILLIPS,chefsarascafe.com,https://www.chefsarascafe.com/index.html,7201 S EXCHANGE AVE 1 1,60649,Chicago,1,,+1-773-359-4637,
+Eveldin,Perocevic,MANAGING MEMBER,REGALIA,"BROADWAY CLUB, LLC",regalia5959.com,https://www.regalia5959.com/,5959 N BROADWAY,60660,Chicago,1,,+1-773-897-9165,italian
+Panthipa,Neumson,MANAGING MEMBER,HERB RESTAURANT,WHOLLY BASIL LLC,herbrestaurant.com,https://www.herbrestaurant.com/,5422-5424 N BROADWAY  1ST,60640,Chicago,1,,+1-773-944-9050,thai
+Ming,Ni,PRESIDENT,CHINA LING,"CHINA LING OF NI, INC.",beyondmenu.com,http://beyondmenu.com,7075 N WESTERN AVE 1ST,60645,Chicago,1,,,chinese
+Roque,Calva,PRESIDENT,MARISCOS LA DIABLA,AREE INC,mariscosladiabla.com,https://www.mariscosladiabla.com/,4222-4224 W 63RD ST 1,60629,Chicago,1,,,mexican
+Doriana,Isufi,MANAGER,MOLLY'S CUPCAKES,WABASH STREET DEVELOPMENT 1 LLC,mollyscupcakes.com,https://mollyscupcakes.com/,1150 S WABASH AVE 1ST,60605,Chicago,1,,+1-312-285-2979,coffee_shop
+Edgar,Hernandez,MANAGING MEMBER,SUGARY CHICAGO,104 S MICHIGAN SUGARY CHICAGO LLC,sugarychicago.com,https://www.sugarychicago.com/,104 S MICHIGAN AVE 1ST 108,60603,Chicago,1,,,breakfast;coffee_shop
+Dino,Cataldo,OTHER,LA CAPANNINA COFFEE,DINO CATALDO,lacapanninacoffee.com,http://www.lacapanninacoffee.com/abante/,7547 W ADDISON ST # 1ST,60634,Chicago,1,,+1-773-745-6755,
+Constantinos,Vitogiannis,SECRETARY,Mr. Greek Gyros,"CPV Enterprises, Ltd.",mrgreekgyroschicago.com,https://www.mrgreekgyroschicago.com,1416 W TAYLOR ST 1,60607,Chicago,1,mrgreekgyros!@gmail.com,+1 312-906-8731,greek;burger;hot_dog
+Jason,Friedman,MANAGER,Petterino's,"150 Restaurant, LLC",petterinos.com,https://www.petterinos.com/,150 N DEARBORN ST 1 & LOWER LEVEL,60601,Chicago,1,,+1-312-422-0150,italian
+Diana,Mizhquiri,PRESIDENT,ALEXANDER'S,MIZ HOSPITALITY CORP.,alexanderschi.com,https://www.alexanderschi.com/,6158 N CLARK ST 1,60660,Chicago,1,,,
+Zhengjun,Hu,SECRETARY,Dongpo Impression,"Meizhou Culinary Development Group, Inc.",dongpoimpression.com,http://dongpoimpression.com,228 W CERMAK RD 1,60616,Chicago,1,,+1-312-842-7818,chinese
+Matthew,Woodburn,MEMBER,CHICAGO CHOP SHOP,CHICAGO CHOP SHOP LLC,chopshopchi.com,http://chopshopchi.com,2033-2035 W NORTH AVE 1 & 2,60647,Chicago,1,,,
+Elias,Majid,MANAGING MEMBER,ELI TEA BAR,ELITEA LLC,eliteabar.com,https://www.eliteabar.com/,5507 N CLARK ST 1ST,60640,Chicago,1,,+17739617111,tea;bubble_tea
+George,Hiotis,PRESIDENT,HUCK FINN,HIOTIKOS LIMITED,huckfinnrestaurant.com,https://www.huckfinnrestaurant.com/,6650 S PULASKI RD 1ST,60629,Chicago,1,,+1-773-247-5515,
+Ken,Wong,SHAREHOLDER,SUSHI +,J & C TUTTI FRUTTI II INC.,cafesushiwells.com,https://www.cafesushiwells.com/,3219 N BROADWAY,60657,Chicago,1,,+1-312-337-0700,sushi;japanese
+Bill,Delis,PRESIDENT,DOREEN'S PIZZERIA,"DELIS & DELIS, INC.",doreenspizzeria.com,https://www.doreenspizzeria.com/,13201 S BALTIMORE AVE 1ST,60633,Chicago,1,,,pizza
+Alexander,Pearsall,MANAGER,WEREWOLF COFFEE,WEREWOLF COFFEE LLC,werewolfcoffee.com,https://www.werewolfcoffee.com/,1765 N ELSTON AVE 1 109,60642,Chicago,1,,+1-773-977-7673,
+Zandro,Zafra,MANAGING MEMBER,MANO MODERN CAFE,MANO MODERN CAFE LLC,manomoderncafe.com,https://www.manomoderncafe.com,851 N ASHLAND AVE 1ST,60622,Chicago,1,,,filipino
+Lalita,Nivasnanda,SECRETARY,Noodles in the Pot,"Noodles & More, Inc",noodlesinthepot.com,https://www.noodlesinthepot.com/,2453 N HALSTED ST 1ST,60614,Chicago,1,,+1-773-975-6177,
+Michael,Salvatore,MANAGING MEMBER,HERITAGE BICYCLES GENERAL STORE,"HERITAGE BICYCLES GENERAL STORE, LLC",heritagebicycles.com,https://www.heritagebicycles.com/,2959 N LINCOLN AVE GROUND,60657,Chicago,1,,+1-773-245-3005,
+Yanhong,Jin,PARTNER,EGG TUCK,EGGTUCK CHICAGO LLC,eggtuck.com,https://eggtuck.com,326 N MICHIGAN AVE,60601,Chicago,1,,,sandwich;korean;breakfast
+Erin,Polk,MANAGING MEMBER,ERIN'S CUP,"ERIN'S CUP, LLC",erinscup.com,https://www.erinscup.com,1212 W 111TH ST,60643,Chicago,1,,+1-773-941-6806,coffee_shop
+James,Zulauf,MANAGING MEMBER,"NEW WAVE COFFEE, LLC","NEW WAVE COFFEE, LLC",newwavecoffee.com,https://www.newwavecoffee.com/,3103 W LOGAN BLVD 1ST,60647,Chicago,1,,+1-773-489-0646,
+Daniel,Weiss,MANAGING MEMBER,DOLLOP COFFEE CO,DOLLOP MONTROSE LLC,dollop.coffee,https://dollop.coffee/,1636 W MONTROSE AVE STOREFRONT,60613,Chicago,1,,+1-773-360-1366,
+Tasneem,Khokha,MANAGING MEMBER,Edgebrook Coffee Shop,"Delicious Adventures, LLC",edgebrookcoffeeshop.com,http://edgebrookcoffeeshop.com/,6322 N CENTRAL AVE 1,60646,Chicago,1,,+1-773-657-3974,coffee_shop
+Mathieu,Holl,MANAGING MEMBER,FLORIOLE BAKERY LLC,"FLORIOLE BAKERY, L.L.C.",floriole.com,http://www.floriole.com/,1220 W WEBSTER AVE,60614,Chicago,1,,+1-773-883-1313,
+Alma,Blancarte,MANAGING MEMBER,BUENO DAYS LLC,BUENO DAYS LLC,buenodays.co,https://buenodays.co/,2901-2909 W CERMAK RD,60623,Chicago,1,,,coffee_shop
+Lance,Richards,MANAGING MEMBER,GAIJIN,RESTAURANT COLLECTIVE LLC,gaijinchicago.com,https://gaijinchicago.com/,950 W LAKE ST 1,60607,Chicago,1,,+1-312-265-1348,japanese
+Janan,Asfour,PRESIDENT,RENO,"CIAO NAPOLI PIZZERIA, INC.",renochicago.com,https://www.renochicago.com/,2607 N MILWAUKEE AVE 1ST FLOOR,60647,Chicago,1,,+1-773-697-4234,italian
+Kimberly,Blackburn,PRESIDENT,RED JUNE INC.,RED JUNE INC.,redjunecafe.com,https://www.redjunecafe.com/,2020 N LEAVITT ST 1ST,60647,Chicago,1,,+1-773-227-2600,
+Michael,Satinover,MANAGING MEMBER,Akahoshi Ramen,Ramen Lord LLC,akahoshiramen.com,https://www.akahoshiramen.com/,2340 N CALIFORNIA AVE  B,60647,Chicago,1,,,japanese;ramen
+Jaime,Sotelo,PRESIDENT,"CHILE TOREADO RESTAURANT, INC.","CHILE TOREADO RESTAURANT, INC.",chicagotoreado.com,https://chicagotoreado.com/,2022-2026 W 35TH ST 1ST,60609,Chicago,1,,,mexican
+Saleh,Asmar,SECRETARY,RED SNAPPER,"KEDZIE RED SNAPPER INC.,",redsnapperchicago.com,https://www.redsnapperchicago.com/hyde-park/,3206-3208 W 87TH ST 1ST,60652,Chicago,1,,+1-773-241-6666,chicken;seafood;fish;fast_food
+Qing Lai,Chen,MANAGER,CHICAGO TAICHI BUBBLE TEA,"J & G 99, LLC",taichibubbletea.com,https://www.taichibubbletea.com,6800 N SHERIDAN RD 1ST A,60626,Chicago,1,,+1-773-654-3318,bubble_tea
+Jorge,Albarran,PRESIDENT,Manchamanteles,LAZO'S TACOS INC,manchamantelesrestaurant.com,https://www.manchamantelesrestaurant.com/,2003-2011 N WESTERN AVE 1ST FLOOR,60647,Chicago,1,,,mexican
+Robert,Cornog Jr.,MANAGER,Punch Bowl Social,"New Punch Bowl Chicago West Loop, LLC",punchbowlsocial.com,https://www.punchbowlsocial.com/,310 N GREEN ST 1-2,60607,Chicago,1,,+1-312-809-9551,
+Celia,Esdale,PRESIDENT,HANDLEBAR CHICAGO,"W. RESTREPO, CORPORATION",handlebarchicago.com,https://www.handlebarchicago.com/,2311 W NORTH AVE 1ST,60647,Chicago,1,,+1-773-384-9546,american;burger;fish;salad;sandwich;fries;tacos
+Patircia,Coonan,MANAGING MEMBER,BIG SHOULDERS COFFEE,BSC CAFE 3 LLC,bigshoulderscoffee.com,https://bigshoulderscoffee.com/pages/locations,213 W LAKE ST 1ST,60606,Chicago,1,,+1-312-888-3042,
+Petrit,Fejzuloski,PRESIDENT,Paisans Pizzeria,"LUIGIS PAISANS PIZZA CRAGIN, INC.",paisanspizza.com,https://www.paisanspizza.com/location/belmont-cragin/,2150 N CICERO AVE,60639,Chicago,1,,,pizza
+Cathy,Guzman,SECRETARY,Golden Nugget Restaurant,ELSTON NUGGET INC,goldennuggetpancake.com,https://goldennuggetpancake.com/,2406 W DIVERSEY AVE  GROUN,60647,Chicago,1,,,american
+Henry,Cerdas,PRESIDENT,IRAZU,IRAZU COSTA RICAN RESTAURANT INC,irazuchicago.com,https://www.irazuchicago.com/phone/index.html,1865 N MILWAUKEE AVE 1,60647,Chicago,1,,+1 773-252-5687,costa_rican
+Kristofer,Nagy,MANAGING MEMBER,THE MOONLIGHTER,ELSEWHERE LLC,themoonlighterchicago.com,https://www.themoonlighterchicago.com/,3204-3206 W ARMITAGE AVE 1,60647,Chicago,1,,+1-773-360-8896,
+Masada,Ramli,SECRETARY,SULTAN'S MARKET,M & R ENTERPRISES INC. OF IL,chicagofalafel.com,https://chicagofalafel.com/,2057 W NORTH AVE 1,60647,Chicago,1,,+1-773-235-3072,middle_eastern
+Otoniel,Michel,MANAGING MEMBER,ESTRELLA NEGRA,LUNA DE MIEL LLC,estrellanegra.com,https://estrellanegra.com/,2346 W FULLERTON AVE 1ST FLOOR 1,60647,Chicago,1,,+1-773-227-5993,
+Jiranet,Rattanasakkayawong,SECRETARY,THAI LAGOON RESTAURANT,THAI LAGOON INC,thailagoononline.com,https://thailagoononline.com/,2322 W NORTH AVE,60647,Chicago,1,,+17734895747,thai
+Wanphen,Luang Umong,PRESIDENT,OLIANG CAFE CHICAGO,WANPHEN INC.,oliangcafechicago.com,https://oliangcafechicago.com/,2428 N ASHLAND AVE,60614,Chicago,1,,+1 312-955-0422,thai
+Gabriela,Garcia,PRESIDENT,TACO MAX MEXICAN GRILL,"TACO MAX MEXICAN GRILL, CORPORATION",tacomax-grill.com,https://tacomax-grill.com,3402 W MONTROSE AVE STOREFRONT,60618,Chicago,1,,+1-872-208-7002,mexican
+Erick,Williams,MANAGER,VIRTUE,HP53 LLC,virtuerestaurant.com,https://www.virtuerestaurant.com,1460-1466 E 53RD ST 1,60615,Chicago,1,,+1-773-947-8831,southern
+Conner,O'Byrne,MANAGING MEMBER,Nettare,Failte Hospitality LLC,barnettare.com,https://www.barnettare.com/,1953 W CHICAGO AVE,60622,Chicago,1,info@barnettare.com,+1-312-219-5101,
+Dennis,Guzman,MANAGING MEMBER,UN AMOR,LAS PILAS CAFE LLC,unamorchicago.com,https://unamorchicago.com/,1450 W CHICAGO AVE 1,60642,Chicago,1,,+1-773-636-2145,latin_american;brunch
+Ivan,Himmel,MEMBER,Gotham Bagels,GE DIVERSEY LLC,gothambagels.com,https://www.gothambagels.com/chicago-magnificent-mile,2801 N LINCOLN AVE,60657,Chicago,1,,+1 312 656 8176,bagel
+Billy,Lawless,MANAGING MEMBER,DAWSON,DKMS LLC,the-dawson.com,https://the-dawson.com/,730-736 W GRAND AVE,60654,Chicago,1,,+1-312-243-8955,american
+Muffadal,Saylawala,MANAGING MEMBER,ORO CHOCOLATE & COFFEE,ORO CHOCOLATE LLC,orochocolate.com,https://orochocolate.com,1553 N MILWAUKEE AVE,60622,Chicago,1,hi@orochocolate.com,+1-773-949-0338,coffee_shop
+Richard,Levy,OTHER,Alla Vita,BOKA 564 LLC,allavitachicago.com,https://allavitachicago.com/,564 W RANDOLPH ST 1,60661,Chicago,1,,+1-312-667-0104,italian
+Andrew,Gould,SECRETARY,SCOFFLAW,"KEDZIE BOULEVARD CAFE, INC.",scofflawchicago.com,https://www.scofflawchicago.com/,3201-3203 W ARMITAGE AVE 1ST,60647,Chicago,1,,+1-773-252-9700,
+Frank,Taccogna,MANAGING MEMBER,LA CROSTA WOODFIRE PIZZERIA ITALIANA,F.P.T. LLC,lacrostachicago.com,http://lacrostachicago.com/,2360 N LINCOLN AVE 1ST,60614,Chicago,1,,+1-773-649-1000,pizza
+Hannah,Follett,MANAGING MEMBER,NEW SOUND CAFE LLC,NEW SOUND CAFE LLC,newsoundcafe.com,https://www.newsoundcafe.com/,5958 W LAKE ST 1 & 2,60644,Chicago,1,,,
+Aldo,Zaninotto,SECRETARY,OSTERIA LANGHE,"SNOUTS, INC.",osterialanghe.com,https://www.osterialanghe.com/,2824 W ARMITAGE AVE 1ST,60647,Chicago,1,,+1-773-661-1582,italian
+Eric,Wat,MANAGING MEMBER,LAO PENG YOU LLC,LAO PENG YOU LLC,oldfriendchicago.com,https://www.oldfriendchicago.com,2020 W CHICAGO AVE 1,60622,Chicago,1,,+18722068624,chinese
+Michael,Farrell,MEMBER,Egg Harbor Cafe,"Streeterville Egg Harbor, LLC",eggharbor.cafe,https://eggharbor.cafe/river-north,220 E ILLINOIS ST,60611,Chicago,1,,,breakfast
+Ghassan,Salameh,PRESIDENT,SHIBAM COFFEE,ZAYN COFFEE INC.,shibamcoffee.com,https://shibamcoffee.com/,5241 N KEDZIE AVE 1,60625,Chicago,1,,,
+Albert,Pascual,SECRETARY,MARKET CREATIONS,"IL CREATIONS CHICAGO, INC.",marketcreationscafe.com,http://marketcreationscafe.com,625 W ADAMS ST 1ST 100,60661,Chicago,1,,,
+Andrew,Gloor,MANAGER,SMALL CHEVAL,CHEVAL RIVERSIDE LLC,smallcheval.com,https://smallcheval.com/hyde-park/,150 N RIVERSIDE PLZ,60606,Chicago,1,,,burger
+Bruce,Finkelman,PRESIDENT,LONGMAN & EAGLE,"BRISAS, INC.",longmanandeagle.com,https://www.longmanandeagle.com/,2657 N KEDZIE AVE,60647,Chicago,1,,+1-773-276-7110,american
+Mary,Ziamparas,SOLE PROPRIETOR,GEORGE'S HOT DOGS,MARY ZIAMPARAS,georgeshotdogs.com,https://www.georgeshotdogs.com/,1876 N DAMEN AVE 1ST,60647,Chicago,1,,+1-773-227-4034,hot_dog
+Lazaro,Cerdan,MANAGER,AHUEVO,AHUEVO LLC,ahuevo.com,https://ahuevo.com/,520 W HARRISON ST,60607,Chicago,1,,+1-773-671-0587,
+Joseph,Fontana,MEMBER,FRY THE COOP,"FRY THE COOP CHICAGO AVE, LLC",frythecoop.com,https://www.frythecoop.com/west-town,1529 W CHICAGO AVE 1,60642,Chicago,1,,+1-312-600-6198,chicken
+William,Song,SECRETARY,EGGS WITH BENEFITS,"WSONG 3, INC.",eggswithbenefitschi.com,https://eggswithbenefitschi.com/,6441 N SHERIDAN RD,60626,Chicago,1,,,breakfast
+Lara,Moynihan,MANAGER,NOMAD-CHICAGO,"NOMAD-CHICAGO, LLC",nomad-chicago.com,https://www.nomad-chicago.com/,820 N FRANKLIN ST,60610,Chicago,1,,+1 312 847 7222,
+Jason,Hammel,VICE PRESIDENT,LULA CAFE,LVJ CAFE CORPORATION,lulacafe.com,https://www.lulacafe.com/,2537-2543 N KEDZIE BLVD 1,60647,Chicago,1,,+1 773-489-9554,
+Oliver,Poilevey,SECRETARY,LE BOUCHON,"WINE BAR, LTD.",lebouchonofchicago.com,https://www.lebouchonofchicago.com/,1958 N DAMEN AVE,60647,Chicago,1,,+1-773-862-6600,french
+Phillip,Mesi,CEO,Pure Green,PG GOLDCOAST inc,puregreenfranchise.com,https://www.puregreenfranchise.com/illinois/wicker-park/,1156 N STATE ST,60610,Chicago,1,,+1 773-360-8797,juice;smoothie
+Robert,Schaffer,OTHER,LOST LARSON,PRALINE LLC,lostlarson.com,https://www.lostlarson.com/contact-us,2140 W DIVISION ST,60622,Chicago,1,,,
+Jose,Cardenas,SECRETARY,SU TAQUERIA EL REY DEL TACO,"SU TAQUERIA EL REY DEL TACO, INC.",sutaqueriaelreydeltaco.com,https://www.sutaqueriaelreydeltaco.com,7138-7140 N CLARK ST 1ST,60626,Chicago,1,,+1-312-526-3161,mexican
+Ciel,Lord,MANAGING MEMBER,LOVING HEART,"LOVING HEART, LLC",lovingheartvegan.com,https://www.lovingheartvegan.com,838 W MONTROSE AVE,60613,Chicago,1,,+1-773-561-5399,
+Joseph,Arnold,MANAGER,BUTCHER & THE BURGER,"ARMITAGE BUTCHER, LLC",butcherandtheburger.com,https://www.butcherandtheburger.com/,1021 W ARMITAGE AVE 1ST,60614,Chicago,1,,+1-773-697-3735,
+Lisa,Sharpe,SHAREHOLDER,THE GODDESS AND  GROCER,"FEAST, INC.",goddessandgrocer.com,https://www.goddessandgrocer.com/elston.php,1649 N DAMEN AVE 1 & 2,60647,Chicago,1,,,sandwich
+Le Qoinne,Rice,PRESIDENT,The Duplex,"BJT, INC.",merchantchicago.com,https://www.merchantchicago.com/,3137-3139 W LOGAN BLVD 1,60647,Chicago,1,,+1-773-687-8822,american
+Symbat,Zharkynkyzy,MANAGER,TARY,NOBBLE LLC,tarycoffee.com,https://tarycoffee.com/,111 W ILLINOIS ST,60654,Chicago,1,,+1-773-322-7315,coffee_shop
+Chris,Poulakos,MANAGER,OUTDOOR GRILL,CHICAGO OWNS RESTAURANTS LLC,outdoorgrillchicago.com,http://www.outdoorgrillchicago.com,3265 N MILWAUKEE AVE 1ST,60618,Chicago,1,,+1 773 202 9980,hot_dog;sandwich
+Dianne,Antonio,MANAGING MEMBER,DA LOCAL BOY,DA LOCAL BOY CHICAGO LLC,dalocalboychicago.toast.site,https://dalocalboychicago.toast.site/,335 S FRANKLIN ST 1,60606,Chicago,1,,,hawaiian
+Faraj,Nayfa,PRESIDENT,HALA IN,"HALA IN, INC.",hala-in.com,https://www.hala-in.com/,4624 W LAWRENCE AVE 1,60630,Chicago,1,,+1-773-930-3612,middle_eastern
+Inocencio,Carbajal,MEMBER,CARNITAS URUAPAN,CARNITAS URUAPAN LLC,carnitasuruapanchi.com,https://www.carnitasuruapanchi.com/,1725 W 18TH ST 1ST,60608,Chicago,1,,+1-312-226-2654,mexican
+William,Martens,MANAGER,GORDON RAMSAY BURGER,GRNA GRB of IL LLC,gordonramsayrestaurants.com,https://www.gordonramsayrestaurants.com/en/us/gordon-ramsay-burger/locations/chicago,2 E ONTARIO ST 1 110A,60611,Chicago,1,,,american;burger
+Taki,Kastanis,PRESIDENT,Yolk,Kpokos Three Inc.,eatyolk.com,https://www.eatyolk.com/,500 W MADISON ST 1,60661,Chicago,1,,+1-312-822-9655,breakfast
+Jiefeng,Man,SECRETARY,QING XIANG YUAN,QING XIANG YUAN CORPORATION,qxydumpling.com,https://qxydumpling.com/,2002 S WENTWORTH AVE  103,60616,Chicago,1,,,chinese;dumpling
+Daniel,Sarkiss,PRESIDENT,Zaytune Mediterranean Grill,CUZ WE CAN INC.,zaytunegrill.com,https://www.zaytunegrill.com/,3129 S MORGAN ST 1ST 1A,60608,Chicago,1,,+1-773-254-6300,mediterranean
+Julia,Francisco,MEMBER,Italian Homemade Company,Febbraio LLC,italianhomemade.com,https://www.italianhomemade.com/,947 W FULTON MARKET,60607,Chicago,1,,,italian
+Luciano,Silvestri,PRESIDENT,BRUNA'S CAFE,SLJ CORP.,brunasristorante.com,https://www.brunasristorante.com/,2424 S OAKLEY AVE 1,60608,Chicago,1,,+1 773-254-5550,italian
+Richard,Melman,MEMBER,Ramen-San,HALSTED RAMEN LLC,ramensan.com,https://www.ramensan.com/,1962 N HALSTED ST LL & 1ST,60614,Chicago,1,,+1-773-645-0085,japanese
+Cam Ngan,Hoang,SECRETARY,FIRST SIP CAFE,FIRST SIP CAFE INC,firstsip.cafe,https://www.firstsip.cafe/,1057 W ARGYLE ST,60640,Chicago,1,,,vietnamese;coffee_shop
+Jian Fei,Chen,PRESIDENT,CHINA GARDEN,"CHINA GARDEN, INC.",chinagardenil.net,https://www.chinagardenil.net/,13328 S BALTIMORE AVE 1ST,60633,Chicago,1,,+1-773-646-3826,chinese
+Monica,Patel,MANAGING MEMBER,TACO PROS,MONTROSE TACO PROS LLC,tacopros.com,https://www.tacopros.com/,4126 W MONTROSE AVE,60641,Chicago,1,,,mexican
+Lauren,Duffy,SECRETARY,KUSANYA CAFE,KUSANYA CAFE INC.,kusanyacafe.org,https://www.kusanyacafe.org/,823-825 W 69TH ST,60621,Chicago,1,,+1 773-675-4758,coffee_shop;sandwich
+Vincent,Colombet,MEMBER,LA BOULANGERIE,"LB LOGAN, LLC",laboulangeriechicago.com,http://www.laboulangeriechicago.com/,3129 W LOGAN BLVD 1ST,60647,Chicago,1,,+1-773-666-5880,
+Tawana,Stokes,MANAGING MEMBER,Bongiorno's Italian Deli & Pizzeria,"Bongiorno's Cucina Italiana & Pizzeria, LLC",bongiornoschicago.com,http://www.bongiornoschicago.com/,405 N WABASH AVE,60611,Chicago,1,,+1-312-755-1255,
+Paul,Fleming,OTHER,BOQUERIA,FULTON MARKET TAPAS LLC,boqueriarestaurant.com,https://boqueriarestaurant.com/tapas-bar-chicago-fulton-market/,801-811 W FULTON MARKET  1,60607,Chicago,1,,+13122573177,spanish;tapas
+Kristopher,Henry,MEMBER,SAME SAME,ROSCOE SAME LLC,samesamechicago.com,https://www.samesamechicago.com/,2022 W ROSCOE ST LL-1,60618,Chicago,1,,,thai
+Chirag,Patel,PRESIDENT,Paterno's Pizza,Shaanshail INC.,paternopizza.com,https://www.paternopizza.com/,5303 N MILWAUKEE AVE,60630,Chicago,1,,,
+Sarosh,Mistry,PRESIDENT,GOOD EATING COMPANY,GOOD EATING COMPANY LLC,goodeatingcafechicago.com,https://www.goodeatingcafechicago.com/,77 W WACKER DR 1,60601,Chicago,1,77WWacker@GoodEatingCompanyUS.com,+1 312 965 3640,
+Richard,Weber,MANAGING MEMBER,SEMAPHORE CAFE,SEMAPHORE LLC,semaphorecafe.com,https://www.semaphorecafe.com,3458 W LAKE ST,60624,Chicago,1,,+1-773-758-9194,
+Nuttapol,Semsawat,SECRETARY,PHO'S THAI CUISINE,"BAI PHO, INC.",phothaicuisine.com,http://www.phothaicuisine.com/,3332 N LINCOLN AVE 1ST,60657,Chicago,1,,+1-773-755-1995,thai
+Ran,Yu,PRESIDENT,POTSTICKER HOUSE INC.,POTSTICKER HOUSE INC.,edspotstickerhouse.com,https://www.edspotstickerhouse.com/,3139 S HALSTED ST,60608,Chicago,1,,,chinese
+Enrique,Velasco-Baxin,SHAREHOLDER,GREEK CORNER GYROS,3 CORNER GYROS MANAGEMENT COMPANY LLC,greekcornergyros.com,https://greekcornergyros.com/,958 N DAMEN AVE,60622,Chicago,1,,+1 773 252 8010,greek;mediterranean
+Agostino,Fiasche,MANAGING MEMBER,TEMPESTA MARKET,TEMPESTA MARKET LLC,tempestamarket.com,https://tempestamarket.com/,1372 W GRAND AVE,60642,Chicago,1,,+1-312-929-2551,
+Ashraf,Hasan,PRESIDENT,RED SNAPPER,"83RD RED SNAPPER FISH & CHICKEN, INC.",redsnapperchicago.com,https://www.redsnapperchicago.com/hyde-park/,400 E 83RD ST GROUND,60619,Chicago,1,,+1-773-241-6666,chicken;seafood;fish;fast_food
+Jason,Pullan,SECRETARY,PURE GREEN,GREEN FULTON MARKET INC.,puregreenfranchise.com,https://www.puregreenfranchise.com/illinois/wicker-park/,936 W FULTON MARKET,60607,Chicago,1,,+1 773-360-8797,juice;smoothie
+Edward,Kaminski,PRESIDENT,SMAKOSZ INC,"SMAKOSZ, INC.",smakoszrestaurant.com,https://www.smakoszrestaurant.com/,5619-5621 W LAWRENCE AVE 1ST,60630,Chicago,1,,+1 773-205-1771,polish
+Kara,Callero,MANAGING MEMBER,BAR TUTTO,DAY OFF 4 LLC,bartuttochicago.com,https://www.bartuttochicago.com,1110 W CARROLL AVE,60607,Chicago,1,,,italian
+Yujue,Wang,SHAREHOLDER,ELITE BOBA,ELITE BOBA CHINATOWN INC,elitea.business.site,https://elitea.business.site/,2002 S WENTWORTH AVE BASEMENT B9,60616,Chicago,1,,+1-312-468-9909,bubble_tea
+Jaime,Sotelo,SECRETARY,5 RABANITOS,"5 RABANITOS, INC.",5rabanitos.com,https://5rabanitos.com/chicago-pilsen-5-rabanitos-hyde-park,1758 W 18TH ST 1ST,60608,Chicago,1,,+1 773-966-6715,mexican
+Valeria,Taylor,PRESIDENT,LOBA PASTRY + COFFEE,LOBA PASTRY & COFFEE LLC,lobapastry.com,http://www.lobapastry.com,3600 N LINCOLN AVE,60613,Chicago,1,,+1-773-456-9266,
+Dechnarong,Sakmanvongs,PRESIDENT,CHIM THAI CUISINE,CHIM THAI INC.,chimthaicuisinetogo.com,https://chimthaicuisinetogo.com,3254 W MONTROSE AVE,60618,Chicago,1,,+1-773-754-7239,thai;asian
+Francisco,Bolanos,PRESIDENT,LITTLE MADRID TAPAS-CAFE CHICAGO,LITTLE MADRID COMPANY,littlemadridtapascafe.com,https://littlemadridtapascafe.com/,5661 N CLARK ST 1ST,60660,Chicago,1,,,tapas
+Amanda,Marta,MANAGER,HONEYBEAR RESTAURANT,HONEY BEAR RESTAURANT LLC,honeybearrp.com,https://www.honeybearrp.com/,7036 N CLARK ST 1,60626,Chicago,1,,,breakfast;brunch;american;pancake;coffee_shop
+Hamza,Abuhani,PRESIDENT,TAZA,"TAZA CATERING I, INC.",tazacafechicago.com,http://www.tazacafechicago.com/,176 N FRANKLIN ST 1,60606,Chicago,1,,,mediterranean
+Gary,Strauss,MANAGER,RED LIGHT CHICKEN,THE SQUARE GROUP LLC,rlchicken.com,https://www.rlchicken.com/,2147 N SHEFFIELD AVE,60614,Chicago,1,hello@rlchicken.com,,chicken
+Andrew,Gloor,MEMBER,SMALL CHEVAL,CHEVAL WELLS LLC,smallcheval.com,https://smallcheval.com/hyde-park/,1345 N WELLS ST 1,60610,Chicago,1,,,burger
+Aigul,Sharshenova,MANAGING MEMBER,WAFFLES,SOUTH LOOP PARTNERS LLC,chicagowaffles.com,https://www.chicagowaffles.com/south-loop/,1104 W MADISON ST,60607,Chicago,1,,+1 312-854-8572,
+David,Helfand,MEMBER,TRIVOLI TAVERN,119 N PEORIA RESTAURANT LLC,trivolitavern.com,https://trivolitavern.com/,119 N PEORIA ST 1,60607,Chicago,1,,+1-312-366-2646,italian
+Jeffrey,Greenfield,SHAREHOLDER,REDHOT RANCH,"RED HOT RANCH 2, INC.",redhotranchchicago.com,https://redhotranchchicago.com/,3057 N ASHLAND AVE 1ST,60657,Chicago,1,,,hot_dog;burger
+William,Marino,MANAGING MEMBER,Leona's Pizzeria,1707 WEST DIVISION LLC,leonas.com,https://leonas.com/wicker-park,1707 W DIVISION ST,60622,Chicago,1,,+1-773-888-1950,pizza
+Gregory,Schulson,MEMBER,BURRITO BEACH,BB 7 L.L.C.,burritobeach.com,https://www.burritobeach.com/location/burrito-beach-lincoln-park/,11601 W TOUHY AVE CONC H/K TERM 3,60666,Chicago,1,,+1 312 846 6460,mexican
+Brisa Minelly,Rangel Rivera,MANAGER,VIGO COFFEE,Invertech Greenhouse construction and commecial co,vigo-coffee.com,https://vigo-coffee.com/,2800 N LINCOLN AVE,60657,Chicago,1,,,coffee_shop
+Xiangming,Wang,MANAGING MEMBER,MINGHIN CUISINE,"KOREAN CUISINE, LLC",minghincuisine.com,https://www.minghincuisine.com/,1232-1234 S MICHIGAN AVE 1,60605,Chicago,1,,+1-312-808-1999,chinese
+Jack,O'Brien,MANAGER,THE WARBLER CHICAGO,CFW 4535 LLC,thewarblerchicago.com,https://www.thewarblerchicago.com/,4533-4535 N LINCOLN AVE 1,60625,Chicago,1,,+1-773-681-0950,american;new_american
+Xiao,Liang,PARTNER,BEN'S NOODLES & RICE,"DONGMING RESTAURANT, INC.",bensnoodlesandrice.com,http://bensnoodlesandrice.com/,1139 W BRYN MAWR AVE 1ST,60660,Chicago,1,,+1 773 907 8936,thai
+Qing Yun,Guo,SECRETARY,LEGEND TASTY HOUSE,KWOK'S INC.,legendtastyhouse.com,https://www.legendtastyhouse.com/,2242 S WENTWORTH AVE 1,60616,Chicago,1,,+1-312-225-8869,chinese
+Vincente,Hoang,PRESIDENT,PHO LE 777,PHO LE 777 CO.,phole777.com,https://phole777.com/,6257 N MCCORMICK RD  A,60659,Chicago,1,,+1 773 942 6630,vietnamese
+Man,Rana,MANAGING MEMBER,MOMO FACTORY,GANDAKI INC.,momofactoryusa.com,https://momofactoryusa.com/,860 N ORLEANS ST,60610,Chicago,1,,,indian;nepalese
+Maria,Neri,SECRETARY,NAPLES PIZZA,PIZZA PIE COMPANY INC,ordernaplespizza.com,https://www.ordernaplespizza.com/,4527 S ASHLAND AVE,60609,Chicago,1,,+17738439844,pizza
+Dexin,Tan,SHAREHOLDER,LITTLE WOK,LITTLE WOK WKP INC.,little-wok.com,https://www.little-wok.com/wicker-park,1950 W DIVISION ST 1 AND MEZZ,60622,Chicago,1,,,chinese;sushi
+Elaine,Sakellariou,SOLE PROPRIETOR,GEORGE'S RESTAURANT,ELAINE SAKELLARIOU,hdogchicago.wordpress.com,https://hdogchicago.wordpress.com/,3445 S HALSTED ST 1ST,60608,Chicago,1,,+1 773 585 5260,burger
+Joann,Baker,PRESIDENT,Soul Vibez,Soul Vibez III Inc.,soulvibezinc.com,https://soulvibezinc.com/,431 N WELLS ST 1,60654,Chicago,1,,,american
+Timothy,Hendricks,MANAGING MEMBER,Texan Taco Bar,312 Spirited Ventures LLC,texantacobar.com,https://www.texantacobar.com/,942-944 W RANDOLPH ST 1-2,60607,Chicago,1,,,tex-mex
+Sharon,Hoyer,SECRETARY,CELLAR DOOR PROVISIONS,"CELLAR DOOR PROVISIONS, INC.",cellardoorprovisions.com,https://www.cellardoorprovisions.com/,3025 W DIVERSEY AVE 1,60647,Chicago,1,,+1-773-697-8337,
+Joshua,Tilden,MANAGING MEMBER,Maxwells Trading,Carroll & Justine LLC,maxwellstrading.com,https://www.maxwellstrading.com/,1516 W CARROLL AVE 1-2,60607,Chicago,1,,,american
+Angkana,Ong,MANAGING MEMBER,ANNA'S THAI KITCHEN,ANNA'S THAI KITCHEN LLC,annasthaikitchen.com,https://annasthaikitchen.com/,1828-1830 W MONTROSE AVE,60613,Chicago,1,,,thai
+George,Giannoulias,MEMBER,GREEN STREET LOCAL,"SOUTH GREEN ST, LLC",greenstreetlocal.com,https://greenstreetlocal.com/,130 S GREEN ST 1ST & 2ND,60607,Chicago,1,,+1-312-226-6565,american
+Chengcheng,Mei,SECRETARY,MADISON CRAB HOUSE,ROOCHENG INC.,madisoncrabhouserestaurant.com,https://madisoncrabhouserestaurant.com/,1045 W MADISON ST 1ST,60607,Chicago,1,,+1-312-600-9996,seafood
+Philip,Mesi,SECRETARY,PURE GREEN,"PG BUCKTOWN, INC.",puregreenfranchise.com,https://www.puregreenfranchise.com/illinois/wicker-park/,1533 N MILWAUKEE AVE,60622,Chicago,1,,+1 773-360-8797,juice;smoothie
+David,Belford,OTHER,Planta Queen,New Planta River North LLC,plantarestaurants.com,https://www.plantarestaurants.com/,413 N CLARK ST 1,60654,Chicago,1,,+1-630-691-7238,
+Urszula,Ciszek,PRESIDENT,KAROLINKA CLUB,KAROLINKA INC.,karolinkaclub.com,http://www.karolinkaclub.com/,6102 S CENTRAL AVE,60638,Chicago,1,,+1-773-735-0818,
+Blake,Zhang,MANAGING MEMBER,SUSHI PAYCE,SUSHI PAYCE LLC,sushipayce.com,https://www.sushipayce.com/p-ayce-menu,1417 W FULLERTON AVE 1ST,60614,Chicago,1,,,sushi
+Salvador,Lamas,SECRETARY,TACO BURRITO KING,"TACO BURRITO KING 9, INC.",tacoburritoking.com,https://www.tacoburritoking.com/,6518 - 6520 W NORTH AVE 1ST,60707,Chicago,1,,,mexican
+Ziwei,Zhao,MANAGING MEMBER,GYURO RAMEN,GYURO RAMEN LLC,gyuroramen.com,https://gyuroramen.com/,171 N ABERDEEN ST,60607,Chicago,1,,+1-312-624-9414,japanese
+Geoffrey,Oltmans,MEMBER,Brown Bag Seafood Co.,BBSC #7 LLC,brownbagseafood.com,https://www.brownbagseafood.com/home/,746 W WEBSTER AVE RETAIL 1,60614,Chicago,1,,+1-312-496-3999,seafood
+Margaret,Stephen,OTHER,WEBER GRILL RESTAURANT,"WEBER GRILL RESTAURANTS, LLC",webergrillrestaurant.com,https://www.webergrillrestaurant.com/,539 N STATE ST 1,60654,Chicago,1,,+1-312-467-9696,steak;burger;ribs
+William,Mcdavid,MANAGING MEMBER,MERCADITO CHICAGO,108 KINZIE LLC,mercaditorestaurants.com,https://www.mercaditorestaurants.com/,108-110 W KINZIE ST LL + 1,60654,Chicago,1,,+1-312-329-9555,mexican
+Jaime,Jara,CEO,BREAKFAST HOUSE,BREAKFAST HOUSE DIVERSEY INC.,breakfasthousechicago.com,https://www.breakfasthousechicago.com/,501 W DIVERSEY PKWY,60614,Chicago,1,,+17735649620,diner
+Gary,Bishop,CEO,Hattie B's Hot Chicken,"HATTIE BS OF ILLINOIS, LLC",hattieb.com,https://hattieb.com/,3649 N CLARK ST,60613,Chicago,1,,,chicken
+Stefanie,Sparacino,MANAGING MEMBER,PROSECCO,"ALVERCINO, LLC",prosecco.us.com,https://www.prosecco.us.com/,710 N WELLS ST 1 & BSMT,60654,Chicago,1,,+1-312-951-9500,
+Artur,Yuzvik,MANAGING MEMBER,SOLOWAY COFFEE,SOLOWAY COFFEE BUCKTOWN LLC,instagram.com,https://www.instagram.com/solowaycoffee/,1708 N DAMEN AVE,60647,Chicago,1,,+17733008262,coffee_shop;cafe
+Arthur,Holmer,PRESIDENT,WOODIE'S FLAT,TRATTORIA PIZZERIA ROMA INC.,woodieschicago.com,https://www.woodieschicago.com/,"1535 N WELLS ST BSMT, 1ST, AND 2ND",60610,Chicago,1,,+1-312-643-0093,
+David,Sulaki,MANAGER,ZARELLA PIZZERIA & TAVERNA,"FEZ, INC",zarellachicago.com,https://zarellachicago.com/,531 N WELLS ST LL-1,60654,Chicago,1,,,pizza;italian
+Freud,Najjar,SECRETARY,PIZZERIA ORA,"PIZZERIA ORA, INC.",pizzeriaora.com,http://www.pizzeriaora.com/,545 N LA SALLE DR 1ST,60610,Chicago,1,,+1-312-464-1872,pizza;regional
+Artur,Yuzvik,SOLE PROPRIETOR,SOLOWAY COFFEE,"KARMA COFFEE, LLC",instagram.com,https://www.instagram.com/solowaycoffee/,2275 N LINCOLN AVE,60614,Chicago,1,,+17733008262,coffee_shop;cafe
+Stuart,Savitz,MEMBER,COCO PAZZO,"COCO PAZZO OF ILLINOIS, LLC",cocopazzochicago.com,https://www.cocopazzochicago.com/,300 W HUBBARD ST,60610,Chicago,1,,+1-312-836-0900,italian;pizza
+Jose,Lozano,MANAGING MEMBER,BOCADITOS,1140 WEST MADISON LLC,bocaditoschicago.com,https://www.bocaditoschicago.com/,1140 W MADISON ST 1,60607,Chicago,1,,+1-312-526-3306,mexican
+Joseph,Guerrero,MANAGING MEMBER,Edgewater Tacos,EDGEWATER TACOS LLC,m.facebook.com,https://m.facebook.com/EdgewaterTacos,5624 N BROADWAY,60660,Chicago,1,,+1-773-944-0847,mexican
+Shahid,Sarwar,PRESIDENT,HAVANA GRILL,"412 N. CLARK, INC.",havanachicago.com,https://www.havanachicago.com/,412 N CLARK ST,60610,Chicago,1,,+1-312-644-1900,latin_american
+Annette,Malnati,PRESIDENT,PIZANO'S PIZZA & PASTA,"MD'S & WE'RE NOT DOCTORS, INC.",pizanoschicago.com,https://www.pizanoschicago.com/locations/chicago-loop/,864 N STATE ST  1,60610,Chicago,1,,+1 312-236-1777,pizza;pasta
+Anthony,Pagliuca,MANAGING MEMBER,Modern Relish,OUR ONDA LLC,modernrelish.com,https://modernrelish.com,632-636 N ASHLAND AVE 1 1,60622,Chicago,1,hello@modernrelish.com,+1 312-733-0069,hot_dog
+William,Dec,MANAGER,SUNDA,"ASIA ON ILLINOIS, LLC",sundachicago.com,https://sundachicago.com/,110 W ILLINOIS ST 1-2,60654,Chicago,1,,+1-312-644-0500,sushi;asian
+Armando,Vasquez,SECRETARY,LA SCAROLA,"OVER EASY, INC.",lascarola.com,https://lascarola.com/,721 W GRAND AVE 1ST,60654,Chicago,1,,+1-312-243-1740,italian
+Brian,Tondryk,MANAGING MEMBER,BARTOLI'S PIZZERIA,BARTOLI'S PIZZERIA TWO LLC,bartolispizzeria.com,https://www.bartolispizzeria.com/,658 N ASHLAND AVE 1,60622,Chicago,1,,,pizza
+Jagmohan,Jayara,MEMBER,INDIA HOUSE,"INDIA HOUSE RESTAURANT, L.L.C.",indiahousechicago.com,http://indiahousechicago.com/,59 W GRAND AVE 1ST,60610,Chicago,1,,+1-312-645-9500,indian
+Ivan,Mccullagh,SECRETARY,NO VACANCY,"UNIVERSAL EXPORTS OF ILLINOIS, CORP.",dontnvus.com,https://www.dontnvus.com/,509 N WELLS ST,60610,Chicago,1,,+1-312-500-6666,american
+Patricia,Coonan,MANAGING MEMBER,BIG SHOULDERS COFFEE,BSC CAFE 2 LLC,bigshoulderscoffee.com,https://bigshoulderscoffee.com/pages/locations,858 N STATE ST 1S,60610,Chicago,1,,+1-312-888-3042,
+Janet,Thomas,SECRETARY,THE 3RD COAST,"THE 3RD COAST-DEARBORN, INC.",3rdcoastcafe.com,https://www.3rdcoastcafe.com/,1260 N DEARBORN ST 1ST,60610,Chicago,1,,+1-312-649-0730,
+Emmanuel,Mejia,PRESIDENT,Bryn Mawr Breakfast Club,MERCADO DE LA MANZANA INC.,brynmawrbreakfastclub.net,http://www.brynmawrbreakfastclub.net/q,4455-4459 W BELMONT AVE 1ST,60641,Chicago,1,,+1-872-208-7079,
+Mineshkumar,Patel,MANAGING MEMBER,TACO PROS,PRAMANIK LLC,tacopros.com,https://www.tacopros.com/,3029 N PULASKI RD 1ST,60641,Chicago,1,,,mexican
+Rufino,Meraz,PRESIDENT,BRETT'S KITCHEN,BRETT'S KITCHEN INC.,brettskitchen.com,http://www.brettskitchen.com/,233 W SUPERIOR ST 1,60654,Chicago,1,,+1-312-664-6354,breakfast;sandwich
+Matthew,Fisher,MANAGING MEMBER,ALPANA,amt831state llc,alpanachicago.com,https://www.alpanachicago.com/,831 N STATE ST 1ST,60611,Chicago,1,,+1-312-624-8055,italian
+Agnese,Milito,PRESIDENT,ORSO'S RESTAURANT,"MILITO'S, LTD.",orsosrestaurant.com,https://www.orsosrestaurant.com/,1401 N WELLS ST BSMT AND 1,60610,Chicago,1,,+1-312-787-6604,italian
+Dan,Weiss,MANAGING MEMBER,DOLLOP,DOLLOP MICHIGAN LLC,dollop.coffee,https://dollop.coffee/,150 N MICHIGAN AVE 1ST,60601,Chicago,1,,+1-773-360-1366,
+Jay,Stieber,MANAGING MEMBER,RPM ITALIAN,RIVER NORTH ITALIAN LLC,rpmrestaurants.com,http://rpmrestaurants.com/rpmitalian/chicago/,52 W ILLINOIS ST,60654,Chicago,1,,+1-312-222-1888,italian;fine_dining
+Frank,Anzalone,PRESIDENT,TORTORICE'S PIZZA,"TORTORICE'S IRVING PARK, LLC",tortoricespizza.com,https://www.tortoricespizza.com/chicago-grand-avenue,2101-2103 W IRVING PARK RD 1ST,60618,Chicago,1,,+1 312-243-4444,pizza
+Juan,Cortez,MANAGING MEMBER,RAZPACHOS NEVERIA,RAZPACHOS NEVERIA LLC,razpachos.com,http://www.razpachos.com/,5611 S PULASKI RD 1,60629,Chicago,1,,+1-773-570-7011,
+Bala,Ghimire,OTHER,Nepal House,Nepal House 1 Corporation,thenepalhouse.net,https://www.thenepalhouse.net/,158 W DIVISION ST 1,60610,Chicago,1,Nepalhousedevonave@gmail.com,+1 773 681 0200,indian
+Ben,Castanie,MANAGER,Snakes & Lattes Chicago,"GAMING CAFE, LLC",snakesandlattes.com,https://www.snakesandlattes.com/chicago,1965 N MILWAUKEE AVE 1,60647,Chicago,1,chicago+contact@snakesandlattes.com,+1-872-310-3999,
+Tatum,Drewes,MANAGER,KHEPRI CAFE,"BERN III ENTERPRISES, LLC",kheprikitchen.com,https://kheprikitchen.com/,4650 N KEDZIE AVE 1,60625,Chicago,1,,,breakfast;coffee_shop;local;sandwich
+Brendan,Sodikoff,MANAGING MEMBER,AU CHEVAL,"800 W. RANDOLPH RESTAURANT, LLC",auchevalchicago.com,http://auchevalchicago.com/,800 W RANDOLPH ST 1,60607,Chicago,1,,+1-312-929-4580,diner;burger;american
+Yuko,Genda,SECRETARY,COCORO,"COCORO, INC.",cocorosushi.com,https://www.cocorosushi.com/,668 N WELLS ST 1,60654,Chicago,1,,+1-312-943-2220,japanese;sushi
+Mark,Bires,MANAGING MEMBER,JERRY'S SANDWICHES,"JERRY'S SANDWICHES LS, LLC",jerryssandwiches.com,https://www.jerryssandwiches.com/,4739-4743 N LINCOLN AVE,60625,Chicago,1,,+1 773 733-6673,sandwich;salad
+Thomas,Reda,SECRETARY,TOPO GIGIO RISTORANTE,"TOPO GIGIO, INC.",topogigiochicago.com,https://www.topogigiochicago.com/,1514-1516 N WELLS ST 1ST,60610,Chicago,1,,+1-312-266-9355,italian
+Elisa,Garcia,PRESIDENT,FIESTA TAPATIA,"GARCIA & ZAVALAS, INC.",fiestatapatiarestaurantil.com,https://www.fiestatapatiarestaurantil.com/,2752 W CERMAK RD  1,60608,Chicago,1,,+1-773-523-0037,
+Tolina,Rikitu,PRESIDENT,MICHUU ETHIOPIAN RESTAURANT,MICHUU ETHIOPIAN RESTAURANT CORP.,michuuethiopianrestaurant.com,https://www.michuuethiopianrestaurant.com/,1023-1025 W WILSON AVE 1ST,60640,Chicago,1,,+1-773-654-3175,ethiopian
+Zehui,Zhang,MANAGING MEMBER,SUSHI TAKU,SUSHI TAKU LS LLC,sushitaku.com,https://www.sushitaku.com/,2283 N MILWAUKEE AVE 1,60647,Chicago,1,,+1-773-252-8258,sushi
+Tuan,Huynh,MANAGING MEMBER,VIETFIVE COFFEE,VIETFIVE LLC,vietfive.com,https://vietfive.com/,1116 W MADISON ST 1 STOREFRONT,60607,Chicago,1,team@vietfive.com,+1-312-929-4732,coffee_shop;vietnamese
+Taesun,Son,MANAGING MEMBER,EGG TUCK,EGGTUCK CHICAGO2 LLC,eggtuck.com,https://eggtuck.com,2411 N CLARK ST 1ST,60614,Chicago,1,,,sandwich;korean;breakfast
+Nathaniel,Hollister,MANAGER,Two Mile LLC,Two Mile LLC,twomilecoffee.com,https://www.twomilecoffee.com/,9907 S WALDEN PKWY,60643,Chicago,1,,+1-773-629-6001,
+Maria,Neri,MEMBER,FOUR LETTER WORD COFFEE,FOUR LETTER WORD LLC,4lwcoffee.com,https://www.4lwcoffee.com/,1400 W 46TH ST 2ND 208,60609,Chicago,1,,+1-773-360-8932,
+Jason,Deuchler,MANAGER,THE BREWED,"THE BREWED CHICAGO, LLC",thebrewedcoffee.com,https://www.thebrewedcoffee.com,2843 N MILWAUKEE AVE 1,60618,Chicago,1,,,
+Alexander,Theoharis,MANAGING MEMBER,GROUND UP CAFE,GROUND UP 140 AD LLC,groundupchicago.com,https://groundupchicago.com,144-146 S DEARBORN ST 1 104,60603,Chicago,1,,+1-312-374-1348,coffee_shop
+Jake,Kim,PRESIDENT,GREEN APPLE PHOEVER,GREEN APPLE PHOEVER CHICAGO INC.,ordergreenapplephoever.com,https://ordergreenapplephoever.com,105 W MADISON ST BSMT 02,60602,Chicago,1,,,vietnamese;korean
+William,Marino,MANAGING MEMBER,LEONA'S PIZZERIA,6 CORNERS PIZZA LLC,leonas.com,https://leonas.com/wicker-park,4363 W IRVING PARK RD,60641,Chicago,1,,+1-773-888-1950,pizza
+Cynthia,Castillo,MANAGING MEMBER,AMERICANOS,"AMERICANOS, LLC",americanosrestaurant.com,https://www.americanosrestaurant.com/,11060 S WESTERN AVE 1,60643,Chicago,1,,,mexican
+Michael,Spear,PRESIDENT,Fried Egg Cafe,"Menk partners,llc",friedeggcafe.com,https://friedeggcafe.com/,1039 W BRYN MAWR AVE,60660,Chicago,1,mike@friedeggcafe.com,+1-773-942-7955,breakfast
+Nabil,Mutlaq,PRESIDENT,MAD CHICKEN,MAD CHICKEN INC.,madchickenusa.com,https://madchickenusa.com/,1215 N MILWAUKEE AVE,60642,Chicago,1,,,chicken
+Eric,Blanck,MANAGER,JINSEI MOTTO,MOTTO JINSEI LLC,jinseimotto.com,https://www.jinseimotto.com/,2456 N CALIFORNIA AVE LL-1,60647,Chicago,1,,,sushi
+Thu,Thai,MANAGER,GOSA TEA,GOSA TEA LLC,gosatea.com,https://gosatea.com/,4048 N NARRAGANSETT AVE 1ST,60634,Chicago,1,,+17736573983,bubble_tea
+Erika,Menefee,MANAGING MEMBER,Pressbox,Dearborn Station LLC,pressboxchi.com,https://pressboxchi.com/,47 W POLK ST 1ST AND 2ND,60605,Chicago,1,,+1-312-763-6163,
+Micheal,Miller,MANAGING MEMBER,BIG GAY SAL'S PIZZA,BIG GAY SAL'S 1 LLC,biggaysalspizza.toast.site,https://biggaysalspizza.toast.site/,3445 N HALSTED ST,60657,Chicago,1,,+1-312-955-0596,pizza
+Stephanie,Izard,MANAGER,DUCK DUCK GOAT,"CHINESE GOAT, LLC",duckduckgoatchicago.com,https://duckduckgoatchicago.com/,851-857 W FULTON MARKET  1ST,60607,Chicago,1,,+1-312-902-3825,chinese
+Nichapat,Wanapongpaisarn,MANAGING MEMBER,Zenwich Edgewater,KONGKWAN LLC,zenwich.com,https://www.zenwich.com/,1124 W THORNDALE AVE,60660,Chicago,1,zenwich@gmail.com,+1-773-961-7076,
+Mathew,Tolkin,OTHER,RIGHTEOUS KITCHEN,"RIGHTEOUS KITCHEN, INC.",frenchmarketchicago.com,https://frenchmarketchicago.com/vendor/righteous-kitchen/,131 N CLINTON ST 1 6,60661,Chicago,1,,,
+Yuong,Liew,SECRETARY,RAISU JAPANESE FINE DINING,ORENCO INC,raisusushi.com,http://www.raisusushi.com/,2958 W IRVING PARK RD 1,60618,Chicago,1,,+1-773-961-7299,japanese
+Phil,Stefani,SECRETARY,TUSCANY RESTAURANT,"TUSCANY RISTORANTE, INC.",tuscanychicago.com,https://www.tuscanychicago.com/location/chicago/,1014-1018 W TAYLOR ST 1ST,60607,Chicago,1,,+1-312-829-1990,italian
+Honorio,Figueroa,PRESIDENT,NAPLES PIZZA,ANDRESMAR CORP.,ordernaplespizza.com,https://www.ordernaplespizza.com/,4300 S WESTERN AVE,60609,Chicago,1,,+17738439844,pizza
+William,Giotakis,VICE PRESIDENT,PITTSFIELD CAFE,"PITTSFIELD CAFE, LTD",pittsfieldcafe.com,https://pittsfieldcafe.com/,55 E WASHINGTON ST 1ST,60602,Chicago,1,,+1-312-726-2020,
+Eugenia,Kwon,SHAREHOLDER,ORIOLE,"ORIOLE, LLC",oriolechicago.com,https://www.oriolechicago.com/,661 W WALNUT ST,60661,Chicago,1,,+1-312-877-5339,american;fine_dining
+Jeff,Drake,MANAGING MEMBER,PROTEIN BAR,"PB LAKE, LLC",theproteinbar.com,https://www.theproteinbar.com/,1 W WACKER DR ARCADE,60601,Chicago,1,,+1-312-527-0450,american
+Constantine,Carson,MANAGING MEMBER,CARSON'S RIBS,CARSON'S RIVER EAST LLC,ribs.com,https://ribs.com/locations/,465 E ILLINOIS ST 1,60611,Chicago,1,,+1 312-280-9200,barbecue;steak_house
+Bhagyeshkumar,Patel,MANAGING MEMBER,Taco Pros,Eggoholic Dublin LLC,tacopros.com,https://www.tacopros.com/,2200 W TAYLOR ST,60612,Chicago,1,,,mexican
+Consuelo,Oceguera,MEMBER,CERDITO MUERTO,CUATRO HERMANOS LIMITED LIABILITY COMPANY,cerditomuerto.com,https://cerditomuerto.com,1700 S HALSTED ST 1,60608,Chicago,1,,,mexican
+Wan Yi,Yu,SECRETARY,SUSHI+,J & B ROTARY SUSHI INC.,cafesushiwells.com,https://www.cafesushiwells.com/,1352 N MILWAUKEE AVE,60622,Chicago,1,,+1-312-337-0700,sushi;japanese
+Altyn,Mantyyeva,PRESIDENT,RUSSIAN TEA TIME,"RUSSIAN TEA TIME, LLC",russianteatime.com,https://russianteatime.com/,77 E ADAMS ST,60603,Chicago,1,,+1-312-360-0000,russian;tea
+Donna,Bremer,MEMBER,BROWN BAG SEAFOOD CO.,BBSC #3 LLC,brownbagseafood.com,https://www.brownbagseafood.com/home/,414 N WELLS ST 1,60654,Chicago,1,,+1-312-496-3999,seafood
+Benjamin,Lurie,MANAGING MEMBER,Pizza Lobo,"165 MORGAN PIZZA, LLC",pizzalobo.com,https://www.pizzalobo.com,165 N MORGAN ST 1 AND 2,60607,Chicago,1,,+1-312-265-1745,pizza
+Herman,Berghoff,CEO,BERGHOFF CAFE,BERGHOFF CAFE LLC,theberghoff.com,https://www.theberghoff.com/,11601 W TOUHY AVE  T1 CO,60666,Chicago,1,,+1 312-427-3170,german
+Jiefeng,Man,DIRECTOR,QING XIANG YUAN RESTAURANT,RONG TAI CORPORATION,qxydumpling.com,https://qxydumpling.com/,2018 W DIVISION ST,60622,Chicago,1,,,chinese;dumpling
+Yaotian,Liu,PRESIDENT,HOT WOKS COOL SUSHI,"CAFE THAI,  CORP.",hotwokscoolsushi.com,https://www.hotwokscoolsushi.com/,30 S MICHIGAN AVE 1ST,60603,Chicago,1,,+13123451234,sushi
+Tawfiq,Alhamyari,MANAGER,MOKA & CO,M&C SCHAUMBURG LLC,mokanco.com,https://mokanco.com/chicago/,239 S HALSTED ST 1ST,60661,Chicago,1,,,coffee_shop
+Lawrence,Letrero,MANAGING MEMBER,Bayan Ko Diner,Pork & Spoon Hospitality LLC,bayankodiner.com,https://www.bayankodiner.com/,1820-1822 W MONTROSE AVE 1,60613,Chicago,1,,,
+Fred,Latsko,MANAGING MEMBER,Blue Door Kitchen & Garden,BDFK Entertainment LLC,bluedoorkitchenchicago.com,https://bluedoorkitchenchicago.com/,52 W ELM ST 1 & 2,60610,Chicago,1,,+1-312-573-4000,american
+Lan,Ho,MANAGER,FAT MIILK UPTOWN,FAT MIILK UPTOWN LLC,fatmiilk.com,https://fatmiilk.com/,5018 N BROADWAY  1ST,60640,Chicago,1,,,coffee_shop;vietnamese
+Noah,Sandoval,MANAGING MEMBER,All Well,111 Carpenter St LLC,allwellchicago.com,https://www.allwellchicago.com,111 N CARPENTER ST 1,60607,Chicago,1,,,
+Prem,Khosla,MEMBER,KLAY OVEN KITCHEN,"CLAY OVEN KITCHEN, LLC",frenchmarketchicago.com,https://frenchmarketchicago.com/vendor/klay-oven-kitchen/,131 N CLINTON ST 1ST FLOOR #26,60661,Chicago,1,,,
+Peter,Hodo,MANAGING MEMBER,CHICAGO CHOP HOUSE,"CHOP HOSPITALITY, LLC",chicagochophouse.com,https://chicagochophouse.com/,58-60 W ONTARIO ST LL-3,60654,Chicago,1,,+1-312-787-7100,steak_house
+Damian,Warzeeha,MANAGING MEMBER,Lucy's,"PIEROGI WAGON, LLC",lucyscafe.net,https://lucyscafe.net,1043 N CALIFORNIA AVE,60622,Chicago,1,,,brunch
+William,Kim,OTHER,URBANBELLY,UB2 LLC,urbanbellychicago.com,http://urbanbellychicago.com,1542 N DAMEN AVE 1,60622,Chicago,1,,+1-773-904-8606,dumpling;asian
+Roy,Appukuttan,MANAGING MEMBER,SWADESI CAFE,SWADESI CAFE LLC,swadesicafe.com,https://www.swadesicafe.com/,328 S JEFFERSON ST 1 120,60661,Chicago,1,,+1-708-553-6350,indian
+Debora,Mcdonagh,MANAGING MEMBER,CHICKEN INN LLC,CHICKEN INN LLC,chickeninnchicago.com,https://www.chickeninnchicago.com/,7536 N MILWAUKEE AVE 1ST,60631,Chicago,1,,,chicken
+Rakael,Menor,SECRETARY,SUBO FILIPINO KITCHEN,"MILBINA, INC.",subo41.com,https://www.subo41.com/,4712 N KIMBALL AVE,60625,Chicago,1,,+1-773-478-2599,filipino
+Martin,Kam,MEMBER,Sunrise cafe,Pax Cafe LLC,sunrisecafechicago.com,https://www.sunrisecafechicago.com/,2012 W CHICAGO AVE 1ST,60622,Chicago,1,,+1-773-276-8290,american
+Carrie,Flynn,SECRETARY,CHARMERS CAFE,"CHARMERS, INC.",charmerscafe.com,https://www.charmerscafe.com/,1500 W JARVIS AVE 1ST,60626,Chicago,1,,+1-773-743-2233,
+Daniel,Weiss,MANAGING MEMBER,Dollop Coffee bar,DOLLOP WELLS LLC,dollop.coffee,https://dollop.coffee/,808 N WELLS ST,60610,Chicago,1,,+1-773-360-1366,
+Jonathan,Capitanini,PRESIDENT,"ITALIAN VILLAGE RESTAURANT, INC.","ITALIAN VILLAGE RESTAURANT, INC.",italianvillage-chicago.com,https://italianvillage-chicago.com/,71 W MONROE ST LL-2,60603,Chicago,1,,+1-312-332-7005,italian
+Daniel,Weiss,MANAGING MEMBER,DOLLOP COFFEE,DOLLOP WASHINGTON LLC,dollop.coffee,https://dollop.coffee/,225 W WASHINGTON ST 1ST 110,60606,Chicago,1,,+1-773-360-1366,
+Benjamin,Fox,MEMBER,Beacon Doughnuts,"BEACON DONUTS, LLC",beacondoughnuts.com,https://www.beacondoughnuts.com/,2008 N HALSTED ST  REAR,60614,Chicago,1,,,donut
+Kevin,Heisner,MEMBER,PLEIN AIR,PLEIN AIR CAFE LLC,pleinaircafe.co,http://www.pleinaircafe.co/,5751 S WOODLAWN AVE,60637,Chicago,1,,+1-773-966-7531,
+Connlon,Doherty,SECRETARY,FARM BAR LAKEVIEW,"1300 WELLINGTON, INC.",farm-bar.com,https://farm-bar.com/,1300 W WELLINGTON AVE 1,60657,Chicago,1,,+1-773-281-2599,
+Aris,Gallios,PRESIDENT,MILLER'S PUB RESTAURANT,TWENTY THREE EAST ADAMS STREET CORPORATION,millerspub.com,http://millerspub.com,134 S WABASH AVE 1,60603,Chicago,1,,+1 312-263-4988,
+Suleiman,Ahmad,PRESIDENT,OASIS CAFE,SHEDDAS PLACE INC,oasiscafeonwabash.com,https://www.oasiscafeonwabash.com/,21 N WABASH AVE 1,60602,Chicago,1,,+1-312-443-9534,mediterranean
+Grigoriy,Kagan,TREASURER,SPUTNIK COFFEE COMPANY,SPUTNIK COFFEE COMPANY,sputnikcoffeecompany.com,https://www.sputnikcoffeecompany.com/,2618 W 48TH ST 1,60632,Chicago,1,,+1-847-322-9744,
+Bruce,Finkelman,MANAGING MEMBER,GOOD AMBLER,FACTORYGARDEN LLC,goodambler.com,https://www.goodambler.com/,905 W FULTON MARKET   100,60607,Chicago,1,,+1-312-872-7165,coffee_shop
+Sandy,Yang,PRINCIPAL OFFICER,Omakase Shoji,Omakase Shoji Corporation,omakaseshoji.com,https://omakaseshoji.com,1641 W CHICAGO AVE ONE,60622,Chicago,1,,,sushi
+Eric,Huang,PRESIDENT,YAO'S CAFE,YAO'S CAFE INC.,yaoscafe.com,https://www.yaoscafe.com/,601 W 43RD ST 1ST,60609,Chicago,1,,+1-773-966-6815,asian;chinese
+John,Chiakulas,MEMBER,BEATRIX MARKET,JACKSON MARKET LLC,beatrixrestaurants.com,http://beatrixrestaurants.com/beatrix-market/loop/,23 E JACKSON BLVD LL-1,60604,Chicago,1,,+1-312-629-0025,
+Richard,Melman,OTHER,SUSHI-SAN,HALSTED SUSHI LLC,sushisanrestaurant.com,http://sushisanrestaurant.com/,1950 N HALSTED ST BASEMENT - 1,60614,Chicago,1,,+1-312-828-0575,sushi;japanese
+Eugenia,Kwon,MANAGING MEMBER,KASAMA,"KASAMA RESTAURANT, LLC",kasamachicago.com,https://www.kasamachicago.com/,1001 N WINCHESTER AVE 1-2,60622,Chicago,1,,,filipino
+James,Riley,PRESIDENT,PEARL'S PLACE CAFE,"BRONZEVILLE'S FINEST RESTAURANT GROUP MANAGEMENT, INC.",pearlsplacerestaurant.com,https://www.pearlsplacerestaurant.com/,1250 W 119TH ST 1,60643,Chicago,1,,,soul_food
+Anne,Lawless,MANAGING MEMBER,THE GAGE,"24 SOUTH MICHIGAN, LLC",thegagechicago.com,https://www.thegagechicago.com/,24 S MICHIGAN AVE 1ST,60603,Chicago,1,,+1-312-372-4243,american
+Mohamad,Atieh,PRESIDENT,GREEN APE,MABA CORP.,greenapevegan.com,https://greenapevegan.com/,1310 N MILWAUKEE AVE 1,60622,Chicago,1,chefbri@greenapevegan.com,+1 773-799-8228,
+Mohamad,Atieh,PRESIDENT,CHICAGO PICKLE EATERY,ARMORY HOSPITALITY GROUP CORP.,cp-eatery.com,https://cp-eatery.com/,1308 N MILWAUKEE AVE 1,60622,Chicago,1,info@cp-eatery.com,+1 773-799-8298,
+Efrain,Padilla,PRESIDENT,TUTTO FRESCO,TUTTO INC,tuttofrescochicago.com,http://www.tuttofrescochicago.com/,2901 N ASHLAND AVE 1,60657,Chicago,1,,+1-773-661-9009,
+Andrew,Luo,PRESIDENT,NIU B,"NIU 2, INC.",niubchicago.com,https://www.niubchicago.com/,888 S MICHIGAN AVE,60605,Chicago,1,,+1-312-922-1127,japanese
+Jamie,Cygielman,PRESIDENT,AMERICAN GIRL,"AMERICAN GIRL RETAIL, INC.",americangirl.com,https://www.americangirl.com/,845 N MICHIGAN AVE 2ND,60611,Chicago,1,,+1-877-247-5223,
+Garret,Drexler,MANAGING MEMBER,SOCCER HOUSE,SH CHICAGO HOSPITALITY LLC,soccerhouse.com,https://soccerhouse.com,501 N OGDEN AVE 1-2 & BSMT STORG,60642,Chicago,1,,+1 312-210-0541,
+Michael,Ghantous,SECRETARY,CAFECITO,PHILMANIE'S CAFECITO 6 INC.,iheartcafecito.com,https://iheartcafecito.com,4018 N WESTERN AVE,60618,Chicago,1,,+1 312-922-2233,cuban
+Eduard,Seitan,MANAGING MEMBER,THE PUBLICAN,"845 W. FULTON, LLC",thepublicanrestaurant.com,https://thepublicanrestaurant.com,837 W FULTON MARKET,60607,Chicago,1,info@thepublicanrestaurant.com,+1-312-733-9555,seafood;pork
+Naser,Rustom,MANAGER,ALHAMBRA PALACE RESTAURANT,ALHAMBRA PALACE RESTAURANT LLC,alhambrapalacerestaurant.com,http://www.alhambrapalacerestaurant.com/,"1240 W RANDOLPH ST 1, 2",60607,Chicago,1,,+1-312-666-9555,middle_eastern
+Brian,Osborne,PRESIDENT,Emerald City Coffee,"TREVINO, INC.",emeraldcitychicago.com,https://emeraldcitychicago.com/,1224 W WILSON AVE 1,60640,Chicago,1,,+1-773-944-0227,coffee_shop
+Rabihah,Riley,SECRETARY,HAIRE'S GULF SHRIMP,HAIRE'S GULF SHRIMP INCORPORATED,hairesgulfshrimp.com,https://hairesgulfshrimp.com/,7448 S VINCENNES AVE,60621,Chicago,1,,,seafood
+Mohammed,Abdallah,PRESIDENT,ROUX,"DEE FUEL, INC.",rouxdiner.com,https://rouxdiner.com/,5843 S WENTWORTH AVE,60621,Chicago,1,,+1-773-770-4785,southern
+Carla,Young,MANAGING MEMBER,ELEPHANT + VINE,"WILDER THINGS 001, LLC",elephantandvine.com,https://www.elephantandvine.com,2315 N LINCOLN AVE 1 NA,60614,Chicago,1,,+1 312 5469742,burger
+Jaime,Jara,SECRETARY,BREAKFAST HOUSE,BREAKFAST HOUSE LAWRENCE INC.,breakfasthousechicago.com,https://www.breakfasthousechicago.com/,1020 W LAWRENCE AVE 1,60640,Chicago,1,,+17735649620,diner
+Jessica,Voss,MANAGING MEMBER,M. HENRY,"JAMBER, LLC",mhenry.net,https://www.mhenry.net/,5705-5707 N CLARK ST 1,60660,Chicago,1,,+1-773-561-1600,
+Brian,O'Brien,SHAREHOLDER,BOTTOM LOUNGE,"DANGER ROCK, LLC",bottomlounge.com,https://bottomlounge.com/,1369-1375 W LAKE ST 1-2,60607,Chicago,1,,+1-312-666-6775,
+Laurene,Hynson,MANAGING MEMBER,SWEET MAPLE CAFE,"SWEET MAPLE CAFE, LLC",sweetmaplecafechicago.com,https://www.sweetmaplecafechicago.com/,1339 W TAYLOR ST 1ST,60607,Chicago,1,,+1-312-243-8908,american
+Mohammed,Abdallah,MANAGING MEMBER,ROUX,"CHICAGO INNOVATION GROUP, LLC",rouxdiner.com,https://rouxdiner.com/,7051 S WESTERN AVE 1ST,60636,Chicago,1,,+1-773-770-4785,southern
+Benjamin,Kohn,MANAGING MEMBER,SIP OF HOPE,SIP OF HOPE LLC,sipofhope.com,https://sipofhope.com/,3039 W FULLERTON AVE 1,60647,Chicago,1,,+1-773-661-6986,
+Carlos,Lamas,PRESIDENT,TACO BURRITO KING,TACO BURRITO KING INC.,tacoburritoking.com,https://www.tacoburritoking.com/,5413 W BELMONT AVE,60641,Chicago,1,,,mexican
+Jaime,Jara,SECRETARY,BREAKFAST HOUSE RESTAURANT,"ASHLAND ENTERPRISES, INC.",breakfasthousechicago.com,https://www.breakfasthousechicago.com/,3001 N ASHLAND AVE 1,60657,Chicago,1,,+17735649620,diner
+Beverly,Clark,MANAGING MEMBER,Parachute HiFi,PARACHUTE RESTAURANT LLC,parachute-hifi.com,https://www.parachute-hifi.com/,3500 N ELSTON AVE 1ST,60618,Chicago,1,info@parachute-hifi.com,,korean;asian
+Zhenhuang,Feng,DIRECTOR,CHENGDU BISTRO,MIAN MASTER INC.,chengdubistro.com,https://www.chengdubistro.com,2211 W NORTH AVE,60647,Chicago,1,,+1-872-315-2926,sichuan;chinese
+Kendall,Mahabir,MEMBER,Dhanteraz Indian Fusion,"DHANTERAZ, LLC",dhanteraz.com,https://dhanteraz.com/,2116 W ROSCOE ST,60618,Chicago,1,,+1 773-799-8585,indian_fusion
+Matthew,Yoo,PRESIDENT,MARKET CREATIONS,"ILC CHICAGO, INC.",marketcreationscafe.com,http://marketcreationscafe.com,101 N WACKER DR 1 C,60606,Chicago,1,,,
+Paulo,Villabona,PRESIDENT,GALE STREET INN,"HARLEN- RASCALS, INC.",galestreet.com,http://www.galestreet.com/,4914 N MILWAUKEE AVE 1ST,60630,Chicago,1,,+1-773-725-1300,american
+Mark,Rosengren,PRESIDENT,STANDING PASSENGERS INC.,STANDING PASSENGERS INC.,standingpassengers.com,https://www.standingpassengers.com/,1458 W CHICAGO AVE 1ST,60642,Chicago,1,,+1-312-374-3177,coffee_shop
+Grace,Piepiorka,PRESIDENT,ZIZI'S CAFE,"ZIZI'S KABOBS, INC.",ziziscafechicago.com,http://www.ziziscafechicago.com/,2825 N SHEFFIELD AVE 1ST,60657,Chicago,1,,+1-773-697-9228,
+Albert,Pascual,SECRETARY,MARKET CREATIONS,"ILC CHICAGO II, INC.",marketcreationscafe.com,http://marketcreationscafe.com,444 W LAKE ST 1ST,60606,Chicago,1,,,
+Robert,Young,MANAGER,Dot's,2000 Addison LLC,dots-cafe.com,https://dots-cafe.com/,2000 W ADDISON ST,60618,Chicago,1,,,
+Byung Kyu,Park,OTHER,Tamu Restaurant,"Jeju, LLC",tamuchicago.com,https://www.tamuchicago.com/,804 W WASHINGTON BLVD,60607,Chicago,1,,+1-312-248-8833,sushi
+Marie,Dibuono,MEMBER,TUFANO'S/VERNON PARK TAP,"VERNON PARK TAP L.L.C.,",sites.google.com,https://sites.google.com/site/tufanosrestaurant/,1073 W VERNON PARK PL,60607,Chicago,1,tufanosrestaurant@gmail.com,+1-312-733-3393,italian
+Cesar,Perez,SECRETARY,RAIZ KITCHEN SUSHI BAR,"RAIZ KITCHEN SUSHI BAR, CORP.",raizkitchensushi.com,https://raizkitchensushi.com,3276 W FULLERTON AVE 1,60647,Chicago,1,,+1-773-489-6262,japanese
+Mark,O'Meara,DIRECTOR,SMITH & WOLLENSKY,"S&W CHICAGO, L.L.C.",smithandwollensky.com,https://www.smithandwollensky.com/our-restaurants/chicago/,318 N STATE ST LL + 1,60654,Chicago,1,,+1-312-670-9900,steak_house;steak;seafood
+Airian,Mcduffy,MANAGER,Soul Ramen,Soul Ramen Chi LLC,soulramenchicago.com,https://www.soulramenchicago.com,508 E PERSHING RD  1,60653,Chicago,1,,+1-773-966-6039,
+Phil,Stefani,MEMBER,BROKEN ENGLISH TACO PUB,180 N MICHIGAN AVE HOSPITALITY MANAGEMENT LLC,tacopub.com,https://www.tacopub.com,75 E LAKE ST 1,60601,Chicago,1,,+1-312-951-7667,mexican
+Geoff,Oltmans,SHAREHOLDER,BROWN BAG SEAFOOD COMPANY,BBSC #1 LLC,brownbagseafood.com,https://www.brownbagseafood.com/home/,340 E RANDOLPH ST 1ST,60601,Chicago,1,,+1-312-496-3999,seafood
+Jose,Villarreal,PRESIDENT,CRAFT BURGER INC.,CRAFT BURGER INC.,craftburger18.com,https://www.craftburger18.com/,1311 W 18TH ST,60608,Chicago,1,contact@craftburger18.com,+13125794992,american;burger;hotdog
+Angela,Leung,MANAGING MEMBER,Sweet Bean,INDIANA INVESTMENT GROUP LLC,sweetbeanchicago.com,https://www.sweetbeanchicago.com/,2154 S ARCHER AVE,60616,Chicago,1,,+1-312-248-1881,taiwanese
+Jennifer,Au,SECRETARY,JOY YEE NOODLE,JOY YEE NOODLE II LIMITED,joyyee.com,https://joyyee.com/,1335 S HALSTED ST,60607,Chicago,1,,+1-312-328-0001,chinese
+Juan,Covarrubias,MANAGING MEMBER,XURRO,XURRO LLC,churrofactory.com,https://www.churrofactory.com/,5843 W BELMONT AVE 1,60634,Chicago,1,,,mexican
+Sergio,Disapio,MANAGER,BODEGA SUR,"HARROGATE ENTERPRISES, LLC",bodegasurchicago.com,http://www.bodegasurchicago.com/,3755 N SOUTHPORT AVE,60613,Chicago,1,,+1-773- 904-8656,
+Yared,Gebreselassie,MANAGING MEMBER,AXUM ETHIOPIAN RESTAURANT,AXUM ETHIOPIAN RESTAURANT LLC,axumethiopiancuisine.com,https://axumethiopiancuisine.com/,5844-5846 N BROADWAY  1ST,60660,Chicago,1,,+1-773-654-3038,ethiopian
+Bianca,Pearson,MANAGING MEMBER,MATCHA CITA,"1017 W. LAKE ST., LLC",matchacitachi.com,https://www.matchacitachi.com/,1017 W LAKE ST,60607,Chicago,1,,+1-312-248-3080,tea
+Guido,Nardini,PRESIDENT,CLUB LAGO,"LAGO, INC.",clublago.com,https://clublago.com/,331 W SUPERIOR ST 1ST,60654,Chicago,1,,+1-312-951-2849,italian
+Riley,Kelliher,MANAGING MEMBER,MOJO,MOJO 190 LASALLE LLC,us.mojo.coffee,https://us.mojo.coffee/collections/locations,190 S LA SALLE ST 1ST,60603,Chicago,1,,,
+Demetris,Tselepatiotis,MANAGER,BROADWAY CAFE,TZIMARI LLC,broadwaycafechicago.com,https://broadwaycafechicago.com/,22 E ADAMS ST,60603,Chicago,1,,,
+Jaime,Jara,PRESIDENT,BREAKFAST HOUSE,BREAKFAST HOUSE & COFFEE BAR HARLEM INC.,breakfasthousechicago.com,https://www.breakfasthousechicago.com/,3350 N HARLEM AVE,60634,Chicago,1,,+17735649620,diner
+Essa,Taiym,PRESIDENT,"CRAVE KABOB, INC.","CRAVE KABOB, INC.",cravekabob.com,https://cravekabob.com/,1521-1523 W MADISON ST 1ST & MEZZ,60607,Chicago,1,,+1-312-600-6800,kebab
+Christos,Lardakis,MANAGING MEMBER,"KANELA ""BREAKFAST CLUB""",KANELA V LLC,kanelabreakfastclub.com,https://www.kanelabreakfastclub.com/,5413 N CLARK ST 1,60640,Chicago,1,,+1-312-380-0071,
+Alexander,Dana,SECRETARY,ROSEBUD CAFE,"GAMA, INC.",rosebudrestaurants.com,https://rosebudrestaurants.com/,1500 W TAYLOR ST 1ST,60607,Chicago,1,,+1-312-942-1117,italian
+Mario,Dipaolo,PRESIDENT,MARIO'S ITALIAN  LEMONADE INC,MARIO'S ITALIAN LEMONADE INC,marioslemonade.com,http://www.marioslemonade.com/,1068 W TAYLOR ST,60607,Chicago,1,,,dessert;italian_ice
+George,Liakopoulosp,PRESIDENT,WHITE PALACE GRILL,WHITE PALACE GRILL INC,whitepalacegrill.com,https://www.whitepalacegrill.com/,1159 S CANAL ST,60607,Chicago,1,,,diner
+Woo,Lee,OTHER,CHO SUN OK RESTAURANT,WOO BOK LEE,chosunokrestaurant.com,https://chosunokrestaurant.com,4200 N LINCOLN AVE 1ST,60618,Chicago,1,,+1 773-549-5555,korean
+Dan,Weiss,MANAGING MEMBER,Dollop Coffee Co.,DOLLOP ROOSEVELT LLC,dollop.coffee,https://dollop.coffee/,312 W BELDEN AVE 1,60614,Chicago,1,,+1-773-360-1366,
+Patricia,Coonan,MANAGING MEMBER,BIG SHOULDERS COFFEE,BSC CAFE 4 LLC,bigshoulderscoffee.com,https://bigshoulderscoffee.com/pages/locations,141 W JACKSON BLVD 1ST 143 A,60604,Chicago,1,,+1-312-888-3042,
+Douglas,Zinser,SHAREHOLDER,KAISER TIGER,"THE ANGEL'S SHARE, LTD.",kaisertiger.com,https://kaisertiger.com/,1415 W RANDOLPH ST 1&2,60607,Chicago,1,,+1-312-243-3100,german;american
+Vincent,Beckman,MANAGER,ARBELLA,"112 GRAND VENTURES, LLC",arbellachicago.com,https://arbellachicago.com/,112-114 W GRAND AVE,60654,Chicago,1,,+1-312-846-6654,american
+Jay,Stieber,MANAGER,RAMEN-SAN,RAMEN FULTON MARKET LLC,ramensan.com,https://www.ramensan.com/,219 N GREEN ST 1,60607,Chicago,1,,+1-773-645-0085,japanese
+William,Rancic,MEMBER,RPM STEAK,KINZIE STREET RESTAURANT LLC,rpmrestaurants.com,http://rpmrestaurants.com/rpmsteak/chicago/,66 W KINZIE ST 1ST & MEZZANINE,60654,Chicago,1,,+1-312-284-4990,
+Ana,Rodriguez,MANAGING MEMBER,"The Jibarito Stop, LLC","THE JIBARITO STOP, LLC",thejibaritostop.com,https://thejibaritostop.com,180 N WABASH AVE  174,60601,Chicago,1,,+1 312-988-0585,sandwich;jibaritos;puerto_rican;latin_american
+Erick,Williams,MEMBER,Daisy's Po'boy and Tavern,Mustard Seed Restaurant 2 LLC,daisyspoboychicago.com,https://www.daisyspoboychicago.com/,5215 S HARPER AVE 1ST FLOOR,60615,Chicago,1,,+1-773-675-8767,creole;cajun
+Emmanuel,Mejia,MANAGING MEMBER,Bryn Mawr Breakfast Club,Bryn Mawr Breakfast Club LLC,brynmawrbreakfastclub.net,http://www.brynmawrbreakfastclub.net/q,4747 N DAMEN AVE 1,60625,Chicago,1,,+1-872-208-7079,
+Edward,Rabin,OTHER,Feld Restaurant,"FELD RESTAURANT, LLC",feldrestaurant.com,https://www.feldrestaurant.com/,2018 W CHICAGO AVE,60622,Chicago,1,info@feldrestaurant.com,,
+Chi,Thai,MANAGING MEMBER,BANH MI SPOT,SOUPREME LLC,banhmispot.com,https://banhmispot.com,2631 N KEDZIE AVE 1,60647,Chicago,1,banhmispotlogan@gmail.com,+1-872-228-1688,sandwich;vietnamese
+Rick,Cheng,SECRETARY,CHICAGO OYSTER HOUSE,TRIAD CONSUMERS INC.,chicagooysterhouse.com,https://www.chicagooysterhouse.com/,1933 S INDIANA AVE 1,60616,Chicago,1,,+1 312-225-8833,
+Thomas,Harter,MANAGER,IPSENTO COFFEE,IPSENTO 606 LLC,ipsento.com,https://www.ipsento.com/,1813 N MILWAUKEE AVE,60647,Chicago,1,,+1-773-904-8177,coffee_shop
+Joseph,Fontana,MEMBER,FRY THE COOP,"FRY THE COOP PORTAGE PARK, LLC",frythecoop.com,https://www.frythecoop.com/west-town,4300 N MILWAUKEE AVE,60641,Chicago,1,,+1-312-600-6198,chicken
+Rodolfo,Hernandez Perez,MANAGING MEMBER,IL GIRASOLE TRATTORIA,"IL GIRASOLE TRATTORIA, LLC",ilgirasoletrattoria.com,https://ilgirasoletrattoria.com/,2700 N WESTERN AVE 1-2,60647,Chicago,1,,+1-872-315-2928,italian
+David,Mo,VICE PRESIDENT,EMPEROR'S CHOICE RESTAURANT,"PEM RON, INC.",emperorschoicerestaurant.com,https://www.emperorschoicerestaurant.com/,2238 S WENTWORTH AVE,60616,Chicago,1,,,chinese
+Jonathan,Aue,MANAGING MEMBER,THE PASTA BOWL,PASTA BOWL 102 LLC,pastabowl.com,https://www.pastabowl.com/,4343 N LINCOLN AVE 1,60618,Chicago,1,,+1-773-935-2695,italian
+Rohitkumar,Patel,PARTNER,RAJUN CAJUN,TRUSHAR & ROHITKUMAR PATEL,rajuncajunhp.com,https://www.rajuncajunhp.com,1459 E 53RD ST,60615,Chicago,1,,+1-773-955-1145,indian;cajun
+Treetip,Intarakhao,PRESIDENT,THAI PASTRY,"88 PLATES, LLC",thaipastry.com,https://www.thaipastry.com/,1113-1115 W ARGYLE ST,60640,Chicago,1,,+1-773-784-5399,thai
+Petcharat,Kidwell,PRESIDENT,NOODLES ETC,A + INC,noodlesetc.com,http://noodlesetc.com,1333 E 57TH ST,60637,Chicago,1,,,asian
+Brendan,Sodikoff,MEMBER,SMALL CHEVAL,1732 N MILWAUKEE RESTAURANT LLC,smallcheval.com,https://smallcheval.com/hyde-park/,1732 N MILWAUKEE AVE 1,60647,Chicago,1,,,burger
+Kevin,Brown,OTHER,Beatrix,Wacker Restaurant Manager LLC,beatrixrestaurants.com,http://beatrixrestaurants.com/,155 N WACKER DR,60606,Chicago,1,,+1-312-284-1377,american
+Michael,Cameron,PRESIDENT,UNCOMMON GROUND,"UNCOMMON GROUND, INC.",uncommonground.com,https://www.uncommonground.com/,3800-3804 N CLARK ST,60613,Chicago,1,,+1-773-929-3680,
+Maricruz,Flores,SECRETARY,CHICAGO'S PIZZA,"CHICAGO'S BEST, INC.",chicagos-pizza.com,https://www.chicagos-pizza.com/,1919-1921 W MONTROSE AVE,60613,Chicago,1,,,pizza
+Abdul,Mirzakhail,SECRETARY,CRUSHED PIZZERIA,D & H PIZZERIA INC.,crushedpizzeria.com,https://www.crushedpizzeria.com/,1607-1611 W MONTROSE AVE 1ST,60613,Chicago,1,,+1 773-327-9200,pizza
+Clodagh,Lawless,MEMBER,THE DEARBORN,"DANGAN, LLC",thedearborntavern.com,https://www.thedearborntavern.com/,145 N DEARBORN ST 1ST,60602,Chicago,1,,+1-312-384-1242,american
+Katie,Dong,MANAGING MEMBER,Monster Ramen,Monster Ramen LLC,monsterramenchicago.com,https://monsterramenchicago.com/,3435 W FULLERTON AVE,60647,Chicago,1,,+1-773-770-9049,ramen
+Samer,Ramahi,PRESIDENT,COFFEE TREE & TEA LEAVES,COFFEE TREE & TEA LEAVES CO,coffeetreetealeaves.com,https://www.coffeetreetealeaves.com/,3752 N BROADWAY   1ST,60613,Chicago,1,,+1 773 871 7818,coffee;tea
+Adolfo,Gosalvez-Valle,PARTNER,KAYAO,KAYAO RESTAURANT LLC,kayaorestaurant.com,https://kayaorestaurant.com,1252 N WELLS ST 1,60610,Chicago,1,,,peruvian
+John,Mauro,SECRETARY,LA CANTINA GRILL,"LA CANTINA GRILL, INC.",lacantinagrill.com,https://www.lacantinagrill.com/,1911 S MICHIGAN AVE,60616,Chicago,1,,+1 312-842-1911,mexican
+Michael,Bisbee,MEMBER,PARLOR PIZZA BAR,312 PIZZA VENTURES LLC,parlorchicago.com,https://parlorchicago.com/,1824-1826 W DIVISION ST  1,60622,Chicago,1,,+1-312-392-2356,pizza;american
+Saujanya,Shrestha,MANAGING MEMBER,CHIYA CHAI CAFE,NEWA GROUP LLC,chiyachai.com,https://chiyachai.com,79 E MADISON ST,60602,Chicago,1,,,tea;indian
+Daniel,Sweis,MANAGING MEMBER,RAGADAN,HOT HAND HOSPITALITY LLC,ragadan.com,https://ragadan.com/,4409 N BROADWAY  1ST,60640,Chicago,1,,,
+Jason,Pullan,PRESIDENT,Pure Green,GREEN LAKEVIEW INC.,puregreenfranchise.com,https://www.puregreenfranchise.com/illinois/wicker-park/,3333 N BROADWAY,60657,Chicago,1,,+1 773-360-8797,juice;smoothie
+Ronald,Toth,MANAGER,Craft Pizza,Craft on Damen,craftpizzachicago.com,https://www.craftpizzachicago.com/,1252 N DAMEN AVE,60622,Chicago,1,,+17734427238,
+Falguni,Dewjee,SECRETARY,BOMBAY WRAPS CO,BOMBAY WRAPS CO.,bombaywraps.com,https://bombaywraps.com/,122 N WELLS ST 1ST 007,60606,Chicago,1,,+1-773-799-8989,indian;fast_food
+James,Stolfe,SECRETARY,CONNIE'S PIZZA,"CONNIE'S PIZZA, INC.",conniespizza.com,https://www.conniespizza.com/archer-avenue/,2373 S ARCHER AVE 1ST,60616,Chicago,1,,,pizza
+Wendy,Cheung,PRESIDENT,GO 4 FOOD INC.,GO 4 FOOD INC.,go4foodusa.com,https://www.go4foodusa.com/,212 W 23RD ST,60616,Chicago,1,,+1-312-842-8688,chinese
+Nick,Tselepatiotis,SECRETARY,WINDY CITY GYROS,A & G GYROS INC,windycitygyros.com,https://windycitygyros.com/,3932 N BROADWAY  1ST,60613,Chicago,1,,+1 773 975 7335,kebab
+Jeanine,Ruffolo,SECRETARY,FRANCO'S RISTORANTE,"RESTAURANTE FRANCO, INC.",francoschicago.com,https://www.francoschicago.com/,300 W 31ST ST 1ST,60616,Chicago,1,,+1-312-225-9566,italian
+Benjamin,Choi,OTHER,SEOUL TACO,SEOUL TACO CHICAGO LLC,seoultaco.com,https://www.seoultaco.com/,738 N CLARK ST  1,60654,Chicago,1,,+1-312-265-1607,korean;mexican
+Nancy,Cruz,PRESIDENT,CARIBELLA,"CARIBELLA, INC.",caribellachicago.com,https://caribellachicago.com/,3311 W FULLERTON AVE,60647,Chicago,1,,+1-773-360-8873,
+Robert,Schaffer,MANAGER,LOST LARSON,MEADOWFLOUR LLC,lostlarson.com,https://www.lostlarson.com/contact-us,5318 N CLARK ST 1,60640,Chicago,1,,,
+Daniel,Winters,MANAGING MEMBER,BIG WIG TACOS & BURRITOS,"BIG WIG 0003, LLC",bigwigtacos.com,https://www.bigwigtacos.com/,2490 N MILWAUKEE AVE 1,60647,Chicago,1,,+1-312-624-9568,mexican
+Alejandro,Regalado,OTHER,DEARLY BELOVED CHICAGO,MACHINE 900 LLC,dearlybelovedchicago.com,https://www.dearlybelovedchicago.com/,"900 N FRANKLIN ST LL-1, MEZZANINE 100",60610,Chicago,1,Lauren@machinehospitality.com,,
+Maria,Afonso Cedicci,SECRETARY,Pasta Veneta,1154 FULTON MARKET INC.,pastaveneta.com,https://pastaveneta.com/,1154 W FULTON MARKET  1,60607,Chicago,1,,+1-312-624-8740,italian
+Spencer,Ng,PRESIDENT,TRIPLE CROWN RESTAURANT,"SME RESTAURANT GROUP INC.,",m.triplecrownchicago.com,http://m.triplecrownchicago.com/,2217 S WENTWORTH AVE 2ND,60616,Chicago,1,,+1-312-842-0088,chinese
+Sergio,Di Sapio,PRESIDENT,TANGO SUR,TANGO SUR INC,tangosurgrill.com,https://tangosurgrill.com/,3761-3763 N SOUTHPORT AVE 1ST,60613,Chicago,1,,+1-773-477-5466,argentinian
+Mariano,Lanfranconi,MEMBER,5411 EMPANADAS,5411 SOUTHPORT LLC,5411empanadas.com,https://www.5411empanadas.com/locations,3715 N SOUTHPORT AVE 1ST,60613,Chicago,1,,+1-312-291-9922,empanada
+Carmen,Rossi,MANAGING MEMBER,CAFE BIONDA,"SOUTH LOOP HOLDINGS, LLC",cafebiondasouthloop.com,https://cafebiondasouthloop.com/,1922-1924 S STATE ST,60616,Chicago,1,,+1 312-846-1901,italian
+Amartuvshin,Baatartsogt,SECRETARY,BLUE SPOT SUSHI CORP.,BLUE SPOT SUSHI CORP.,frenchmarketchicago.com,https://frenchmarketchicago.com/vendor/blue-spot-sushi/,131 N CLINTON ST 1ST 18,60661,Chicago,1,,,sushi
+Robert,Toll,SECRETARY,CALUMET FISHERIES INC,CALUMET FISHERIES INC,calumetfisheries.com,https://calumetfisheries.com/,3259 E 95TH ST,60617,Chicago,1,,+1-773-933-9855,seafood
+Antonio,Macias Jr,SECRETARY,TNT RAMEN,"T AND T MEXICAN RESTAURANT, A CORPORATION",tntramen.com,https://tntramen.com,8929 S COMMERCIAL AVE,60617,Chicago,1,,+1 773-768-4153,mexican
+Theresa,Tran,MANAGING MEMBER,"THE CRAB PAD, LLC","THE CRAB PAD, LLC",thecrabpad.com,https://www.thecrabpad.com/,2529 N MILWAUKEE AVE 1ST,60647,Chicago,1,,+1-773-360-8332,
+Mei-Ling,Abou Assali Talavera,MANAGING MEMBER,THE BAKEHOUSE CHICAGO,THE BAKEHOUSE CHICAGO LLC,thebakehousechicago.com,https://thebakehousechicago.com/,2009 W ROSCOE ST,60618,Chicago,1,,,
+Michael,Bisbee,MANAGING MEMBER,PARLOR PIZZA BAR,WASHINGTON SQUARE MANAGEMENT LLC,parlorchicago.com,https://parlorchicago.com/,100-110 N GREEN ST 1,60607,Chicago,1,,+1-312-392-2356,pizza;american
+Gregory,Schulson,PRESIDENT,BURRITO BEACH,BBEACH 12 LLC,burritobeach.com,https://www.burritobeach.com/location/burrito-beach-lincoln-park/,5700 S MARYLAND AVE,60637,Chicago,1,,+1 312 846 6460,mexican
+Demetris,Tselepatiotis,MANAGING MEMBER,EL GRECO'S BURRITOS,TZIMI GRECO LLC,grecosburritos.com,https://grecosburritos.com,24 E ADAMS ST 1,60603,Chicago,1,,,mexican
+Ryan,O'Donnell,MEMBER,CODA DI VOLPE,"3335 HOSPITALITY, LLC",cdvolpe.com,https://www.cdvolpe.com/,3335 N SOUTHPORT AVE 1,60657,Chicago,1,,+1-773-687-8568,italian;pizza
+Stylianos,Kandias,PRESIDENT,YAYA MAS GREEK KUZINA,"BLUE TASTE, INC.",yayamas.com,https://yayamas.com/,46 E CHICAGO AVE 1 1W,60611,Chicago,1,,+1-312-313-7006,greek
+Albert,Friedman,MANAGER,NONNINA,"PICCOLO SOGNO DUE, LLC",nonninachicago.com,https://nonninachicago.com/,340 N CLARK ST 1,60654,Chicago,1,,+1-312-822-0077,italian
+Lavinia,Mann,PRESIDENT,PICK ME UP CAFE,"PMUTOO, INC.",pmucafe.com,https://pmucafe.com/,4882 N CLARK ST 1,60640,Chicago,1,,+1 773-248-6613,
+Gisela,Hamud,SECRETARY,1492 CUBAN FUSION INC,1492 CUBAN FUSION INC,1492cubanfusion.com,http://1492cubanfusion.com/,2615 W NORTH AVE 1ST,60647,Chicago,1,,+1-773 227-9601,cuban
+Kevin,O'Hare,MANAGING MEMBER,The Bad Apple,Bad Apple Beldon LLC,badapplebar.com,https://www.badapplebar.com/,658 W BELDEN AVE,60614,Chicago,1,,+1-773-360-8406,
+Kaylee,Cong,MANAGING MEMBER,First Sip Cafe,First Sip Cafe Uptown LLC,firstsip.cafe,https://www.firstsip.cafe/,1057 W ARGYLE ST,60640,Chicago,1,,,vietnamese;coffee_shop
+Daniel,Weiss,MANAGING MEMBER,Dollop Coffee,Dollop PRU II LLC,dollop.coffee,https://dollop.coffee/,130 E RANDOLPH ST 11 AMENITY SP,60601,Chicago,1,,+1-773-360-1366,
+Salvador,Lamas,PRESIDENT,TACO BURRITO KING,TACO BURRITO KING 2 INC.,tacoburritoking.com,https://www.tacoburritoking.com/,811 W JACKSON BLVD 1ST,60607,Chicago,1,,,mexican
+Ji,Kim,MANAGER,EGG TUCK,EGGTUCK LINCOLN PARK LLC,eggtuck.com,https://eggtuck.com,2411 N CLARK ST,60614,Chicago,1,,,sandwich;korean;breakfast
+Trent,Schwalbe,SHAREHOLDER,STAR LOUNGE COFFEE BAR,"STAR LOUNGE, LLC",darkmattercoffee.com,https://www.darkmattercoffee.com/,2521 W CHICAGO AVE,60622,Chicago,1,,+1-773-384-7827,
+Robert,Ellis,OTHER,GIRL & THE GOAT,"LAM AND THE GOAT, LLC",girlandthegoat.com,https://girlandthegoat.com/,809-813 W RANDOLPH ST 1ST AND BASEMENT,60607,Chicago,1,,+1-312-492-6262,small_plates
+Suwat,Suwanratanabus,SECRETARY,VEGAN PLATE,GREEN BAG COMPANY,veganplatecompany.com,http://www.veganplatecompany.com/,1550 W FULLERTON AVE 1,60614,Chicago,1,veganplatelp@gmail.com,+1-773-472-8208,thai
+Spiro,Tsaldaris,SECRETARY,STAX CAFE,"STAX II, INC.",staxcafe.com,https://www.staxcafe.com/,522 N MILWAUKEE AVE 1,60642,Chicago,1,,,breakfast;lunch
+Robert,Leven,MANAGER,Gilda,Spill The Wine LLC,gildarestaurant.com,https://gildarestaurant.com/,1421 W CHICAGO AVE,60642,Chicago,1,ines@gildachicago.com,,basque
+Michael,Muser,MEMBER,EVER,EVER RESTAURANT GROUP LLC,ever-restaurant.com,https://www.ever-restaurant.com/,1340 W FULTON ST 1,60607,Chicago,1,,,
+Shahriar,Rashidfarokhi,MANAGING MEMBER,Patio,Patio LLC,viennabeef.com,https://www.viennabeef.com/patio,1802 S WABASH AVE,60616,Chicago,1,,+1 312-829-0454,hot_dog
+Kerry,Couch,MANAGING MEMBER,CAFE MUSTACHE,CAFE MUSTACHE LLC,cafemustache.com,https://www.cafemustache.com/,2313-2315 N MILWAUKEE AVE 1ST,60647,Chicago,1,,+1-773-687-9063,
+Virgil,Roundtree,MANAGING MEMBER,DOWNSTATE DONUTS,DOWNSTATE DONUTS LLC,downstatedonuts.com,https://www.downstatedonuts.com/,1132 W WILSON AVE,60640,Chicago,1,,,donut
+Dan,Weiss,MANAGING MEMBER,DOLLOP COFFEE CO,DOLLOP MONROE LLC,dollop.coffee,https://dollop.coffee/,55 W MONROE ST 1ST,60603,Chicago,1,,+1-773-360-1366,
+Sharon,Phillips,SECRETARY,NIGHTHAWK,WAGWYZ INC.,nighthawkchicago.com,https://www.nighthawkchicago.com/,4744 N KIMBALL AVE 1,60625,Chicago,1,,+1-872-888-8361,
+Sang,Park,PRESIDENT,OMAKASE YUME,"PARK'S KITCHEN, CO.",omakaseyume.com,https://www.omakaseyume.com/,651 W WASHINGTON BLVD 1 101,60661,Chicago,1,,+1 312 265 1610,japanese
+Alexander,Theoharis,MANAGING MEMBER,GROUND UP CAFE,GROUND UP 363 ERIE LLC,groundupchicago.com,https://groundupchicago.com,363 W ERIE ST 1 125,60654,Chicago,1,,+1-312-374-1348,coffee_shop
+Dexin,Tan,SECRETARY,LITTLE WOK,LITTLE WOK GROUP INC.,little-wok.com,https://www.little-wok.com/wicker-park,3144 N BROADWAY  1ST,60657,Chicago,1,,,chinese;sushi
+Thomas,Robillard,MEMBER,EL CHE STEAKHOUSE & BAR,EL CHE BAR LLC,elchebarchicago.com,https://www.elchebarchicago.com/,845 W WASHINGTON BLVD,60607,Chicago,1,,+1-312-265-1130,argentinian;american
+Daniel,Murphy,MANAGING MEMBER,DAMN FINE COFFEE BAR,"LUCHA COFFEE, LLC",damnfinechicago.com,https://www.damnfinechicago.com/,3317 W ARMITAGE AVE 1ST,60647,Chicago,1,,+1-773-904-7051,
+Daniel,Boyd,MANAGER,BRASERO,FUN HAUS LLC,funkenhausen.com,https://www.funkenhausen.com/,1709 W CHICAGO AVE 1,60622,Chicago,1,,+1-312-929-4727,brazilian
+Brendan,Sodikoff,MANAGING MEMBER,Small Cheval,1307 E. 53rd Restaurant LLC,smallcheval.com,https://smallcheval.com/hyde-park/,1307-1309 E 53RD ST 1,60615,Chicago,1,,,burger
+Patricia,Coonan,OTHER,Big Shoulders Coffee,BSC Cafe 6 LLC,bigshoulderscoffee.com,https://bigshoulderscoffee.com/pages/locations,1161-1165 W DIVERSEY PKWY,60614,Chicago,1,,+1-312-888-3042,
+Catherine,Lawless,MANAGING MEMBER,ACANTO,"HENRI, LLC",acantochicago.com,https://www.acantochicago.com/,18 S MICHIGAN AVE 1ST,60603,Chicago,1,,+1-312-578-0763,
+Noe,Ortiz,SHAREHOLDER,HANGRY'S,"HANGRY'S RESTAURANT , INC.",hangryschicago.com,https://www.hangryschicago.com/,5000 W FULLERTON AVE 1ST,60639,Chicago,1,,+1 773-637-4668,american
+Tanawat,Kuntanawong,MANAGER,KOHOKU-KU RAMEN CHICAGO,O-RYU LLC,kohoku-kuramen.com,https://www.kohoku-kuramen.com/,1136 W THORNDALE AVE,60660,Chicago,1,kohokuchicago@gmail.com,+1 773 654 3342,japanese
+Jacqueline,Marquez,MANAGER,Tasa Coffee Roasters,Tasa Coffee Roasters,tasa.coffee,https://tasa.coffee/,4136 W NORTH AVE 1ST,60639,Chicago,1,,,
+Vincent,Colombet,OTHER,La Boulangerie & Co,"LB California, LLC",laboulangeriechicago.com,http://www.laboulangeriechicago.com/,936 N CALIFORNIA AVE 1,60622,Chicago,1,,+1-773-666-5880,
+Giorgino,Edery,MANAGER,IRON CAFE,IRON CAFE LLC,ironcafe.ehopper.site,https://ironcafe.ehopper.site,3700 S IRON ST 1 LOBBY,60609,Chicago,1,,+1-312-788-4478,
+Richard,Melman,MANAGER,Lil' Ba-Ba-Reeba!,441 CLARK RESTAURANT LLC,lilbabareeba.com,https://www.lilbabareeba.com,441 N CLARK ST,60654,Chicago,1,,,tapas
+Jeffrey,Mahin,MEMBER,DO-RITE DONUTS,DO-RITE ERIE LLC,doritedonuts.com,http://doritedonuts.com/,233 E ERIE ST 1ST 110,60611,Chicago,1,,+1-312-624-8878,donut;coffee;chicken;sandwich
+Zhongyang,Huang,MANAGING MEMBER,QIAO LIN HOTPOT,QIAO LIN HOTPOT CHICAGO LLC,qiaolinhotpot.com,https://qiaolinhotpot.com/,200 E ILLINOIS ST,60611,Chicago,1,,,chinese
+Nathan,Hilding,MANAGING MEMBER,Old Town Pour House,Bottleneck City Hall LLC,oldtownpourhouse.com,https://www.oldtownpourhouse.com/,120 N LA SALLE ST  100,60602,Chicago,1,,+1-312-477-2800,american
+Jinghui,Liang,PRESIDENT,FUNG'S CHOP SUEY,FUNG'S CHOP SUEY II INC.,fungschopsuey.com,https://www.fungschopsuey.com/,1400 E 47TH ST  I,60653,Chicago,1,,,chinese
+Shida,Zhong,PRESIDENT,SUSHI PINK CHICAGO INC.,SUSHI PINK CHICAGO INC.,sushipinkchicago.com,https://www.sushipinkchicago.com/,909 W WASHINGTON BLVD 1ST,60607,Chicago,1,,,sushi
+Trishna,Sharma,MANAGING MEMBER,indienne,INDIC HOSPITALITY LLC,indiennechicago.com,http://indiennechicago.com,217 W HURON ST 1ST 2A,60654,Chicago,1,,,indian
+Bruce,Finkelman,MANAGING MEMBER,THE GOOD AMBLER,2 NR CAFE LLC,goodambler.com,https://www.goodambler.com/,2 N RIVERSIDE PLZ  208B &208C,60606,Chicago,1,,+1-312-872-7165,coffee_shop
+Anteus,Thomas,MANAGER,JERK TACO  MAN,ATJBT LLC,jerktacoman.com,https://www.jerktacoman.com/,7723 S STATE ST,60619,Chicago,1,,,
+Zubair,Mohajir,MANAGING MEMBER,MIRRA,MIRRA CHICAGO 1954 LLC,mirrachicago.com,https://www.mirrachicago.com/,1954 W ARMITAGE AVE 1ST,60622,Chicago,1,,+1-773-729-6214,indian;mexican
+Benjamin,Lustbader,MANAGING MEMBER,LOAF LOUNGE,LUSTBAGEL LLC,loafloungechicago.com,https://www.loafloungechicago.com,2934 N MILWAUKEE AVE  UNIT #E,60618,Chicago,1,,,
+Lizette,Espinoza,PRESIDENT,PAN ARTESANAL,"PAN ARTESANAL , INC.",panartesanalbakery.com,https://www.panartesanalbakery.com/,3724 W FULLERTON AVE,60647,Chicago,1,,+1-312-286-5265,
+Jin Xiang,Chen,DIRECTOR,Veggie House,Veggie House Inc,veggiehouseusa.com,https://veggiehouseusa.com,2109 S CHINA PL  A,60616,Chicago,1,,+1 312-326-9966,chinese
+Nicolas,Ibarzabal Murphy,MEMBER,5411 EMPANADAS,"FIFTY FOUR ELEVEN STORE 2, LLC",5411empanadas.com,https://www.5411empanadas.com/locations,2045 W NORTH AVE,60647,Chicago,1,,+1-312-291-9922,empanada
+Oscar,Sanchez Rodriguez,PRESIDENT,EL AZTECA,"EL AZTECA SANCHEZ, INC.",orderelaztecaarmitage.com,https://www.orderelaztecaarmitage.com/,5011 W FULLERTON AVE 1ST,60639,Chicago,1,,+1-773-917-0762,mexican
+Gary,Wong,TREASURER,MIKAMI,INFINITE RISING CORP.,mikamichicago.com,https://www.mikamichicago.com/,"1400 S MICHIGAN AVE  C, D",60605,Chicago,1,,+1 312-763-8132,japanese
+Martin,Faisal,PRESIDENT,LUCY'S CAFE,ANIWAYA CORPORATION,lucyscafe.net,https://lucyscafe.net,2100 W ROSCOE ST 1ST,60618,Chicago,1,,,brunch
+Geoffrey,Oltmans,MEMBER,Brown Bag Seafood Co.,BBSC #14 LLC,brownbagseafood.com,https://www.brownbagseafood.com/home/,1 W DIVISION ST,60610,Chicago,1,,+1-312-496-3999,seafood
+Juan Pablo,Solano,MEMBER,BEITY,BEITY LLC,beitychicago.com,https://www.beitychicago.com/,813 W FULTON MARKET   1 & LL,60607,Chicago,1,,,lebanese
+Patricia,Coonan,MEMBER,BIG SHOULDERS COFFEE,BSC CAFE 7 LLC,bigshoulderscoffee.com,https://bigshoulderscoffee.com/pages/locations,1430 W TAYLOR ST 1,60607,Chicago,1,,+1-312-888-3042,
+Spiro,Tsaldaris,PRESIDENT,Stax Cafe,Diversey Cafe Inc.,staxcafe.com,https://www.staxcafe.com/,1401 W TAYLOR ST 1,60607,Chicago,1,,,breakfast;lunch
+Steven,Andres,OTHER,Seoul Taco,"Seoul Taco Belmont, LLC",seoultaco.com,https://www.seoultaco.com/,1034 W BELMONT AVE 1,60657,Chicago,1,,+1-312-265-1607,korean;mexican
+Soodkhet,Wejakij,MANAGING MEMBER,ZENWICH EDGEWATER,RAVINNAPA LLC,zenwich.com,https://www.zenwich.com/,1124 W THORNDALE AVE,60660,Chicago,1,zenwich@gmail.com,+1-773-961-7076,
+Rungrat,Srilasak,PRESIDENT,ELA THAI KITCHEN,RIVER RICH FOOD CORP.,instagram.com,https://www.instagram.com/elathaikitchenchicago/,1824 W ADDISON ST,60613,Chicago,1,,,
+Siwei,Ni,MANAGING MEMBER,MOLLY TEA,MOLLY TEA CHICAGO GROUP LLC,mollyteausa.com,https://mollyteausa.com,2227 S WENTWORTH AVE,60616,Chicago,1,,,bubble_tea
+Yanfeng,Hu,CEO,Chengdu Impression,Ascend Sichuan Cuisine Inc,chengduimpression.com,https://www.chengduimpression.com/,2770 N MILWAUKEE AVE,60647,Chicago,1,cdir.chicago@gmail.com,+1 773-477-6256,chinese
+Riley,Kelliher,MANAGER,MOJO COFFEE,MOJO70WESTMADISON LLC,us.mojo.coffee,https://us.mojo.coffee/collections/locations,70 W MADISON ST 1ST 60,60602,Chicago,1,,,

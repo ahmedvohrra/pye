@@ -1,0 +1,894 @@
+state,lat,lon,name,brand,brand_wikidata,amenity,website,housenumber,street,city,postcode
+ND,46.8270714,-100.881953,Subway,Subway,Q244457,fast_food,,,,,
+ND,46.8253509,-100.8965158,Rice Bowl,,,pub,,,,,
+ND,46.865654,-101.0066786,Robbie's,,,restaurant,,,,,
+ND,47.9116376,-97.0453504,Quiznos,Quiznos,Q1936229,fast_food,,,,,
+ND,47.9060209,-97.0441917,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/nd/grand-forks/1503-s-washington,1503,South Washington,Grand Forks,58201
+ND,47.9236287,-97.088704,Red Pepper,,,fast_food,,,,,
+ND,47.9343347,-97.0918657,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/4474.html,4340,Gateway Drive,Grand Forks,58201
+ND,47.8886929,-97.079393,Cold Stone Creamery,Cold Stone Creamery,Q1094923,ice_cream,,,,,
+ND,47.88878,-97.0793849,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/nd/grand-forks/3551-32nd-ave-s.html,3551,32nd Avenue South,Grand Forks,58201
+ND,47.9017019,-97.0675665,Green Mill,,,restaurant,,,,,
+ND,47.9088243,-97.0446011,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/grand-forks/1301-s-washington-st.html,1301,South Washington Street,Grand Forks,58201
+ND,47.8899449,-97.0658507,Firehouse Subs,Quiznos,Q1936229,fast_food,,2650,32nd Avenue South,,
+ND,47.9025614,-97.0671328,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/grand-forks/1850-s-columbia-rd,1850,South Columbia Road,Grand Forks,58201
+ND,47.9013606,-97.0675382,Borrowed Bucks Roadhouse,,,bar,,,,,
+ND,47.8854443,-97.0674911,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/grand-forks/3600-s-columbia-rd/10428,3600,South Columbia Road,Grand Forks,58201-3527
+ND,47.888981,-97.0793599,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/12738/3551-32-ave-s-grand-forks-3551-32-ave-south-suite-100-grand-forks-nd-5820159,3551,32 Avenue South,Grand Forks,58201
+ND,46.875759,-96.7879984,OB Grill,,,restaurant,,22,,,
+ND,47.9290006,-97.0683946,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/grandforks/sandwiches-476.html,2855,10th Avenue North,Grand Forks,58203
+ND,47.9327251,-97.0522408,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/8217/,,,,
+ND,47.9327564,-97.05224,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/grand-forks/1801-gateway-drive,1801,Gateway Drive,Grand Forks,58203
+ND,46.8901238,-96.8023112,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/fargo/sandwiches-1106.html,1414,12th Avenue North,Fargo,58102
+ND,46.8901235,-96.8021806,Spicy Pie,,,fast_food,,,,,
+ND,46.905229,-96.795481,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/north-dakota/fargo/1109-19th--avenue-north,1109,19th Avenue North,Fargo,58102
+ND,46.8971975,-96.7869307,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,https://locations.papamurphys.com/nd/fargo/1461-broadway-north,1461,Broadway North,Fargo,58102
+ND,46.8786338,-102.789244,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/nd/dickinson/233-w-villard-st,233,West Villard Street,Dickinson,58601
+ND,47.4021381,-97.0718528,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_5772,105,6th Street Southwest,Hillsboro,58045
+ND,47.4030874,-97.0622588,Reno's Sport Bar,,,bar,,,,,
+ND,47.4974154,-97.3123909,Subway,Subway,Q244457,fast_food,,,,,
+ND,46.9172446,-96.7860206,Three Birds Bakeshop and Cafe,,,restaurant,,,,,
+ND,48.1958555,-101.2973419,The Pour Farm,,,bar,,,,,
+ND,48.194651,-101.297054,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+ND,47.9089162,-97.0659392,Perkins,Perkins,Q7169056,restaurant,,,,,
+ND,46.8320806,-96.8045471,Woody's,,,bar,,,,,
+ND,46.84276,-96.8610276,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.8055412,-100.7853963,Blarney Stone Pub,,,pub,https://blarneyirishpub.com,408,East Main Avenue,Bismarck,
+ND,46.8784483,-96.7879241,Rosey's Bistro,,,restaurant,,212,North Broadway Drive,Fargo,58102
+ND,46.8794122,-96.7885831,Mezzaluna,,,restaurant,https://dinemezzaluna.com/,309,Roberts Street North,Fargo,58102
+ND,47.5000542,-97.326311,Paula's Steak House,,,restaurant,,,Main Street West,Mayville,58257
+ND,46.9041725,-96.7954583,Cherry Berry,,,restaurant,,,,,
+ND,46.9041716,-96.7955783,Fortune House,,,restaurant,,,,,
+ND,46.9041697,-96.7959123,Grand Junction,,,restaurant,,,,,
+ND,46.9041688,-96.7957326,Juano's,,,restaurant,,,,,
+ND,46.9041615,-96.7961148,Labby's,,,bar,,,,,
+ND,46.9041769,-96.7951138,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/nd/58102/fargo/1100-19th-avenue-north,1100,19th Avenue North,Fargo,58102
+ND,46.9041764,-96.794877,Quiznos,Quiznos,Q1936229,fast_food,,,,,
+ND,47.888774,-97.0747769,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/3321-32nd-ave-s,3221,32nd Avenue South,Grand Forks,58201
+ND,48.1964744,-101.2982985,Pizza Ranch,,,restaurant,https://pizzaranch.com/,305,37th Ave SouthWest,Minot,58701
+ND,46.914651,-103.523873,Marquis de Mores,,,ice_cream,,,,,
+ND,46.914189,-103.523285,Wooly Boys Saloon,,,bar,,,,,
+ND,46.881939,-96.7868129,Cafe Aladdin,,,restaurant,,,,,
+ND,46.879876,-96.7878754,Spicy Pie,,,restaurant,http://www.fmspicypie.com,322,North Broadway Drive,,
+ND,46.8793362,-96.7867783,Picked Parrot Bar & Grill,,,bar,,,,,
+ND,46.877128,-96.7874188,The HoDo Bar,,,bar,,,,,
+ND,46.8770627,-96.7917783,The Blue Goose Cafe,,,cafe,,704,1st Avenue North,,
+ND,46.8768329,-96.7893333,Drumconrath Brewing Company,,,bar,,630,,,
+ND,46.8776954,-96.7875112,Teaberry,,,cafe,,119,North Broadway Drive,,
+ND,46.8768384,-96.788593,Würst Bier Hall,,,bar,,,,,
+ND,46.8778808,-96.7872699,Wasabi,Wasabi,Q23891278,restaurant,,,,,
+ND,46.8749531,-96.7881492,Pounds,,,restaurant,,,,,
+ND,46.8757208,-96.7885144,OB Sports Zone,,,bar,,22,,,
+ND,46.8756618,-96.7881334,The Old Broadway,,,bar,,,,,
+ND,46.8055341,-100.7848537,Peacock Alley,,,bar,https://peacock-alley.com/,422,East Main Avenue,Bismarck,
+ND,46.8050444,-100.7854749,Fiesta Villa,,,restaurant,,,,,
+ND,46.8055549,-100.7841006,Humpback Sally's,,,restaurant,,,,,
+ND,46.8056017,-100.7840257,Luft,,,bar,,,,,
+ND,46.7938101,-100.773975,Taco Del Mar,Taco Del Mar,Q7673972,fast_food,,1024,South 12th Street,Bismarck,58504
+ND,46.7936786,-100.7729596,DJ's Smokehouse BBQ and Catering,,,restaurant,,1101,South 12th Street,Bismarck,58504
+ND,46.7938293,-100.7745499,Pub 21,,,bar,,1014,South 12th Street,Bismarck,58504
+ND,46.8058504,-100.7844952,Fireflour Pizza,,,restaurant,https://www.fireflourpizza.com/,111,North 5th Street,Bismarck,58501
+ND,46.8396199,-100.768235,Boneshaker Coffee Co.,,,cafe,,,,,
+ND,46.9051308,-96.7954793,Red Pepper,,,restaurant,,,,,
+ND,47.926584,-97.0324269,Joe Black's,,,bar,,,North 3rd Street,,
+ND,46.8783674,-96.7882805,The Boiler Room,,,restaurant,https://www.boilerroomfargo.com/,210,North Broadway Drive,Fargo,
+ND,47.9251278,-97.0311239,The Loft,,,bar,,,Demers Avenue,Grand Forks,
+ND,47.92663,-97.0325284,The Toasted Frog,,,restaurant,,123,North 3rd Street,Grand Forks,58203
+ND,46.8530156,-100.7797231,Rocket Coffee,,,cafe,,4401,Coleman Street,Bismarck,58503
+ND,47.9099946,-97.0660385,Caribou Coffee & Einstein Bros Bagels,,,cafe,,1225,South Columbia Road,Grand Forks,58201
+ND,47.9159544,-97.0637236,Burger Time,,,fast_food,,,,,
+ND,46.8333157,-100.808688,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/1001-west-interstate-avenue,1001,West Interstate Avenue,Bismarck,58503
+ND,46.8332919,-100.808602,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/bismarck/sandwiches-1964.html,1001,West Interstate Avenue,Bismarck,58503
+ND,46.8154616,-96.8633891,Hennessy's Irish Pub & Restaurant,,,restaurant,,,,,
+ND,46.8152628,-96.8633703,Lucy's North China Cuisine,,,restaurant,,,,,
+ND,46.8161581,-96.8634094,Cherry Berry,,,fast_food,,,,,
+ND,46.8174079,-96.8635445,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.8157373,-96.8634665,Bulldog Tap,,,pub,,,,,
+ND,46.8151202,-96.8633695,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/fargo/sandwiches-2980.html,4323,45th Street South,Fargo,58104
+ND,46.8167094,-96.8634557,Taco Trompos,,,restaurant,,,,,
+ND,48.8593897,-99.6143934,Mueler's Main Street Saloon,,,bar,,112,Main Avenue East,Rolla,58367
+ND,46.8274965,-100.773802,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/bismarck/2006-n-12th-st,2006,North 12th Street,Bismarck,58501
+ND,46.8272944,-100.7739524,Cinnabon,Cinnabon,Q1092539,fast_food,https://locations.cinnabon.com/nd/bismarck/2000-north-12th-street,2000,North 12th Street,Bismarck,58501
+ND,47.406097,-98.435576,Sutton Pub,,,restaurant,https://www.suttonpub.com/,151,Main Street,Sutton,58484
+ND,47.1180868,-99.5198646,Almost home,,,bar,,,,,
+ND,47.1184518,-99.5198646,Brick house,,,bar,,,,,
+ND,47.1179839,-99.5193972,Harvester,,,cafe,,,,,
+ND,46.9298263,-104.009424,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/beach/i-94-&-hwy-16,,I-94,Beach,58621
+ND,46.9129093,-104.0076598,The Backyard Bar,,,bar,,,,,
+ND,46.8421054,-96.7976775,Marco's Pizza,Marco's Pizza,Q6757382,fast_food,https://www.marcos.com/,2502,South University Drive,,58103
+ND,46.8614175,-99.9163552,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/nd/steele/620-mitchell-avenue,620,Mitchell Avenue,Steele,58482
+ND,46.8614525,-99.9162736,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.8614613,-99.9164515,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/steele/620-mitchell-avenue-north,620,"Mitchell Avenue, North",Steele,58482
+ND,46.8557138,-96.8543946,Lucky 13 Pub,,,restaurant,,,,,
+ND,47.9127696,-97.0446481,Paradiso Mexican Restaurant,,,restaurant,https://www.paradiso.com/,905,South Washington Street,Grand Forks,58201
+ND,46.89015,-96.8026257,Herd and Horns,,,restaurant,,,,,
+ND,46.8304625,-96.9072665,Unhinged Hospitality,,,bar,,,,,
+ND,46.8739795,-96.7912716,Nichole's Fine Pastry,,,cafe,,13,8th Street South,Fargo,58103
+ND,47.9140178,-97.0875931,Grand Junction,,,fast_food,,,,,
+ND,47.9136482,-97.0876078,The Donut Hole,,,cafe,,,,,
+ND,46.8317031,-96.8446654,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/34700.html,3220,39th Street South,Fargo,58104
+ND,46.8527361,-96.8630339,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/nd/fargo/1801-45th-st-sw.html,1801,45th Street Southwest,Fargo,58104
+ND,46.8528801,-96.8631113,HuHot Mongolian Grill,HuHot Mongolian Grill,Q5924606,fast_food,https://www.huhot.com/location/fargo-nd/,,,,
+ND,46.8535383,-96.8624679,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/8020/,,,,
+ND,46.8535365,-96.8626801,Samurai Japanese Cuisine,,,restaurant,,,,,
+ND,46.8550691,-96.8612898,Panda Express,Panda Express,Q1358690,fast_food,https://www.pandaexpress.com/locations/nd/fargo/2372,1690,45th Street South,Fargo,58103
+ND,46.8554201,-96.8602158,Tropical Smoothie Cafe,Tropical Smoothie Cafe,Q7845817,fast_food,,,,,
+ND,46.8502437,-96.8632267,Tim Hortons,Tim Hortons,Q175106,cafe,,,,,
+ND,46.8500731,-96.8632106,Popeyes,Popeyes,Q1330910,fast_food,https://www.popeyes.com/store-locator/store/restaurant_85196,4510,19th Avenue South,Fargo,58103
+ND,47.6489052,-99.6299881,The Bunker Supper Club & Lounge,,,restaurant,,65,Main Avenue S,Fessenden,58438
+ND,47.9254901,-97.0887149,Neighbour's Bar,,,bar,,,,,
+ND,46.7997194,-100.7873157,Einstein Bros. Bagels,Einstein Bros. Bagels,Q5349788,fast_food,,,,,
+ND,46.7998067,-100.7873087,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.8801647,-98.7172285,La Carreta,,,restaurant,,,,,
+ND,47.9098836,-97.0460467,King Pho,,,restaurant,,1206,South Washington Street,Grand Forks,
+ND,46.8300728,-100.866188,Culver's,Culver's,Q1143589,fast_food,https://www.culvers.com/restaurants/mandan-nd-east-main-st,1704,East Main Street,Mandan,58554
+ND,48.1466094,-103.6222415,Go Go Café and Donuts,,,cafe,,8,West Broadway,,
+ND,47.8854236,-97.0428277,Parrots Cay Tavern,,,restaurant,,,,,
+ND,47.9147742,-97.0441724,Fuji Japanese Steakhouse,,,restaurant,https://www.fujigrandforks.com/,715,South Washington Street,Grand Forks,58201
+ND,47.9239897,-97.0304091,Sledster’s,,,bar,,,,,
+ND,46.8407581,-96.8820063,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/nd/58104/fargo/5675-26th-avenue-s,5675,26th Avenue South,West Fargo,58104
+ND,48.0360987,-98.3437788,Hot Stuff Pizza,,,restaurant,,,,,
+ND,47.9114707,-97.0444615,Denny's Tavern,,,bar,,,,,
+ND,47.8908717,-97.0825357,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.8598024,-96.8478233,Chili's,Chili's,Q1072948,restaurant,,,,,
+ND,46.841216,-96.8823597,Firehouse Subs,Firehouse Subs,Q5451873,fast_food,,,,,
+ND,46.8343109,-96.8842989,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/west-fargo/3163-bluestem-drive,3163,Bluestem Drive,West Fargo,58078
+ND,46.843434,-96.8862353,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/westfargo/sandwiches-3292.html,749,23rd Avenue South,West Fargo,58078
+ND,46.7941757,-100.7514801,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/bismarck/2616-rock-island-place.html,2616,Rock Island Place,Bismarck,58504
+ND,48.2362375,-101.2881639,Ebenezer’s,,,restaurant,,,,,
+ND,48.2122132,-101.2749101,Kroll’s Diner,,,restaurant,,,,,
+ND,48.2077499,-101.3061689,Buffalo Wings & Rings,Buffalo Wings & Rings,Q4985900,restaurant,,910,24th Avenue Southwest,Minot,58701
+ND,48.210191,-101.319778,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1005889/us-2-and-22nd-ave-sw-minot-1780-22nd-avenue-sw-minot-nd-587016923-us,1780,22nd Avenue Southwest,Minot,58701
+ND,48.2091448,-101.3189409,LongHorn Steakhouse,LongHorn Steakhouse,Q3259007,restaurant,https://www.longhornsteakhouse.com,1707,22nd Avenue Southwest,Minot,58701
+ND,48.2161546,-101.296627,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/nd/minot/1700-s-broadway,1700,South Broadway,Minot,58701
+ND,48.2458521,-101.2956476,Bearscat Bakehouse,,,fast_food,,,,,
+ND,46.8296964,-100.72935,Marlin's Family Restaurant,,,restaurant,,,,,
+ND,46.829441,-100.7269364,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/28723.html,4000,Miriam Avenue,Bismarck,58501
+ND,46.8049672,-100.7623698,Kroll's Diner,,,restaurant,,,,,
+ND,46.864662,-96.8608535,Super Buffet,,,restaurant,,1000,45th Street Southwest,,
+ND,47.9491345,-97.3744796,Burger King,Burger King,Q177054,fast_food,,,,,
+ND,48.1562484,-103.6098189,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/williston/sandwiches-2478.html,721,East Highland Drive,Williston,58801
+ND,48.1538619,-103.6252279,Carl's Jr.,Carl's Jr.,Q1043486,fast_food,,,,,
+ND,48.1538233,-103.6243495,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/williston/1022-1st-ave-w/5127,1022,1st Avenue West,Williston,58801-5216
+ND,48.1539836,-103.6237099,Three Amigo's,,,restaurant,,,,,
+ND,48.1538107,-103.6236953,My Swirl,,,restaurant,,,,,
+ND,48.1545333,-103.6264315,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/nd/williston/1107-second-ave-w/store-7289/,1107,Second Avenue West,Williston,58801
+ND,48.1605733,-103.6265467,The Williston Brewing Co.,,,restaurant,,,,,
+ND,48.1661968,-103.6252989,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/4707.html,2222,2nd Avenue West,Williston,58801-3410
+ND,48.1681049,-103.6253367,Don Pedro's,,,restaurant,,,,,
+ND,48.1675913,-103.6205269,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/nd/williston/120-26th-st-east.html,120,26th Street East,Williston,58801
+ND,48.1675852,-103.6203823,Smiling Moose,,,restaurant,,,,,
+ND,48.1676265,-103.6198065,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/nd/58801/williston/120-east-26th-st,120,East 26th Street,Williston,58801
+ND,46.7955424,-100.7924532,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/8073.html,150,West Bismarck Expressway,Bismarck,58501
+ND,46.8017179,-100.787331,HuHot,HuHot,Q5924606,restaurant,https://www.huhot.com/location/bismarck-nd/,409,South 3rd Street,Bismarck,58504
+ND,46.8770607,-96.7882086,Marias,,,restaurant,https://fargotacos.com,102,Broadway,,
+ND,48.2082072,-101.3148619,Cold Stone Creamery,Cold Stone Creamery,Q1094923,ice_cream,https://www.coldstonecreamery.com/stores/23585,1420,24th Avenue Southwest,Minot,58701
+ND,48.0243525,-98.1225242,Horseshoe Saloon & Grill,,,bar,,,,,
+ND,46.8735919,-96.9042996,Thunder Coffee,,,cafe,https://thunder.coffee,300,Sheyenne Street,West Fargo,58078
+ND,46.7941335,-100.7745628,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/nd/bismarck/1012-s-12th-st,1012,South 12th Street,Bismarck,58504
+ND,48.1943875,-101.2997208,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/minot/3900-s-broadway,3900,South Broadway Street,Minot,58701
+ND,46.8686611,-100.7874792,Saint's Café,,Q43247503,cafe,,,,,
+ND,46.8162378,-101.8294799,The Social Club,,,bar,,,,,
+ND,46.8651684,-102.9917934,I Don't Know Bar,,,bar,,,,,
+ND,46.8624163,-96.8339018,O'Clevy's Drinks & Eats,,,restaurant,,,,,
+ND,48.1703749,-103.6704557,Cold Stone Creamery,Cold Stone Creamery,Q1094923,ice_cream,,3210,27th Street West,Williston,58801
+ND,48.2009082,-101.3182886,Five Guys,Five Guys,Q1131810,fast_food,https://restaurants.fiveguys.com/3300-16th-street-sw,3300,16th Street Southwest,Minot,58701
+ND,48.2209732,-101.2964628,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/minot/1418-s-broadway,1418,South Broadway Street,Minot,58701
+ND,48.2328077,-101.2927749,Dakota Burger Co.,,,restaurant,,,,,
+ND,48.2337408,-101.2963957,Planet Pizza,,,restaurant,,,,,
+ND,48.2335337,-101.2963815,Sports On Tap,,,bar,,,,,
+ND,48.2005617,-101.3183058,Uncle Maddio’s Pizza,,,restaurant,,3310,16th Street Southwest,Minot,58701
+ND,48.2038559,-101.3139731,Badlands Restaurant & Bar,,,restaurant,,1400,31st Avenue Southwest,Minot,58701
+ND,48.2001396,-101.3187107,ND Asia,,,restaurant,,3400,16th Street Southwest,Minot,58701
+ND,48.2073325,-101.3154209,Basecamp Indian Kitchen,,,restaurant,https://basecampindiankitchen.us,1425,24th Avenue Southwest,Minot,58701
+ND,48.2088745,-101.3156546,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/minot/2302-15th-street-s.w.-86045,,,,
+ND,48.2593125,-101.3212975,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/minot/1700-21st-ave-&-nw,1700,21st Avenue Northwest,Minot,58703
+ND,48.2189303,-101.2964036,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/north-dakota/minot/1524-s-broadway,1524,South Broadway,Minot,58701
+ND,48.207119,-101.31277,Subway,Subway,Q244457,fast_food,,2400,10th Street Southwest,Minot,58701
+ND,48.219101,-101.2965081,Burger Time,,,fast_food,,1520,South Broadway Street,Minot,58701
+ND,48.2440993,-101.2963871,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/minot/721-n-broadway,721,North Normal Street,Minot,58703
+ND,48.2242499,-101.3510796,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/minot/3800-hwy-2-&-52-west,3810,US 2 West,Minot,58701
+ND,46.1019671,-97.6418838,Hole in One Bar and Grill,,,bar,,95,State Highway 11,Forman,58032
+ND,46.9198601,-96.8253903,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/fargo/2801-32nd-ave-n,2801,32nd Avenue North,Fargo,58102
+ND,46.9198601,-96.8252955,SkyDine Restaurant,,,fast_food,,,,,
+ND,46.9199038,-96.8258454,SkyDine Lounge,,,fast_food,,,,,
+ND,47.9248455,-97.0308537,Tea & Crepes Cafe,,,cafe,https://teacrepescafe.com,311,DeMers Avenue,Grand Forks,58201
+ND,46.7833589,-100.7746944,Sports Page,,,bar,,1120,Tacoma Avenue,,58504
+ND,46.9040507,-96.7938498,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/11043/,,,,
+ND,46.9040676,-96.7940036,Fargo Coffee,,,cafe,,,,,
+ND,46.8778784,-96.787192,Black Coffee and Waffle Bar,,,cafe,https://www.blackcoffeeandwaffle.com,550,2nd Avenue North,Fargo,58102
+ND,46.8778838,-96.7873458,Poke Bowl,,,restaurant,,,,,
+ND,46.8778499,-96.7875066,The Silver Lining Creamery,,,ice_cream,,,,,
+ND,48.2031302,-101.3168194,Dakota Lounge,,,bar,,,,,
+ND,48.1691016,-103.6233675,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/nd/williston/2609-1st-ave-west,2609,1st Avenue West,Williston,58801
+ND,48.1844127,-103.6380112,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/11032/,4315,9th Avenue West,Williston,58801
+ND,46.8305392,-100.816163,Orange Leaf Frozen Yogurt,Orange Leaf Frozen Yogurt,Q18155467,ice_cream,https://locations.orangeleafyogurt.com/ll/US/ND/Bismark/1515-Burnt-Boat-Dr_,1515,Burnt Boat Drive,,
+ND,46.8296382,-100.818404,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/bismarck/1655-grandview-lane,1655,North Grandview Lane,Bismarck,58503
+ND,46.8282719,-100.7930052,China Garden,,,restaurant,http://chinagardenbis.com/,,,,
+ND,46.8528816,-96.8644543,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/fargo/sandwiches-674.html,1801,45 Street,Fargo,58104
+ND,46.8528816,-96.8636415,Smashburger,Smashburger,Q17061332,fast_food,https://smashburger.com/locations/us/nd/fargo/1801-45th-st-sw,,,,
+ND,48.2366809,-101.2893642,The Spot,,,bar,,6,Second Street Northeast,Minot,58703
+ND,48.2213813,-101.2956551,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/nd/minot/1407-s-broadway,1407,South Broadway,Minot,58701
+ND,46.8063335,-100.7863037,The Toasted Frog,,,pub,https://toastedfrog.com/,124,North 4th Street,Bismarck,
+ND,46.8026878,-100.786988,Noodles & Company,Noodles & Company,Q7049673,restaurant,https://locations.noodles.com/nd/bismarck/303-s--third-st.html,303,South 3rd Street,,
+ND,46.8028809,-100.787096,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/bismarck/sandwiches-1442.html,301,South 3rd Street,Bismarck,58504
+ND,48.1997206,-101.2972629,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/11508/,3310,South Broadway Street,Minot,58701
+ND,46.8331094,-100.774303,O'Brians Sports Tavern,,,bar,,1059,East Interstate Avenue,,
+ND,46.8330023,-100.7743184,Hong Kong,,,restaurant,https://hongkongnd.com/,1055,East Interstate Avenue,,
+ND,46.8340576,-96.8205577,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.8343673,-96.8205562,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/nd/fargo/3061-25th-st-s,3061,25th Street South,Fargo,58103
+ND,46.7957643,-100.778436,Erbert & Gerbert's,Erbert & Gerbert's,Q5385097,fast_food,https://erbertandgerberts.com/locations/bismarck-9th-st/,,,,
+ND,46.795763,-100.7780717,The Doughnut Hole,,,cafe,,,,,
+ND,46.794413,-100.7961618,Chinatown Buffet,,,restaurant,,,,,
+ND,46.8352108,-96.8220856,Shanghai,,,restaurant,https://www.fargoshanghai.com/,3051,25th Street South,Fargo,58103
+ND,46.8349486,-96.8220865,Hi-Ho,,,restaurant,https://hihoburgersandbrews.com,3051,25th Street South,Fargo,58103
+ND,46.8347515,-96.8220886,Grand Junction,,,restaurant,https://grandjunctionsubs.com/fargo-south/,3051,25th Street South,Fargo,58103
+ND,46.4540893,-101.2317843,Sweet Creations,,,cafe,,121,North Main Street,Flasher,58535
+ND,46.8393007,-96.7980087,Pizza Done Right,,,restaurant,https://pizza.doneright.cooking,2630,South University Drive,Fargo,58103
+ND,46.8319162,-96.8205103,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/9549/fargo-32nd-25th-2511-kirsten-lane-south-fargo-nd-581044900-us,2511,Kirsten Lane South,Fargo,58104
+ND,46.861278,-100.7684071,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.8597331,-100.7709628,Panchero's Mexican Grill,,,restaurant,,,,,
+ND,46.8386323,-100.7273212,Amici Pizza Company,,,restaurant,,,,,
+ND,46.8278149,-100.7935446,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/nd/58501/bismarck/1929-n-washington-st,1929,North Washington Street,Bismarck,58501
+ND,46.8760917,-96.7890487,Sushi Burrito Cafe,,,restaurant,,,,,
+ND,46.8415253,-96.8823661,Izumi,,,restaurant,,,,,
+ND,46.8615104,-96.8711572,Izumi Sushi and Hibachi,,,restaurant,,,,,
+ND,46.8738147,-96.7834851,Fryn' Pan Family Restaurant,,,restaurant,,,Main Ave,,
+ND,47.1038353,-97.2175819,Kelly's Cafe,,,cafe,https://www.facebook.com/kellyscafearthur/,,,,
+ND,47.1039361,-97.2175857,Maddawg's,,,bar,,,,,
+ND,46.9007202,-97.2122804,Z's Pub & Grub,,,restaurant,,620,Front Street,Casselton,58012
+ND,46.8362111,-96.885999,Spicy Pie - West Fargo,,,restaurant,https://pizzagrindersbeer.com/,745,31st Avenue East,,58078
+ND,46.8747906,-96.7991915,Tailgators Sports Cafe,,,restaurant,https://tailgatorsfargo.com/,1322,Main Avenue,Fargo,58103
+ND,46.8746128,-96.7990601,JD's BBQ - Fargo,,,restaurant,https://www.jayssmokinbbqfm.com/,1322,Main Avenue,Fargo,58103
+ND,46.8760361,-96.7887749,No Bull Smokehouse,,,restaurant,https://www.nobullfargo.com,609,Northern Pacific Avenue,Fargo,58102
+ND,46.8611896,-96.8191974,Schlotzsky's,Schlotzsky's,Q2244796,fast_food,,1310,25th Street South,Fargo,58103
+ND,47.2888211,-101.0294509,Redd's,,,restaurant,,,,,
+ND,47.2892953,-101.0302004,Cafe 77,,,cafe,,,,,
+ND,47.2884374,-101.0282056,Riverboat Saloon,,,bar,,,,,
+ND,47.6470128,-101.410292,Coffee & Company,,,cafe,,,,,
+ND,47.8579768,-101.5033483,Douglas,,,bar,,,,,
+ND,47.3705613,-102.7522586,The Herald,,,bar,,,,,
+ND,46.901373,-102.790808,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/nd/dickinson/1701-3rd-ave-w.html,1701,3rd Avenue West,Dickinson,58601
+ND,46.9014735,-102.7908116,Jimmy John's,Jimmy John's,Q1689380,fast_food,https://locations.jimmyjohns.com/nd/dickinson/sandwiches-2138.html,1701,3rd Avenue West,Dickinson,58601
+ND,46.8782079,-96.7892607,46 North Pints & Provisions,,,pub,https://www.46northpintsandprovisions.com/,,,,
+ND,46.5387983,-102.8677454,Golden West Bar,,,fast_food,,,,,
+ND,46.8795782,-102.8113354,Little Caesars,Little Caesars,Q1393809,fast_food,https://littlecaesars.com/en-us/store/10008/,1785,1st Street West,Dickinson,
+ND,46.879906,-102.81135,Ichiban Ramen,,,restaurant,,1785,1st Street West,Dickinson,
+ND,46.8788492,-102.8123449,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/nd/58601/dickinson/1625-villard,1625,Villard Street West,Dickinson,58601
+ND,46.9217496,-98.01588,Budget Burger,,,restaurant,,,,,
+ND,46.9015898,-102.7919641,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,,,,
+ND,46.9014278,-102.7923316,Pretzelmaker,Pretzelmaker,Q7242321,fast_food,,,,,
+ND,46.9015783,-102.7908177,City Brew Coffee,,,cafe,,,,,
+ND,46.8866229,-102.8122665,Neighbors Bar,,,bar,,745,State Avenue North,Dickinson,58601
+ND,46.9232561,-97.9991315,Jimmy's Pizza,,,restaurant,,340,E Main Street,Valley City,58072
+ND,46.9097306,-98.0057469,McDonald's,McDonald's,Q38076,fast_food,,,,,
+ND,46.9155925,-98.0056467,Bridges Bar & Grill,,,restaurant,,,,,
+ND,46.9232199,-98.0013406,Pizza Corner,,,restaurant,,,,,
+ND,46.8334367,-96.8062797,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,1617,32nd Avenue South,Fargo,58103
+ND,46.819267,-96.881706,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,3985,56th Street South,Fargo,58104
+ND,46.8588925,-96.8628636,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,4501,15th Avenue Southwest,Fargo,58103
+ND,47.9322453,-97.09694,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/nd/grand-forks/1213-47th-street,1213,North 47th Street,Grand Forks,58203
+ND,47.9334781,-97.0684308,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,2750,Gateway Drive,Grand Forks,58203
+ND,47.8889142,-97.0622107,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,2475,32nd Avenue South,Grand Forks,58201
+ND,46.8259862,-100.89196,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,209,West Main Street,Mandan,58554
+ND,46.8396972,-100.7699382,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,https://locations.papamurphys.com/nd/bismarck/1427-mapleton-avenue,1427,Mapleton Avenue,Bismarck,58503
+ND,46.7990634,-100.7939923,Papa Murphy's,Papa Murphy's,Q7132349,fast_food,,625,South Washington Street,Bismarck,58504
+ND,46.8793654,-102.8056038,Spur Bar,,,bar,,,,,
+ND,46.878855,-102.7917322,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/dickinson/401-west-villard,401,West Villard Street,Dickinson,58601
+ND,46.8788517,-102.7911907,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/north-dakota/dickinson/401-west-villard-st,401,West Villard Street,Dickinson,58601
+ND,46.855057,-96.8596217,Potbelly,Potbelly,Q7234777,fast_food,,,,,
+ND,46.8573893,-96.8607721,Porter Creek,,,restaurant,,,,,
+ND,46.9238971,-98.0020247,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.9254215,-98.0005297,Ally Beans,,,cafe,,,,,
+ND,46.9232484,-98.0002281,Boomers Corner Keg,,,bar,,,,,
+ND,46.9231974,-98.0016447,Captians Pub Food and Brew,,,restaurant,,,,,
+ND,46.9261618,-98.0029919,Valley Inn,,,restaurant,,,,,
+ND,46.9224747,-98.0001395,Prairie Inn,,,restaurant,,,,,
+ND,46.9139535,-98.0079609,Tavern 94,,,restaurant,,,,,
+ND,46.9180949,-98.0051265,VCSU Cafeteria,,,restaurant,,,,,
+ND,46.9174318,-98.0228053,Burger King,Burger King,Q177054,fast_food,,,,,
+ND,46.9195531,-98.0198537,Kirin House,,,restaurant,,,,,
+ND,46.9208789,-98.0186089,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/valley-city/1128-w-main-st,1128,West Main Street,Valley City,58072
+ND,46.9213545,-98.0176415,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.9258029,-97.9874512,Eagles Club,,,bar,,,,,
+ND,46.925967,-97.9873187,The Eagle Club,,,restaurant,,,,,
+ND,46.9281721,-97.9862804,TCCC,,,restaurant,,,,,
+ND,46.92817,-97.9860832,TCCC,,,bar,,,,,
+ND,46.89392,-102.791645,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/dickinson/455-12th-st-w,455,12th Street West,Dickinson,58601
+ND,46.893177,-102.7912489,King Buffet,,,restaurant,,,,,
+ND,48.1705534,-103.6700695,Meg-a-Latte,,,cafe,,,,,
+ND,48.1705347,-103.6702557,The Range,,,bar,,,,,
+ND,46.8780384,-102.7783549,Godfather's Pizza,Godfather's Pizza,Q5576353,restaurant,,450,East Villard Street,Dickinson,58652
+ND,46.8780624,-102.7794,GG Taco,,,fast_food,,,,,
+ND,47.9323952,-97.3636394,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/emerado/100-a-avenue,100,A Avenue,Emerado,58228
+ND,46.9015959,-102.7920946,Backyard Play Cafe,,,cafe,,,,,
+ND,46.9008009,-102.4244392,Hamm's Sit-n-Bull Bar,,,bar,,,,,
+ND,48.1115293,-98.8591981,Black Paws Brewing Co.,,,bar,,,,,
+ND,46.8856908,-102.7410553,Dakota Diner,,,restaurant,,,,,
+ND,47.8888422,-97.0747783,Chicago Burritos,,,restaurant,,3221,32nd Avenue South,Grand Forks,58201
+ND,48.9085292,-103.7736105,The Teachers Lounge,,,restaurant,,,,,
+ND,48.1493974,-103.6225713,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/north-dakota/williston/523-main-street,523,Main Street,Williston,58801
+ND,46.9079295,-102.7866334,Subway,Subway,Q244457,fast_food,,2456,3rd Avenue West,Dickinson,58601
+ND,46.8055473,-100.783825,Jimmy V's,,,restaurant,https://jimmy-vs.com/,512,East Main Avenue,Bismarck,58501
+ND,46.6484788,-97.0182936,The Uptown Eatery,,,restaurant,,,,,
+ND,46.6487805,-97.0180089,Spring Brook Tavern,,,bar,,,,,
+ND,46.8788755,-102.7858043,Brickhouse Grill,,,restaurant,https://www.brickhousegrilleonline.com/,2,West Villard Street,Dickinson,58601
+ND,46.8789344,-102.786685,Blue 42 Sports Grille & Bar,,,restaurant,https://blue42grille.com/,36,West Villard Street,Dickinson,58601
+ND,46.8791942,-102.7868931,Lemongrass,,,restaurant,,18,1st Avenue West,Dickinson,58601
+ND,46.8337884,-100.7293664,Cali Burritos,,,restaurant,,,,,
+ND,46.9178282,-98.0140494,Holy Grounds,,,cafe,,,,,
+ND,47.2812108,-101.7823951,The Grind Coffee Hut,,,cafe,,,,,
+ND,46.8945959,-102.7882328,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/3745.html,212,Museum Drive,Dickinson,58601-3932
+ND,46.8974725,-102.788208,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/nd/dickinson/251-14th-st-w/store-6636/,251,14th Street West,Dickinson,58601
+ND,46.8975878,-102.7878088,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/north-dakota/dickinson/237-14th-street-w,237,14th Street West,,
+ND,46.8973362,-102.7869584,Sakura Japanese Steakhouse & Sushi Bar,,,restaurant,https://www.sakuradickinson.com/,203,14th Street West,Dickinson,58601
+ND,46.8973773,-102.785921,Sanford's Grub & Pub,,,restaurant,,,,,
+ND,46.8970285,-102.7872454,Java Junction,,,cafe,,211,14th Street West,Dickinson,58601
+ND,46.8984171,-102.788984,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/dickinson/289-15th-street-west-90093,,,,
+ND,46.9001929,-102.7888862,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/dickinson/1560-3rd-avenue-west.html,1560,3rd Avenue West,Dickinson,58601
+ND,46.9000984,-102.7882773,Fireside Cafe Coffeehouse,,,cafe,https://locations.dunnbrothers.com/nd/dickinson/269-16th-st-w-208.html,269,16th Street West,Dickinson,58601
+ND,47.3135376,-98.1864222,The Detour,,,bar,,,,,
+ND,47.3224442,-97.7227713,Uptown Bar,,,bar,,,,,
+ND,46.9204073,-98.0193781,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.9205851,-98.0190713,J&E BBQ,,,restaurant,,,,,
+ND,46.8835012,-97.0520023,Hagge's bar & grill,,,bar,,650,Carl Olsen Street,,58059
+ND,46.8550832,-96.8611145,Crisp & Green,,,restaurant,https://crispandgreen.com,1690,45th Street South,Fargo,58103
+ND,48.2296822,-101.2949887,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/nd/minot/711-s-broadway/14309.html,711,South Broadway,,58701
+ND,48.1055936,-98.8663166,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/nd/devils-lake/124-4th-st-sw/7062.html,124,,,58301
+ND,46.8052364,-96.8289716,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/nd/fargo/5160-charles-way-s/39749.html,5160,,,58104
+ND,46.8781792,-102.7677521,JD's BBQ East,,,restaurant,,,,,
+ND,48.2403744,-101.2972934,Jersey Mike's Subs,Jersey Mike's Subs,Q6184897,fast_food,,,,,
+ND,48.2605777,-101.2970634,Hardee's,Hardee's,Q1585088,fast_food,,,,,
+ND,48.2556549,-101.2967041,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/nd/minot/1929-north-broadway,1929,North Broadway,Minot,58703
+ND,48.2093329,-101.3199445,Panera Bread,Panera Bread,Q7130852,fast_food,,,,,
+ND,48.2348553,-101.2927871,Charlie's Main Street Cafe,,,cafe,https://charliesmain.com/,113,South Main Street,,
+ND,48.2352213,-101.2928353,The Drop Zone,,,bar,,101,South Main Street,Minot,58701
+ND,48.2590631,-101.3196687,McDonald's,McDonald's,Q38076,fast_food,,,,,
+ND,48.2591061,-101.3213187,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,1700 21st Ave NW,,Minot,58703
+ND,48.2125077,-101.2952538,OISHII Ramen,,,restaurant,,1901,South Broadway,Minot,58701
+ND,48.2069427,-101.3136864,Starbucks,Starbucks,Q37158,cafe,,,,,
+ND,48.2071343,-101.3121291,Starbucks,Starbucks,Q37158,cafe,,,,,
+ND,48.2446625,-101.2964962,With Room Coffee,,,cafe,,,,,
+ND,48.2071031,-101.3127198,Bento Japan,,,restaurant,,,,,
+ND,48.2070719,-101.3125311,Burger King,Burger King,Q177054,fast_food,,,,,
+ND,48.2480094,-101.2953047,Jimmy John's,Jimmy John's,Q1689380,fast_food,,,,,
+ND,48.2447756,-101.2966443,ziggy's caribbean cuisine,,,restaurant,,,,,
+ND,48.2068604,-101.3125642,Leeann Chin,,,fast_food,,,,,
+ND,48.2370628,-101.2936103,The Depot and Baggage Claim,,,restaurant,,15,Main Street North,Minot,58703
+ND,48.2579441,-101.2968058,Meg-A-Latte | Coffee House,,,cafe,,,,,
+ND,48.2644881,-101.2966741,Perkys,,,cafe,,,,,
+ND,46.8945613,-102.7918237,Fridas Mexican Breakfast,,,restaurant,,,,,
+ND,46.8837938,-102.313899,Ranchers Bar & Cafe,,,bar,,,,,
+ND,46.8637403,-100.7713984,Panda Express,Panda Express,Q1358690,fast_food,,,,,
+ND,46.85468,-100.7712317,Culver's,Culver's,Q1143589,fast_food,,,,,
+ND,46.8789443,-96.7885746,Beer & Fish Company,,,restaurant,,230,Roberts Alley,,
+ND,46.8945583,-102.7949402,Final Final,,,bar,,640,West 12th Street,,
+ND,46.8944968,-102.7927992,Country Kitchen,Country Kitchen,Q121434650,restaurant,,,,,
+ND,46.8934456,-102.8370053,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,https://www.buffalowildwings.com/locations/us/nd/dickinson/3545-west-ridge-drive/sports-bar-1141/,,,,
+ND,46.8866732,-102.8114072,J D's BBQ,,,restaurant,,,,,
+ND,46.4184857,-102.5631819,Excalibur Steakhouse,,,restaurant,,,,,
+ND,47.8899019,-97.0709876,Meg-A-Latte Coffee House,,,cafe,,,,,
+ND,46.903633,-102.790544,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/nd/dickinson/325-19th-st-w,325,19th Street West,Dickinson,58601
+ND,46.0286691,-99.9975496,Hague Diner,,,restaurant,,,,,
+ND,46.8332257,-96.8058694,Café Aladdin,,,restaurant,,,,,
+ND,46.85979,-96.8463275,Lighthouse Coffee,,,cafe,,,,,
+ND,46.8593776,-96.8454935,Crave,,,restaurant,,,,,
+ND,47.9052557,-97.0441544,Papa John's,Papa John's,,fast_food,https://locations.papajohns.com/united-states/nd/58201/grand-forks/1515-s-washington-st,1515,South Washington Street,Grand Forks,58201
+ND,46.8589017,-96.863059,Cold Stone Creamery,Cold Stone Creamery,Q1094923,ice_cream,,,,,
+ND,48.4163281,-101.318796,Hunt Brothers Pizza,Hunt Brothers Pizza,Q5943909,fast_food,,,,,
+ND,46.1794848,-103.3955001,Windy's,,,restaurant,https://m.facebook.com/windyspizza,206,South Main Street,,58623
+ND,48.2156212,-101.2969184,Klein Fresh Meats LLC,Dickey's Barbecue Pit,Q19880747,restaurant,https://www.kleinfreshmeats.com,1720,South Broadway,Minot,58701
+ND,46.8944461,-103.1906166,Burger Junction,,,fast_food,,,,,
+ND,46.894156,-103.1885967,Krispy Krunchy Chicken,Krispy Krunchy Chicken,Q65087447,fast_food,,,,,
+ND,46.8938696,-103.1907059,Trapper Kettle,,,restaurant,,,,,
+ND,46.8855197,-103.2004654,Rusty Road Bar & Steakhouse,,,bar,,,,,
+ND,46.8862814,-103.1994992,Barley's Roughrider Bar & Steakhouse,,,bar,,,,,
+ND,46.8992979,-102.7937386,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/nd/dickinson/506-15th-street-west,506,15th Street West,Dickinson,58601
+ND,46.8065147,-96.8356754,Baron's Eatery and Bar,,,restaurant,,,,,
+ND,46.898428,-102.7940184,El Sombrero,,,restaurant,,505,15th St W,Dickinson,58601
+ND,46.8599113,-96.8189054,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.8022833,-100.7905277,Coffee@321,,,cafe,https://coffeeat321.square.site,321,South 1st Street,Bismarck,58504-5507
+ND,46.8782814,-96.7879177,Blackbird Woodfire,,,fast_food,https://blackbirdwoodfire.com,,,,
+ND,48.2196366,-101.2955652,Burger King,Burger King,Q177054,fast_food,,1509,South Broadway,,
+ND,48.2192455,-101.2956682,Wendy's,Wendy's,Q550258,fast_food,,1519,South Broadway,,
+ND,46.8614014,-96.858265,Pancheros Mexican Grill,Pancheros,Q7130313,restaurant,,,,,
+ND,46.4413778,-97.6817024,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/lisbon/502-main-st,502,Main Street,Lisbon,58054
+ND,48.1730291,-103.6272205,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/williston/3016-3rd-ave-west.html?utm_source=yext&utm_campaign=googlelistings&utm_medium=referral&utm_term=041883&utm_content=website&y_source=1_MjAyMzAxNzU3MS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D,3016,3rd Avenue West,Williston,58801
+ND,48.1734602,-103.6271921,Slim Chickens,Slim Chickens,Q30647224,fast_food,https://slimchickens.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb,3118,3rd Avenue West,Williston,58801
+ND,46.8742739,-96.788835,Front Street Taproom,,,bar,,614,Main Avenue,Fargo,58103
+ND,46.8740835,-96.7888296,The Cellar,,,bar,,,,,
+ND,46.8835957,-96.7985873,Deek's Pizza,,,restaurant,,,,,
+ND,48.2349531,-101.2989788,The Daily Buzz,,,cafe,,,,,
+ND,46.8788352,-96.7879072,Atomic Coffee,,,cafe,,222,Broadway,Fargo,
+ND,46.860876,-96.8187961,Tropical Smoothie Cafe,Tropical Smoothie Cafe,Q7845817,fast_food,,,,,
+ND,48.2147197,-101.3307191,Homesteaders restaurant,,,restaurant,,,,,
+ND,46.8396291,-100.2861307,Subway,Subway,Q244457,fast_food,,,,,
+ND,46.8047555,-100.7534822,Big Boy,,,fast_food,https://www.bigboy.com/location/big-boy%C2%AE-bismarck,2511,East Main Avenue,,58501
+ND,46.8534125,-100.7797834,Fizzily,,,fast_food,,,,,
+ND,48.2345277,-101.2927856,Magic City Hoagies & Sweets,,,fast_food,https://magiccityhoagies.com,123,South Main Street,Minot,58701-3913
+ND,46.8633242,-100.7713869,IHOP,IHOP,Q1185675,restaurant,,,,,
+ND,48.1119239,-98.8610663,Mary Ann's Place,,,ice_cream,,317,4th Street Northeast,,58301
+ND,48.1116284,-98.8608792,Buffet House,,,restaurant,https://buffethouse2003.com/,320,4th Street Northeast,,58301
+ND,48.1116212,-98.8609909,Old Spirit and Sushi,,,bar,,318,4th Street Northeast,,58301
+ND,46.8983305,-102.7884142,Five Guys,Five Guys,Q1131810,fast_food,,,,,
+ND,46.846888,-100.9038945,Subway,Subway,Q244457,restaurant,,1000,Old Red Trail,Mandan,58554
+ND,46.8787308,-102.7834615,Stop Ice Cream & Snacks,,,ice_cream,,,,,
+ND,46.8634737,-96.8394421,Acapulco Mexican Restaurant,,,restaurant,,1150,36th Street South,,
+ND,46.8789915,-96.787523,BB's Mediterranean,,,fast_food,https://bbsmediterranean.square.site/,225,Broadway North,Fargo,58102-4800
+ND,48.0835157,-97.4691702,Cliff's Restaurant & Lounge,,,restaurant,,,,,
+ND,48.0837818,-97.4692293,Gilby Ground Coffee,,,cafe,,,,,
+ND,46.8661574,-100.7737181,Freddy's,Freddy's,Q5496837,fast_food,,,,,
+ND,46.8190588,-96.8813065,Domino's Pizza,,,fast_food,,3955,56th Street South,Fargo,
+ND,46.8318,-96.8634001,martini Blu at The Grotto,,,restaurant,,3233,48th Street Southwest,,
+ND,46.9006786,-98.7085852,Doodling Dixie's,,,fast_food,https://doodling-dixies.square.site/,804,1st Avenue South,Jamestown,58401-4650
+ND,47.6532578,-101.4171545,Four Seasons Restaurant,,,restaurant,,182,North Main Street,,
+ND,47.6532578,-101.4171544,Four Seasons Restaurant,,,restaurant,,182,North Main Street,,
+ND,47.5110912,-101.4553692,The Dam Bar,,,bar,,,,,
+ND,46.8766211,-96.9001982,Town Hall Bar,,,bar,,103,Main Avenue West,West Fargo,58078
+ND,46.794098,-100.793948,Domino's,,,fast_food,,1031,South Washington Street,,
+ND,48.4213747,-101.3283556,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/nd/58705/minot-afb/300-missle-ave,300,Missile Avenue,Minot Air Force Base,58705
+ND,48.0898587,-101.0537893,1910 Bar & Grill,,,bar,,5,Main Street North,,58781
+ND,48.2152726,-101.2965289,Arby's,,,fast_food,,,,,
+ND,48.2591702,-101.3228225,Taco Bell,,,fast_food,,,,,
+ND,48.2108354,-101.3235692,JL Beers,,,pub,,,,,
+ND,48.4244397,-101.3374238,Popeyes Louisiana Kitchen,,,fast_food,,,,,
+ND,48.4243572,-101.3375087,Subway,,,fast_food,,,,,
+ND,48.4206322,-101.3326671,Dakota Inn Dining Facility,,,fast_food,,,,,
+ND,48.4242831,-101.3375888,Taco Bell,,,fast_food,,,,,
+ND,48.4188286,-101.3294627,Bomber Bistro,,,restaurant,,,,,
+ND,48.4186889,-101.3295998,The B-Fifty Brew,,,cafe,,,,,
+ND,46.9120883,-103.52302,Medora Uncork'd,,,restaurant,,378,Pacific Avenue,Medora,58645
+ND,46.9121549,-103.5231135,Medora Uncork'd,,,restaurant,,370,Pacific Avenue,Medora,58645
+ND,46.7955368,-100.7475874,Dairy Queen,Dairy Queen,Q1141226,fast_food,,,,,
+ND,48.424412,-101.3374554,Charleys Philly Steaks,,,fast_food,,,,,
+ND,48.4242141,-101.3372872,Blissful Bee Juicery,,,cafe,,,,,
+ND,46.8347982,-100.7720458,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/nd/bismarck/2601-state-st/store-6638/,2601,State Street,Bismarck,58504
+ND,46.8358779,-100.7719852,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/7535.html,2631,State Street,Bismarck,58501-0668
+ND,46.8276715,-100.8830838,Hardee's,Hardee's,Q1585088,fast_food,,,,,
+ND,46.8284585,-100.8812769,A&B Pizza,,,restaurant,,,,,
+ND,46.8282925,-100.8788025,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.8017843,-100.7812142,Denny's,Denny's,Q1189695,restaurant,https://locations.dennys.com/ND/BISMARCK/246240,405,South 7th Street,Bismarck,58504
+ND,46.8028749,-100.7851394,Sidelines Sports Bar,,,bar,https://sidelinesbismarck.com,300,South 5th Street,,
+ND,46.8294291,-100.8737386,Pizza Hut,Pizza Hut,Q191615,restaurant,,,,,
+ND,46.8293408,-100.8716161,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_6305,1400,East Main,Mandan,58554-3770
+ND,46.8284879,-100.8760315,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/north-dakota/mandan/1100-e-main,1100,East Main,Mandan,58554
+ND,46.8283729,-100.8775709,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/mandan/1000-e-main-st/5119,1000,East Main Street,Mandan,58554-3762
+ND,46.8261742,-100.8937215,Mandan Diner & Soda Fountain,,,restaurant,,,,,
+ND,46.8262481,-100.8933726,Harvest Brazilian Grill,,,restaurant,,308,West Main Street,Mandan,58554
+ND,46.8259749,-100.8952563,Dialectic Brewing Company,,,pub,,,,,
+ND,46.8287489,-100.8753424,Dakota Farms Family Resturant,,,restaurant,,,,,
+ND,46.9052531,-96.8028262,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/fargo/1599-19th-avenue-north.html,1599,19th Avenue North,Fargo,58102
+ND,46.9059759,-96.8025137,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/fargo/2001-16th-street-n.-75064,,,,
+ND,46.9051318,-96.8010692,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/fargo/1501-19th-ave-n,1501,19th Avenue North,Fargo,58102
+ND,46.9053112,-96.8018717,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,1515,,,
+ND,46.905089,-96.8005563,Burger King,Burger King,Q177054,fast_food,,,,,
+ND,46.9043223,-96.7966517,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/nd/fargo/1204-19th-ave-n,1204,19th Avenue North,Fargo,58102
+ND,46.9042981,-96.7972822,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/20918.html,1220,19th Avenue North,Fargo,58102
+ND,46.9220392,-96.785813,River Queen Square,,,pub,,3435,,,
+ND,46.8833524,-96.7978538,701 Eateries,,,restaurant,https://701eateries.com/,701,,,
+ND,46.8840753,-96.798366,Northstar Coffee,,,cafe,,,,,
+ND,46.9199658,-96.7866898,The Shack on Broadway,,,restaurant,,,,,
+ND,46.1386689,-98.091555,Sister's Kitchen,,,restaurant,,,,,
+ND,46.1425824,-98.0908999,Northside Treats & Eats,,,restaurant,,313,7th Street North,Oakes,58474
+ND,46.1385944,-98.094714,Angry Beaver Lodge,,,restaurant,,,,,
+ND,46.1391048,-98.0928848,Sweets 'N Stories,,,cafe,,509,Main Avenue,Oakes,58474
+ND,46.1386072,-98.0939911,Last Shot Bar and Grill,,,pub,,,,,
+ND,46.8908953,-96.7975299,The Bison Turf,,,pub,,,,,
+ND,46.8837506,-96.802299,Garden Pavillion Resturant and Banquets,,,restaurant,,1421,,,
+ND,46.8793726,-96.7873068,The Toasted Frog,,,restaurant,https://www.facebook.com/ToastedFrogFargo,305,North Broadway Drive,,
+ND,46.8767579,-96.7871132,Vinyl Taco,,,restaurant,,520,1st Avenue North,Fargo,58102
+ND,46.8774965,-96.7873292,Moxie Java,,,cafe,,,,,
+ND,46.8772595,-96.7873244,Rooters Bar,,,bar,,,,,
+ND,46.8789525,-96.7881345,Dempsey's Public House,,,pub,,226,Broadway,,
+ND,46.8790297,-96.788139,Boss' Pizza and Chicken,,,restaurant,,228,North Broadway Drive,,
+ND,46.8805581,-96.7880546,Drunken Noodle,,,restaurant,,414,Broadway North,Fargo,58102
+ND,46.8808858,-96.7880361,Empire Tavern,,,bar,,,,,
+ND,46.876063,-96.7880581,Fort Noks Bar of Gold,,,bar,,,,,
+ND,46.8761326,-96.7883135,No Bull Smokehouse,,,restaurant,,,,,
+ND,46.8767081,-96.7882597,The Beefsteak Club,,,restaurant,,612,,,
+ND,46.8762015,-96.788786,Sports Bar,,,bar,,,,,
+ND,46.8760967,-96.7888946,Sports Bar,,,bar,,,,,
+ND,46.8780672,-96.7921554,Sons Of Norway,,,restaurant,,722,,,
+ND,46.8812892,-96.7977747,Chub's Pub,,,pub,,421,,,
+ND,46.8809756,-96.7985795,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/fargo/402-n-university-dr/5112,402,North University Drive,Fargo,58102-4340
+ND,46.8801809,-96.7942776,Taco John's,Taco John's,Q7673962,fast_food,,318,,,
+ND,46.8771531,-96.7986475,Brew Bird,,,restaurant,,,,,
+ND,46.8763568,-96.7973429,Wild Terra,,,bar,https://www.wildterra.co/,6,12th Street North,Fargo,58012
+ND,46.8741924,-96.788339,Babb's Coffee House,,,cafe,,604,Main Avenue,Fargo,58103
+ND,46.8741162,-96.7884523,Rhombus Guys,,,restaurant,https://rhombusguyspizza.com/,606,Main Avenue,Fargo,
+ND,46.8742991,-96.7970127,Duffy's Tavern,,,bar,,16,12th Street South,Fargo,58103
+ND,46.8621963,-96.8638761,Culver's,Culver's,Q1143589,fast_food,https://www.culvers.com/restaurants/fargo-13th,4615,13th Avenue Southwest,Fargo,58103
+ND,46.8336844,-96.8204567,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/nd/fargo/3185-25th-st-s/store-7389/,3185,25th Street South,Fargo,58103
+ND,47.8887488,-97.0782871,Culver's,Culver's,Q1143589,fast_food,https://www.culvers.com/restaurants/grand-forks,3451,32nd Avenue South,Grand Forks,58201
+ND,46.8328485,-96.8206078,Culver's,Culver's,Q1143589,fast_food,https://www.culvers.com/restaurants/fargo-25th,3197,25th Street South,Fargo,58103
+ND,46.900836,-97.211829,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,https://pizzaranch.com/locations/nd/casselton/638-front-street,,,,
+ND,46.8764483,-97.2089565,Club 94 Lounge,,,bar,,,,,
+ND,46.8754065,-96.8114709,Burger Time,,,fast_food,,,,,
+ND,46.862804,-96.8360425,Sickies Garage,,,restaurant,,3431,Fiechtner Drive South,Fargo,58103
+ND,46.8620389,-96.8297002,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/nd/fargo/3111-13th-ave-sw,3111,13th Avenue Southwest,Fargo,58103
+ND,46.8625426,-96.8306178,Borrowed Bucks Roadhouse,,,restaurant,,,,,
+ND,46.8622651,-96.8386061,Perkins,Perkins,Q7169056,restaurant,,,,,
+ND,46.8627457,-96.8317407,Chuck E. Cheese,Chuck E. Cheese,Q2438391,restaurant,https://locations.chuckecheese.com/us/nd/fargo/1202-nodak-dr.,,,,
+ND,46.8619947,-96.830646,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/fargo/3201-13th-ave-s/5964,3201,13th Avenue South,Fargo,58103-3402
+ND,46.8600194,-96.7987864,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1018206/fargo-14th-and-university-1343-south-university-drive-fargo-nd-581034144-us,1343,South University Drive,Fargo,58103
+ND,46.8458734,-96.7979766,Randy's Diner,,,restaurant,,,,,
+ND,46.8430355,-96.7978813,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/1100.html,2424,South University Drive,Fargo,58103
+ND,46.8458124,-96.799178,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/fargo/2121-university-dr-s.html,2121,University Drive South,Fargo,58103
+ND,46.8427666,-96.7993316,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/fargo/2507-university-dr-s,2507,University Drive South,Fargo,58103
+ND,46.8463315,-96.8191516,Doolittle's,,,restaurant,,,,,
+ND,46.8453782,-96.8203678,Ruby Tuesday,Ruby Tuesday,Q7376400,restaurant,,2535,23rd Avenue South,Fargo,58103
+ND,46.8327961,-96.8226588,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.932056,-98.0039656,Dairy Queen,Dairy Queen,Q1141226,fast_food,,,,,
+ND,46.9245975,-98.0034853,The Vault,,,cafe,,,,,
+ND,46.9250247,-98.0035807,Vicki's Viking Room,,,restaurant,,,,,
+ND,46.9250412,-98.0026899,Duttons Parlour,,,cafe,,,,,
+ND,46.9239502,-98.002054,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.9240296,-98.0010974,Labor Club,,,bar,,,,,
+ND,46.9214476,-98.017779,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.9239862,-98.003665,James Bon Bon,,,restaurant,,,,,
+ND,46.9283128,-97.9860446,Town and Country Club,,,restaurant,,,,,
+ND,46.9128511,-98.0335583,El Valle,,,restaurant,,,,,
+ND,46.9195455,-98.0197289,Kirin House,,,restaurant,,,,,
+ND,46.9174052,-98.0227332,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_6823,1425,West Main,Valley City,58072-3645
+ND,46.9222912,-98.0146764,Chinese Palace,,,restaurant,,,,,
+ND,46.9231706,-98.000479,My Bar,,,bar,,,,,
+ND,46.9230618,-98.0017962,Wild Prairie,,,cafe,,,,,
+ND,46.9230958,-98.0019968,VFW Cafe,,,restaurant,,,,,
+ND,46.9231749,-97.9994497,Legion,,,bar,,,,,
+ND,46.9231343,-98.0002821,Boomers,,,bar,,,,,
+ND,46.9150173,-98.0068256,Sabir's,,,restaurant,,,,,
+ND,47.9024316,-97.0458947,Sonic,Sonic,Q7561808,fast_food,https://locations.sonicdrivein.com/nd/grandforks/1800-south-washington-street.html,1800,South Washington Street,Grand Forks,58201
+ND,46.8515604,-96.8627304,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/21693.html,4501,19th Avenue Southwest,Fargo,58103
+ND,46.8305825,-96.8011022,Cork 'n Cleaver,,,restaurant,,,,,
+ND,46.8437723,-96.8609012,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/fargo/2350-45th-street-south-76042,,23rd Avenue South,Fargo,58104
+ND,46.90601,-102.7876391,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.8612339,-96.8487401,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/nd/fargo/4000-west-13th-ave-sw.html,4000,West 13th Avenue Southwest,Fargo,58103
+ND,46.8559743,-96.8501315,Granite City,,,restaurant,https://www.gcfb.com/location/fargo-north-dakota/,1636,42nd Street Southwest,Fargo,58103
+ND,46.8335187,-96.8453245,Windbreak Saloon,,,bar,,,,,
+ND,48.1594524,-103.6459216,Grandma Sharon's,,,restaurant,,,,,
+ND,48.1692019,-103.6226123,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/williston/6-26th-street-west-95005,,,,
+ND,48.7941881,-97.6232466,Main Street Bistro,,,restaurant,http://www.cavalierbistro.com,108,Main Street West,Cavalier,
+ND,48.1120219,-98.8601631,Lotta's: Bar,,,bar,http://lottasdevilslake.com/,410,4th Street,Devils Lake,
+ND,46.864447,-96.8455381,Osaka Sushi & Hibachi,,,restaurant,,1111,38th Street South,Fargo,58103
+ND,46.8654416,-96.8451348,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/3120.html,1001,38th Street South,Fargo,58103
+ND,46.8669942,-96.8441094,Paradiso Mexican Restaurant,,,restaurant,,801,38th Street South,Fargo,58103
+ND,46.8647605,-96.8455307,Himalayan Yak,,,restaurant,,1109,38th Street South,Fargo,58103
+ND,46.8621018,-96.8504755,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/fargo/4135-13th-ave-south.html,4135,13th Avenue South,Fargo,58103
+ND,46.8623057,-96.861215,Denny's,Denny's,Q1189695,restaurant,,,,,
+ND,46.8623161,-96.8528645,Red Lobster,Red Lobster,Q846301,restaurant,,4215,13th Avenue South,Fargo,58103
+ND,46.8623025,-96.8574687,Olive Garden,Olive Garden,Q3045312,restaurant,,,,,
+ND,46.8592338,-96.8515824,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/nd/fargo/1415-42nd-st/store-6336/,1415,42nd Street,Fargo,58103
+ND,46.8572329,-96.8518059,Twin Peaks,Twin Peaks,Q7858255,restaurant,,,,,
+ND,46.8577345,-96.8517733,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+ND,46.8644702,-96.8627657,Krolls Diner,,,restaurant,,,,,
+ND,46.8625,-96.8706869,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,,,,,
+ND,46.8623296,-96.8648339,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/nd/fargo/4701-13th-ave-sw,4701,13th Avenue Southwest,Fargo,58103
+ND,46.8624276,-96.8808947,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/west-fargo/1110-13th-ave-e/7433,1110,13th Avenue East,West Fargo,58078-3348
+ND,46.8625391,-96.873029,Spitfire Bar & Grill,,,restaurant,,,,,
+ND,46.8625051,-96.8739523,Boston Pizza,Boston Pizza,Q894578,restaurant,,,,,
+ND,46.8524284,-96.8606313,Subway,Subway,Q244457,fast_food,,,,,
+ND,46.8523875,-96.8612746,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/nd/fargo/4430-18th-avenue-sw,4430,18th Avenue Southwest,Fargo,58103
+ND,46.8541372,-96.859702,KPOT Korean BBQ and Hot Pot,,,restaurant,https://thekpot.com/location/fargo-17th-avenue-s/,4410,17th Avenue South,Fargo,58103
+ND,46.8514948,-96.861193,Space Aliens,,,restaurant,,,,,
+ND,46.8538008,-96.8624501,IHOP,IHOP,Q1185675,restaurant,,,,,
+ND,46.8761675,-96.890238,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/10209.html,501,Main Avenue East,West Fargo,58078-1929
+ND,46.8725004,-96.9035982,Junkyard Brewing,,,pub,https://junkyardwest.com,409,Sheyenne Street,West Fargo,58078
+ND,46.8764685,-96.9050515,Sandy's Donuts,,,fast_food,https://www.sandysdonuts.com/,301,Main Avenue West,West Fargo,58078
+ND,46.8609066,-96.8838964,Maxwells | Restaurant & Bar,,,restaurant,,,,,
+ND,46.9153034,-103.5228399,Cowboy Cafe,,,restaurant,,215,4th Street,Medora,58645-8501
+ND,46.9144548,-103.5247486,Maltese Burgers,,,restaurant,,,,,
+ND,46.912779,-103.5243824,Boots Bar and Grill,,,restaurant,https://bootsbarmedora.com/,300,Pacific Avenue,Medora,58645-9414
+ND,46.9134406,-103.5248205,Little Missouri Saloon & Dining,,,restaurant,https://www.littlemosaloon.com,440,3rd Street,Medora,58645
+ND,46.9141665,-103.5232731,Hidden Springs Java,,,cafe,,350,4th Street,Medora,58645
+ND,46.9149172,-103.5247428,Badlands Pizza & Saloon,,,restaurant,https://medora.com/eat/family/badlands-pizza-saloon/,285,3rd Avenue,Medora,58645
+ND,46.8791902,-96.7873917,Sammy's Pizza,,,restaurant,,301,Broadway,Fargo,58102
+ND,48.1812096,-103.6270129,Doc Holliday's Roadhouse,,,restaurant,,,,,
+ND,46.8405777,-96.8625398,El Agave,El Agave,,restaurant,,,,,
+ND,46.831343,-96.8560379,Fargo Billards and Gastropub,,,bar,,,,,
+ND,46.7583982,-96.9035107,Big Erv's,,,restaurant,,,,,
+ND,47.40518,-97.061965,A&R Bar,,,bar,,,,,
+ND,47.4035022,-97.0623542,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,47.4035079,-97.0703504,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/hillsboro/22-6th-street-nw,22,6th Street Northwest,Hillsboro,58045
+ND,47.4977476,-97.323987,Home Plate,,,restaurant,,,,,
+ND,47.498807,-97.3292235,Pizza Shop,,,restaurant,,,,,
+ND,47.4986727,-97.3292883,Tommy's Bar,,,bar,,,,,
+ND,47.4990128,-97.3244706,Top Hat Lounge,,,bar,,,,,
+ND,47.4987214,-97.3712188,Floyd's Bar,,,bar,,,,,
+ND,47.4982456,-97.3708712,P.L.S.- Portland Liquor Store,,,bar,,,,,
+ND,47.3694396,-102.7510648,The Buckskin Bar & Grill,,,bar,,64,Central Avenue Southeast,Killdeer,58640
+ND,47.9339176,-97.0533349,Broken Drum Bar,,,bar,,1503,North Washington Street,Grand Forks,58203
+ND,46.8775687,-96.7872482,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/fargo/115-broadway,115,Broadway,Fargo,58102
+ND,46.8251525,-100.9008154,Ohm's Cafe,,,cafe,,808,West Main Street,Mandan,58554
+ND,46.8209605,-100.8570673,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/31450.html,2601,Memorial Highway Southeast,Mandan,58554
+ND,48.2375064,-101.2911356,The Starving Rooster,,,restaurant,https://thestarvingrooster.com/,30,1st Street Northeast,Minot,58703
+ND,48.6167609,-103.9371034,Centennial Bar,,,bar,,,,,
+ND,47.922009,-97.0411049,Red Pepper,,,restaurant,https://www.redpepper.com/,1011,University Avenue,Grand Forks,58203
+ND,46.7946842,-100.7843163,La Carreta,,,restaurant,,505,West Bismarck Expressway,Bismarck,58504
+ND,46.83137,-100.8163869,Taco John's,Taco John's,Q7673962,fast_food,https://locations.tacojohns.com/nd/bismarck/1518-burnt-boat-dr.html,1518,Burnt Boat Drive,Bismarck,58503
+ND,46.829961,-100.8158577,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,,,,,
+ND,46.8305476,-100.8171863,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/18176.html,1535,Burnt Boat Drive,Bismarck,58501
+ND,46.6235095,-97.6027083,Trio Bar,,,bar,,,,,
+ND,46.2649728,-96.6179923,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/nd/wahpeton/105-n-12th-st/6377.html,,,,
+ND,46.266381,-96.6167456,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.2636604,-96.6120428,El Toro Mexican,,,restaurant,,,,,
+ND,46.2636493,-96.6116369,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.2642408,-96.6154292,Fryn' Pan,,,restaurant,,,,,
+ND,46.2644224,-96.6139127,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_6824,924,Dakota Avenue,Wahpeton,58075-4319
+ND,46.2642648,-96.6091688,Wahpeton Deli,,,restaurant,https://www.wahpetondeliandeatery.com/,614,Dakota Avenue,Wahpeton,58075
+ND,46.2646146,-96.6079943,Hart's Hub,,,restaurant,,,,,
+ND,46.2635403,-96.6022268,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/wahpeton/127-dakota-ave,127,Dakota Avenue,Wahpeton,58075
+ND,46.8385542,-100.7740191,Red Lobster,Red Lobster,Q846301,restaurant,,1130,East Century Avenue,,
+ND,46.8291929,-100.7711145,40 Steak and Seafood,,,restaurant,,,,,
+ND,46.8288481,-100.7738011,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/12739/bismarck-i-94-state-2124-n-12-th-street-bismarck-nd-585011906-us,2124,North 12th Street,Bismarck,58501
+ND,46.8278189,-100.7722735,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/nd/bismarck/1301-capital-ave,1301,Capital Avenue,Bismarck,58501
+ND,46.826554,-100.7719131,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.9011921,-102.044843,Dark Side of the Brew,,,cafe,https://dakotasbestcoffee.com,712,Main Avenue,Hebron,58638
+ND,47.0049669,-97.219639,Amenia Bar & Grill,,,bar,,,,,
+ND,46.8286708,-100.8185696,Cracker Barrel,Cracker Barrel,Q4492609,restaurant,https://locations.crackerbarrel.com/nd/bismarck/447/,1685,North Grandview Lane,Bismarck,58503
+ND,48.420908,-101.3274524,Rockers Bar & Grill,,,restaurant,,,,,
+ND,48.4221773,-101.3308959,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_3196,,,Minot Air Force Base,58705
+ND,46.8005196,-100.7884281,Ground Round Grill & Bar,,,restaurant,,526,South 3rd Street,Bismarck,58504
+ND,46.8015659,-100.788239,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/bismarck/414-south-3rd-street,414,South 3rd Street,Bismarck,58504
+ND,46.8055542,-100.7796596,Main Bar & Package Store,,,bar,,,,,
+ND,46.8010794,-100.7881923,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/bismarck/434-south-3rd-86097,434,South 3rd Street,Bismarck,58504
+ND,46.8424299,-96.8825422,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/37224.html,5640,23rd Avenue South,Fargo,58104
+ND,46.802585,-100.7880966,Qdoba,Qdoba,Q1363885,fast_food,https://locations.qdoba.com/us/nd/bismarck/312-s-3rd-st.html,312,South 3rd Street,Bismarck,58504
+ND,46.8024882,-100.7872717,Burger King,Burger King,Q177054,fast_food,https://locations.bk.com/nd/bismarck/315-south-3rd-st.html,315,South 3rd Street,Bismarck,58504
+ND,46.8033485,-100.7881137,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+ND,46.8050492,-100.7821163,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/11931.html,605,East Main Avenue,Bismarck,58501
+ND,46.7999405,-100.7881901,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/12858/bismarck-600-s-3rd-street-600-s-3rd-street-bismarck-nd-585045724-us,600,South 3rd Street,Bismarck,58504
+ND,46.8816137,-98.7182347,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/jamestown/611-25th-street-s.w.-97087,,,,
+ND,46.4407477,-97.6818426,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,https://pizzaranch.com/locations/nd/lisbon/520-main,520,Main Street,Lisbon,58054
+ND,46.4420458,-97.681814,The Bronc,,,restaurant,https://thebroncbar.com/,414,Main Street,Lisbon,58054
+ND,46.4358871,-97.6825962,BK Lao/Thai Kitchen,,,restaurant,http://order.tbdine.com/pickup/56184,1011,Oak Street,Lisbon,58054
+ND,46.4408006,-97.6812448,I Scream You Scream,,,restaurant,,517,Main Street,Lisbon,58054
+ND,46.0757999,-97.1515704,Ms. Habanero's,,,restaurant,https://www.mshabaneros.com/home,27,Wiley Avenue North,Lidgerwood,58053
+ND,46.2608416,-97.1318519,beyond icecream,,,restaurant,,,Gilead Avenue,Wyndmere,
+ND,46.2684177,-96.8757787,Antelope Creek Bar and Grill,,,bar,,102,Mooreton Avenue South,Mooreton,58061
+ND,46.1024635,-97.6359277,No Name Bar,,,bar,,320,Main Street Southwest,Forman,58032
+ND,46.1080131,-97.6366772,Deuces,,,bar,,325,Main Street Southwest,Forman,58032
+ND,46.5201357,-97.9271319,Dry Hollow Saloon & Grill,,,restaurant,,101,East Main Street,Fort Ransom,58033
+ND,46.5205962,-97.926981,Fort Tavern and Steakhouse,,,bar,,100,West Hjelle Parkway,Fort Ransom,58033
+ND,46.0061671,-98.5280279,Fireside,,,restaurant,,,,,
+ND,46.3534272,-98.7048041,Hakuna Matata,,,restaurant,https://www.facebook.com/Hakuna-Matata-191508957528432/,101,Industrial Park Road,Edgeley,58433
+ND,46.3017885,-98.9508764,Kulm Tasty Treats & Cafe,,,restaurant,,13,1st Avenue Southeast,Kulm,58456
+ND,46.302086,-98.9492673,Kulm Uptown Cafe,,,restaurant,,9,Main Avenue South,Kulm,58456
+ND,46.3018578,-98.9493627,Kulm Civic and Improvement,,,bar,,13,Main Avenue South,Kulm,58456
+ND,46.1629865,-98.4274976,Ranch House,,,restaurant,,39,South Monroe Street,Fullerton,
+ND,47.1700928,-98.4592917,CM's Place,,,bar,,207,3rd Avenue,Wimbledon,58492
+ND,46.68053,-97.9706642,Cheyenne Saloon,,,bar,,303,1st Avenue,Kathryn,58049
+ND,46.908484,-98.7088584,Babb's Coffeehouse,,,cafe,,,,,
+ND,46.9213014,-98.6941812,IDK Bar & Grill,,,bar,,,,,
+ND,46.9007094,-98.7088001,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/north-dakota/jamestown/706-1st-ave-s,706,1st Avenue South,Jamestown,58401
+ND,46.8996331,-98.7073501,Hardee's,Hardee's,Q1585088,fast_food,,,,,
+ND,46.898178,-98.7092045,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/jamestown/105-business-loop-west.html,105,Business Loop West,Jamestown,58401
+ND,46.8980507,-98.7123529,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/jamestown/330-business-loop-w/5667,330,Business Loop West,Jamestown,58401-5245
+ND,46.6264866,-99.1422752,Tastee Freez,,,restaurant,,,,,
+ND,46.6274184,-99.1422722,Dani's Place,,,bar,,,,,
+ND,46.6276525,-99.1429223,Gackle Cafe,,,cafe,,,,,
+ND,46.327291,-99.0937843,Fredonia Cafe,,,restaurant,,,,,
+ND,46.5023258,-99.7718118,White Maid Grill and Bar,,,restaurant,,301,Main Avenue,Napoleon,58561
+ND,46.8988099,-98.6979358,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.8803498,-98.719127,The Rock Taphouse,,,restaurant,,,,,
+ND,46.8818457,-98.716886,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.8840946,-98.7181613,Burger King,Burger King,Q177054,fast_food,,,,,
+ND,46.8878964,-98.7199755,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.887823,-98.7209524,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/nd/jamestown/817-20th-st-sw/4454.html,,,,
+ND,46.8831267,-98.7141065,Paradiso,,,restaurant,,,,,
+ND,46.890371,-98.7052465,Frontier Fort Camp Ground Bar & Grill & Gift Shop,,,bar,,1838,3rd Avenue Southeast,Jamestown,58401
+ND,46.8886042,-98.7181112,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/jamestown/1921-8th-ave-sw,1921,8th Avenue Southwest,Jamestown,58401
+ND,46.8899779,-98.7177449,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/nd/jamestown/1801-7-ave-sw/store-6217/,1801,7 Avenue Southwest,Jamestown,58401
+ND,46.2595003,-99.5574235,Blondies,,,bar,,,,,
+ND,46.8944523,-99.3020825,Gundy's Bar & Grill,,,restaurant,,113,2nd Avenue Northwest,Medina,58467
+ND,46.8945628,-99.3014141,Firehouse Ribs,,,restaurant,,,,,
+ND,46.894065,-99.3012873,Medina Cafe,,,cafe,,109,Water Street West,Medina,58467
+ND,46.8936156,-99.3005759,The Coffee Cup Cafe,,,restaurant,,,,,
+ND,46.8935894,-99.3007033,The Decoy Bar,,,bar,,,,,
+ND,46.6584883,-99.3606439,Streeter Legion Post,,,bar,,,,,
+ND,46.6576044,-99.3597765,D J's Bar & Lounge,,,bar,,,,,
+ND,46.6577417,-99.3603484,Streeter Community Cafe,,,cafe,,,,,
+ND,47.90694,-97.0443961,Gramma Butterwick's Restaurant,,,restaurant,,,,,
+ND,47.8964396,-97.0460178,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.8904765,-99.1207701,Northern Lights Restaurant & Ice Cream Parlor,,,restaurant,,,,,
+ND,47.4448715,-98.124106,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,,,,,
+ND,46.8818325,-96.7880377,The Bismarck,,,bar,,522,,,
+ND,46.8819106,-96.7880377,Spaghetti Western,,,restaurant,,524,Broadway,Fargo,
+ND,47.9240642,-97.0324987,Bonzers Pub,,,pub,,,,,
+ND,47.9241582,-97.0323757,Giuseppe's Italian Ristorante,,,restaurant,,,,,
+ND,46.8791036,-99.6381317,Roadhouse Bar and Grill,,,restaurant,,250,Van Buren Avenue,Tappen,58487
+ND,47.8781278,-97.044567,Wild Hog,,,restaurant,,,,,
+ND,48.1014737,-98.8581838,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/nd/devils-lake/515-highway-2-e,515,Highway 2,Devils Lake,58301
+ND,48.1028781,-98.8632968,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,https://www.pizzaranch.com/,624,College Drive South,Devils Lake,58301
+ND,46.8330371,-96.9094023,Hooligan's,,,bar,,,,,
+ND,46.8612417,-96.8503731,Chick-fil-A,Chick-fil-A,Q491516,fast_food,https://www.chick-fil-a.com/locations/nd/west-acres,4100,13th Avenue South,Fargo,58103
+ND,47.8917519,-97.0659485,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/grand-forks/2851-s.-columbia-road-88032,,,,
+ND,47.8901405,-97.0634028,China Garden,,,restaurant,,,,,
+ND,47.8924835,-97.0662744,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+ND,47.8888492,-97.0635056,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/nd/grand-forks/2515-32nd-ave-s.html,2515,32nd Avenue South,Grand Forks,58201
+ND,47.8900857,-97.0703855,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/5320.html,2910,32nd Avenue,Grand Forks,58201-6024
+ND,47.8900712,-97.0694413,Ground Round,,,restaurant,,,,,
+ND,46.832126,-96.9063013,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/west-fargo/3234-sheyenne-st/14476,3234,Sheyenne Street,West Fargo,58078-7764
+ND,46.8435119,-96.8840487,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/west-fargo/815-23rd-ave-east.html,815,23rd Avenue South,West Fargo,58078
+ND,46.8031253,-96.8278534,Burger King,Burger King,Q177054,fast_food,,,,,
+ND,47.8887518,-97.0854724,IHOP,IHOP,Q1185675,restaurant,https://restaurants.ihop.com/en-us/nd/grand-forks/breakfast-3951-32nd-ave-south-3322,3951,32nd Avenue South,Grand Forks,
+ND,47.8886638,-97.0841854,Charras and Tequila,,Q7376400,restaurant,https://www.charrasandtequila.com/grand-forks,3915,32nd Avenue South,Grand Forks,58201
+ND,47.888804,-97.0833609,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/nd/grand-forks/3851-32nd-ave-s/store-7567/,3851,32nd Avenue South,Grand Forks,58201
+ND,47.8888756,-97.0764932,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/grand-forks/3341-32nd-ave-south,3341,32nd Avenue South,Grand Forks,58201
+ND,47.8888953,-97.0740112,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_6349,3151,32nd Avenue South,Grand Forks,58201
+ND,47.8903042,-97.0739242,Texas Roadhouse,Texas Roadhouse,Q7707945,restaurant,,3200,32nd Avenue South,Grand Forks,58201
+ND,47.8902316,-97.0721893,Olive Garden,Olive Garden,Q3045312,restaurant,,,,,
+ND,47.8963478,-97.0647667,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,46.8350598,-96.8609295,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/nd/fargo/3072-45th-st,3072,45th Street,Fargo,58104
+ND,46.842554,-96.8626685,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/en-us/locations/nd/fargo/2401-45th-st-s/7447/,2401,45th Street South,Fargo,58103
+ND,46.8387173,-96.862737,Five Guys,Five Guys,Q1131810,fast_food,,,,,
+ND,46.8386215,-96.8627119,Smiling Moose Deli,,,fast_food,,,,,
+ND,46.8398174,-96.8609571,Sonic,Sonic,Q7561808,fast_food,https://locations.sonicdrivein.com/nd/fargo/4470-26th-avenue-south.html,4470,26th Avenue South,Fargo,58104
+ND,46.8320669,-96.853734,JL Beers,,,restaurant,,,,,
+ND,46.8255666,-100.8144764,The Stadium Sports Bar & The Lounge,,,bar,https://stadiumlodge.com/,,,,
+ND,46.8415447,-96.8635173,Old Chicago,Old Chicago,Q64411347,restaurant,,,,,
+ND,46.8553304,-96.86145,Chipotle,Chipotle,Q465751,fast_food,https://locations.chipotle.com/nd/fargo/1680-45th-st-s,1680,45th Street South,Fargo,58103
+ND,46.839476,-96.8609637,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1020382/45th-and-calico-4480-26th-ave-s-fargo-nd-581048590-us,4480,26th Avenue South,Fargo,58104
+ND,46.8324782,-100.811036,Pancheros Mexican Grill,,,restaurant,,,,,
+ND,47.9102297,-97.0445455,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/1149.html,1125,South Washington Street,Grand Forks,58201-5430
+ND,47.9106769,-97.044697,Chino Latino,Pita Pit,Q7757289,fast_food,,1113,South Washington Street,,58201
+ND,47.9109648,-97.04477,Scooters,Taco John's,Q7673962,fast_food,,1111,South Washington Street,,58201
+ND,47.9159348,-97.0444772,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1018120/washington-and-demers-623-s-washington-street-grand-forks-nd-582014325-u,623,South Washington Street,Grand Forks,58206
+ND,47.9333267,-97.0639288,Taco John's,,,fast_food,,,,,
+ND,46.8796811,-99.4446088,Cafeteria,,,cafe,,,,,
+ND,47.9276819,-97.0891939,Speedway 805 Grill & Bar,,,restaurant,http://speedwaygrillandbar.com,805,North 42nd Street,Grand Forks,58203
+ND,48.1472898,-103.6562858,Culver's,Culver's,Q1143589,fast_food,https://www.culvers.com/restaurants/williston-nd,401,Reiger Drive,Williston,58801
+ND,47.8900182,-97.0822503,Denny's,Denny's,Q1189695,restaurant,,,,,
+ND,47.8900293,-97.0814435,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/nd/grand-forks/3760-32nd-ave-south,3760,32nd Avenue South,Grand Forks,58201
+ND,46.8023322,-100.7883592,Taco John's,Taco John's,Q7673962,fast_food,,320,South 3rd Street,Bismarck,58501
+ND,46.7954792,-100.7912406,Perkins,Perkins,Q7169056,restaurant,https://stores.perkinsrestaurants.com/us/nd/bismarck/100-e-bismarck-expressway.html,,,,
+ND,46.8025459,-100.7813468,A&B Pizza,,,restaurant,https://www.a-bpizza.com/,311,South 7th Street,Bismarck,58504
+ND,46.7952901,-100.7782141,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/nd/bismarck/900-east-bismarck-expressway,900,East Bismarck Expressway,Bismarck,58504
+ND,46.8044229,-100.7777574,Bruno's Pizza,,,fast_food,,,,,
+ND,46.8037734,-100.7760288,Laughing Sun Brewery,,,pub,https://laughingsunbrewing.com/,1023,East Front Avenue,Bismarck,58504
+ND,47.8901793,-97.0752711,Sakura Japanese Steakhouse,,,restaurant,,3250,32nd Avenue South,Grand Forks,58201
+ND,46.8614288,-96.8597867,LongHorn Steakhouse,LongHorn Steakhouse,Q3259007,restaurant,,,,,
+ND,46.9147119,-104.0054309,Park Cafe,,,cafe,,73,East Main Street,Beach,58621
+ND,46.9146388,-104.0065359,Buzzy Cafe,,,restaurant,,,,,
+ND,46.0003533,-102.6349821,Suzie's Woodfire Grill,,,restaurant,,600,2nd Avenue South,Hettinger,58639
+ND,46.0003915,-102.6373362,Pastime Bar & Lounge,,,bar,,121,South Main Street,Hettinger,58639
+ND,48.9120124,-98.0687285,Frost Fire Park Lodge,,,restaurant,,11950,County Highway 55,Walhalla,58282
+ND,46.8950153,-102.7872336,Maverick's Saloon,,,bar,,,,,
+ND,46.8936295,-102.7877955,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/nd/dickinson/235-osborn-drive,235,Osborn Drive,Dickinson,58601
+ND,46.8506773,-96.8841786,Blarney Stone Pub,,,pub,https://blarneyirishpub.com,1910,9th Street East,West Fargo,58078
+ND,47.9239034,-97.0301702,Urban Stampede,,,cafe,,324,Kittson Avenue,Grand Forks,58201
+ND,47.9225716,-97.0454472,Dog Mahal,,,fast_food,,,,,
+ND,47.9297895,-97.0475991,Darcy’s Cafe,,,cafe,,,,,
+ND,47.8919167,-97.0444296,Happy Joe's Pizza & Ice Cream,,,restaurant,,,,,
+ND,47.9324725,-97.0840065,Burger King,Burger King,Q177054,fast_food,,,,,
+ND,47.9069164,-97.0457392,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/nd/grand-forks/1418-s-washington-st,1418,South Washington Street,Grand Forks,58201
+ND,47.9035176,-97.0673562,Hardee's,Hardee's,Q1585088,fast_food,,,,,
+ND,46.8650988,-96.8451735,The Box Sports Bar,,,bar,,1025,38th Street South,Fargo,58103
+ND,47.9296613,-97.0700882,Northside Cafe,,,cafe,https://thenorthsidegf.com/,2950,10th Avenue North,Grand Forks,58203
+ND,48.035825,-98.3395685,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/lakota/336-4th-ave-se/5116,336,4th Avenue Southeast,Lakota,58344-7001
+ND,48.0409173,-98.3436858,Four Seasons Lounge,,,bar,,,,,
+ND,48.0408089,-98.3436425,Seasons Cafe,,,cafe,,,,,
+ND,47.9071703,-97.0457816,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_827,1416,South Washington,Grand Forks,58201-5437
+ND,46.8407616,-96.8840249,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_63165,840,26th Avenue East,West Fargo,58078
+ND,46.8354471,-96.8841491,Blvd Pub,,,pub,https://blvdpub.com,3147,Bluestem Drive,Fargo,58078
+ND,46.2635684,-96.605265,Domino's,Domino's,Q839466,fast_food,https://pizza.dominos.com/north-dakota/wahpeton/102-4th-street-s,102,4th Street South,Wahpeton,58075
+ND,46.2835004,-96.6266594,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/wahpeton/1626-commerce-st/12347,1626,Commerce Street,Wahpeton,58075-3168
+ND,46.8335317,-100.7740357,China Star,,,restaurant,https://chinstarbismarck.com/,1065,Interstate Avenue,,
+ND,48.201894,-101.2946156,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/35745.html,101,31st Avenue Southwest,Minot,58701
+ND,48.2085803,-101.3128166,McDonald's,McDonald's,Q38076,fast_food,https://www.mcdonalds.com/us/en-us/location/10339.html,1400,24th Avenue Southwest,Minot,58701
+ND,48.2166555,-101.2966745,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/minot/1630-south-broadway.html,1630,South Broadway,Minot,58701
+ND,48.2102921,-101.2993071,Perkins,Perkins,Q7169056,restaurant,,405,20th Avenue Southwest,Minot,58701
+ND,48.1992767,-101.3183736,Sonic,Sonic,Q7561808,fast_food,https://locations.sonicdrivein.com/nd/minot/1601-35th-avenue-sw.html,1601,35th Avenue Southwest,Minot,58701
+ND,47.7668284,-99.9231346,JW's Bar and Grill,,,bar,,,,,
+ND,46.8321545,-96.8633373,The Tavern Grill,,,pub,https://thetaverngrill.com,4504,32nd Avenue Southwest,Fargo,58104
+ND,47.7704464,-99.9343472,Pizza Ranch,Pizza Ranch,Q7199978,restaurant,https://pizzaranch.com/locations/nd/harvey/721-lincoln-avenue,721,Lincoln Avenue,Harvey,58341
+ND,46.8286363,-99.7561644,Lakeside Bar & Grill,,,restaurant,,4013,State Highway 3,Dawson,
+ND,46.8032417,-96.8445444,Starbucks,Starbucks,Q37158,cafe,https://www.starbucks.com/store-locator/store/1023869/52nd-and-i-29-fargo-3771-53rd-ave-s-fargo-nd-581045790-us,3771,53rd Avenue South,Fargo,58104
+ND,46.803308,-96.8451184,Panda Express,Panda Express,Q1358690,fast_food,https://www.pandaexpress.com/locations/nd/fargo/3016,3751,53rd Avenue South,Fargo,58104
+ND,48.1538515,-103.6252171,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/nd/williston/1020-2nd-ave-w,1020,2nd Avenue West,Williston,58801
+ND,48.2086232,-101.3116226,Olive Garden,Olive Garden,Q3045312,restaurant,,,,,
+ND,46.7956274,-100.7826716,Panera Bread,Panera Bread,Q7130852,fast_food,https://locations.panerabread.com/nd/bismarck/1016-s-7th-st.html,1016,South 7th Street,Bismarck,58504
+ND,46.7955234,-100.7874412,Lucky's 13 Pub,,,restaurant,,915,South 3rd Street,Bismarck,58504
+ND,46.7973146,-100.7949816,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/bismarck/800-south-washington.html,800,South Washington Street,Bismarck,58504
+ND,48.1565584,-103.6262756,Taco John's,Taco John's,Q7673962,fast_food,,,,,
+ND,48.1581623,-103.6277889,Rice Bomb,,,restaurant,,,,,
+ND,48.1582449,-103.6269003,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/nd/williston/212-14th-street,212,14th Street,Williston,58801
+ND,48.1629768,-103.6253318,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/williston/1918-2nd-ave-west,1918,2nd Avenue West,Williston,58801
+ND,47.9796309,-102.4897042,Better B Cafe,,,cafe,https://betterbcafe.com/,204,Main Street,New Town,58763
+ND,48.2475798,-101.295211,Spicy Pie,,,restaurant,,,,,
+ND,46.853284,-96.9071426,Subway,Subway,Q244457,fast_food,,,,,
+ND,46.8584756,-96.8516008,Blaze Pizza,Blaze Pizza,Q23016666,restaurant,,,,,
+ND,46.8767579,-96.7869759,JL Beers,,,bar,,518,1st Avenue North,Fargo,
+ND,48.8066506,-100.0620517,Dale's Truck Stop,,,cafe,,,,,
+ND,48.9988631,-99.6577566,Border Bar & Grill,,,bar,,10934,State Highway 30,Saint John,58369
+ND,48.2057592,-101.2951465,Denny's,Denny's,Q1189695,restaurant,https://dennys.com,2701,South Broadway,Minot,58701
+ND,48.2346065,-101.2962713,Papa John's,Papa John's,Q2759586,fast_food,https://locations.papajohns.com/united-states/nd/58701/minot/200-south-broadway,200,South Broadway,Minot,58701
+ND,48.2191025,-101.2965063,7 Brew Coffee,,,cafe,,,,,
+ND,46.8043482,-96.8276025,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/fargo/5131-prosperity-way-s/14780,5131,Prosperity Way South,Fargo,58104-7568
+ND,46.7948329,-100.7471239,Arby's,Arby's,Q630866,fast_food,,,,,
+ND,46.8625534,-96.8848007,JL Beers,,,restaurant,,,,,
+ND,46.8067095,-100.760717,Scotty's,,,fast_food,,,,,
+ND,46.8336905,-100.7717975,Kroll's Diner,,,restaurant,https://sitdownandeat.com,2505,State Street,,
+ND,46.806759,-100.7939415,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://dairyqueen.com/en-us/locations/nd/bismarck/230-w-broadway-ave/5105/,230,West Broadway Avenue,Bismarck,58501-3736
+ND,46.835654,-100.773951,Oahu Hawaiian BBQ & Sushi Bar,,,restaurant,https://oahuhawaiiansushi.com/,2626,State Street,,
+ND,46.8353308,-100.7740101,Paradiso,,,restaurant,https://www.paradiso.com/bismarck,2620,State Street,,
+ND,46.8350057,-100.7739773,Perkins,Perkins,Q7169056,restaurant,https://perkinsrestaurants.com/locations/us/nd/bismarck/1100-interstate-avenue/,1100,East Interstate Avenue,,
+ND,46.835933,-100.7739075,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/nd/bismarck/2630-state-street,2630,State Street,Bismarck,58503
+ND,46.827932,-100.7738595,Pizza Hut,Pizza Hut,Q191615,restaurant,https://locations.pizzahut.com/nd/bismarck/2020-n-12th-st,2020,North 12th Street,Bismarck,58501
+ND,46.844141,-100.773872,Ruby Tuesday,Ruby Tuesday,Q7376400,restaurant,,,,,
+ND,46.8422312,-100.7736678,Taco Bell,Taco Bell,Q752941,fast_food,https://locations.tacobell.com/nd/bismarck/3310-state-street.html,3110,State Street,Bismarck,58503
+ND,46.838539,-100.7719775,Space Aliens,Space Aliens Grill and Bar,Q7572245,restaurant,https://spacealiens.com/make-contact/bismarck-nd/,1304,East Century Avenue,,58503
+ND,46.8402655,-100.771945,Wendy's,Wendy's,Q550258,fast_food,https://locations.wendys.com/united-states/nd/bismarck/3120-n-14th-st,3120,North 14th Street,Bismarck,58503
+ND,46.8407085,-100.771981,Sickies Garage Burgers and Brews,,,restaurant,https://sickiesburgers.com/,3130,North 14th Street,,58503
+ND,46.841333,-100.771873,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/bismarck/3200-north-14th-street-96044,3200,North 14th Street,,
+ND,47.7964809,-103.2951271,Outsiders Bar and Grill,,,bar,,,,,
+ND,48.3553097,-99.9947959,Dairy Queen,,,restaurant,,,,,
+ND,46.1829611,-103.3954266,Silver Dollar Bar & Grill,,,pub,,12,North Main Street,Bowman,58623
+ND,48.1520263,-97.6463059,Iron Horse Saloon,,,bar,,,,,
+ND,48.3445006,-100.4055259,The Moose Bar & Grill,,,bar,,,,,
+ND,48.3449256,-100.4047561,Ranch House Restaurant,,,restaurant,,,,,
+ND,46.8548572,-99.915955,Depot,,,bar,,102,Broadway West Avenue,Steele,58482
+ND,48.676993,-102.0710215,City Limits Bar And Bottle Shop,,,bar,,,,,
+ND,46.9004269,-102.0474437,Miller's Cafe,,,cafe,,,,,
+ND,47.8828587,-100.241523,Anamoose Cafe & Bakery,,,cafe,,,,,
+ND,47.9309817,-97.364134,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/en-us/locations/nd/emerado/201-veitch-st/5110,201,Veitch Street,Emerado,58228
+ND,47.932432,-97.3615101,Domino's,Domino's,Q839466,fast_food,https://www.dominos.com/en/pages/order/#!/locations/results/?type=all&c=58228,400,A Avenue,Emerado,58228
+ND,47.8260435,-98.4402868,Sportsmans Bar & Grill,,,pub,,101,Main Street,Tolna,58380
+ND,46.8347815,-100.7754723,LongHorn Steakhouse,LongHorn Steakhouse,Q3259007,restaurant,https://longhornsteakhouse.com/locations/nd/bismarck/bismarck/5557#restaurant-hours-reload,1070,East Interstate Avenue,,
+ND,46.8400249,-100.7300777,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.2113488,-97.8078643,Dilly's Bar N Grill,,,pub,,101,Main Street North,Stirum,
+ND,46.8320508,-100.8162496,Johnny Carino's,Johnny Carino's,Q5039637,restaurant,https://carinos.com/locations/bismarck/,1601,West Century Avenue,,
+ND,46.83371,-96.8846322,Wurst Bier Hall,,,restaurant,,,,,
+ND,46.8416778,-96.8851841,MacKenzie River,,,restaurant,https://www.mackenzieriverpizza.com/,819,24th Ave E,West Fargo,58078
+ND,46.8381714,-96.88202,McAlister's Deli,McAlister's Deli,Q17020829,restaurant,https://locations.mcalistersdeli.com/nd/fargo/5600-28th-ave-south,5600,28 Avenue South,,
+ND,46.8400493,-96.8819152,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,5616,26th Avenue South,,
+ND,46.8162912,-96.8620873,Sandy's Donuts,,,fast_food,https://www.sandysdonuts.com/,4215,45th Street Southwest,Fargo,58104
+ND,46.8508181,-96.88219,Jojo's Italian,,,restaurant,https://www.jojositalian.com/,915,19th Avenue East,West Fargo,58078
+ND,46.8396599,-100.7298859,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_81458,3102,Yorktown Drive,Bismarck,58503
+ND,48.3541494,-99.9978495,Rancho Grande,,,restaurant,,272,US-2,Rugby,58368
+ND,48.3536522,-99.9902979,Dakota Farms,,,restaurant,https://www.dakotafarmsrestaurants.com/,308,US-2,Rugby,58368
+ND,46.8487529,-100.909618,Arby's,Arby's,Q630866,fast_food,https://www.arbys.com/locations/us/nd/mandan/2640-overlook-lane-nw/store-8447/,2640,Overlook Lane Northwest,Mandan,58554
+ND,46.8505461,-100.9104447,Bennigan's,,,restaurant,,,,,
+ND,46.8435595,-100.9083255,Frieds Family Restaurant,,,restaurant,https://www.friedsfamilyrestaurant.com/,1010,Boundary Road Northwest,,
+ND,46.8433796,-100.907786,Hideaway Bar,,,bar,,,,,
+ND,48.2031562,-101.2969979,Culver's,Culver's,Q1143589,fast_food,https://www.culvers.com/restaurants/minot-nd-broadway,3000,South Broadway,Minot,58701
+ND,46.8071618,-96.8355124,Suite Shots,Suite Shots,,restaurant,,3400,James Way South,Fargo,
+ND,46.8788722,-102.8116888,Daily Perks,,,cafe,https://www.dailyperks.net/,16,Villard Street West,,
+ND,46.8857066,-102.7410452,Dakota Diner,,,restaurant,,,Interstate 94 Business Loop East,Dickinson,58601
+ND,46.9059885,-102.8102759,Market Press Coffee Co.,,,cafe,,1740,Market Drive,Dickinson,58601
+ND,46.8794209,-102.8070053,Jack's To-Go & Catering,,,restaurant,,,,,
+ND,46.8794226,-102.8027466,Good Humanity Coffee,,,cafe,,,,,
+ND,46.8789154,-102.798158,Donut Hole,,,fast_food,,,,,
+ND,46.8994182,-102.7914124,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/dickinson/372-15th-st-w/5108,372,15th Street West,Dickinson,58601-3016
+ND,46.898682,-102.7905886,Burger King,Burger King,Q177054,fast_food,https://www.bk.com/store-locator/store/restaurant_4981,321,15th Street West,Dickinson,58601-3017
+ND,46.8982084,-102.7863692,Taco John's,Taco John's,Q7673962,fast_food,https://tacojohns.com/,180,15th Street West,Dickinson,58601
+ND,48.1000496,-98.8584852,Applebee's,Applebee's Neighborhood Grill & Bar,Q621532,restaurant,https://restaurants.applebees.com/en-us/nd/devils-lake/509-hwy-2-east-77046,,,,
+ND,48.1480844,-103.65396,Buffalo Wild Wings,Buffalo Wild Wings,Q509255,restaurant,,,,,
+ND,46.9230642,-98.0016603,Captains Pub,,,bar,,,,,
+ND,48.100191,-98.8569793,DQ Grill & Chill,DQ Grill & Chill,Q1141226,fast_food,https://www.dairyqueen.com/locations/nd/devils-lake/604-highway-2-e/5639,604,Highway 2,Devils Lake,58301-3928
+ND,48.1072071,-98.8708757,Subway,Subway,Q244457,fast_food,https://restaurants.subway.com/united-states/nd/devils-lake/376-highway-2-west,376,Highway 2 West,Devils Lake,58301
+ND,48.1079642,-98.8693044,KFC,KFC,Q524757,fast_food,https://locations.kfc.com/nd/devils-lake/403-highway-2-w/,403,Highway 2 West,Devils Lake,58301
+ND,47.7922976,-103.2823472,Hardee's,Hardee's,Q1585088,fast_food,https://locations.hardees.com/nd/watford-city/104-9th-ave-se,104,9th Avenue Southeast,Watford City,58854
+ND,47.9241727,-97.0297028,Rhombus Guys,Rhombus Guys,,restaurant,https://rhombusguyspizza.com/,213,Kittson Avenue,Grand Forks,58201
+ND,46.9101763,-98.0352747,City Lights Supper Club,,,restaurant,,,,,
+ND,46.8937982,-102.7943234,Los Cabos,,,restaurant,http://loscabosfamilymexican.com/,583,West 12th Street,Dickinson,58601
+ND,48.1836906,-103.6279139,Lonnie's Roadhouse Café,,,cafe,https://www.facebook.com/Lonnies-Roadhouse-Cafe-145935058775263/,,,,
+ND,47.9326296,-97.0486703,Dairy Queen,Dairy Queen,Q1141226,fast_food,https://www.dairyqueen.com/en-us/locations/nd/grand-forks/1209-n-fifth-st/5114/,1209,North 5th Street,Grand Forks,58203-2446
+ND,46.9058726,-102.7886236,Poppy’s Coffee Shop,,,cafe,,,,,
+ND,46.9178384,-98.0139935,Holy Grounds,,,cafe,,,,,
+ND,48.257991,-101.2970183,Qdoba,Qdoba,Q1363885,fast_food,,2045 N Broadway,,Minot,58703
+ND,48.2481461,-101.2965455,Dairy Queen,Dairy Queen,Q1141226,fast_food,,,,,
+ND,46.8964614,-96.7817607,El Zagal's Arabian Room,,,bar,,1429,3rd Street North,Fargo,58102
+ND,47.6192416,-101.2669813,Totten Trail,,,restaurant,https://tottentrail.com/,,,,
+ND,48.3722096,-101.2980674,Pink's Bar & Grill,,,restaurant,,501,1st Street Northwest,Ruthville,
+ND,47.8053003,-103.4336703,Tacos La Mexicana,,,restaurant,,,,,
+ND,46.8330075,-96.9112217,Smoke & Iron,,,restaurant,https://www.smokeandironnd.com/,611,32nd Avenue West,West Fargo,58078
+ND,46.7478037,-96.8094471,Wild Rice Bar & Grill,,,bar,,,,,
+ND,46.8787657,-96.7881101,Marge's Diner,,,restaurant,,220,Broadway,Fargo,
+ND,46.9051527,-96.7966283,Caribou Coffee,Caribou Coffee,Q5039494,cafe,,,,,
+ND,46.30297,-98.9491816,Prairie Farmer Coffee,,,cafe,,7,Main Avenue,Kulm,58456
+ND,46.8512504,-100.7943603,Old 10,,,restaurant,,4100,North Washington Street,,
+ND,46.8781915,-97.2115636,Dairy Queen,Dairy Queen,Q1141226,fast_food,https://www.dairyqueen.com/en-us/locations/nd/casselton/793-19th-st-s/71074/,793,19th St S,Casselton,58012
+ND,46.8259155,-100.7720383,Ichiban Ramn Japanese & Asian Bistro,,,restaurant,https://ichibannd.com/,1825,North 13th Street,Bismarck,58501
+ND,46.825804,-100.7720386,Baby Bull,,,restaurant,,1823,North 13th Street,Bismarck,58501
+ND,46.1068688,-97.7815658,Cogswell Countryside Grill & Bar,,,bar,,255,4th Avenue,Cogswell,58017
+ND,46.1031575,-97.6400221,Concessions,,,fast_food,,,,,
