@@ -68,7 +68,7 @@ massachusetts michigan minnesota mississippi missouri montana nebraska nevada ha
 mexico york carolina dakota ohio oklahoma oregon pennsylvania rhode island tennessee texas utah
 vermont virginia washington west wisconsin wyoming columbia puerto rico
 north south new rhode district of'''.split())
-AGENCY = re.compile(r'(\.gov|service of process|attorney general|department of|commissioner'
+AGENCY = re.compile(r'(\.gov\b|service of process|attorney general|department of|commissioner'
                     r'|securities|consumer protection|secretary of state|bond\.?claims'
                     r'|surety|thehartford|registered agent)', re.I)
 

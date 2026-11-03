@@ -122,11 +122,11 @@ def country_of(row):
 
 
 UK_POSTCODE = re.compile(
-    r'[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}')
-UK_WORDS = re.compile(r'united kingdom|england|\+44|0121\s?\d|'
-                      r'west midlands|VAT (no|number|reg)', re.I)
-US_WORDS = re.compile(r'(AL|MI|NY|CA|TX|FL|GA|IL)\s+\d{5}|'
-                      r'USA|United States', re.I)
+    r'\b[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b')
+UK_WORDS = re.compile(r'united kingdom|\bengland\b|\+44|0121\s?\d|'
+                      r'west midlands|\bVAT (no|number|reg)', re.I)
+US_WORDS = re.compile(r'\b(AL|MI|NY|CA|TX|FL|GA|IL)\s+\d{5}\b|'
+                      r'\bUSA\b|United States', re.I)
 
 
 def resolve_by_site(row, timeout=8):

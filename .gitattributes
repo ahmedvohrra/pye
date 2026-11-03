@@ -1,0 +1,20 @@
+# Normalise line endings once, now, before anyone else clones. Doing this
+# after the team has clones in flight turns every file into a conflict.
+* text=auto eol=lf
+
+# Spreadsheets and images are binary. Without this git tries to diff them,
+# which is slow and produces nothing readable.
+*.xlsx binary
+*.xls  binary
+*.png  binary
+*.jpg  binary
+*.pdf  binary
+*.zip  binary
+
+# The master is the file the whole system turns on. Marking it as text means
+# a rebuild shows a real line-by-line diff, which is the undo this repo
+# exists to provide.
+*.csv  text
+*.json text
+*.md   text
+*.py   text

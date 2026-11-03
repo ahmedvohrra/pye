@@ -12,13 +12,13 @@ Item 20 is not one table. Franchisors file several, and they are not equal:
 
 Usage:  python fdd_extract.py <brand query> [-o out.csv]
 """
-import argparse, csv, os, re, sys, tempfile, json
+import argparse, collections, csv, os, re, sys, tempfile, json
 import fitz
 import cards_lib
 
 EMAIL = re.compile(r'[A-Za-z0-9._%+-]{2,40}@[A-Za-z0-9.\n\r-]{2,45}?\.'
                    r'(?:com|net|org|edu|gov|us|co|io|biz|info|me|ca|live|aol)(?![A-Za-z0-9-])', re.I)
-PHONE = re.compile(r'(?<![\d-])(?:\(\d{3}\)\s?\d{3}[-.\s]?\d{4}|\d{3}[-.]\d{3}[-.]\d{4}|1[\s-]\d{3}[\s-]\d{3}[\s-]?\d{4})(?![\d-])')
+PHONE = re.compile(r'(?<![\d-])(?:\(\d{3}\)\s?\d{3}[-.\s]?\d{4}|\b\d{3}[-.]\d{3}[-.]\d{4}\b|\b1[\s-]\d{3}[\s-]\d{3}[\s-]?\d{4}\b)(?![\d-])')
 STATES = set('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE '
              'NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC PR'.split())
 
@@ -90,6 +90,45 @@ def extract(pdf_path):
     doc.close()
     return rows
 
+
+FREEMAIL = {'gmail.com', 'yahoo.com', 'hotmail.com', 'aol.com',
+            'msn.com', 'outlook.com', 'comcast.net', 'icloud.com',
+            'me.com', 'live.com', 'sbcglobal.net', 'verizon.net',
+            'bellsouth.net', 'att.net'}
+
+
+def franchisor_domains(rows, brand):
+    """Domains in the email set that are the franchisor, not a franchisee.
+
+    Item 20's signed-not-open table names a franchise development rep beside
+    each signing, on the franchisor's own domain. Great Harvest's 2026 filing
+    has 10 emails in that table and 6 are @greatharvest.com, so counting them
+    as franchisee leads would have us cold emailing the franchisor's staff.
+    The 7 Brew operating table did the same with drew.ritger@7brew.com.
+
+    Two tests, because neither alone is enough. A domain whose root echoes the
+    brand name is the franchisor's whatever its share, and a domain holding
+    most of a filing's emails is the franchisor's even when the name and the
+    domain look nothing alike. Freemail is never treated as a franchisor.
+    """
+    letters = re.sub(r'[^a-z]', '', (brand or '').lower())
+    mails = [r['email'].lower() for r in rows if r.get('email')]
+    if not mails:
+        return set()
+    counts = collections.Counter(m.split('@')[-1] for m in mails)
+    out = set()
+    for dom, n in counts.items():
+        if dom in FREEMAIL:
+            continue
+        root = re.sub(r'[^a-z]', '', dom.rsplit('.', 1)[0])
+        if len(root) >= 5 and letters and (root in letters
+                                           or letters[:10] in root):
+            out.add(dom)
+        elif n >= 3 and n >= 0.4 * len(mails):
+            out.add(dom)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('brand')
@@ -119,18 +158,25 @@ def main():
 
     out = a.out or re.sub(r'[^A-Za-z0-9]+', '_', a.brand).strip('_').lower() + '_item20.csv'
     with open(out, 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=['kind', 'page', 'state', 'email', 'phone', 'line'])
+        w = csv.DictWriter(f, fieldnames=['kind', 'page', 'state', 'email', 'phone',
+                                    'likely_franchisor', 'line'])
         w.writeheader()
         w.writerows(rows)
 
-    import collections
     by = collections.Counter(r['kind'] for r in rows)
     mails = collections.Counter(r['kind'] for r in rows if r['email'])
     print(f'\n{len(rows)} rows -> {out}')
     for k in by:
         print(f'   {k:16s} rows={by[k]:5d}  with email={mails[k]:4d}')
-    uniq = {r['email'] for r in rows if r['email']}
-    print(f'\n   unique franchisee emails: {len(uniq)}')
+    corp = franchisor_domains(rows, rec.get('brand') or a.brand)
+    for r in rows:
+        dom = (r.get('email') or '').lower().split('@')[-1]
+        r['likely_franchisor'] = 'yes' if r.get('email') and dom in corp else ''
+    uniq = {r['email'].lower() for r in rows if r['email']}
+    theirs = {e for e in uniq if e.split('@')[-1] in corp}
+    print(f'\n   emails found             : {len(uniq)}')
+    print(f'   on the franchisor domain : {len(theirs)}  {sorted(corp)}')
+    print(f'   franchisee emails        : {len(uniq - theirs)}')
 
 if __name__ == '__main__':
     main()
