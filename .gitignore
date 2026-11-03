@@ -10,6 +10,12 @@ build/apify/
 # Logs and interpreter leftovers.
 *.log
 *.err
+
+# But not this one. Despite the extension it is not program output, it is the
+# record of which addresses were actually emailed and when. There is no way to
+# regenerate it, and it is the evidence trail CASL and the Spam Act ask for.
+# Anything else that records what we sent belongs here too, not in *.log.
+!build/followups-sent.log
 __pycache__/
 *.pyc
 ~$*
