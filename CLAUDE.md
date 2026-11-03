@@ -56,7 +56,12 @@ After every rebuild, before prune:
 ```bash
 python pipeline/release_second.py --go
 python pipeline/release_from_list.py build/second-contacts-ready.csv --go
+python pipeline/write_status.py master_with_copy.csv -o docs/STATUS.md
 ```
+
+The last line is not optional. The release scripts change who is send-ready
+without regenerating STATUS.md, which claims of itself to never be stale. On
+2026-11-03 it reported 1,271 against a real 1,349.
 
 **Do not re-run `second_contacts.py` to rebuild that list first.** It decides
 who may be released by asking Instantly whether every peer at the business has
