@@ -40,9 +40,12 @@ to live in this file were wrong within a day, twice.
 
 Launch is gated by mailbox warmup (2-3 weeks), not by the list.
 
-The open question that outranks everything else: **Jègil's criteria ask for
-operators running 3-15 locations, and almost every row we can measure is a
-single site.** See `docs/drafts/MESSAGE-jegil-icp-measured.md`.
+That used to say the biggest open question was Jègil asking for 3-15 location
+operators while almost every row we could measure was a single site. **It is
+resolved.** 61% of the send-ready list now passes the ICP rule on unit count
+alone. The history is in `docs/drafts/MESSAGE-jegil-icp-measured.md`.
+
+The open items that actually matter now live in [docs/TODO.md](docs/TODO.md).
 
 ---
 
