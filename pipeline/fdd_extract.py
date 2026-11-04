@@ -26,9 +26,15 @@ STATES = set('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI 
 TABLE_KINDS = [
     ('signed_not_open', re.compile(r'(signed .{0,60}agreements? but (?:have |has )?not|not yet (?:open|operating)|franchise agreements? but not)', re.I)),
     ('developers',      re.compile(r'list of .{0,30}developers', re.I)),
-    ('transfers',       re.compile(r'transfers?\b', re.I)),
-    ('ceased',          re.compile(r'ceased to (?:do business|operate)|former .{0,25}franchisees', re.I)),
-    ('operating',       re.compile(r'list of .{0,30}(?:restaurant |unit |outlet )?franchisees', re.I)),
+    # a table title, not the word: contracts say "transfer" on every page, and
+    # a bare transfers?\b filed insurers, lawyers and CPAs under transfers
+    ('transfers',       re.compile(r'list of .{0,40}transfer|(?:outlets?|franchises?|units?|restaurants?) '
+                                   r'(?:that |which )?(?:were |have been |was )?transferred', re.I)),
+    # "current and former franchisees" is the outlet list, not the leavers
+    ('ceased',          re.compile(r'ceased to (?:do business|operate)|(?<!current and )former .{0,25}franchisees', re.I)),
+    # Kahala (Cold Stone, Planet Smoothie) titles it "List of Franchise Owners"
+    ('operating',       re.compile(r'list of .{0,30}(?:restaurant |unit |outlet )?franchisees|'
+                                   r'list of franchise owners|franchise list as of', re.I)),
 ]
 
 def classify(text):
@@ -40,6 +46,16 @@ def classify(text):
         if rx.search(flat):
             return kind
     return None
+
+
+PROSE = re.compile(r'\bshall\b', re.I)
+
+
+def is_prose(text):
+    """A contract page, not a table. The table kind used to carry forward into
+    the agreements filed after Item 20, so their notice and billing addresses
+    came out as franchisees."""
+    return len(PROSE.findall(text)) >= 2
 
 
 def norm_email(e):
@@ -78,11 +94,15 @@ def extract(pdf_path):
     rows = []
     for i in range(start, doc.page_count):
         t = doc[i].get_text()
-        if len(t) < 150:
-            continue
+        # classify before the length check: an exhibit title often sits alone
+        # on a short cover page (Blaze's "LIST OF CURRENT AND FORMER FRANCHISEES")
         k = classify(t)
         if k:
             kind = k
+        elif is_prose(t):
+            kind = None
+        if len(t) < 150:
+            continue
         if kind is None:
             continue
         if not (len(PHONE.findall(t)) >= 3 or '@' in t):
@@ -162,6 +182,10 @@ def main():
     for r in rows:
         dom = (r.get('email') or '').lower().split('@')[-1]
         r['likely_franchisor'] = 'yes' if r.get('email') and dom in corp else ''
+        # The franchisor filed this address in a state disclosure, not the
+        # franchisee publishing it, so there is no notice to look for.
+        r.update(provenance.stamp(rec['url'], 'fdd_item20:' + r['kind'], 'n/a')
+                 if r.get('email') else provenance.blank())
 
     out = a.out or re.sub(r'[^A-Za-z0-9]+', '_', a.brand).strip('_').lower() + '_item20.csv'
     with open(out, 'w', newline='', encoding='utf-8') as f:
@@ -183,8 +207,4 @@ def main():
     print(f'   franchisee emails        : {len(uniq - theirs)}')
 
 if __name__ == '__main__':
-        # The franchisor filed this address in a state disclosure, not the
-        # franchisee publishing it, so there is no notice to look for.
-        r.update(provenance.stamp(rec['url'], 'fdd_item20:' + r['kind'], 'n/a')
-                 if r.get('email') else provenance.blank())
     main()
