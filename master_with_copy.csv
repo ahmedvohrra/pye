@@ -48152,7 +48152,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-midlothian@latitudeseafoodco.com,person,,,,Latitude Seafood Company,,Richmond,VA,,,https://latitudeseafoodco.com,latitudeseafoodco.com,(804) 379-8100,their site (tel),(804) 379-8100 | (804) 729-8441 | (443) 402-1926 | (804) 322-7038,,,,,,,,,osm_discovery,multi-location,4,Toast,high,"on=""false"" data-link-url=""https://order.toasttab.com/online/locations/bb",,,,,,,,,ok,4,"osm (discovery): Bel Air, MD 21015 | ?, VA 23113 | ?, VA  | Richmond, VA 23235",,POS detected: Toast,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+midlothian@latitudeseafoodco.com,person,,,,Latitude Seafood Company,,Richmond,VA,,,https://latitudeseafoodco.com,latitudeseafoodco.com,(804) 379-8100,their site (tel),(804) 379-8100 | (804) 729-8441 | (443) 402-1926 | (804) 322-7038,,,,,,,,,osm_discovery,multi-location,4,Toast,high,"on=""false"" data-link-url=""https://order.toasttab.com/online/locations/bb",,,,,,,,,ok,4,"osm (discovery): Bel Air, MD 21015 | ?, VA 23113 | ?, VA  | Richmond, VA 23235",,POS detected: Toast,E - we can see their POS,yes,,,,,,US (site shows 'VA 23113'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Latitude Seafood Company.
 
@@ -48917,7 +48917,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-team@mikeandpattys.com,role,,,,Mike & Patty's,,Boston,MA,,,https://mikeandpattys.com,mikeandpattys.com,,,,,,,,,,,,osm_discovery,multi-location,4,Toast,high,"lse,""link"":{""external"":""https:\/\/order.toasttab.com\/online\/mike-and-p",,,,,,,,,catch_all,4,"osm (discovery): Boston, MA 02116 | Boston, MA 02110 | Jamaica Plain, MA 02130 | Somerville, MA 02143",,POS detected: Toast,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+team@mikeandpattys.com,role,,,,Mike & Patty's,,Boston,MA,,,https://mikeandpattys.com,mikeandpattys.com,,,,,,,,,,,,osm_discovery,multi-location,4,Toast,high,"lse,""link"":{""external"":""https:\/\/order.toasttab.com\/online\/mike-and-p",,,,,,,,,catch_all,4,"osm (discovery): Boston, MA 02116 | Boston, MA 02110 | Jamaica Plain, MA 02130 | Somerville, MA 02143",,POS detected: Toast,E - we can see their POS,yes,,,,,,? (site gave no country evidence),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Mike & Patty's.
 
@@ -49277,7 +49277,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-info@newcitymicrocreamery.com,role,,,,New City Microcreamery,,Cambridge,MA,,,https://newcitymicrocreamery.com,newcitymicrocreamery.com,,,,,,,,,,,,osm_discovery,multi-location,4,Toast,high,"<a href=""https://order.toasttab.com/online/new-city-mic",,,,,,,,,catch_all,4,"osm (discovery): Cambridge, MA 02139 | Hudson, MA  | Arlington, MA 02474 | Sudbury, MA ",,POS detected: Toast,E - we can see their POS,no,"held pending reputation: catch-all, to be sent later in source-split batches",,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+info@newcitymicrocreamery.com,role,,,,New City Microcreamery,,Cambridge,MA,,,https://newcitymicrocreamery.com,newcitymicrocreamery.com,,,,,,,,,,,,osm_discovery,multi-location,4,Toast,high,"<a href=""https://order.toasttab.com/online/new-city-mic",,,,,,,,,catch_all,4,"osm (discovery): Cambridge, MA 02139 | Hudson, MA  | Arlington, MA 02474 | Sudbury, MA ",,POS detected: Toast,E - we can see their POS,no,"held pending reputation: catch-all, to be sent later in source-split batches",,,,,? (site gave no country evidence),no-name,your Toast setup,"Hi there,
 
 You're running Toast at New City Microcreamery.
 
@@ -49862,7 +49862,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-hi@pixlcatcoffee.com,role,,,founder,Pixlcat Coffee & Butter Mochi,,Boston,MA,,,https://pixlcatcoffee.com,pixlcatcoffee.com,,,,their site (jsonld),schema.org founder: Dennis Lee,"Dennis Lee (kept on the row; hi is a shared inbox, so this row takes the no-name copy)",,,,,,osm_discovery,multi-location,3,Toast,high,"aily at 7:00 AM. <a href=""https://order.toasttab.com/online/pixlcat-coff",,,,,,,,,catch_all,3,"osm (discovery): Boston, MA 02129-1316 | Waltham, MA 02452 | Boston, MA 02118",,POS detected: Toast,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+hi@pixlcatcoffee.com,role,,,founder,Pixlcat Coffee & Butter Mochi,,Boston,MA,,,https://pixlcatcoffee.com,pixlcatcoffee.com,,,,their site (jsonld),schema.org founder: Dennis Lee,"Dennis Lee (kept on the row; hi is a shared inbox, so this row takes the no-name copy)",,,,,,osm_discovery,multi-location,3,Toast,high,"aily at 7:00 AM. <a href=""https://order.toasttab.com/online/pixlcat-coff",,,,,,,,,catch_all,3,"osm (discovery): Boston, MA 02129-1316 | Waltham, MA 02452 | Boston, MA 02118",,POS detected: Toast,E - we can see their POS,yes,,,,,,? (site gave no country evidence),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Pixlcat Coffee & Butter Mochi.
 
@@ -52022,7 +52022,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-catering@thesmokeshopbbq.com,role,,,general manager,The Smoke Shop BBQ,,Boston,MA,,,https://thesmokeshopbbq.com,thesmokeshopbbq.com,(617) 623-7427,their site (text),(617) 623-7427 | (617) 547-7427 | (617) 261-7427 | (978) 685-7427 | (978) 256-7427 | (781) 938-7427,their site (titled),"De Araujo Director of bbq operations Read Bio Rich Fennessy General Manager, Seaport Read Bio Joe Depina General Manager, Assembly Row Read Bio Marle","Seaport Read (kept on the row; catering is a shared inbox, so this row takes the no-name copy)",,,,,,osm_discovery,multi-location,3,Toast,high,"2""><a target=""_blank"" href=""https://www.toasttab.com/invoice/lead?rx=326",,,,,,,,,ok,3,"osm (discovery): Boston, MA 02210 | Cambridge, MA 02138 | Somerville, MA 02145",,POS detected: Toast,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+catering@thesmokeshopbbq.com,role,,,general manager,The Smoke Shop BBQ,,Boston,MA,,,https://thesmokeshopbbq.com,thesmokeshopbbq.com,(617) 623-7427,their site (text),(617) 623-7427 | (617) 547-7427 | (617) 261-7427 | (978) 685-7427 | (978) 256-7427 | (781) 938-7427,their site (titled),"De Araujo Director of bbq operations Read Bio Rich Fennessy General Manager, Seaport Read Bio Joe Depina General Manager, Assembly Row Read Bio Marle","Seaport Read (kept on the row; catering is a shared inbox, so this row takes the no-name copy)",,,,,,osm_discovery,multi-location,3,Toast,high,"2""><a target=""_blank"" href=""https://www.toasttab.com/invoice/lead?rx=326",,,,,,,,,ok,3,"osm (discovery): Boston, MA 02210 | Cambridge, MA 02138 | Somerville, MA 02145",,POS detected: Toast,E - we can see their POS,yes,,,,,,US (site shows 'MA 02145'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at The Smoke Shop BBQ.
 
@@ -52157,7 +52157,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 5 locations
-andre@thinkingcup.com,person,,,,Thinking Cup,,Boston,MA,,,https://thinkingcup.com,thinkingcup.com,(617) 482-5555,their site (text),(617) 482-5555 | (857) 233-5277 | (617) 247-3333,,,,,,,,,osm_discovery,multi-location,3,Square,high,"<a class=""buttonxmas"" href=""https://app.squareup.com/gift/TKCS8JECP98Y2/",,,,,,,,,ok,3,"osm (discovery): Boston, MA 02111 | Boston, MA 02116 | Boston, MA 02113",,POS detected: Square,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Square setup,"Hi there,
+andre@thinkingcup.com,person,,,,Thinking Cup,,Boston,MA,,,https://thinkingcup.com,thinkingcup.com,(617) 482-5555,their site (text),(617) 482-5555 | (857) 233-5277 | (617) 247-3333,,,,,,,,,osm_discovery,multi-location,3,Square,high,"<a class=""buttonxmas"" href=""https://app.squareup.com/gift/TKCS8JECP98Y2/",,,,,,,,,ok,3,"osm (discovery): Boston, MA 02111 | Boston, MA 02116 | Boston, MA 02113",,POS detected: Square,E - we can see their POS,yes,,,,,,US (site shows 'USA'),no-name,your Square setup,"Hi there,
 
 You're running Square at Thinking Cup.
 
@@ -59357,7 +59357,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Toast at 1 location(s); needs 3+ or Shift4/SpotOn
-bistro218@gmail.com,person,,,,Bistro Two Eighteen,,Birmingham,,Birmingham,,http://www.bistro218.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"a class=""home-button"" href=""https://www.toasttab.com/bistro-218-218-n-20",,,,,,,,live,,1,,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+bistro218@gmail.com,person,,,,Bistro Two Eighteen,,Birmingham,,Birmingham,,http://www.bistro218.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"a class=""home-button"" href=""https://www.toasttab.com/bistro-218-218-n-20",,,,,,,,live,,1,,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,US (site shows 'AL 35203'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Bistro Two Eighteen.
 
@@ -64622,7 +64622,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Toast at 2 location(s); needs 3+ or Shift4/SpotOn
-streetteam@capitalalehouse.com,person,,,,Capital Ale House - Richmond,Capital Ale House - Richmond,Richmond,VA,,,https://capitalalehouse.com,capitalalehouse.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"1""><a target=""_blank"" href=""https://www.toasttab.com/capital-ale-house-d",,,,,,,,,ok,1,,under 3,POS detected: Toast,E - we can see their POS,no,outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+streetteam@capitalalehouse.com,person,,,,Capital Ale House - Richmond,Capital Ale House - Richmond,Richmond,VA,,,https://capitalalehouse.com,capitalalehouse.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"1""><a target=""_blank"" href=""https://www.toasttab.com/capital-ale-house-d",,,,,,,,,ok,1,,under 3,POS detected: Toast,E - we can see their POS,no,outside ICP,,,,,US (site shows 'USA'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Capital Ale House.
 
@@ -67052,7 +67052,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Toast at 1 location(s); needs 3+ or Shift4/SpotOn
-coffee@gocommonwealth.com,person,,,,Commonwealth Cafe,,Birmingham,,Birmingham,,https://www.gocommonwealth.com/,gocommonwealth.com,,,,,,,already in HubSpot,,,,,our_scrape,independent,1,SpotOn,high,"=""/menu"">Menu</a><a href=""https://order.spoton.com/so-commonwealth-caf",,,,,,,,live,catch_all,1,,under 3,POS detected: SpotOn,E - we can see their POS,no,already in HubSpot,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your SpotOn setup,"Hi there,
+coffee@gocommonwealth.com,person,,,,Commonwealth Cafe,,Birmingham,,Birmingham,,https://www.gocommonwealth.com/,gocommonwealth.com,,,,,,,already in HubSpot,,,,,our_scrape,independent,1,SpotOn,high,"=""/menu"">Menu</a><a href=""https://order.spoton.com/so-commonwealth-caf",,,,,,,,live,catch_all,1,,under 3,POS detected: SpotOn,E - we can see their POS,no,already in HubSpot,,,,,? (site gave no country evidence),no-name,your SpotOn setup,"Hi there,
 
 You're running SpotOn at Commonwealth Cafe.
 
@@ -70608,7 +70608,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Toast at 1 location(s); needs 3+ or Shift4/SpotOn
-info@epicebirmingham.com,role,,,,EPICE,,Birmingham,,Birmingham,,https://www.epicebirmingham.com/,epicebirmingham.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"external""> <a href=""https://order.toasttab.com/online/epice-birmin",,,,,,,,,,1,,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+info@epicebirmingham.com,role,,,,EPICE,,Birmingham,,Birmingham,,https://www.epicebirmingham.com/,epicebirmingham.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"external""> <a href=""https://order.toasttab.com/online/epice-birmin",,,,,,,,,,1,,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,US (site shows 'AL 35233'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Epice.
 
@@ -72003,7 +72003,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Square at 1 location(s); needs 3+ or Shift4/SpotOn
-sales@falafelcafe.net,role,,,,Falafel Cafe,,Birmingham,,Birmingham,,http://falafelcafe.net/,falafelcafe.net,,,,,,,,,,,,our_scrape,independent,1,Square,high,"fe.com"",""subdomain"":""732515987818558359.square.site"",""site_id"":29451820",,,,,,,,,,1,,under 3,POS detected: Square,E - we can see their POS,no,not verified; outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Square setup,"Hi there,
+sales@falafelcafe.net,role,,,,Falafel Cafe,,Birmingham,,Birmingham,,http://falafelcafe.net/,falafelcafe.net,,,,,,,,,,,,our_scrape,independent,1,Square,high,"fe.com"",""subdomain"":""732515987818558359.square.site"",""site_id"":29451820",,,,,,,,,,1,,under 3,POS detected: Square,E - we can see their POS,no,not verified; outside ICP,,,,,? (site gave no country evidence),no-name,your Square setup,"Hi there,
 
 You're running Square at Falafel Cafe.
 
@@ -76098,7 +76098,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Toast at 2 location(s); needs 3+ or Shift4/SpotOn
-hey@groundsbhm.com,person,,,,Grounds,,Birmingham,,Birmingham,,https://groundsbhm.com/,groundsbhm.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"lass=""""> <a href=""https://www.toasttab.com/2214-birmingham-bas",,,,,,,,,,1,,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+hey@groundsbhm.com,person,,,,Grounds,,Birmingham,,Birmingham,,https://groundsbhm.com/,groundsbhm.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"lass=""""> <a href=""https://www.toasttab.com/2214-birmingham-bas",,,,,,,,,,1,,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,? (site shows both: 'United States' and 'United Kingdom'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Grounds.
 
@@ -89283,7 +89283,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: single location on SpotOn
-marketing@michaelssteakandseafood.com,person,,,,Michael's Restaurant,Michael's Restaurant,Birmingham,AL,,,https://michaelssteakandseafood.com,michaelssteakandseafood.com,,,,,,,,,,,,our_scrape,independent,1,SpotOn,high,https://order.spoton.com/so-michaels-restaurant-17184/birmingham-al/6590711015e146003f26eebe,,,,,,,,,ok,1,,under 3,POS detected: SpotOn,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your SpotOn setup,"Hi there,
+marketing@michaelssteakandseafood.com,person,,,,Michael's Restaurant,Michael's Restaurant,Birmingham,AL,,,https://michaelssteakandseafood.com,michaelssteakandseafood.com,,,,,,,,,,,,our_scrape,independent,1,SpotOn,high,https://order.spoton.com/so-michaels-restaurant-17184/birmingham-al/6590711015e146003f26eebe,,,,,,,,,ok,1,,under 3,POS detected: SpotOn,E - we can see their POS,yes,,,,,,US (site shows 'AL 35233'),no-name,your SpotOn setup,"Hi there,
 
 You're running SpotOn at Michael's Restaurant.
 
@@ -93289,7 +93289,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Square at 1 location(s); needs 3+ or Shift4/SpotOn
-events@oceanbirmingham.com,role,,,,Ocean,,Birmingham,,Birmingham,,http://www.oceanbirmingham.com/,oceanbirmingham.com,,,,,,,,,,,,our_scrape,independent,1,Square,high,"r, </strong><a href=\""https://ocean-5pt.square.site/\"" target=\""_blank\",,,,,,,,,,1,,under 3,POS detected: Square,E - we can see their POS,no,not verified; outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Square setup,"Hi there,
+events@oceanbirmingham.com,role,,,,Ocean,,Birmingham,,Birmingham,,http://www.oceanbirmingham.com/,oceanbirmingham.com,,,,,,,,,,,,our_scrape,independent,1,Square,high,"r, </strong><a href=\""https://ocean-5pt.square.site/\"" target=\""_blank\",,,,,,,,,,1,,under 3,POS detected: Square,E - we can see their POS,no,not verified; outside ICP,,,,,US (site shows 'AL 35205'),no-name,your Square setup,"Hi there,
 
 You're running Square at Ocean.
 
@@ -95854,7 +95854,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: single location on SpotOn
-info@paramountbirmingham.com,role,,,,Paramount,,Birmingham,,Birmingham,,https://paramountbirmingham.com/,paramountbirmingham.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,&quot;href&quot;: &quot;https://order.toasttab.com/online/locations/3e,,,,,,,,,,2,195 oxmoor AL 35209 | 200 20th AL 35203,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+info@paramountbirmingham.com,role,,,,Paramount,,Birmingham,,Birmingham,,https://paramountbirmingham.com/,paramountbirmingham.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,&quot;href&quot;: &quot;https://order.toasttab.com/online/locations/3e,,,,,,,,,,2,195 oxmoor AL 35209 | 200 20th AL 35203,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,US (site shows 'AL 35203'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Paramount.
 
@@ -100129,7 +100129,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: single location on SpotOn
-rickspizzas@gmail.com,person,,,,Rick's Pizza,Rick's Pizza,Richmond,VA,,,https://ricksreno.com,gmail.com,,,,,,,,,,,,our_scrape,independent,1,SpotOn,high,https://order.spoton.com/so-ricks-pizza-6539/richmond-va/619539689adef3da471ca754,,,,,,,,live,ok,1,,under 3,POS detected: SpotOn,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your SpotOn setup,"Hi there,
+rickspizzas@gmail.com,person,,,,Rick's Pizza,Rick's Pizza,Richmond,VA,,,https://ricksreno.com,gmail.com,,,,,,,,,,,,our_scrape,independent,1,SpotOn,high,https://order.spoton.com/so-ricks-pizza-6539/richmond-va/619539689adef3da471ca754,,,,,,,,live,ok,1,,under 3,POS detected: SpotOn,E - we can see their POS,yes,,,,,,US (site shows 'NV 89503'),no-name,your SpotOn setup,"Hi there,
 
 You're running SpotOn at Rick's Pizza.
 
@@ -103324,7 +103324,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: single location on SpotOn
-sawsstreetkitchen@gmail.com,person,,,,Saw's BBQ,,Birmingham,,Birmingham,,https://www.sawsbbq.com/locations/saws-bbq-southside/,gmail.com,(205) 224-4408,their site (tel),(205) 224-4408 | (205) 532-0021,,,,,,,,,our_scrape,independent,1,Toast,high,"a> <a href=""https://www.toasttab.com/saws-street-kitchen",,,,,,,,live,ok,3,"osm (domain+name): Birmingham, AL 35205 | ?, AL  | Birmingham, AL 35213",3-15 locations,POS detected: Toast,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+sawsstreetkitchen@gmail.com,person,,,,Saw's BBQ,,Birmingham,,Birmingham,,https://www.sawsbbq.com/locations/saws-bbq-southside/,gmail.com,(205) 224-4408,their site (tel),(205) 224-4408 | (205) 532-0021,,,,,,,,,our_scrape,independent,1,Toast,high,"a> <a href=""https://www.toasttab.com/saws-street-kitchen",,,,,,,,live,ok,3,"osm (domain+name): Birmingham, AL 35205 | ?, AL  | Birmingham, AL 35213",3-15 locations,POS detected: Toast,E - we can see their POS,yes,,,,,,US (site shows 'AL 35209'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Saw's BBQ.
 
@@ -109761,7 +109761,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Toast at 1 location(s); needs 3+ or Shift4/SpotOn
-ray@bansheeboston.com,person,,,,The Banshee,The Banshee,Boston,MA,,,https://www.bansheeboston.com,bansheeboston.com,,,,,,,,,,,,our_scrape,independent,1,SpotOn,high,https://order.spoton.com/so-the-banshee-22834/boston-ma/67c5da0a7448021b71d2ad4d,,,,,,,,,ok,1,,under 3,POS detected: SpotOn,E - we can see their POS,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your SpotOn setup,"Hi there,
+ray@bansheeboston.com,person,,,,The Banshee,The Banshee,Boston,MA,,,https://www.bansheeboston.com,bansheeboston.com,,,,,,,,,,,,our_scrape,independent,1,SpotOn,high,https://order.spoton.com/so-the-banshee-22834/boston-ma/67c5da0a7448021b71d2ad4d,,,,,,,,,ok,1,,under 3,POS detected: SpotOn,E - we can see their POS,yes,,,,,,US (site shows 'MA 02125'),no-name,your SpotOn setup,"Hi there,
 
 You're running SpotOn at The Banshee.
 
@@ -114396,7 +114396,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Toast at 1 location(s); needs 3+ or Shift4/SpotOn
-neilpatel@urbancookhouse.com,person,,,,Urban Cookhouse,,Birmingham,,,,https://www.urbancookhouse.com/,urbancookhouse.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"pb_bg_layout_light"" href=""https://order.toasttab.com/online/urban-cookho",,,,,,,,,,2,"osm (domain): ?, AL  | Huntsville, AL 35802",under 3,POS detected: Toast,E - we can see their POS,no,not verified; one contact per business; outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+neilpatel@urbancookhouse.com,person,,,,Urban Cookhouse,,Birmingham,,,,https://www.urbancookhouse.com/,urbancookhouse.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,"pb_bg_layout_light"" href=""https://order.toasttab.com/online/urban-cookho",,,,,,,,,,2,"osm (domain): ?, AL  | Huntsville, AL 35802",under 3,POS detected: Toast,E - we can see their POS,no,not verified; one contact per business; outside ICP,,,,,? (site gave no country evidence),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Urban Cookhouse.
 
@@ -116061,7 +116061,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Square at 1 location(s); needs 3+ or Shift4/SpotOn
-hi@waylandsyard.com,role,,,,Wayland's Yard,,Birmingham,,Birmingham,,https://www.waylandsyard.com/birmingham/,waylandsyard.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,{ &quot;href&quot;: &quot;https://order.toasttab.com/egiftcards/waylands,,,,,,,,,,1,,under 3,POS detected: Toast,E - we can see their POS,no,not verified; outside ICP,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,your Toast setup,"Hi there,
+hi@waylandsyard.com,role,,,,Wayland's Yard,,Birmingham,,Birmingham,,https://www.waylandsyard.com/birmingham/,waylandsyard.com,,,,,,,,,,,,our_scrape,independent,1,Toast,high,{ &quot;href&quot;: &quot;https://order.toasttab.com/egiftcards/waylands,,,,,,,,,,1,,under 3,,,no,not verified; outside ICP; not a US restaurant,,,,,GB (site shows 'WR1 1DB'),no-name,your Toast setup,"Hi there,
 
 You're running Toast at Wayland's Yard.
 
@@ -126481,7 +126481,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-info@mexico-restaurant.com,role,,,,Mexico Restaurant,,Richmond,VA,,,https://mexico-restaurant.com,mexico-restaurant.com,(804) 559-8126,their site (tel),(804) 559-8126,,,,,,,,,osm_discovery,multi-location,4,ChowNow,low,"ss=""sub-menu-link"" href=""https://direct.chownow.com/order/20311/locatio",,,,,,,,,ok,4,"osm (discovery): Richmond, VA 23233 | Mechanicsville, VA 23111 | Richmond, VA 23225 | Henrico, VA 23150",,online ordering: ChowNow,G - they pay for their own ordering,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,the counter at Mexico Restaurant,"Hi there,
+info@mexico-restaurant.com,role,,,,Mexico Restaurant,,Richmond,VA,,,https://mexico-restaurant.com,mexico-restaurant.com,(804) 559-8126,their site (tel),(804) 559-8126,,,,,,,,,osm_discovery,multi-location,4,ChowNow,low,"ss=""sub-menu-link"" href=""https://direct.chownow.com/order/20311/locatio",,,,,,,,,ok,4,"osm (discovery): Richmond, VA 23233 | Mechanicsville, VA 23111 | Richmond, VA 23225 | Henrico, VA 23150",,online ordering: ChowNow,G - they pay for their own ordering,yes,,,,,,US (site shows 'VA 23111'),no-name,the counter at Mexico Restaurant,"Hi there,
 
 You take online orders through ChowNow at Mexico Restaurant.
 
@@ -155826,7 +155826,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 6 locations
-info@hotelviking.com,role,,,,Cap Club,,Newport,RI,,,https://hotelviking.com,hotelviking.com,,,,,,,,,,,,osm_discovery,multi-location,3,,,,,,,,,,,,invalid,3,"osm (discovery): Newport, RI 02840 | Newport, RI 02840 | Newport, RI 02840",,runs 3 locations,H - they run several locations,no,failed verification (invalid),,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,the counter at Cap Club,"Hi there,
+info@hotelviking.com,role,,,,Cap Club,,Newport,RI,,,https://hotelviking.com,hotelviking.com,,,,,,,,,,,,osm_discovery,multi-location,3,,,,,,,,,,,,invalid,3,"osm (discovery): Newport, RI 02840 | Newport, RI 02840 | Newport, RI 02840",,runs 3 locations,H - they run several locations,no,failed verification (invalid),,,,,US (site shows 'RI 02840'),no-name,the counter at Cap Club,"Hi there,
 
 You run Cap Club across several locations, including Newport.
 
@@ -158526,7 +158526,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-info@island-cool.com,role,,,,Island Cool,,Kingston,WA,,,https://island-cool.com,island-cool.com,(206) 201-3734,their site (tel),(206) 201-3734,,,,,,4,address,11250 NE State Hwy | 139 Madrone Lane | 18801 Front Street | 4642 Lynwood Center Rd,osm_discovery,multi-location,4,,,,,,,,,,,,catch_all,4,"osm (discovery): ?, WA  | Kingston, WA 98346 | Bainbridge Island, WA 98110 | ?, WA ",,runs 4 locations,H - they run several locations,no,"held pending reputation: catch-all, to be sent later in source-split batches",,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,the counter at Island Cool,"Hi there,
+info@island-cool.com,role,,,,Island Cool,,Kingston,WA,,,https://island-cool.com,island-cool.com,(206) 201-3734,their site (tel),(206) 201-3734,,,,,,4,address,11250 NE State Hwy | 139 Madrone Lane | 18801 Front Street | 4642 Lynwood Center Rd,osm_discovery,multi-location,4,,,,,,,,,,,,catch_all,4,"osm (discovery): ?, WA  | Kingston, WA 98346 | Bainbridge Island, WA 98110 | ?, WA ",,runs 4 locations,H - they run several locations,no,"held pending reputation: catch-all, to be sent later in source-split batches",,,,,? (site gave no country evidence),no-name,the counter at Island Cool,"Hi there,
 
 You run Island Cool across several locations, including Kingston.
 
@@ -161946,7 +161946,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-comment@pignpancake.com,person,,,,Pig 'N Pancake,,Newport,OR,,,https://pignpancake.com,pignpancake.com,(503) 738-9519,their site (text),(503) 738-9519 | (503) 738-7014,,,,,,,,,osm_discovery,multi-location,6,,,,,,,,,,,,ok,6,"osm (discovery): ?, OR  | Newport, OR 97365 | Lincoln City, OR 97367 | Cannon Beach, OR 97110 | Astoria, OR 97103 | Portland, OR 97220",,runs 6 locations,H - they run several locations,yes,,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,the counter at Pig 'N Pancake,"Hi there,
+comment@pignpancake.com,person,,,,Pig 'N Pancake,,Newport,OR,,,https://pignpancake.com,pignpancake.com,(503) 738-9519,their site (text),(503) 738-9519 | (503) 738-7014,,,,,,,,,osm_discovery,multi-location,6,,,,,,,,,,,,ok,6,"osm (discovery): ?, OR  | Newport, OR 97365 | Lincoln City, OR 97367 | Cannon Beach, OR 97110 | Astoria, OR 97103 | Portland, OR 97220",,runs 6 locations,H - they run several locations,yes,,,,,,US (site shows 'OR 97138'),no-name,the counter at Pig 'N Pancake,"Hi there,
 
 You run Pig 'N Pancake across several locations, including Newport.
 
@@ -162351,7 +162351,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-bgalastro@pizzaplusinc.com,person,,,,Pizza Plus,,Bristol,VA,,,https://pizzaplusinc.com,pizzaplusinc.com,,,,,,,already in HubSpot,,,,,osm_discovery,multi-location,11,,,,,,,,,,,,catch_all,11,"osm (discovery): Bristol, TN 37620 | Bristol, VA 24201 | Jonesville, VA 24263 | Cedar Bluff, VA 24609 | North Tazewell, VA 24630 | Grundy, VA 24614 | Independence, VA 24348 | Lebanon, VA 24266",,runs 11 locations,H - they run several locations,no,already in HubSpot,,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,the counter at Pizza Plus,"Hi there,
+bgalastro@pizzaplusinc.com,person,,,,Pizza Plus,,Bristol,VA,,,https://pizzaplusinc.com,pizzaplusinc.com,,,,,,,already in HubSpot,,,,,osm_discovery,multi-location,11,,,,,,,,,,,,catch_all,11,"osm (discovery): Bristol, TN 37620 | Bristol, VA 24201 | Jonesville, VA 24263 | Cedar Bluff, VA 24609 | North Tazewell, VA 24630 | Grundy, VA 24614 | Independence, VA 24348 | Lebanon, VA 24266",,runs 11 locations,H - they run several locations,no,already in HubSpot,,,,,? (site gave no country evidence),no-name,the counter at Pizza Plus,"Hi there,
 
 You run Pizza Plus across several locations, including Bristol.
 
@@ -163881,7 +163881,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-investor_relations@timeout.com,person,,,owner,Squeeze Juice Co,,Boston,MA,,,https://timeout.com,timeout.com,,,,their site (founded),ap © 2026 Time Out England Limited and affiliated companies owned by Time Out Group Plc. All rights reserved. Time Out is a registered tr,"Time Out (kept on the row; nothing in investor_relations corroborates it, so this row takes the no-name copy)",,,,,,osm_discovery,multi-location,4,,,,,,,,,,,,catch_all,4,"osm (discovery): ?, MA  | Boston, MA 02215 | ?, NY 10014 | ?, NY ",,runs 4 locations,H - they run several locations,no,"held pending reputation: catch-all, to be sent later in source-split batches",,,,,"? (city exists in both countries, nothing else to confirm it)",no-name,the counter at Squeeze Juice,"Hi there,
+investor_relations@timeout.com,person,,,owner,Squeeze Juice Co,,Boston,MA,,,https://timeout.com,timeout.com,,,,their site (founded),ap © 2026 Time Out England Limited and affiliated companies owned by Time Out Group Plc. All rights reserved. Time Out is a registered tr,"Time Out (kept on the row; nothing in investor_relations corroborates it, so this row takes the no-name copy)",,,,,,osm_discovery,multi-location,4,,,,,,,,,,,,catch_all,4,"osm (discovery): ?, MA  | Boston, MA 02215 | ?, NY 10014 | ?, NY ",,,,no,"held pending reputation: catch-all, to be sent later in source-split batches; not a US restaurant",,,,,GB (site shows 'England'),no-name,the counter at Squeeze Juice,"Hi there,
 
 You run Squeeze Juice across several locations, including Boston.
 
@@ -179432,7 +179432,7 @@ comments@babeschicken.com,person,,,,Babe's Chicken Dinner House,,Carrollton,TX,,
 media@barcelonawinebar.com,role,,,,Barcelona Wine Bar,,Fairfield,CT,,,https://barcelonawinebar.com,barcelonawinebar.com,,,,,,,,,,,,osm_discovery,multi-location,10,,,,,,,,,,,,,10,"osm (discovery): ?, CT  | Fairfield, CT 06824 | Stamford, CT 06901 | Norwalk, CT 06851 | Washington, DC 20016-3808 | Washington, DC 20009 | Brookline, MA 02446 | ?, MA ",,runs 10 locations,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 support@beyondjuiceryeatery.com,person,,,,Beyond Juicery + Eatery,,Naples,FL,,,https://beyondjuiceryeatery.com,beyondjuiceryeatery.com,,,,,,,colleague in HubSpot:  at Beyond Juicery + Eatery (lead),,,,,osm_discovery,multi-location,3,,,,,,,,,,,,,3,"osm (discovery): Naples, FL 34102 | Ann Arbor, MI 48104 | Uniontown, OH 44685",,runs 3 locations,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 support@39miles.com,person,,,,Big Fish House,,San Mateo,CA,,,https://39miles.com,39miles.com,,,,,,,,,,,,osm_discovery,multi-location,6,,,,,,,,,,,,,1,"osm (discovery): ?, CA  | San Mateo, CA 94401 | Dublin, CA 94568 | ?, CA  | Seattle, WA 98105 | Bellevue, WA 98007",under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-customerservice@blanchardscoffee.com,person,,,,Blanchard's Coffee,,Richmond,VA,,,https://blanchardscoffee.com,blanchardscoffee.com,,,,,,,,,,,,osm_discovery,multi-location,3,Square,high,"u-link no-focus-link "" href=""https://squareup.com/gift/C62S165R57EKR/",,,,,,,,,catch_all,3,"osm (discovery): Richmond, VA 23230 | Richmond, VA 23220 | Richmond, VA 23225",,POS detected: Square,,no,wrong department inbox; no signal,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+customerservice@blanchardscoffee.com,person,,,,Blanchard's Coffee,,Richmond,VA,,,https://blanchardscoffee.com,blanchardscoffee.com,,,,,,,,,,,,osm_discovery,multi-location,3,Square,high,"u-link no-focus-link "" href=""https://squareup.com/gift/C62S165R57EKR/",,,,,,,,,catch_all,3,"osm (discovery): Richmond, VA 23230 | Richmond, VA 23220 | Richmond, VA 23225",,POS detected: Square,,no,wrong department inbox; no signal,,,,,? (site gave no country evidence),,,,,,,,,
 careers@eatatco.com,person,,,,CO,,Charleston,SC,,,https://eatatco.com,eatatco.com,,,,,,,,,,,,osm_discovery,multi-location,3,Toast,high,"=""site-nav-link "" href=""https://order.toasttab.com/egiftcards/co-park-",,,,,,,,,,3,"osm (discovery): Savannah, GA 31401 | Charleston, SC 29401 | Columbia, SC 29206",,POS detected: Toast,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 pr@bartolottas.com,person,,,,Cafe La Scala,,Greendale,WI,,,https://bartolottas.com,bartolottas.com,,,,,,,,,,,,osm_discovery,multi-location,4,,,,,,,,,,,,,4,"osm (discovery): ?, WI  | ?, WI  | Greendale, WI 53129 | Milwaukee, WI 53202",,runs 4 locations,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 feedback@cheeseburgerbobbys.com,person,,,,Cheeseburger Bobby's,,Sandy Springs,GA,,,https://cheeseburgerbobbys.com,cheeseburgerbobbys.com,(770) 218-9962,their site (tel),(770) 218-9962,,,,colleague in HubSpot:  at Cheeseburger Bobby's (lead),,12,address,125 Barrett Parkway | 2060 Cumming Highway | 2295 Towne Lake Parkway | 2770 Cobb Parkway | 3630 Peachtree Parkway | 459 East Main Street | 5077 Jimmy Lee Smith Parkway | 5855 Spout Springs Road | 5975 Roswell Road | 6050 Peachtree Parkway | 725 Beltline Road | 882 Buford Highway,osm_discovery,multi-location,4,,,,,,,,,,,,ok,4,"osm (discovery): ?, GA  | Sandy Springs, GA 30328 | Canton, GA 30115 | ?, GA ",,runs 4 locations,,no,wrong department inbox; no signal,,,,,,,,,,,,,,
@@ -179449,7 +179449,7 @@ guestrelations@hideawaypizza.com,person,,,,Hideaway Pizza,,Bartlesville,OK,,,htt
 hr@honeypigbbq.com,person,,,,Honey Pig Gooldaegee Korean Grill,,Ellicott City,MD,,,https://honeypigbbq.com,honeypigbbq.com,,,,,,,,,,,,osm_discovery,multi-location,4,,,,,,,,,,,,,4,"osm (discovery): Ellicott City, MD 21042 | Ellicott City, MD 21043 | ?, MD 20740 | Annandale, VA 22003",,runs 4 locations,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 support@hopcat.com,person,,,,HopCat,,East Lansing,MI,,,https://hopcat.com,hopcat.com,,,,,,,,,,,,osm_discovery,multi-location,5,,,,,,,,,,,,,5,"osm (discovery): East Lansing, MI 48823 | Ann Arbor, MI 48104 | Holland, MI 49423 | Livonia, MI 48152 | Lincoln, NE 68508",,runs 5 locations,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 support@ilsolefood.com,person,,,,Il Sole Italian Food,,Sarasota,FL,,,https://ilsolefood.com,ilsolefood.com,,,,,,,,,,,,osm_discovery,multi-location,3,Square,high,"ilsolefood.com"",""subdomain"":""ilsolefood.square.site"",""site_id"":33236301",,,,,,,,,,3,"osm (discovery): Sarasota, FL 34233 | Sarasota, FL 34242 | Sarasota, FL 34231",,POS detected: Square,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
-guestrelations@ironhillbrewery.com,person,,,,Iron Hill Brewery,,Lancaster,PA,,,https://ironhillbrewery.com,ironhillbrewery.com,,,,,,,,,,,,osm_discovery,multi-location,4,Toast,high,"s=""ih-booking-action"" href=""https://www.toasttab.com/invoice/lead?rx=678",,,,,,,,,,5,"osm (domain+name): Lancaster, PA 17603 | Whitehall, PA 18052 | Exton, PA 19341 | West Chester, PA 19382 | Wilmington, DE 19801",3-15 locations,POS detected: Toast,,no,wrong department inbox; no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+guestrelations@ironhillbrewery.com,person,,,,Iron Hill Brewery,,Lancaster,PA,,,https://ironhillbrewery.com,ironhillbrewery.com,,,,,,,,,,,,osm_discovery,multi-location,4,Toast,high,"s=""ih-booking-action"" href=""https://www.toasttab.com/invoice/lead?rx=678",,,,,,,,,,5,"osm (domain+name): Lancaster, PA 17603 | Whitehall, PA 18052 | Exton, PA 19341 | West Chester, PA 19382 | Wilmington, DE 19801",3-15 locations,POS detected: Toast,,no,wrong department inbox; no signal; not verified,,,,,US (site shows 'PA 19107'),,,,,,,,,
 pr@jeffruby.com,person,,,,Jeff Ruby's Steakhouse - Louisville,,Columbus,OH,,,https://jeffruby.com,jeffruby.com,,,,,,,,,,,,osm_discovery,multi-location,6,,,,,,,,,,,,,6,"osm (discovery): Louisville, KY 40202 | Lexington, KY 40507 | Columbus, OH 43215 | Cincinnati, OH 45226 | Montgomery, OH 45242 | Nashville, TN 37219",,runs 6 locations,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 info@joenewyork.com,role,,,,Joe Coffee Company,,New York,NY,,,https://joenewyork.com,joenewyork.com,,,,,,,colleague in HubSpot:  at Joe Coffee (lead),,,,,osm_discovery,multi-location,7,,,,,,,,,,,,,1,"osm (discovery): New York, NY 10027 | New York, NY 10024 | New York, NY 10003 | New York, NY 10011 | ?, NY 10011 | ?, NY 10027 | ?, NY 10023",under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 comments@kohrbros.com,person,,,,Kohr Bros.,,Charlottesville,VA,,,https://kohrbros.com,kohrbros.com,(434) 975-1500,their site (tel),(434) 975-1500,,,,,,,,,osm_discovery,multi-location,4,,,,,,,,,,,,ok,4,"osm (discovery): Bethany Beach, DE 19930 | Beach Haven, NJ 08008 | Charlottesville, VA 22901 | Charlottesville, VA 22911",,runs 4 locations,,no,wrong department inbox; no signal,,,,,,,,,,,,,,
@@ -179482,7 +179482,7 @@ hiring@eattaglio.com,person,,,,Taglio,,Montgomery,OH,,,https://eattaglio.com,eat
 katherine.hr@theboyandthebear.com,person,,,,The Boy & The Bear,,Pasadena,CA,,,https://theboyandthebear.com,theboyandthebear.com,,,,,,,,,7,zip,CA 90045 | CA 90066 | CA 90248 | CA 90277 | CA 91106 | CA 91403 | CA 92101,osm_discovery,multi-location,3,,,,,,,,,,,,ok,3,"osm (discovery): ?, CA 90277 | ?, CA 90066 | Pasadena, CA 91106",,runs 3 locations,,no,wrong department inbox; no signal,,,,,,,,,,,,,,
 media@nczoo.org,role,,,,The Coop,,,NC,,,https://nczoo.org,nczoo.org,,,,,,,,,,,,osm_discovery,multi-location,4,,,,,,,,,,,,,4,"osm (discovery): ?, NC  | ?, NC  | ?, NC  | ?, NC ",,runs 4 locations,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 support@twinvalleycoffee.com,person,,,,Twin Valley Coffee,,East Earl,PA,,,https://twinvalleycoffee.com,twinvalleycoffee.com,,,,,,,,,,,,osm_discovery,multi-location,3,Square,high,"-accordion__link mb0"" href=""https://app.squareup.com/gift/MLSV853ZA32W9/",,,,,,,,,,3,"osm (discovery): East Earl, PA 17519 | Exton, PA  | Elverson, PA 19520",,POS detected: Square,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
-support@wingshackwings.com,person,,,,Wing Shack,,Windsor,CO,,,https://wingshackwings.com,wingshackwings.com,,,,,,,,,,,,osm_discovery,multi-location,7,ChowNow,low,"ow-order-online"" href=""https://ordering.chownow.com/order/5288/location",,,,,,,,,,7,"osm (discovery): ?, CO  | Windsor, CO 80550 | Longmont, CO 80501 | Johnstown, CO 80534 | Greeley, CO 80634 | Fort Collins, CO 80524 | Garden City, CO 80631",,online ordering: ChowNow,,no,wrong department inbox; no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+support@wingshackwings.com,person,,,,Wing Shack,,Windsor,CO,,,https://wingshackwings.com,wingshackwings.com,,,,,,,,,,,,osm_discovery,multi-location,7,ChowNow,low,"ow-order-online"" href=""https://ordering.chownow.com/order/5288/location",,,,,,,,,,7,"osm (discovery): ?, CO  | Windsor, CO 80550 | Longmont, CO 80501 | Johnstown, CO 80534 | Greeley, CO 80634 | Fort Collins, CO 80524 | Garden City, CO 80631",,online ordering: ChowNow,,no,wrong department inbox; no signal; not verified,,,,,? (site unreachable: HTTPError),,,,,,,,,
 careers@woodranch.com,person,,,,Wood Ranch,,Thousand Oaks,CA,,,https://woodranch.com,woodranch.com,,,,,,,,,,,,osm_discovery,multi-location,8,DoorDash,low,"__link delivery-link"" href=""https://www.doordash.com/store/wood-ranch-bbq-&amp",,,,,,,,,,8,"osm (discovery): Thousand Oaks, CA 91360 | Irvine, CA 92618 | ?, CA  | Cerritos, CA 90703 | Agoura Hills, CA 91301 | Rancho Santa Margarita, CA 92688 | ?, CA  | Laguna Niguel, CA 92677",,runs 8 locations,,no,marketplace only; sequence F retired 2026-10-13; wrong department inbox; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
 comments@yoccos.com,person,,,,Yocco's Hot Dogs,,Allentown,PA,,,https://yoccos.com,yoccos.com,,,,,,,,,,,,osm_discovery,multi-location,5,,,,,,,,,,,,ok,5,"osm (discovery): Allentown, PA  | Allentown, PA 18103 | Allentown, PA 18104 | Trexlertown, PA 18087 | Emmaus, PA 18049",,runs 5 locations,,no,wrong department inbox; no signal,,,,,,,,,,,,,,
 office@5dollarcafe.com,role,,,,$5 Cafe,,Las Vegas,NV,,2200 South Las Vegas Boulevard,https://5dollarcafe.com/,5dollarcafe.com,,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -179529,7 +179529,7 @@ info@addictivewinebar.com,role,,,,Addictive Wine and Tapas,,New York,NY,nyc,,htt
 addis.ethio.sd@gmail.com,person,,,,Addis,,San Diego,CA,,,https://www.addis-sd.com/,gmail.com,+1-619-677-4844,,,,,,,,,,,our_scrape,independent,1,Grubhub,low,,,,,,,,,live,,1,,under 3,takes orders via Grubhub,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
 a1adyarlex@gmail.com,person,,,,Adyar Ananda Bhavan,,New York,NY,nyc,,https://adyaranandabhavanlex.com/,gmail.com,+1 212-551-1066,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 contact@africanpriderestaurant.com,role,,,,African Pride Restaurant,,New York,NY,nyc,,https://africanpriderestaurant.com,africanpriderestaurant.com,+1-347-627-3410,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-frontdesk@townsendhotel.com,person,,,,Afternoon Tea,,Birmingham,,,,https://www.townsendhotel.com/,townsendhotel.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+frontdesk@townsendhotel.com,person,,,,Afternoon Tea,,Birmingham,,,,https://www.townsendhotel.com/,townsendhotel.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,? (site gave no country evidence),,,,,,,,,
 info@restauranteagape.com,role,,,,Agape,,San Francisco,CA,san_francisco,,http://www.restauranteagape.com,restauranteagape.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 ahimsamidtown@gmail.com,person,,,,Ahimsa,,New York,NY,nyc,,https://ahimsanyc.com,gmail.com,+1-212-228-2022,,,,,,,,,,,our_scrape,independent,1,SpotHopper,site,"nk elementor-size-sm"" href=""https://tmt.spotapps.co/private-parties?spo",,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 reso@akikosrestaurant.com,person,,,,Akiko's,,San Francisco,CA,san_francisco,,http://akikosrestaurant.com/,akikosrestaurant.com,+1 415-397-3218,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -180017,7 +180017,7 @@ info@ecbny.com,role,,,,East Coast Burger,,New York,NY,nyc,,https://ecbny.com/,ec
 info@eastvillagepizza.net,role,,,,East Village Pizza,,New York,NY,nyc,,https://www.eastvillagepizza.net,eastvillagepizza.net,+1-212-529-4545,,,,,,,,,,,our_scrape,independent,1,Grubhub,low,"es</a></span></div><a href=""https://www.grubhub.com/restaurant/east-village-pizza-",,,,,,,,,,2,145 1st ave NY 10003 | 1997 owner frank NY 10003,under 3,takes orders via Grubhub,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
 eastwind471@gmail.com,person,,,,East Wind Snack Shop,,New York,NY,nyc,,http://www.eastwindsnackshop.com,gmail.com,+1-347-889-5717,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,live,,2,"osm (domain): ?, NY  | ?, NY ",under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 info@echoandrig.com,role,,,,Echo & Rig,,Henderson,NV,,2270 Village Walk Drive,https://www.echoandrig.com/henderson,echoandrig.com,,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-birmingham@edseasydiner.com,person,,,,Ed's Easy Diner,,Birmingham,,,,https://edseasydiner.com/,edseasydiner.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+birmingham@edseasydiner.com,person,,,,Ed's Easy Diner,,Birmingham,,,,https://edseasydiner.com/,edseasydiner.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,? (site gave no country evidence),,,,,,,,,
 edendale56@gmail.com,person,,,,Edendale,,Los Angeles,CA,los_angeles,,https://www.theedendale.com/,gmail.com,+1-323-666-2000,,,,,,,,,,,our_scrape,independent,1,DoorDash,low,"n-link elementor-size-sm"" href=""https://order.online/business/edendale-4",,,,,,,,live,,1,,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
 hello@eggliciousindia.com,role,,,,Egglicious India,,San Jose,CA,san_jose,,https://eggliciousindia.com/,eggliciousindia.com,+1-669-301-3801,,,,,,,,,,,our_scrape,independent,1,DoorDash,low,,,,,,,,,live,,2,4996 stevens creek CA 95129 | 301 3801 egglicious CA 95035,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
 info@8colorsfnb.com,role,,,,Eight Korean BBQ,,Los Angeles,CA,los_angeles,,https://eightkoreanbbq.com/los-angeles,8colorsfnb.com,+1-213-365-1750,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -180135,7 +180135,7 @@ taravalsf@goldenboypizza.com,person,,,,Golden Boy Pizza,,San Francisco,CA,san_fr
 talkto@goldendinerny.com,person,,,,Golden Diner,,New York,NY,nyc,,https://goldendinerny.com,goldendinerny.com,,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 hello@goldengoatcoffee.com,role,,,,Golden Goat Coffee,,San Francisco,CA,san_francisco,,https://www.goldengoatcoffee.com/,goldengoatcoffee.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@goldenpalaceb30.co.uk,role,,,,Golden Palace,,Birmingham,,,,https://goldenpalaceb30.co.uk/,goldenpalaceb30.co.uk,+44 121 458 1868,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (phone +44),,,,,,,,,
-admin@goldentemplehealthfoods.com,role,,,,Golden Temple,,Birmingham,,,,https://goldentemplehealthfoods.com/,goldentemplehealthfoods.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+admin@goldentemplehealthfoods.com,role,,,,Golden Temple,,Birmingham,,,,https://goldentemplehealthfoods.com/,goldentemplehealthfoods.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,? (site unreachable: TimeoutError),,,,,,,,,
 info@goldenunicornrestaurant.com,role,,,,Golden Unicorn,,New York,NY,nyc,,https://www.goldenunicornrestaurant.com/,goldenunicornrestaurant.com,+1 212 941 0911,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 wuishplattstreet@gmail.com,person,,,,Golden Wuish,,New York,NY,nyc,,https://www.goldenwuish.com/,gmail.com,+12122739296,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 hello@goodfriendcoffee.com,role,,,,Good Friend Coffee,,Los Angeles,CA,los_angeles,,https://www.goodfriendcoffee.com/,goodfriendcoffee.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -180159,7 +180159,7 @@ steven@groundsupportcafe.com,person,,,,Ground Support Café,,New York,NY,nyc,,ht
 contact@guadalupebargrill.com,role,,,,Guadalupe,,New York,NY,nyc,,https://guadalupebargrill.com/,guadalupebargrill.com,+1-212-304-1083,,,,,,already in HubSpot,,,,,our_scrape,independent,1,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 265guesthouse@gmail.com,person,,,,GuestHouse Restaurant & Bar,,New York,NY,nyc,,https://guesthouse265.com/,gmail.com,,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 books.guidaspizzeria@gmail.com,person,,,,Guida's Pizzeria,,New York,NY,nyc,,https://guidaspizzeria.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,SpotHopper,site,"gtag('set', 'linker', {'domains': ['tmt.spotapps.co','spothopperapp.com",,,,,,,,live,,2,"osm (domain): Penfield, NY 14526 | Rochester, NY 14609",under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-thegushotdogs@gmail.com,person,,,,Gus' Hot Dogs,,Birmingham,,,,https://gusshotdogs.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+thegushotdogs@gmail.com,person,,,,Gus' Hot Dogs,,Birmingham,,,,https://gusshotdogs.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,? (site gave no country evidence),,,,,,,,,
 porterranch@gussbbq.com,person,,,,Gus's BBQ,,Los Angeles,CA,los_angeles,,https://www.gussbbq.com/,gussbbq.com,+1-818-341-3000,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,2,"osm (domain): ?, CA  | Porter Ranch, CA 91326",under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 echopark@gyozabar.com,person,,,,Gyoza Bar,,Los Angeles,CA,los_angeles,,https://www.gyozabar.com/,gyozabar.com,+1 213-265-7015,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 hi@gabicafe.com,role,,,,Gäbi Coffee and Bakery,,Las Vegas,NV,,5808 Spring Mountain Road,https://gabicafe.com,gabicafe.com,,,,,,,,,,,,our_scrape,independent,,DoorDash,low,"ge-block-link href=""https://www.doordash.com/store/g%C3%A4bi-coffee-&a",,,,,,,,,,1,,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
@@ -180193,7 +180193,7 @@ info@heavywatercoffee.com,role,,,,Heavy Water Coffee Shop,,Los Angeles,CA,los_an
 dannavarro@hotmail.com,person,,,,Henry’s Hi-Life,,San Jose,CA,san_jose,,https://henryshilife.com/,hotmail.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 hernameishan@gmail.com,person,,,,Her Name is Han,,New York,NY,nyc,,https://www.hernameishan.com,gmail.com,+1 212-779-9990,,,,,,already in HubSpot,,,,,our_scrape,independent,1,DoorDash,low,"<a href=""https://order.online/business/her-name-i",,,,,,,,live,,1,,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified; already in HubSpot,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
 info@heybrew.co.uk,role,,,,Hey Brew Espresso,,Birmingham,,,,https://www.heybrew.co.uk,heybrew.co.uk,+447897604081,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (phone +44),,,,,,,,,
-hello@miloshamburgers.com,role,,,,Hibachi Express,,Birmingham,,,,https://miloshamburgers.com/,miloshamburgers.com,,,,,,,,,,,,our_scrape,independent,1,DoorDash,low,"<li><a href=""https://order.online/business/milos-hamb",,,,,,,,,,1,,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+hello@miloshamburgers.com,role,,,,Hibachi Express,,Birmingham,,,,https://miloshamburgers.com/,miloshamburgers.com,,,,,,,,,,,,our_scrape,independent,1,DoorDash,low,"<li><a href=""https://order.online/business/milos-hamb",,,,,,,,,,1,,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,? (site gave no country evidence),,,,,,,,,
 information@hidesushi.com,person,,,,Hide Sushi,,Los Angeles,CA,los_angeles,,https://hidesushi.com/,hidesushi.com,+1-310-477-7242,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 highhorsesf@gmail.com,person,,,,High Horse SF,,San Francisco,CA,san_francisco,,https://highhorsesf.com/,gmail.com,+1-415-981-1500,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 hikari1734@gmail.com,person,,,,Hikari,,San Francisco,CA,san_francisco,,https://www.hikarisushibarsf.com/,gmail.com,+1 415 8729116,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -180218,7 +180218,7 @@ hongyuankebab@gmail.com,person,,,,Hongyuan Kebab,,San Diego,CA,san_diego,,https:
 info@hookways.co.uk,role,,,,Hookway's,,Birmingham,,birmingham,,https://www.hookways.co.uk/,hookways.co.uk,+44 121 233 1557,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (phone +44),,,,,,,,,
 hotdogbills@gmail.com,person,,,,Hot Dog Bill's,,San Francisco,CA,san_francisco,,https://www.hotdogbills.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 hotjalapeno116@gmail.com,person,,,,Hot Jalapeño Mexican Restaurant,,New York,NY,nyc,,https://hotjalapenonyc.com,gmail.com,+1 646-351-6895,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
-info@hotandhotfishclub.com,role,,,,Hot and Hot Fish Club,,Birmingham,,,,https://www.hotandhotfishclub.com/,hotandhotfishclub.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+info@hotandhotfishclub.com,role,,,,Hot and Hot Fish Club,,Birmingham,,,,https://www.hotandhotfishclub.com/,hotandhotfishclub.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,US (site shows 'AL 35233'),,,,,,,,,
 hr@hotnjuicycrawfish.com,person,,,,Hot n Juicy Crawfish,,Las Vegas,NV,,4810 West Spring Mountain Road,https://www.hotnjuicycrawfish.com/,hotnjuicycrawfish.com,,,,,,,colleague in HubSpot:  at Hot N Juicy Crawfish (lead),,,,,our_scrape,independent,5,Toast,high,"46, lng:-77.0533, url:""https://order.toasttab.com/online/hot-n-juicy-",,,,,,,,,,5,"osm (domain): Washington, DC 20008 | ?, FL  | ?, NV 89102 | Las Vegas, NV 89123 | Falls Church, VA 22046",3-15 locations,POS detected: Toast,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 whadaphoofficialone@gmail.com,person,,,,House of Dim Sum,,San Francisco,CA,san_francisco,,https://www.whadaphosf.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@houseofpiesla.com,role,,,,House of Pies,,Los Angeles,CA,los_angeles,,http://houseofpiesla.com/,houseofpiesla.com,+1-323-666-9961,,,,,,,,,,,our_scrape,independent,1,DoorDash,low,"=UTF-8#\"",\""doordashUrl\"":\""https://www.doordash.com/store/house-of-pies-los-a",,,,,,,,live,,2,1020 venice CA 90291 | 1869 vermont CA 90027,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
@@ -180260,7 +180260,7 @@ golfshop@presidiogolf.com,person,,,,Ironwoods,,San Francisco,CA,san_francisco,,h
 sales@grandbirmingham.co.uk,role,,,,Isaac's,,Birmingham,,birmingham,,https://www.thegrandhotelbirmingham.co.uk/isaacs,grandbirmingham.co.uk,+44 121 827 9670,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (phone +44),,,,,,,,,
 islatealounge@gmail.com,person,,,,Isla Tea Lounge,,Fresno,CA,fresno,,https://www.islatealounge.com/,gmail.com,+15598248383,,,,,,already in HubSpot,,,,,our_scrape,independent,1,Wix ordering,site,"9a5d83fd-8570-482e-81ab-cfa88942ee60"":{""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 istanbulclintonhill@gmail.com,person,,,,Istanbul Clinton Hill,,New York,NY,nyc,,https://www.istanbulclintonhill.com,gmail.com,+1-347-725-3132,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
-info@itaewonbirmingham.com,role,,,,Itaewon Korean Restaurant,,Birmingham,,birmingham,,https://www.itaewonbirmingham.com/,itaewonbirmingham.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+info@itaewonbirmingham.com,role,,,,Itaewon Korean Restaurant,,Birmingham,,birmingham,,https://www.itaewonbirmingham.com/,itaewonbirmingham.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (site shows 'B5 4DY'),,,,,,,,,
 italkitchen@icloud.com,person,,,,Ital Kitchen,,New York,NY,nyc,,https://www.italkitchenbk.com/,icloud.com,,,,,,,,,,,,our_scrape,independent,1,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 rsvp@iacvegas.com,person,,,,Italian American Club,,Las Vegas,NV,,2333 East Sahara Avenue,https://www.iacvegas.com/,iacvegas.com,,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@italianexpresshalal.com,role,,,MANAGING MEMBER,Italian Express,Italian Express Chicago,Chicago,IL,chicago,2447 W DEVON AVE 1,https://italianexpresshalal.com/,italianexpresshalal.com,+17737617700,,,,,"Jamila Ismail (kept on the row; info is a shared inbox, so this row takes the no-name copy)",,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -180514,7 +180514,7 @@ info@madhousecomedyclub.com,role,,,,Mad House Comedy Club,,San Diego,CA,,,https:
 yen@madamevonyc.com,person,,,,Madame Vo,,New York,NY,nyc,,https://www.madamevo.com,madamevonyc.com,+1-917-261-2115,,,,,,,,,,,our_scrape,independent,1,DoorDash,low,"rimary"" > <a href=""https://www.doordash.com/store/madame-vo-new-york-",,,,,,,,,,1,,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
 generalquestions@madeinmexico.nyc,person,,,,Made In Mexico,,New York,NY,nyc,,https://madeinmexico.nyc/,madeinmexico.nyc,+1-646-726-4849,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 marco@madhouse.coffee,person,,,,Madhouse Coffee,,Las Vegas,NV,,8470 West Desert Inn Road,https://www.madhouse.coffee,madhouse.coffee,,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,,,2,"osm (domain+name): Las Vegas, NV 89128 | Las Vegas, NV 89123",under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-mkg940@yahoo.com,person,,,,Makarios,,Birmingham,,,,https://www.makarioskabob.com/,yahoo.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+mkg940@yahoo.com,person,,,,Makarios,,Birmingham,,,,https://www.makarioskabob.com/,yahoo.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,? (site gave no country evidence),,,,,,,,,
 housingdining@cca.edu,person,,,,Makers Cafe,,San Francisco,CA,san_francisco,,https://cca.cafebonappetit.com/,cca.edu,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 malibudinernyc163@gmail.com,person,,,,Malibu Diner,,New York,NY,nyc,,https://malibudinernyc.nyc/,gmail.com,+1 212-691-1369,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 malii.nyc@gmail.com,person,,,,Malii Thai Kitchen,,New York,NY,nyc,,https://www.maliinyc.com/,gmail.com,+1 212-289-2729,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -180751,7 +180751,7 @@ paternospizza@gmail.com,person,,,PRESIDENT,Paterno's Pizza,Shaanshail INC.,Chica
 info@patiala.co.uk,role,,,,Patiala,,Birmingham,,,,https://www.patiala.co.uk,patiala.co.uk,+44 121 486 3939,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (phone +44),,,,,,,,,
 info@viennabeef.com,role,,,MANAGING MEMBER,Patio,Patio LLC,Chicago,IL,chicago,1802 S WABASH AVE,https://www.viennabeef.com/patio,viennabeef.com,+1 312-829-0454,,,,,"Shahriar Rashidfarokhi (kept on the row; info is a shared inbox, so this row takes the no-name copy)",,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@paulandjimmys.com,role,,,,Paul & Jimmy's Ristorante,,New York,NY,nyc,,https://www.paulandjimmys.com/,paulandjimmys.com,+1-212-475-9540,,,,,,already in HubSpot,,,,,our_scrape,independent,1,SpotHopper,site,"gtag('set', 'linker', {'domains': ['tmt.spotapps.co','spothopperapp.com",,,,,,,,,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
-hello@pausecoffeeshopbakery.com,role,,,,Pause,,Birmingham,,,,https://www.pausecoffeeshopbakery.com/,pausecoffeeshopbakery.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+hello@pausecoffeeshopbakery.com,role,,,,Pause,,Birmingham,,,,https://www.pausecoffeeshopbakery.com/,pausecoffeeshopbakery.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,? (site gave no country evidence),,,,,,,,,
 info@pausecafenyc.com,role,,,,Pause Cafe,,New York,NY,nyc,,https://www.pausecafenyc.com/,pausecafenyc.com,+1-212-677-5415,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 party@pazzanotte.com,person,,,,Pazza Notte,,New York,NY,nyc,,https://www.pazzanotte.com/,pazzanotte.com,+1 212-765-6288,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 hello@peacer.co.uk,role,,,,Peacer,,Birmingham,,birmingham,,https://www.peacer.co.uk/,peacer.co.uk,+44 7943 872118,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (phone +44),,,,,,,,,
@@ -180825,7 +180825,7 @@ jobsoc@poppieco.com,person,,,,Pop Pie Company,,San Diego,CA,,,https://www.poppie
 info@poppi.nyc,role,,,,Poppi,,New York,NY,nyc,,https://www.poppi.nyc/,poppi.nyc,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 connect@portaloakland.com,person,,,,Portal,,Oakland,CA,,,https://www.portaloakland.com/,portaloakland.com,,,,,,,colleague in HubSpot:  at OAKLAND PORTAL (lead),,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 alex@portorico.com,person,,,,Porto Rico Importing Co.,,New York,NY,nyc,,http://www.portorico.com/store/,portorico.com,+1-212-477-5421,,,,,,colleague in HubSpot:  at Porto Rico Importing Co (lead),,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-postofficepies@gmail.com,person,,,,Post Office Pies,,Birmingham,,,,https://postofficepies.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+postofficepies@gmail.com,person,,,,Post Office Pies,,Birmingham,,,,https://postofficepies.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,US (site shows 'AL 35223'),,,,,,,,,
 info@greatwhite.cafe,role,,,,Prado's,,Los Angeles,CA,,,https://www.greatwhite.cafe/,greatwhite.cafe,+1-323-745-5059,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@pranakhonnyc.com,role,,,,Pranakhon,,New York,NY,nyc,,https://www.pranakhonnyc.com/,pranakhonnyc.com,+1 212 786 6789,,,,,,,,,,,our_scrape,independent,1,DoorDash,low,"<a class=""btn btn-danger"" href=""https://order.online/store/pranakhon-tha",,,,,,,,,,1,,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
 manager@preluderestaurant.com,role,,,,Prelude Kitchen & Bar,,Sacramento,CA,sacramento,,https://preluderestaurant.com/,preluderestaurant.com,+1-916-898-1071,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -180946,7 +180946,7 @@ info@saffronmiddletown.com,role,,,,Saffron Fine Indian Cuisine,,New York,NY,nyc,
 press@saffysla.com,role,,,,Saffy's,,Los Angeles,CA,Los Angeles,,https://www.saffysla.com/,saffysla.com,+1-424-699-4845,,,,,,,,,,,our_scrape,independent,1,Toast,high,"8""><a target=""_blank"" href=""https://www.toasttab.com/saffys-4845-fountai",,,,,,,,,,1,,under 3,POS detected: Toast,,no,wrong department inbox; no signal; not verified,,,,,,,,,,,,,,
 saigonshack114@gmail.com,person,,,,Saigon Shack,,New York,NY,nyc,,https://saigonshack.squarespace.com/,gmail.com,+1-212-228-0588,,,,,,already in HubSpot,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 saintfelix.libertine@gmail.com,person,,,,Saint Felix Hollywood,,Los Angeles,CA,los_angeles,,https://www.saintfelix.net/,gmail.com,+1 323-469-5001,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-hi@saintkitchen.com,role,,,,Saint Kitchen,,Birmingham,,,,https://www.saintkitchen.com/,saintkitchen.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+hi@saintkitchen.com,role,,,,Saint Kitchen,,Birmingham,,,,https://www.saintkitchen.com/,saintkitchen.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (site shows '0121 236 2940'),,,,,,,,,
 dokterbacklink@gmail.com,person,,,,Saiwalks,,San Francisco,CA,san_francisco,,http://www.saiwalks.com/,gmail.com,+1-415-549-7932,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@saizon.com,role,,,,Saizon,,Fresno,CA,fresno,,https://www.saizon.com/,saizon.com,+1-559-552-9688,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 ratu89apk@gmail.com,person,,,,Sakana,,San Francisco,CA,san_francisco,,https://sakanasf.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -181139,7 +181139,7 @@ contact@imenu4u.com,role,,,,Tandoori Vibes,,San Diego,CA,,,https://imenu4u.com/r
 soonhho@gmail.com,person,,,,Tang Tang Tang,,Las Vegas,NV,,6000 West Spring Mountain Road,https://www.tangtangtangvegas.com/,gmail.com,,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 contact@tanners.coffee,role,,,,Tanner's,,Los Angeles,CA,los_angeles,,http://www.tanners.coffee/,tanners.coffee,+13105742739,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 tanoshisushi1372@gmail.com,person,,,,Tanoshi Sushi NYC,,New York,NY,nyc,,https://tanoshisushinyc.com,gmail.com,,,,,,,already in HubSpot,,,,,our_scrape,independent,1,Wix ordering,site,"9a5d83fd-8570-482e-81ab-cfa88942ee60"":{""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
-info@tapasrevolution.com,role,,,,Tapas Revolution,,Birmingham,,,,https://tapasrevolution.com/spanish-restaurant-tapas-bar-grand-central-station-birmingham/,tapasrevolution.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+info@tapasrevolution.com,role,,,,Tapas Revolution,,Birmingham,,,,https://tapasrevolution.com/spanish-restaurant-tapas-bar-grand-central-station-birmingham/,tapasrevolution.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,? (site gave no country evidence),,,,,,,,,
 mgmt@taproombeerco.com,person,,,,Taproom,,San Diego,CA,,,https://taproombeerco.com/,taproombeerco.com,+1-619-539-7738,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@taqueriacancunsf.net,role,,,,Taqueria Cancun,,San Francisco,CA,,,https://taqueriacancunsf.net,taqueriacancunsf.net,+1 415 2529560,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 hola@taqueriaelbuensabor.com,person,,,,Taqueria El Buen Sabor,,San Francisco,CA,san_francisco,,https://www.taqueriaelbuensabor.com,taqueriaelbuensabor.com,+1 415 552 8816,,,,,,,,,,,our_scrape,independent,1,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -181184,7 +181184,7 @@ info@bearpitbbq.com,role,,,,The Bear Pit,,Los Angeles,CA,los_angeles,,https://be
 leah.ferro@thebellevuechicago.com,person,,,MANAGING MEMBER,The Bellevue,"The Bellevue, LLC",Chicago,IL,chicago,1031 N RUSH ST 1ST AND 2ND,https://thebellevuechicago.com/,thebellevuechicago.com,,,,,,"Fred Barbara (kept on the row; nothing in leah.ferro corroborates it, so this row takes the no-name copy)",,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 enquiries@thehuntingtonhotel.com,person,,,,The Big Four,,San Francisco,CA,san_francisco,,https://www.thehuntingtonhotel.com/the-big-four/,thehuntingtonhotel.com,+1-415-775-1140,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@theblindburro.com,role,,,,The Blind Burro,,San Diego,CA,,,https://www.theblindburro.com/,theblindburro.com,+1-619-795-7880,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-hello@thebloomcafes.com,role,,,,The Bloom Cafe Moseley,,Birmingham,,birmingham,,https://www.thebloomcafes.com/,thebloomcafes.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+hello@thebloomcafes.com,role,,,,The Bloom Cafe Moseley,,Birmingham,,birmingham,,https://www.thebloomcafes.com/,thebloomcafes.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (site shows 'England'),,,,,,,,,
 theburningbuffalo@gmail.com,person,,,,The Burning Buffalo Bar and Grill,,New York,NY,nyc,,https://theburningbuffalo.com/,gmail.com,,,,,,,already in HubSpot,,,,,our_scrape,independent,1,SpotHopper,site,"gtag('set', 'linker', {'domains': ['tmt.spotapps.co','spothopperapp.com",,,,,,,,live,,1,,under 3,,,no,no signal; not verified; already in HubSpot,,,,,,,,,,,,,,
 bd.nolita@thebutchersdaughter.com,person,,,,The Butcher's Daughter,,Los Angeles,CA,los_angeles,,https://www.thebutchersdaughter.com/,thebutchersdaughter.com,+1 310 981 3004,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,2,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 staffhr-accommodations@csulb.edu,person,,,,The Caffeine Lab,,Long Beach,CA,long_beach,,https://www.csulb.edu/beach-shops/the-caffeine-lab,csulb.edu,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -181291,7 +181291,7 @@ toadstylebk@gmail.com,person,,,,Toad Style,,New York,NY,nyc,,https://toadstylebk
 ustofuhouse@gmail.com,person,,,,Tofu House,,San Diego,CA,,,https://www.ustofuhouse.com,gmail.com,,,,,,,,,,,,our_scrape,independent,1,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 tokyoizakayabirmingham@gmail.com,person,,,,Tokyo Izakaya,,Birmingham,,,,https://www.tokyoizakaya.co.uk/,gmail.com,+44 121 616 2627,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,GB (phone +44),,,,,,,,,
 bruce@tonysnyc.com,person,,,,Tony's,,New York,NY,nyc,,https://www.tonysnyc.com/,tonysnyc.com,,,,,,,already in HubSpot,,,,,our_scrape,independent,1,DoorDash,low,"e=""primary"" > <a href=""https://order.online/en/business/~17046""",,,,,,,,,,1,,under 3,takes orders via DoorDash,,no,marketplace only; sequence F retired 2026-10-13; no signal; not verified; already in HubSpot,marketplace only; sequence F retired 2026-10-13,,,,,,,,,,,,,
-info@top-falafel.com,role,,,,Top Falafel,,Birmingham,,,,https://top-falafel.com/,top-falafel.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+info@top-falafel.com,role,,,,Top Falafel,,Birmingham,,,,https://top-falafel.com/,top-falafel.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (site shows '+44 '),,,,,,,,,
 info@topsushi.top,role,,,,Top Sushi & Oyster 2,,Las Vegas,NV,,9830 South Las Vegas Boulevard,https://topsushi.top/,topsushi.top,,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@toptiertreats.com,role,,,,Top Tier Treats,,Los Angeles,CA,los_angeles,,https://toptiertreats.com,toptiertreats.com,+1-310-358-1971,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@torquecoffees.com,role,,,,Torque Coffee,,San Diego,CA,,,https://torque.coffee/,torquecoffees.com,+1 619-230-5400,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
@@ -181434,7 +181434,7 @@ info@misskoreabbq.com,role,,,,missKOREA BBQ,,New York,NY,nyc,,https://www.missko
 media@n-naka.com,role,,,,n/naka,,Los Angeles,CA,los_angeles,,https://n-naka.com/,n-naka.com,+1-310-836-6252,,,,,,,,,,,our_scrape,independent,,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 connect@necessary-coffee.com,person,,,PRESIDENT,necessary & sufficient coffee,NECESSARY+SUFFICIENT LLC,Chicago,IL,chicago,3624 W WRIGHTWOOD AVE,https://www.necessary-coffee.com/menu-lgnsq,necessary-coffee.com,,,,,,"Kathleen Vrijmoet (kept on the row; nothing in connect corroborates it, so this row takes the no-name copy)",,,,,,our_scrape,independent,1,,,,,,,,,,,,,2,"osm (domain): Chicago, IL 60605 | Chicago, IL 60647",under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@parmanuovanyc.com,role,,,,parma Nuova,,New York,NY,nyc,,https://parmanuovanyc.com/,parmanuovanyc.com,+1 212-535-3520,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
-work@tamatanga.com,person,,,,tamatanga,,Birmingham,,,,https://tamatanga.com/locations/birmingham/,tamatanga.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,"? (city exists in both countries, nothing else to confirm it)",,,,,,,,,
+work@tamatanga.com,person,,,,tamatanga,,Birmingham,,,,https://tamatanga.com/locations/birmingham/,tamatanga.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,GB (site shows '0121 389 1919'),,,,,,,,,
 wolfinthewoods.1920@gmail.com,person,,,,wolf in the woods,,San Diego,CA,,,https://www.thewolfinthewoods.com,gmail.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,live,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 hiring@yalacoffee.com,person,,,,yala,,Los Angeles,CA,los_angeles,,https://yalacoffee.com/,yalacoffee.com,,,,,,,,,,,,our_scrape,independent,1,,,,,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,
 info@elyserestaurant.com,role,,,,Élyse Restaurant,,San Jose,CA,san_jose,,https://www.elyserestaurant.com/,elyserestaurant.com,+1 408-899-2762,,,,,,,,,,,our_scrape,independent,1,Wix ordering,site,"ants.connect.hidepreinstalled"":""false"",""specs.restaurants.oloMultiPages"":""true"",""",,,,,,,,,,1,,under 3,,,no,no signal; not verified,,,,,,,,,,,,,,

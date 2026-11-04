@@ -121,24 +121,51 @@ def country_of(row):
     return None, ''
 
 
-UK_POSTCODE = re.compile(
-    r'\b[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b')
-UK_WORDS = re.compile(r'united kingdom|\bengland\b|\+44|0121\s?\d|'
-                      r'west midlands|\bVAT (no|number|reg)', re.I)
-US_WORDS = re.compile(r'\b(AL|MI|NY|CA|TX|FL|GA|IL)\s+\d{5}\b|'
-                      r'\bUSA\b|United States', re.I)
+# Case-sensitive on purpose. The first version upper-cased the page and kept
+# script and style text, so a loose postcode pattern matched minified code and
+# called four Boston restaurants British. A postcode now needs its space, and
+# real pages print it in capitals.
+UK_POSTCODE = re.compile(r'\b[A-Z]{1,2}\d[A-Z\d]? \d[A-Z]{2}\b')
+# "New England" is the US northeast, and it called a Manchester NH sub shop British
+UK_WORDS = re.compile(r'United Kingdom|(?<!New )\bEngland\b|\+44[ (]|'
+                      r'\b0121[ -]?\d{3}[ -]?\d{4}\b|West Midlands|'
+                      r'\bVAT (No|no|Number|number|Reg|reg)')
+# the full state list, not eight states: MA, NH and VA addresses used to count
+# as no evidence at all
+US_WORDS = re.compile(STATES + r'\b|\bUSA\b|United States')
+
+
+# sites whose text misleads the check, checked by a human. The row stays
+# unresolved, which keeps it mailable without claiming a country.
+SITE_SKIP = {
+    'nadeaussubs.com': 'site reads as England but the shop is Manchester NH, '
+                       'checked by hand 2026-11-04',
+}
+
+
+def page_text(html):
+    """Visible text only. Script, style and comments are not an address."""
+    html = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>', ' ', html)
+    html = re.sub(r'(?s)<!--.*?-->', ' ', html)
+    text = re.sub(r'<[^>]+>', ' ', html)
+    # one space everywhere, so "New<br>England" still reads as New England
+    text = re.sub(r'&nbsp;|&#160;|\xa0', ' ', text)
+    return re.sub(r'\s+', ' ', text)
 
 
 def resolve_by_site(row, timeout=8):
     """Ask the restaurant's own site which country it is in.
 
     Only called for rows nothing else could settle. A UK postcode or a +44
-    number in the footer is conclusive; so is a US state and ZIP. Anything else
-    stays unresolved, which is the honest answer.
+    number in the visible text is conclusive; so is a US state and ZIP. A page
+    showing both, or neither, stays unresolved, which is the honest answer. The
+    matched string goes into the evidence so the call can be checked later.
     """
     url = (row.get('website') or '').strip()
     if not url:
         return None, ''
+    if host_of(url).removeprefix('www.') in SITE_SKIP:
+        return None, SITE_SKIP[host_of(url).removeprefix('www.')]
     if not url.startswith('http'):
         url = 'http://' + url
     try:
@@ -148,11 +175,16 @@ def resolve_by_site(row, timeout=8):
             html = r.read(400000).decode('utf-8', 'ignore')
     except Exception as e:
         return None, 'site unreachable: {}'.format(type(e).__name__)
-    text = re.sub(r'<[^>]+>', ' ', html)
-    if US_WORDS.search(text):
-        return 'US', 'site shows a US address'
-    if UK_WORDS.search(text) or UK_POSTCODE.search(text.upper()):
-        return 'GB', 'site shows a UK address or +44'
+    text = page_text(html)
+    us = US_WORDS.search(text)
+    uk = UK_WORDS.search(text) or UK_POSTCODE.search(text)
+    if us and uk:
+        return None, 'site shows both: {!r} and {!r}'.format(us.group(0),
+                                                           uk.group(0))
+    if us:
+        return 'US', 'site shows {!r}'.format(us.group(0))
+    if uk:
+        return 'GB', 'site shows {!r}'.format(uk.group(0))
     return None, 'site gave no country evidence'
 
 

@@ -93,14 +93,22 @@ def main():
                collections.Counter(r.get('source') for r in ready).most_common()],
               align_right={1})
 
+        # US means a site confirmed it and ? means unresolved; both stay
+        # mailable, so only the rest are held out
         geo = collections.Counter(
             (r.get('country_flag') or '').split(' (')[0]
             for r in rows if r.get('country_flag'))
-        if geo:
+        held = [[k, '{:,}'.format(n)] for k, n in geo.most_common()
+                if k not in ('US', '?')]
+        if held:
             f.write('## Rows held out as not US\n\n')
-            table(f, ['Country', 'Rows'],
-                  [[k or '?', '{:,}'.format(n)] for k, n in geo.most_common()],
-                  align_right={1})
+            table(f, ['Country', 'Rows'], held, align_right={1})
+        checked = [[label, '{:,}'.format(geo[k])] for k, label in
+                   (('US', 'confirmed US by its own site'),
+                    ('?', 'unresolved, still mailable')) if geo.get(k)]
+        if checked:
+            f.write('## Rows whose country was checked\n\n')
+            table(f, ['Result', 'Rows'], checked, align_right={1})
 
     print('{:,} contacts, {:,} send-ready -> {}'.format(len(rows), len(ready), a.out))
 
