@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.abspath(os.path.join(HERE, '..', 'data', 'raw'))
 sys.path.insert(0, HERE)
 
+import provenance                      # noqa: E402
 import restaurant_email as rm          # noqa: E402
 from pos_detect import fetch, detect   # noqa: E402
 
@@ -39,12 +40,16 @@ def one_row(r):
     site = r.get('website', '')
     if r.get('email'):
         r['rest_email'], r['rest_email_grade'] = r['email'], 'osm'
+        # the OSM address keeps whatever provenance the source row carried
+        r.update({'rest_' + k: v for k, v in provenance.carry(r).items()})
     else:
         try:
-            e, g = rm.pick_best(rm.emails_on_site(site))
+            found = rm.emails_on_site(site)
+            e, g = rm.pick_best(found)
         except Exception:
-            e, g = '', 'err'
+            found, e, g = {}, '', 'err'
         r['rest_email'], r['rest_email_grade'] = e, g
+        r.update(rm.provenance_of(found, e, prefix='rest_'))
     # detect() has returned four values since the 2026-09-12 rewrite, when
     # every match started carrying the string it matched on. This unpacked two
     # and would have raised on the first row of the next metro harvested.

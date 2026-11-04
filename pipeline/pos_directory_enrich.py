@@ -42,16 +42,18 @@ def work(r):
     except Exception:
         html, vendor, conf, ev = '', '', '', ''
     try:
-        email, grade = RE.pick_best(RE.emails_on_site(site))
+        found = RE.emails_on_site(site)
+        email, grade = RE.pick_best(found)
     except Exception:
-        email, grade = '', 'none'
-    return {'restaurant': r.get('restaurant', ''),
-            'pos_hint': r.get('pos_hint', ''),
-            'website': site,
-            'email': email, 'email_grade': grade,
-            'pos_vendor': vendor, 'pos_confidence': conf,
-            'pos_evidence': (ev or '')[:160],
-            'site_loaded': 'yes' if html else 'no'}
+        found, email, grade = {}, '', 'none'
+    return dict({'restaurant': r.get('restaurant', ''),
+                 'pos_hint': r.get('pos_hint', ''),
+                 'website': site,
+                 'email': email, 'email_grade': grade,
+                 'pos_vendor': vendor, 'pos_confidence': conf,
+                 'pos_evidence': (ev or '')[:160],
+                 'site_loaded': 'yes' if html else 'no'},
+                **RE.provenance_of(found, email))
 
 
 def main():
@@ -76,8 +78,9 @@ def main():
         return
 
     new = not os.path.exists(OUT)
+    cols = RE.provenance.header_for(OUT, COLS)
     fh = io.open(OUT, 'a', encoding='utf-8', newline='')
-    w = csv.DictWriter(fh, fieldnames=COLS, extrasaction='ignore')
+    w = csv.DictWriter(fh, fieldnames=cols, extrasaction='ignore')
     if new:
         w.writeheader()
     hit = done_n = 0

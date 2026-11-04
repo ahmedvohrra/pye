@@ -29,6 +29,7 @@ import re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from location_rules import site_matches_name, trusted_count, clean_evidence
 from mail_domains import is_real_business_address, is_consumer, clean_address
+import provenance
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')
@@ -49,7 +50,7 @@ COLUMNS = [
     'units_seen', 'units_evidence', 'icp_band',
     'signal', 'sequence', 'mailable', 'blocked_reason', 'not_their_page',
     'note_status', 'note_owner', 'note',
-]
+] + provenance.COLUMNS     # last, so no existing column moves
 
 ROLE = {'info', 'contact', 'hello', 'catering', 'events', 'office', 'admin',
         'orders', 'reservations', 'management', 'manager', 'sales', 'general',
@@ -183,6 +184,7 @@ def main():
         for r in load(os.path.join('data', 'raw', fn)):
             for col in ('email', 'rest_email'):
                 add(m, r.get(col), 'our_scrape',
+                    **provenance.carry(r, 'rest_' if col == 'rest_email' else ''),
                     first_name=r.get('first_name'), last_name=r.get('last_name'),
                     title=r.get('title'), restaurant=r.get('dba'),
                     legal_entity=r.get('company_name'), city=r.get('city'),
@@ -237,7 +239,7 @@ def main():
             if town and town != '?' and bits and bits[0] == first_state:
                 first_city = town.strip()
                 break
-        add(m, r['email'], 'osm_discovery',
+        add(m, r['email'], 'osm_discovery', **provenance.carry(r),
             restaurant=r.get('name'), website=r.get('website'),
             city='' if first_city == '?' else first_city, state=first_state,
             segment='multi-location', unit_count=r.get('units_osm'),
@@ -644,7 +646,7 @@ def main():
         stale = ''
         if y and y < FDD_OLDEST:
             stale = ('filing from %d, too old to claim they have not opened yet' % y)
-        add(m, r['email'], 'fdd',
+        add(m, r['email'], 'fdd', **provenance.carry(r),
             first_name=r.get('first_name'), last_name=r.get('last_name'),
             restaurant=brand_display(r.get('brand'), overrides),
             state=r.get('state'),
@@ -678,7 +680,7 @@ def main():
     for r in load('data/locations/pos_directory_leads.csv'):
         if not (r.get('email') or '').strip():
             continue
-        add(m, r['email'], 'pos_directory',
+        add(m, r['email'], 'pos_directory', **provenance.carry(r),
             restaurant=r.get('restaurant'),
             website=r.get('website'),
             pos_vendor=r.get('pos_vendor'),
@@ -1488,6 +1490,8 @@ def main():
 
     rows = sorted(m.values(), key=lambda r: (r['sequence'] == '', r['sequence'],
                                              r['source'], r['restaurant']))
+    for r in rows:
+        provenance.fill_unknown(r)      # found before provenance existed
     with open(a.out, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS)
         w.writeheader()

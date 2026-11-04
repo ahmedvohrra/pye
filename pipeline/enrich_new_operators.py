@@ -35,19 +35,21 @@ def work(r):
     except Exception:
         html, vendor, conf, ev, allv = '', '', '', '', ''
     try:
-        email, grade = RE.pick_best(RE.emails_on_site(site))
+        found = RE.emails_on_site(site)
+        email, grade = RE.pick_best(found)
     except Exception:
-        email, grade = '', 'none'
+        found, email, grade = {}, '', 'none'
     out = dict(r)
     out.update({'site_loaded': 'yes' if html else 'no',
                 'pos_vendor': vendor, 'pos_confidence': conf,
                 'pos_evidence': (ev or '')[:160], 'pos_all': allv,
                 'email': email, 'email_grade': grade})
+    out.update(RE.provenance_of(found, email))
     return out
 
 
 FIELDS_EXTRA = ['site_loaded', 'pos_vendor', 'pos_confidence', 'pos_evidence',
-                'pos_all', 'email', 'email_grade']
+                'pos_all', 'email', 'email_grade'] + RE.provenance.COLUMNS
 
 
 def main():
@@ -71,6 +73,7 @@ def main():
     print('%d operators, %d already done, %d to go' % (len(rows), len(done_sites), len(todo)), flush=True)
 
     new_file = not os.path.exists(OUT)
+    fields = RE.provenance.header_for(OUT, fields)
     fh = open(OUT, 'a', newline='', encoding='utf-8')
     w = csv.DictWriter(fh, fieldnames=fields, extrasaction='ignore')
     if new_file:

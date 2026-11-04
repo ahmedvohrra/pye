@@ -27,6 +27,8 @@ from urllib.parse import urlparse
 
 import requests
 
+import provenance
+
 UA = {'User-Agent': 'pye-gtm-research/1.0'}
 OVERPASS = ['https://overpass-api.de/api/interpreter',
             'https://overpass.kumi.systems/api/interpreter']
@@ -201,6 +203,7 @@ def main():
 
     venues = osm_venues(a.city)
     sites = {}
+    osm_ref = {}        # name -> the OSM element the email tag was read from
     for v in venues:
         t = v.get('tags', {})
         if t.get('brand') or t.get('brand:wikidata'):
@@ -210,6 +213,7 @@ def main():
         n = norm(t.get('name', ''))
         if len(n) > 3 and (t.get('website') or t.get('contact:website')):
             sites.setdefault(n, t)
+            osm_ref.setdefault(n, provenance.osm_url(v.get('type'), v.get('id')))
     print('OSM venues: %d, independent with a website: %d' % (len(venues), len(sites)))
 
     def venue_row(t, extra):
@@ -222,6 +226,11 @@ def main():
              'unit_count': 1, 'email': t.get('email') or t.get('contact:email') or '',
              'phone': t.get('phone') or t.get('contact:phone') or '',
              'cuisine': t.get('cuisine', '')}
+        # An OSM tag is a volunteer's record, not the business publishing the
+        # address itself, so it can never show the page carried no notice.
+        r.update(provenance.stamp(osm_ref.get(norm(t.get('name', ''))),
+                                  'osm_tag', 'n/a') if r['email']
+                 else provenance.blank())
         r.update(extra)
         return r
 

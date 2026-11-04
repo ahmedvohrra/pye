@@ -39,6 +39,7 @@ ROLE = {'info', 'contact', 'hello', 'catering', 'events', 'office', 'admin',
 JUNK = re.compile(r'(sentry|wixpress|example|yourdomain|godaddy|squarespace|'
                   r'\.png|\.jpg|\.gif|\.webp|@2x|sentry\.io)', re.I)
 from mail_domains import is_consumer, clean_address   # shared, see that module
+import provenance
 CONTACT_PATHS = ['', '/contact', '/contact-us', '/contactus', '/about',
                  '/about-us', '/catering', '/connect', '/info', '/franchise']
 
@@ -84,7 +85,15 @@ LINK_WORDS = re.compile(r'(contact|about|catering|event|private|reserv|inquir|'
 STYLE = re.compile(r'<style[^>]*>.*?</style>|/\*.*?\*/', re.I | re.S)
 
 
-def _harvest(html, host, found):
+class Found(dict):
+    """email -> grade, as before, plus .prov: email -> (page url, notice).
+    A dict subclass so every caller that reads grades keeps working."""
+    def __init__(self):
+        super().__init__()
+        self.prov = {}
+
+
+def _harvest(html, host, found, url=''):
     """mailto: links first, then the visible text, but never the stylesheets.
 
     Web fonts carry their author's address in a copyright comment, and this used
@@ -97,11 +106,16 @@ def _harvest(html, host, found):
     is safe either way, because a font author does not own that domain.
     """
     linked = set()
+    before = set(found)
     for m in re.findall(r'mailto:([^"\'?>\s]+)', html, re.I):   # most reliable
         linked.add(m.strip().strip('.').lower())
         _add(found, m, host, linked=True)
     for m in EMAIL.findall(STYLE.sub(' ', html)):
         _add(found, m, host, linked=m.strip().strip('.').lower() in linked)
+    if hasattr(found, 'prov'):
+        notice = provenance.notice_on(html)
+        for e in set(found) - before:
+            found.prov[e] = (url, notice)
 
 
 
@@ -128,14 +142,14 @@ def emails_on_site(base):
     if not base.startswith('http'):
         base = 'https://' + base
     host = urlparse(base).netloc.lower().replace('www.', '')
-    found = {}
+    found = Found()
     home = fetch(base)
     if home:
-        _harvest(home, host, found)
+        _harvest(home, host, found, base)
         for u in _contact_links(home, base):
             h = fetch(u)
             if h:
-                _harvest(h, host, found)
+                _harvest(h, host, found, u)
             if any(g == 'owner_direct' for g in found.values()):
                 return found
             time.sleep(0.15)
@@ -143,7 +157,7 @@ def emails_on_site(base):
         for path in CONTACT_PATHS[1:]:
             h = fetch(urljoin(base, path))
             if h:
-                _harvest(h, host, found)
+                _harvest(h, host, found, urljoin(base, path))
             if found:
                 break
             time.sleep(0.15)
@@ -193,6 +207,18 @@ def pick_best(found):
             if gg == g:
                 return e, g
     return '', 'none'
+
+
+def provenance_of(found, email, prefix=''):
+    """The provenance columns for the address pick_best chose. Blank when
+    nothing was found, so a row without an email does not claim a source."""
+    if not email:
+        return provenance.blank(prefix)
+    url, notice = getattr(found, 'prov', {}).get(email, ('', 'unchecked'))
+    path = urlparse(url).path.strip('/')
+    page = ('home' if not path else
+            'contact_page' if LINK_WORDS.search(path) else 'other_page')
+    return provenance.stamp(url, 'site:' + page, notice, prefix=prefix)
 
 
 def find_site(name, city, state, serper_key):

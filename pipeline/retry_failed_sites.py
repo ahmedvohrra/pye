@@ -54,14 +54,16 @@ def work(r):
     except Exception:
         html, vendor, conf, ev, allv = '', '', '', '', ''
     try:
-        email, grade = RE.pick_best(RE.emails_on_site(site))
+        found = RE.emails_on_site(site)
+        email, grade = RE.pick_best(found)
     except Exception:
-        email, grade = '', 'none'
+        found, email, grade = {}, '', 'none'
     out = dict(r)
     out.update({'site_loaded': 'yes' if html else 'no',
                 'pos_vendor': vendor, 'pos_confidence': conf,
                 'pos_evidence': (ev or '')[:160], 'pos_all': allv,
                 'email': email, 'email_grade': grade})
+    out.update(RE.provenance_of(found, email))
     return out
 
 
@@ -88,6 +90,7 @@ def main():
         shutil.copy(MAIN, MAIN + '.pre-retry')
         print('backup written: %s' % (MAIN + '.pre-retry'))
         merged = [got.get(r['website'], r) for r in rows]
+        fields += [c for c in RE.provenance.COLUMNS if c not in fields]
         with open(MAIN, 'w', newline='', encoding='utf-8') as fh:
             w = csv.DictWriter(fh, fieldnames=fields, extrasaction='ignore')
             w.writeheader()
@@ -114,8 +117,9 @@ def main():
           flush=True)
 
     new_file = not os.path.exists(OUT)
+    out_fields = RE.provenance.header_for(OUT, fields)
     fh = open(OUT, 'a', newline='', encoding='utf-8')
-    w = csv.DictWriter(fh, fieldnames=fields, extrasaction='ignore')
+    w = csv.DictWriter(fh, fieldnames=out_fields, extrasaction='ignore')
     if new_file:
         w.writeheader()
     hit = done = 0

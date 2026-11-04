@@ -15,6 +15,7 @@ Usage:  python fdd_extract.py <brand query> [-o out.csv]
 import argparse, collections, csv, os, re, sys, tempfile, json
 import fitz
 import cards_lib
+import provenance
 
 EMAIL = re.compile(r'[A-Za-z0-9._%+-]{2,40}@[A-Za-z0-9.\n\r-]{2,45}?\.'
                    r'(?:com|net|org|edu|gov|us|co|io|biz|info|me|ca|live|aol)(?![A-Za-z0-9-])', re.I)
@@ -165,7 +166,8 @@ def main():
     out = a.out or re.sub(r'[^A-Za-z0-9]+', '_', a.brand).strip('_').lower() + '_item20.csv'
     with open(out, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=['kind', 'page', 'state', 'email', 'phone',
-                                    'likely_franchisor', 'line'])
+                                    'likely_franchisor', 'line']
+                           + provenance.COLUMNS)
         w.writeheader()
         w.writerows(rows)
 
@@ -181,4 +183,8 @@ def main():
     print(f'   franchisee emails        : {len(uniq - theirs)}')
 
 if __name__ == '__main__':
+        # The franchisor filed this address in a state disclosure, not the
+        # franchisee publishing it, so there is no notice to look for.
+        r.update(provenance.stamp(rec['url'], 'fdd_item20:' + r['kind'], 'n/a')
+                 if r.get('email') else provenance.blank())
     main()

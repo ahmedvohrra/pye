@@ -58,20 +58,24 @@ def main():
             try:
                 found = RE.emails_on_site(r['website'])
             except Exception:
-                return r, '', 'none'
+                return r, '', 'none', {}
             e, g = RE.pick_best(found)
-            return r, e, g
+            return r, e, g, RE.provenance_of(found, e, prefix='rest_')
 
         found_n = 0
         with cf.ThreadPoolExecutor(a.workers) as ex:
-            for r, e, g in ex.map(work, todo):
+            for r, e, g, prov in ex.map(work, todo):
                 if e:
                     r['rest_email'] = e
                     r['rest_email_grade'] = g
+                    r.update(prov)
                     found_n += 1
                     grand[g] += 1
 
+        # rows[0] may predate provenance, so add the columns or they are dropped
         fields = list(rows[0].keys())
+        fields += [k for k in ('rest_' + c for c in RE.provenance.COLUMNS)
+                   if k not in fields]
         with open(path, 'w', newline='', encoding='utf-8') as fh:
             w = csv.DictWriter(fh, fieldnames=fields, extrasaction='ignore')
             w.writeheader()

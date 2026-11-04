@@ -28,6 +28,8 @@ import time
 
 import requests
 
+import provenance
+
 CACHE_PATH = 'enrich_cache.json'
 
 # MEASURED 2026-09-06, and the reason this whole step is now optional.
@@ -197,6 +199,10 @@ def main():
         if k in cache:
             r['email'] = cache[k].get('email', '')
             r['email_source'] = cache[k].get('source', '')
+            if r['email']:
+                # the cache never kept a date, so do not invent one
+                r.update(provenance.stamp('', 'person_database:' + r['email_source'],
+                                          'n/a', when=provenance.UNKNOWN))
             continue
         for p in order:
             fn, _, cost = PROVIDERS[p]
@@ -213,6 +219,9 @@ def main():
             if email:
                 r['email'] = email
                 r['email_source'] = p
+                # A database built this address; the business never published
+                # it. Recorded so it can never pass as implied consent abroad.
+                r.update(provenance.stamp('', 'person_database:' + p, 'n/a'))
                 found += 1
                 break
             r['email_source'] = why
@@ -225,7 +234,7 @@ def main():
     save_cache(cache)
 
     fields = list(rows[0].keys())
-    for extra in ('email', 'email_source'):
+    for extra in ['email', 'email_source'] + provenance.COLUMNS:
         if extra not in fields:
             fields.append(extra)
     with open(a.out, 'w', newline='', encoding='utf-8') as f:
