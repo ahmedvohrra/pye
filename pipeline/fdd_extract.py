@@ -156,6 +156,12 @@ def main():
         if not a.keep_pdf:
             os.remove(path)
 
+    # tag before writing, or the column reaches the CSV empty
+    corp = franchisor_domains(rows, rec.get('brand') or a.brand)
+    for r in rows:
+        dom = (r.get('email') or '').lower().split('@')[-1]
+        r['likely_franchisor'] = 'yes' if r.get('email') and dom in corp else ''
+
     out = a.out or re.sub(r'[^A-Za-z0-9]+', '_', a.brand).strip('_').lower() + '_item20.csv'
     with open(out, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=['kind', 'page', 'state', 'email', 'phone',
@@ -168,10 +174,6 @@ def main():
     print(f'\n{len(rows)} rows -> {out}')
     for k in by:
         print(f'   {k:16s} rows={by[k]:5d}  with email={mails[k]:4d}')
-    corp = franchisor_domains(rows, rec.get('brand') or a.brand)
-    for r in rows:
-        dom = (r.get('email') or '').lower().split('@')[-1]
-        r['likely_franchisor'] = 'yes' if r.get('email') and dom in corp else ''
     uniq = {r['email'].lower() for r in rows if r['email']}
     theirs = {e for e in uniq if e.split('@')[-1] in corp}
     print(f'\n   emails found             : {len(uniq)}')
