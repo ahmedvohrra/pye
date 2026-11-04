@@ -15,6 +15,79 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## More US leads: the options, ranked (2026-11-04)
+
+Ahmed asked for every idea on the table. Ranked by leads per hour of work.
+
+**Leads we already hold**
+1. **The catch-all hold** (section below). 246 already released through
+   `release_catch_all.py`; those bounced 3 of 184 sent (about 1.6%) and the
+   account sits at 1.1% overall, read from Instantly 2026-11-04. **278 still
+   held** (our_scrape 95, osm_discovery 77, littrell 106). Safe to release in
+   batches, littrell last. No search needed.
+2. **2,107 rows failing Jègil's rule** (under 3 units, no Shift4/SpotOn seen).
+   A free POS re-scan of their sites moves any Shift4 or SpotOn site into the
+   send list. Add `olo.shift4.com` to the SkyTab fingerprint first
+   (`pos_detect.py:52`, `pos_directory.py:58`): it exists as a future
+   Shift4 Dine ordering host but was not live on 2026-11-04. Re-check monthly.
+3. **535 second contacts** release as their first contact finishes 4 touches.
+   Already running; use `release_second.py`, never `second_contacts.py`.
+
+**New leads, free**
+4. **OSM multi-unit operators with no email.** Not a metro problem: the
+   nationwide OSM pull is already done (`osm_discover.py`, 2,009 operators
+   with 3 to 15 stores on one website). 631 gave an email and 354 are
+   send-ready. **1,378 gave none** (1,073 sites loaded, 305 did not). They
+   pass Jègil's rule on unit count alone and have a real domain, which is
+   exactly where a person database measured 60% (route 6b in
+   EMAIL_STRATEGY.md). Best paid target on the list: test 50 first.
+5. **New FDD brands.** The 372-brand "food universe" missed big chains
+   (Menchie's, Baskin-Robbins, Jimmy John's, Gong Cha, Baja Fresh...). A
+   CARDS full-text search for "menu items" found 153 more food brands.
+   Extracted 2026-11-04: **333 new franchisee emails**
+   after cleaning. **113 pass Jègil's rule today** (Baskin-Robbins 68, Jimmy
+   John's 16, The Human Bean 11, Gong Cha 8; signed-not-open, developers,
+   real transfers). **219 are single-store operators** (Menchie's 143) and fail
+   the rule unless the brand's POS is Shift4 or SpotOn, so research POS per
+   brand, or ask Jègil whether franchisees should pass. **The 113 were merged
+   2026-11-04** (appended to `data/fdd/fdd_all_leads.csv`, filing years in
+   `fdd_brand_screen.csv`, rebuild plus release replay plus `geo_filter
+   --resolve`): send-ready 1,328 to 1,440. Verified the same day
+   (MillionVerifier, 113 prepaid credits): ok 96, catch_all 7 (held), unknown
+   7 and invalid 3 (blocked). Two day-job inboxes (fcci.com, theensigngroup.com)
+   suppressed. **93 uploaded** to the two D campaigns after a dedupe against
+   Instantly, live HubSpot and the master; read back, all 93 present once.
+   CARDS caps a search at a few thousand rows, so some brands
+   are still missing.
+6. **Cross-brand email graph.** New FDD names matched against emails already
+   held (`email_graph.py`).
+7. **Other states' FDD registries** (Wisconsin, Washington, California):
+   later. Mostly the same documents as Minnesota.
+
+**Paid, Ahmed's call**
+8. **Person database (Apollo or similar), independents only.** 60% hit rate
+   where the restaurant has a real domain, 0% for franchisee shell LLCs. Best
+   on rows where we only hold `info@`. Test 50 rows first (about $3).
+9. **Job postings** as a hiring trigger plus company name. Not built.
+10. **3,442 FDD names with no email** and the 384-operator census: paid
+    enrichment, 50-row test first.
+
+**FDD clean-up found on 2026-11-04**
+- `fdd_extract.py` filed contract boilerplate (insurers, law firms, CPAs) and
+  current-owner lists under `transfers`, and `build_leads.py` sends
+  `transfers` to sequence D ("opening a location"). Classifier fixed; 21 wrong
+  D leads removed from Instantly and suppressed. Old `data/fdd` outputs still
+  carry the bad labels: re-extract before the next FDD rebuild.
+- The "food universe" includes non-food brands (Keller Williams, Goldfish Swim
+  School, Metal Supermarkets, Redline Athletics). Already handled:
+  `data/fdd/non_restaurant_brands.csv` drops them in `build_master.py`.
+- A rebuild drops `geo_filter --resolve` results, because `rebuild.py` runs
+  geo_filter without `--resolve`. Use `python pipeline/rebuild.py --resolve`.
+- Held for later: a referral email to franchisor contacts (Go Greek, Candy
+  Cloud), and Bambuza for sequence H once its Where and Proof fields are set.
+- The franchisor-domain test misses corporate domains that do not echo the
+  brand (`cpk.com`, `fscfranchiseco.com`).
+
 ## Decided: separate send times for West and East (2026-10-28)
 
 **Ahmed's call: keep a separate schedule for the western states, apply it to

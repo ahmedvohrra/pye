@@ -26,9 +26,34 @@ eventcalendar@discoverdurham.com,not an operator,2026-10-29,"Attached to the res
 founders@wanderlog.com,not an operator,2026-10-29,"Attached to 'Double Dice Bar and Grill', but wanderlog.com is a travel planning app. Another third-party address lifted off a listing page."
 pliguori@chesapeakegaming.com,opted out,2026-11-03,"Replied 'Please take me off your list for emails' on 2026-10-28. An explicit opt-out: never mail this address again, in any sequence."
 rumbicatering@rumbi.com,opted out,2026-11-03,"Megan Wallick, Rumbi Island Grill catering. Replied 'stop' on 2026-10-29."
-heybrij@gmail.com,opted out,2026-11-03,"Replied 'Please remove me from your list.' on 2026-11-02."
-info@batardtribeca.com,not an operator,2026-11-03,"Auto-reply says Batard closed. The restaurant does not exist any more."
-stonecroftmanor830@gmail.com,not an operator,2026-11-03,"Replied 'The Manor is closed permently.' on 2026-10-29."
+heybrij@gmail.com,opted out,2026-11-03,Replied 'Please remove me from your list.' on 2026-11-02.
+info@batardtribeca.com,not an operator,2026-11-03,Auto-reply says Batard closed. The restaurant does not exist any more.
+stonecroftmanor830@gmail.com,not an operator,2026-11-03,Replied 'The Manor is closed permently.' on 2026-10-29.
 gnieporent@myriadrestaurantgroup.com,asked us to contact someone else,2026-11-03,"Auto-reply: last day at Myriad Restaurant Group. The person has left; no successor was named, so the row is closed rather than redirected."
-isabel.amara@avocaderia.com,asked us to contact someone else,2026-11-03,"Auto-reply naming her last day at Avocaderia. The person has left and named no successor."
+isabel.amara@avocaderia.com,asked us to contact someone else,2026-11-03,Auto-reply naming her last day at Avocaderia. The person has left and named no successor.
 joe.spencer@myburgerusa.com,marked do not contact,2026-11-03,"Joe Spencer, District Manager, My Burger: 'We do not use kiosks at My Burger and have no plans to in the future.' A clear no from someone senior enough to speak for the group."
+kevin@cloud9sips.com,"franchisor contact, held for a referral ask",2026-11-04,Candy Cloud franchisor side. Wrong for sequence D. Ahmed 2026-11-04: keep for a referral email.
+cc12@candycloudcompany.com,not an operator,2026-11-04,"Store mailbox on the Candy Cloud franchisor domain, not an owner. Mislabelled transfers row in D. Removed from Instantly 2026-11-04."
+ceo@fatburger.com,not an operator,2026-11-04,"Fatburger franchisor CEO. Ahmed 2026-11-04 wanted to keep him for a referral, but the address bounced in Instantly and Fatburger is already a lead in Jegil's HubSpot (fatburger.com), so it stays blocked."
+jonathan@medliciousfoods.com,not an operator,2026-11-04,Supplier contact from a supply clause in the Go Greek FDD. Mislabelled transfers row in D. Removed from Instantly 2026-11-04.
+jacqueline@gogreekyogurt.com,"franchisor contact, held for a referral ask",2026-11-04,"Go Greek franchisor side. Wrong for sequence D (opening a location). Ahmed 2026-11-04: keep franchisor contacts who might refer us; hold for a referral email, not D."
+kolson@ckr.com,not an operator,2026-11-04,"CKR (Hardee's franchisor) General Counsel, from a notice clause. Mislabelled transfers row in D. Removed from Instantly 2026-11-04."
+legalnotices@lamadeleine.com,not an operator,2026-11-04,La Madeleine franchisor legal notices inbox. Mislabelled transfers row in D. Removed from Instantly 2026-11-04.
+john.smith@mutabakkarak.com,not an operator,2026-11-04,Placeholder example address printed in the Mutabak Karak FDD. Mislabelled transfers row in D. Removed from Instantly 2026-11-04.
+rlane@rllanecpa.com,not an operator,2026-11-04,CPA firm named in the On the Hook FDD. Mislabelled transfers row in D. Removed from Instantly 2026-11-04.
+ryan.palmer@lathropgpm.com,not an operator,2026-11-04,Law firm (Lathrop GPM) named in the Rodizio Grill FDD. Mislabelled transfers row in D. Removed from Instantly 2026-11-04.
+lisel.ramirez@gbcfoodservices.com,not an operator,2026-11-04,Named in the Supreme Deli FDD with no operator context; reads as franchisor or supplier side. Mislabelled transfers row in D. Removed from Instantly 2026-11-04.
+andrew.chereck@bclplaw.com,not an operator,2026-11-04,Law firm (BCLP) named in the Coffee Bean FDD. Mislabelled transfers row in D. Removed from Instantly 2026-11-04.
+tim.meyer@hmshost.com,not an operator,2026-11-04,HMSHost airport concessionaire running a Coffee Bean counter; the kiosk decision is not theirs. Mislabelled transfers row in D. Removed from Instantly 2026-11-04.
+sattal@gmail.com,"existing operator, outside ICP",2026-11-04,"Existing Planet Smoothie operator, not opening a store: came into sequence D through a mislabelled FDD transfers table. Removed from Instantly 2026-11-04. Single site with unknown POS fails Jegil's rule, so no sequence fits yet."
+vioc.gj@gmail.com,"existing operator, outside ICP",2026-11-04,"Existing Planet Smoothie operator, not opening a store: came into sequence D through a mislabelled FDD transfers table. Removed from Instantly 2026-11-04. Single site with unknown POS fails Jegil's rule, so no sequence fits yet."
+moss99@gmail.com,"existing operator, outside ICP",2026-11-04,"Existing Planet Smoothie operator, not opening a store: came into sequence D through a mislabelled FDD transfers table. Removed from Instantly 2026-11-04. Single site with unknown POS fails Jegil's rule, so no sequence fits yet."
+johnson@msn.com,"existing operator, outside ICP",2026-11-04,"Existing Planet Smoothie operator, not opening a store: came into sequence D through a mislabelled FDD transfers table. Removed from Instantly 2026-11-04. Single site with unknown POS fails Jegil's rule, so no sequence fits yet."
+jsonpark71@gmail.com,"existing operator, outside ICP",2026-11-04,"Existing Coffee Bean operator, not opening a store: came into sequence D through a mislabelled FDD transfers table. Removed from Instantly 2026-11-04. Single site with unknown POS fails Jegil's rule, so no sequence fits yet."
+tran80nguyen@gmail.com,"existing operator, outside ICP",2026-11-04,"Existing Coffee Bean operator, not opening a store: came into sequence D through a mislabelled FDD transfers table. Removed from Instantly 2026-11-04. Single site with unknown POS fails Jegil's rule, so no sequence fits yet."
+nifer75@charter.net,"existing operator, outside ICP",2026-11-04,"Existing Kahala Coffee Traders operator, not opening a store: came into sequence D through a mislabelled FDD transfers table. Removed from Instantly 2026-11-04. Single site with unknown POS fails Jegil's rule, so no sequence fits yet."
+katherine@bambuza.com,"existing operator, candidate for H",2026-11-04,"Bambuza runs Coffee Bean in Santa Ana, Salt Lake City airport and Las Vegas: 3+ units, so H (several locations) fits. Removed from D 2026-11-04. Held until H copy fields (Where, Proof) are set by hand."
+vipscoffee@gmail.com,marked do not contact,2026-11-04,"Vipul Patel, Ris Vis Inc. Replied 'No thanks' to touch 3 of D on 2026-10-29. Found unlabelled in a reply audit on 2026-11-04; same treatment as Wich Doctor."
+debbie.kliegl@yogurtbeach.com,marked do not contact,2026-11-04,"Debbie Kliegl, Yogurt Beach. Replied 'We are weigh and pay' to touch 4 on 2026-11-02, a no-fit answer. Found unlabelled in a reply audit on 2026-11-04."
+frizzell3@fcci.com,not an operator,2026-11-04,"Baskin-Robbins developer filing (Blue Table, LLC) printed an address at FCCI, an insurance company: the franchisee's day-job inbox, not the business. Held back from upload 2026-11-04."
+crobinson@theensigngroup.com,not an operator,2026-11-04,"Crispy Cones transfer row printed an address at The Ensign Group, a healthcare company. Not the restaurant's inbox. Held back from upload 2026-11-04."
