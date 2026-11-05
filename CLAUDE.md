@@ -77,6 +77,20 @@ reaches leads already in a campaign. To fix copy on live leads, read them back
 out and PATCH in place. Always verify by reading the leads back, not by
 trusting the API's success response.
 
+## HubSpot: block the live ones, mail the quiet ones (Ahmed, 2026-11-05)
+
+A contact already in Jègil's HubSpot may still be mailed when it is at stage
+`lead` (or blank/subscriber), has no deal, and has had no activity for 6
+months. Anything at SQL, opportunity or customer, or with a deal, stays
+blocked however old. The rule is `quiet()` in `pipeline/hubspot_age.py`;
+`build_master` and `hubspot_recheck` both use it, and it reads
+`data/hubspot_activity.csv`. Run `python pipeline/hubspot_age.py --refresh`
+after any HubSpot pull, because quiet decays.
+
+The 2026-10-09 snapshot was stale: a live check on 2026-11-05 found contacts
+Jègil added in June that the master did not know. Check new leads against
+live HubSpot (batch read by email, 100 a call) before uploading them.
+
 ## The ICP rule, and what it does not depend on
 
 `pipeline/icp_rule.py`, from Jègil on 2026-09-13:

@@ -49,7 +49,9 @@ POS = [
     ('Toast',       r'toasttab\.com|toast-?tab', 'high'),
     ('Square',      r'square\.site|squareup\.com|squarecdn\.com', 'high'),
     ('Clover',      r'\bclover\.com|order\.clover|\bclover\.net', 'high'),
-    ('SkyTab',      r'skytab\.online|skytab\.com', 'high'),
+    # olo.shift4.com: the Shift4 Dine ordering host after the 2026-05-12
+    # rename, seen behind a per-restaurant migration flag on 2026-11-04
+    ('SkyTab',      r'skytab\.online|skytab\.com|olo\.shift4\.com', 'high'),
     # the rest of the Shift4 family. Jegil accepts single-location restaurants
     # only on Shift4 or SpotOn, so every one of these is worth finding.
     ('Harbortouch', r'\bharbortouch\.com', 'high'),

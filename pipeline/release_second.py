@@ -72,6 +72,12 @@ def main():
             verdict[e] = (r.get('result') or '').strip()
     print('%d of them have a verdict' % len(verdict))
 
+    # A catch-all that release_catch_all.py already let out must not be held
+    # again here. Without this, fishcitygrill.com went back on hold on
+    # 2026-11-05 a day after it was uploaded, and prune would have deleted it.
+    released = {(r.get('email') or '').strip().lower()
+                for r in load(os.path.join(ROOT, 'data', 'catch_all_released.csv'))}
+
     rows = load(MASTER)
     before = sum(1 for r in rows if sendable(r))
 
@@ -91,7 +97,7 @@ def main():
             r['blocked_reason'] = '; '.join(
                 rest + ['not an operator (%s)' % NOT_AN_OPERATOR[e]])
             notop.append(r)
-        elif v == 'ok':
+        elif v == 'ok' or (v == 'catch_all' and e in released):
             r['blocked_reason'] = '; '.join(rest)
             freed.append(r)
         elif v == 'catch_all':

@@ -18,6 +18,9 @@ master_with_copy.csv so no rebuild is needed today either.
 
   python release_catch_all.py --n 150          # show the batch
   python release_catch_all.py --n 150 --go     # release it
+  python release_catch_all.py --n 30 --source littrell --go
+                                               # one source only (2026-11-05,
+                                               # Ahmed: a 30-row Littrell test)
 """
 import argparse
 import collections
@@ -46,12 +49,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--n', type=int, default=150)
     ap.add_argument('--go', action='store_true')
+    ap.add_argument('--source', default='',
+                    help='release from this one source only (littrell included)')
     a = ap.parse_args()
 
     rows = list(csv.DictReader(open(MASTER, encoding='utf-8-sig')))
     held = [r for r in rows
             if (r.get('verified_status') or '') == 'catch_all'
             and HOLD in (r.get('blocked_reason') or '')]
+    if a.source:
+        # a single-source batch is a measurement, so spend it only on rows the
+        # hold is the last thing stopping: a row that stays blocked for another
+        # reason after release would never be sent and would measure nothing
+        def freed_ok(r):
+            rest = '; '.join(x for x in (r.get('blocked_reason') or '').split(';')
+                             if HOLD not in x)
+            return sendable(dict(r, blocked_reason=rest))
+        held = [r for r in held if r.get('source') == a.source and freed_ok(r)]
     by_src = collections.defaultdict(list)
     for r in held:
         by_src[r.get('source') or '?'].append(r)
@@ -64,7 +78,7 @@ def main():
     while len(pick) < a.n:
         took = False
         for s in ORDER:
-            if s == 'littrell':
+            if s == 'littrell' and a.source != 'littrell':
                 continue            # measured 19%; it goes in a later batch
             if i < len(by_src.get(s, [])):
                 pick.append(by_src[s][i])

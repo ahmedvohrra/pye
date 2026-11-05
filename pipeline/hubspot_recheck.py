@@ -118,7 +118,11 @@ def main():
         print('report only. Re-run with --apply to block them in the master.')
         return
 
-    hit = {r['email'].lower() for r, _ in same_person}
+    # quiet contacts are let through (hubspot_age.py, the 6-month rule)
+    import hubspot_age
+    act = hubspot_age.load_activity()
+    hit = {r['email'].lower() for r, _ in same_person
+           if not hubspot_age.quiet(r['email'], act)}
     n = 0
     for r in rows:
         if r['email'].lower() not in hit:

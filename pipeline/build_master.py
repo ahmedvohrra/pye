@@ -895,8 +895,17 @@ def main():
             hs_company[e] = '%s at %s (%s)' % (r.get('hs_name', ''),
                                                r.get('hs_company', ''),
                                                r.get('hs_stage', ''))
+    # Ahmed's 6-month rule (2026-11-05): a contact sitting at stage `lead`
+    # with no deal and no activity for six months is a list entry, not a
+    # relationship, so it is mailed. hubspot_age.py holds the rule and the
+    # data/hubspot_activity.csv it reads.
+    import hubspot_age
+    hs_activity = hubspot_age.load_activity()
     for e, row in m.items():
-        if e in hs_person:
+        if e in hs_person and hubspot_age.quiet(e, hs_activity):
+            row['crm_status'] = ('in HubSpot, quiet %d+ days'
+                                 % hubspot_age.QUIET_DAYS)
+        elif e in hs_person:
             row['crm_status'] = 'already in HubSpot'
         elif e in hs_company:
             row['crm_status'] = 'colleague in HubSpot: %s' % hs_company[e][:120]

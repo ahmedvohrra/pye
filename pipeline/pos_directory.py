@@ -57,6 +57,9 @@ MARKERS = {
     'order.spoton.com':   'SpotOn',
     'online.skytab.com':  'SkyTab',
     'skytab.online':      'SkyTab',
+    # Shift4 Dine ordering host after the 2026-05-12 rename; not yet live
+    # on 2026-11-04, so expect few results until restaurants migrate
+    'olo.shift4.com':     'SkyTab',
     'services.shift4.com': 'Shift4',
 }
 
