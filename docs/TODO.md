@@ -15,6 +15,55 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Apollo: owner emails for leads where we reached the wrong person (2026-11-05)
+
+Apollo costs credits, so read the live price and get Ahmed's yes before
+running. Never pull phone numbers.
+
+- **Anchorhead Coffee** (multi-location, Seattle and Nashville). Owners are
+  co-founders **Jake Paulson** and **Mike Steiner**. We mailed
+  ross@anchorheadcoffee.com, who is National Sales Manager (wholesale), now
+  suppressed. Company pattern is `first@anchorheadcoffee.com`, so check
+  `jake@` and `mike@` first, then fall back to Apollo. Copy fits the H-multi
+  "founder" variant. Check live HubSpot before upload.
+
+---
+
+## UK leads: next options after the FSA national run (2026-11-05)
+
+Pilot batch and method notes live outside the repo, in the side-session notes
+folder (`uk_pilot_batch3.csv`, `UK-PLAN.md`, `UK-DATA-SOURCES.md`).
+
+- **Single-site restaurants on Shift4 Dine (UK).** Jègil's rule passes them.
+  Needs a UK Shift4 Dine ordering-host fingerprint first. Free.
+- **Apify Google Maps scraper** for websites and emails, about $1.50 per 1,000
+  places. Ahmed runs it himself. Needs his yes.
+- **Future Openings free trial** (about 3,900 multi-site operators, £480 + VAT a
+  year after). Ahmed signs up himself.
+- Before any UK send: email verification (paid, needs a yes), UK copy for Jègil,
+  `geo_filter.py` allow list, and a lawyer check on the freemail reading of PECR.
+
+---
+
+## Littrell catch-all test, 30 rows (released 2026-11-05)
+
+Littrell catch-alls had bounced 5 of 47 sent (about 10%) against about 1% for
+every other source. Ahmed approved a 30-row test: released with
+`release_catch_all.py --n 30 --source littrell --go`, 26 uploaded (4 were
+already live). **Read their bounce rate after the first touch has gone out,
+around 2026-11-09.** At 5% or under, release the remaining 104; above that,
+leave Littrell held. 2 of the 30 are quiet HubSpot contacts, allowed by the
+6-month rule.
+
+## Watch: a rebuild can move a live lead to another sequence (2026-11-05)
+
+`contact@juiceland.com` is live in `H-multi-location no-name`, but the
+2026-11-05 rebuild put it in sequence E, so `upload_missing.py` now offers to
+add it to `E-pos no-name` as well, which would send a second, different
+pitch. It was held out by hand that day. Until the sequence is pinned for
+uploaded leads, read every `upload_missing.py` dry run for addresses that are
+not new before passing `--apply`.
+
 ## More US leads: the options, ranked (2026-11-04)
 
 Ahmed asked for every idea on the table. Ranked by leads per hour of work.
@@ -24,7 +73,24 @@ Ahmed asked for every idea on the table. Ranked by leads per hour of work.
    `release_catch_all.py`; those bounced 3 of 184 sent (about 1.6%) and the
    account sits at 1.1% overall, read from Instantly 2026-11-04. **278 still
    held** (our_scrape 95, osm_discovery 77, littrell 106). Safe to release in
-   batches, littrell last. No search needed.
+   batches, littrell last. No search needed. **2026-11-04: 90 more released**
+   (40 our_scrape, 40 osm_discovery, 10 fdd); 75 became send-ready, 5 of those
+   turned out to be in Jègil's live HubSpot and were suppressed, and **70 were
+   uploaded**. Littrell (175) is still held.
+1c. **HubSpot 6-month rule (2026-11-05).** Quiet HubSpot leads are mailed
+   again (see CLAUDE.md). 776 blocks lifted, 98 uploaded. 27 recent contacts
+   Jègil added in June were found live and blocked in the master; **36 recent
+   ones are still live in Instantly**, which includes 14 of the 16 in the
+   long-pending prune. 1 is a sales-qualified lead. **Ahmed's call
+   2026-11-05: do not remove them; let them finish.** They stay blocked in
+   the master, so `prune_instantly.py` will list them; do not run it with
+   `--go` without excluding them.
+1b. **The HubSpot overlap file is stale.** 5 of 75 catch-alls checked against
+   live HubSpot on 2026-11-04 were already contacts there, though the master
+   (built from the 2026-10-09 pull) did not know. `hubspot_recheck.py` only
+   re-joins that old pull. A fresh pull (`hubspot_suppress.py`, free, read
+   only) is needed to know whether live leads are people Jègil already
+   talks to.
 2. **2,107 rows failing Jègil's rule** (under 3 units, no Shift4/SpotOn seen).
    A free POS re-scan of their sites moves any Shift4 or SpotOn site into the
    send list. Add `olo.shift4.com` to the SkyTab fingerprint first
@@ -48,8 +114,14 @@ Ahmed asked for every idea on the table. Ranked by leads per hour of work.
    after cleaning. **113 pass Jègil's rule today** (Baskin-Robbins 68, Jimmy
    John's 16, The Human Bean 11, Gong Cha 8; signed-not-open, developers,
    real transfers). **219 are single-store operators** (Menchie's 143) and fail
-   the rule unless the brand's POS is Shift4 or SpotOn, so research POS per
-   brand, or ask Jègil whether franchisees should pass. **The 113 were merged
+   the rule unless the brand's POS is Shift4 or SpotOn. **Checked 2026-11-04
+   from each brand's FDD (Item 11 and the POS clauses): none is.**
+   Baskin-Robbins and Beard Papa's name Clover, Denny's and Baja Fresh Olo
+   (plus Xenial and Micros at Denny's), Fazoli's PAR Brink, Feng Cha, Cheba
+   Hut and The Brass Tap Toast. Menchie's and Yangguofu name no vendor
+   ("approved supplier"); Menchie's ordering runs on mymobilerewards.net. So
+   the only way in is a rule change: ask Jègil whether a franchisee of a
+   national brand should pass at one store. **The 113 were merged
    2026-11-04** (appended to `data/fdd/fdd_all_leads.csv`, filing years in
    `fdd_brand_screen.csv`, rebuild plus release replay plus `geo_filter
    --resolve`): send-ready 1,328 to 1,440. Verified the same day
