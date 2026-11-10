@@ -2,3 +2,18 @@
 2026-11-03T16:42:29	margies	SENT	jstehling@mamamargies.com	
 2026-11-03T16:43:21	luxe	SENT	lawonda@luxedaqs.com	
 2026-11-03T16:44:05	runizee	SENT	runizeelinvestment@gmail.com	
+2026-11-04T17:47:02	dana	SENT	danaopus1@gmail.com	
+2026-11-05T05:10:59	dana2	SENT	danaopus1@gmail.com	
+2026-11-07T09:24:39	rebar	SENT	rebarderek@gmail.com	
+2026-11-07T09:25:06	falafel	SENT	falafelcitysf@gmail.com	
+2026-11-10T16:42:35	rebar2	SENT	rebarderek@gmail.com	
+2026-11-10T17:07:12	runizee2	SENT	runizeelinvestment@gmail.com	
+2026-11-10T17:07:56	luxe2	SENT	lawonda@luxedaqs.com	
+2026-11-10T17:08:41	manny2	SENT	info@mannyandolgas.com	
+# 2026-11-10 NOTE: manny margies luxe runizee (3 Nov), falafel (7 Nov), runizee2 luxe2 manny2 (10 Nov) were logged SENT but replied to our own message, so Instantly delivered them to our own mailbox. None reached the lead. Verified by to_address_email_list.
+2026-11-10T17:31:28	runizee3	SENT	runizeelinvestment@gmail.com	
+2026-11-10T17:32:55	manny3	SENT	info@mannyandolgas.com	
+2026-11-10T17:34:51	luxe3	FAILED	lawonda@luxedaqs.com	{"_status": 400, "_error": {"statusCode": 400, "error": "Bad Request", "message": "ACC_UNKNOWN_ERROR"}}
+2026-11-10T17:36:38	margies3	SENT	jstehling@mamamargies.com	
+2026-11-10T17:38:06	falafel3	SENT	falafelcitysf@gmail.com	
+2026-11-10T17:44:14	luxe3	SENT	lawonda@luxedaqs.com	

@@ -48,7 +48,12 @@ def rank(r):
     named = 1 if (r.get('first_name') or '').strip() else 2
     senior = 1 if SENIOR.search(r.get('title') or '') else 2
     generic = 2 if local in GENERIC_LOCAL else 1
-    return (named, senior, generic, r['email'])
+    # Someone at the business named this person for us, so they win. The
+    # referrer keeps its sequence and used to win the pick, which held the
+    # referral back as "one contact per business" (Maggie McFly's, Half
+    # Shell, 2026-11-10).
+    referral = 0 if r.get('source') == 'referral' else 1
+    return (referral, named, senior, generic, r['email'])
 
 
 def main():

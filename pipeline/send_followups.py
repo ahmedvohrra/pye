@@ -31,6 +31,242 @@ LOG = os.path.join(HERE, '..', 'build', 'followups-sent.log')
 # 2 November. Replying to it keeps the follow-up in the same thread rather
 # than starting a new one the lead has no context for.
 MESSAGES = {
+    # Ahmed approved these exact words in chat on 2026-11-04 and said to send.
+    # Dana asked whether we are an approved Baskin-Robbins vendor; we are not.
+    'dana': {
+        'to': 'danaopus1@gmail.com',
+        'who': 'Dana Rakvica, Baskin-Robbins franchisee, Chico CA',
+        'zone': 'US Pacific',
+        'eaccount': 'jegil@pyekiosks.com',
+        'subject': 'Re: the counter at Baskin-Robbins',
+        'reply_to_uuid': '01a1a735-3793-7696-9bc2-721329d5a4c4',
+        'text': (
+            "Hi Dana,\n\n"
+            "Thanks for the straight answer. No, we're not an approved "
+            "Baskin-Robbins vendor yet.\n\n"
+            "Could you point me to the right person or team at Baskin-Robbins "
+            "who reviews new technology for franchisees? Or, if there's a "
+            "process for getting a vendor approved, just the first step would "
+            "help a lot.\n\n"
+            "If it's useful to know, Pye sets up the kiosk with no hardware "
+            "cost. You can find more here: "
+            "https://lp.mypyepos.com/quick-service-restaurant/\n\n"
+            "Thanks again, and good luck with the store.\n\n"
+            "Best,\n"
+            "Jegil"),
+    },
+    # Ahmed approved these exact words in chat on 2026-11-05 and said to send.
+    # Dana said to go through Inspire Brands corporate.
+    'dana2': {
+        'to': 'danaopus1@gmail.com',
+        'who': 'Dana Rakvica, Baskin-Robbins franchisee, Chico CA',
+        'zone': 'US Pacific',
+        'eaccount': 'jegil@pyekiosks.com',
+        'subject': 'Re: the counter at Baskin-Robbins',
+        'reply_to_uuid': '01a1a832-6679-743f-886b-b29ffaed106a',
+        'text': (
+            "Hi Dana,\n\n"
+            "Thanks for pointing me in the right direction. We actually have "
+            "an ongoing relationship with Inspire Brands’ technology "
+            "leadership team, and another meeting is scheduled for "
+            "December.\n\n"
+            "Hopefully we’ll have the chance to work together once "
+            "we’re through the approval process.\n\n"
+            "Thanks again, and good luck with the store.\n\n"
+            "Best,\n"
+            "Jegil"),
+    },
+    # Ahmed approved these exact words in chat on 2026-11-06 and said to send.
+    # Derek asked whether we work with SmartTab or Toast.
+    'rebar': {
+        'to': 'rebarderek@gmail.com',
+        'who': "Derek Stonebarger, reBar / Arty's / BARTER / Davy's, Las Vegas",
+        'zone': 'US Pacific',
+        'eaccount': 'rodrigo@pyekiosks.com',
+        'subject': 'Re: the counter at reBar',
+        'reply_to_uuid': '01a1acc0-3831-7acd-9293-c113468f9006',
+        'text': (
+            "Hi Derek,\n\n"
+            "Yes, we work with both SmartTab and Toast. Pye runs on top of "
+            "your POS, so kiosk orders land in it like any other ticket, and "
+            "there's no upfront hardware cost.\n\n"
+            "Happy to walk you through how it would work across your venues. "
+            "Fifteen minutes is enough, and you can pick a time here: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Rodrigo"),
+    },
+    # Resends of 2026-11-10. Ahmed approved these exact words in chat and
+    # said to send. Each replies to the LEAD's own message, because the
+    # earlier sends replied to ours and reached only our own mailboxes.
+    'runizee3': {
+        'to': 'runizeelinvestment@gmail.com',
+        'who': "Runizee, new Dunkin', Alabama",
+        'zone': 'US Central',
+        'eaccount': 'rodrigo@trypye.com',
+        'subject': 'Re: your new location',
+        'reply_to_uuid': '01a1413e-fbd6-7eb7-9f10-7077699e5f83',
+        'text': (
+            "Hi there,\n\n"
+            "Quick question on the new Dunkin': is it a standalone store, or "
+            "inside a gas station, travel plaza or similar site? That tells "
+            "me straight away whether a kiosk makes sense for you.\n\n"
+            "Best,\n"
+            "Rodrigo"),
+    },
+    'manny3': {
+        'to': 'info@mannyandolgas.com',
+        'who': "Bobby, Manny & Olga's Pizza, Silver Spring MD",
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: Re: your HungerRush setup',
+        'reply_to_uuid': '01a1604a-c786-7392-b584-67735bd9bb7f',
+        'text': (
+            "Hi Bobby,\n\n"
+            "I haven't given you a straight answer on cost, so here it is. "
+            "The hardware is free. What it costs after that depends on your "
+            "setup, which is why it's a call rather than a guess in an "
+            "email.\n\n"
+            "Does this seem like something worth exploring?\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    'luxe3': {
+        'to': 'lawonda@luxedaqs.com',
+        'who': 'Kay Williams, Luxe Daqs, Angleton TX',
+        'zone': 'US Central',
+        'eaccount': 'jegil@getpye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a17de9-a644-78e7-8948-730f1b9b1ffd',
+        'text': (
+            "Hi Kay,\n\n"
+            "Your drive-thru and your late hours both need staff at the same "
+            "time. The kiosk covers the counter so your crew can stay on the "
+            "window, and there's no upfront hardware cost.\n\n"
+            "Does this seem like something worth exploring?\n\n"
+            "Best,\n"
+            "Jegil"),
+    },
+    'margies3': {
+        'to': 'jstehling@mamamargies.com',
+        'who': "Jonathan Stehling, Mama Margie's, Schertz TX",
+        'zone': 'US Central',
+        'eaccount': 'rodrigo@getpye.com',
+        'subject': 'Re: your Toast setup',
+        'reply_to_uuid': '01a15f94-d9af-71b3-a0cb-789d82b3d7b9',
+        'text': (
+            "Hi Jonathan,\n\n"
+            "I asked whether your kiosks take cash and didn't hear back. "
+            "That's the one thing ours does differently: it takes notes and "
+            "gives change, so cash customers don't end up back at the "
+            "counter.\n\n"
+            "If yours doesn't handle cash, a kiosk with no hardware cost "
+            "will be a perfect upgrade.\n\n"
+            "Best,\n"
+            "Rodrigo"),
+    },
+    'falafel3': {
+        'to': 'falafelcitysf@gmail.com',
+        'who': 'Falafel City, San Francisco',
+        'zone': 'US Pacific',
+        'eaccount': 'littrell@getpye.com',
+        'subject': 'Re: the counter at Falafel City',
+        'reply_to_uuid': '01a183a9-f7c3-7623-bd36-68d22f37575a',
+        'text': (
+            "Hi there,\n\n"
+            "Following up on your question about cost. Card processing is "
+            "where we earn, and we'd quote it against what you pay today so "
+            "you can compare.\n\n"
+            "Fifteen minutes and you'd have real numbers, contract terms "
+            "included: https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    # Ahmed approved these three in chat on 2026-11-10 and said to send.
+    # Second round after the 3 Nov follow-ups. Manny gets a close-out only,
+    # since he had already had three replies from us without answering.
+    'runizee2': {
+        'to': 'runizeelinvestment@gmail.com',
+        'who': "Runizee, new Dunkin', Alabama",
+        'zone': 'US Central',
+        'eaccount': 'rodrigo@trypye.com',
+        'subject': 'Re: your new location',
+        'reply_to_uuid': '01a1a24b-e402-73d7-9bff-23f0f9e48c10',
+        'text': (
+            "Hi there,\n\n"
+            "Quick question on the new Dunkin': is it a standalone store, or "
+            "inside a gas station, travel plaza or similar site? That tells "
+            "me straight away whether a kiosk makes sense for you.\n\n"
+            "Best,\n"
+            "Rodrigo"),
+    },
+    'luxe2': {
+        'to': 'lawonda@luxedaqs.com',
+        'who': 'Kay Williams, Luxe Daqs, Angleton TX',
+        'zone': 'US Central',
+        'eaccount': 'jegil@getpye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1a24b-191c-7c95-be1b-3d439ff445ce',
+        'text': (
+            "Hi Kay,\n\n"
+            "Checking back in. If fifteen minutes to see the kiosk would help, "
+            "you can pick a time here: https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Jegil"),
+    },
+    'manny2': {
+        'to': 'info@mannyandolgas.com',
+        'who': "Bobby, Manny & Olga's Pizza, Silver Spring MD",
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: Re: your HungerRush setup',
+        'reply_to_uuid': '01a1a24a-5e8b-7836-a76d-57fffa9610e2',
+        'text': (
+            "Hi Bobby,\n\n"
+            "I'll leave it here for now. If you'd like to see the kiosk or get "
+            "pricing for the store, just reply and I'll set it up.\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    # Ahmed approved these exact words in chat on 2026-11-10 and said to send.
+    # Derek asked where he can see it working in Vegas on SmartTab and Toast.
+    'rebar2': {
+        'to': 'rebarderek@gmail.com',
+        'who': "Derek Stonebarger, reBar / Arty's / BARTER / Davy's, Las Vegas",
+        'zone': 'US Pacific',
+        'eaccount': 'rodrigo@pyekiosks.com',
+        'subject': 'Re: the counter at reBar',
+        'reply_to_uuid': '01a1b72c-e963-700e-867c-185c8c09efb6',
+        'text': (
+            "Hi Derek,\n\n"
+            "Pye works with both SmartTab and Toast. You can see how it looks "
+            "here: https://lp.mypyepos.com/quick-service-restaurant/\n\n"
+            "If it helps, we'd be glad to meet in Vegas and walk you through "
+            "it in person. Or, if that's easier, we can show you on a quick "
+            "video call first.\n\n"
+            "Whichever suits you, just let me know a time that works.\n\n"
+            "Best,\n"
+            "Rodrigo"),
+    },
+    # Ahmed approved these exact words in chat on 2026-11-06 and said to send.
+    # Owner asked cost per transaction and contracts on 28 Oct; no reply since.
+    'falafel': {
+        'to': 'falafelcitysf@gmail.com',
+        'who': 'Falafel City, San Francisco',
+        'zone': 'US Pacific',
+        'eaccount': 'littrell@getpye.com',
+        'subject': 'Re: the counter at Falafel City',
+        'reply_to_uuid': '01a183c5-17bd-798b-a94b-e28d33df60ac',
+        'text': (
+            "Hi there,\n\n"
+            "Following up on your question about cost. Card processing is "
+            "where we earn, and we'd quote it against what you pay today so "
+            "you can compare.\n\n"
+            "Fifteen minutes and you'd have real numbers, contract terms "
+            "included: https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
     'manny': {
         'to': 'info@mannyandolgas.com',
         'who': "Manny & Olga's Pizza, Silver Spring MD",
@@ -94,6 +330,26 @@ MESSAGES = {
 }
 
 
+ZONES = {'US Eastern': 'America/New_York', 'US Central': 'America/Chicago',
+         'US Mountain': 'America/Denver', 'US Pacific': 'America/Los_Angeles'}
+
+
+def in_window(m):
+    """Weekday, 8:00 to 17:00 in the lead's own time, or no send.
+
+    On 2026-11-07 two scheduled replies fired at 01:25 Pacific because the
+    app was closed at 10:00 and the task ran on next launch. A late launch
+    must skip, not mail someone in the middle of the night.
+    """
+    from zoneinfo import ZoneInfo
+    tz = ZONES.get(m['zone'])
+    if not tz:
+        return False, 'unknown zone %r' % m['zone']
+    now = datetime.datetime.now(ZoneInfo(tz))
+    ok = now.weekday() < 5 and 8 <= now.hour < 17
+    return ok, now.strftime('%a %H:%M ') + m['zone']
+
+
 def already_sent(key):
     """One send per person, whatever happens to the schedule.
 
@@ -104,8 +360,8 @@ def already_sent(key):
     if not os.path.exists(LOG):
         return False
     for line in io.open(LOG, encoding='utf-8'):
-        if line.split('\t')[0:2][-1:] == [key]:
-            return True
+        # Only a SENT line counts. A FAILED line used to match here too,
+        # which blocked the retry of luxe3 on 2026-11-10.
         parts = line.rstrip('\n').split('\t')
         if len(parts) > 1 and parts[1] == key and 'SENT' in line:
             return True
@@ -148,8 +404,27 @@ def main():
         if already_sent(k):
             print('ALREADY SENT, skipping.')
             continue
+        ok, local = in_window(m)
+        print('lead local time: %s (%s)' % (local, 'ok' if ok else 'OUTSIDE 8-17 weekday'))
         if not a.send or a.dry_run:
             print('(dry run, nothing sent)')
+            continue
+        if not ok:
+            # Not written to the log: already_sent() treats any line with
+            # the key as sent, so a skip there would block the real send.
+            print('SKIPPED: outside the send window, nothing sent.')
+            continue
+        # Instantly sends a reply to whoever wrote the message replied to.
+        # Replying to one of OUR sends therefore mails ourselves: on
+        # 2026-11-10 we found eight follow-ups (3, 7 and 10 Nov) that had
+        # gone to our own mailboxes and never reached the lead. Only ever
+        # reply to a message the lead sent.
+        src = api('GET', '/api/v2/emails/' + m['reply_to_uuid'])
+        frm = (src.get('from_address_email') or '').lower() if isinstance(src, dict) else ''
+        if not isinstance(src, dict) or src.get('ue_type') != 2 or frm == m['eaccount'].lower():
+            print('REFUSED: reply_to_uuid is not a message from the lead '
+                  '(from %r, ue_type %r). Nothing sent.'
+                  % (frm, src.get('ue_type') if isinstance(src, dict) else src))
             continue
         r = api('POST', '/api/v2/emails/reply', {
             'reply_to_uuid': m['reply_to_uuid'],
