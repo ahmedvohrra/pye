@@ -1388,6 +1388,18 @@ def main():
     if refs:
         print('   %d referral(s) added, referrer(s) blocked' % refs)
 
+    # Suppression ran above, before referrals existed, so a referral that
+    # later said no was never suppressed. Sifrah at Avocaderia replied "We
+    # are not interested" and still read as send-ready (2026-11-11).
+    late = 0
+    for r in load('data/suppress.csv'):
+        row = m.get(clean_address(r.get('email') or ''))
+        if row and not row.get('suppressed'):
+            row['suppressed'] = 'suppressed: %s' % (r.get('reason') or 'no reason given')
+            late += 1
+    if late:
+        print('   %d referral(s) suppressed after being added' % late)
+
     # Cold Stone, parked 2026-10-13 on Ahmed's instruction.
     #
     # Item 8 of their filing requires an approved equipment supplier and the

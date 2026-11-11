@@ -96,6 +96,47 @@ MESSAGES = {
             "Best,\n"
             "Rodrigo"),
     },
+    # Ahmed approved these exact words in chat on 2026-11-11 ("good to
+    # send"). Replied "Yes I am interested." two minutes after touch 2.
+    'mrgyros': {
+        'to': 'mrgyrosofindianapolis@gmail.com',
+        'who': 'Mr. Gyros, Indianapolis (SkyTab)',
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1cb44-1677-7b40-83da-79bccdf0b6a4',
+        'text': (
+            "Hi there,\n\n"
+            "Great to hear. You can grab fifteen minutes at a time that suits "
+            "you here: https://meetings.hubspot.com/jegil\n\n"
+            "We'll walk you through how it works with SkyTab and get you set "
+            "up.\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    # Ahmed's own final wording, 2026-11-11. Jegil's offer: free 90-day
+    # trial incl. shipping and installation; no live site in Vegas, the
+    # closest are in California (Jegil on WhatsApp, relayed by Ahmed).
+    'rebar3': {
+        'to': 'rebarderek@gmail.com',
+        'who': "Derek Stonebarger, reBar / Arty's / BARTER / Davy's, Las Vegas",
+        'zone': 'US Pacific',
+        'eaccount': 'rodrigo@pyekiosks.com',
+        'subject': 'Re: the counter at reBar',
+        'reply_to_uuid': '01a1c690-a33c-73ec-b382-9505589a9744',
+        'text': (
+            "Hi Derek,\n\n"
+            "Straight answer: Pye isn't running in Vegas yet. Our closest "
+            "live sites are in California.\n\n"
+            "So we'd like you to be our first. We'll put a kiosk in Arty's, "
+            "or whichever of your places you'd pick, free for 90 days, with "
+            "shipping and installation on us.\n\n"
+            "If this sounds interesting, book a time with us and we can "
+            "start on setting up the free trial: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Rodrigo"),
+    },
     # Resends of 2026-11-10. Ahmed approved these exact words in chat and
     # said to send. Each replies to the LEAD's own message, because the
     # earlier sends replied to ours and reached only our own mailboxes.
@@ -436,6 +477,36 @@ def main():
         bad = isinstance(r, dict) and r.get('_error')
         note(k, m, r if bad else True)
         print('FAILED: %s' % json.dumps(r)[:300] if bad else 'sent.')
+        if not bad:
+            verify(k, m)
+
+
+def verify(key, m):
+    """Read the thread back and check the reply really went to the lead.
+
+    The API's success says nothing about the recipient: on 3-10 Nov it
+    reported success on eight replies that went to our own mailboxes.
+    Writes VERIFIED or MISDELIVERED to the log under the same key.
+    """
+    import time
+    for _ in range(4):
+        time.sleep(8)
+        r = api('GET', '/api/v2/emails', params={'lead': m['to'], 'limit': 20})
+        items = r.get('items', []) if isinstance(r, dict) else []
+        mine = [x for x in items if x.get('ue_type') == 3
+                and (x.get('from_address_email') or '').lower() == m['eaccount'].lower()]
+        if mine:
+            x = max(mine, key=lambda x: x['timestamp_created'])
+            to = (x.get('to_address_email_list') or '').lower()
+            ok = to and m['eaccount'].lower() not in to
+            with io.open(LOG, 'a', encoding='utf-8') as f:
+                f.write('%s\t%s\t%s\tto=%s\n' % (
+                    x['timestamp_created'][:19], key,
+                    'VERIFIED' if ok else 'MISDELIVERED', to))
+            print('%s: delivered to %s' % ('VERIFIED' if ok else 'MISDELIVERED', to))
+            return ok
+    print('UNVERIFIED: could not read the thread back; check by hand.')
+    return None
 
 
 if __name__ == '__main__':
