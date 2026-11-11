@@ -1,0 +1,23 @@
+date,campaign,reached,human,interested,meetings,bounced
+2026-11-04,H-multi-location no-name,242,5,0,0,2
+2026-11-04,E-pos no-name,202,3,1,0,3
+2026-11-04,D-opening no-name,160,3,1,0,4
+2026-11-04,G-own-ordering no-name,154,1,0,0,2
+2026-11-04,H-multi-location named,81,0,0,0,2
+2026-11-04,E-pos named,64,0,0,0,0
+2026-11-04,G-own-ordering named,73,0,0,0,4
+2026-11-04,SO-spoton-skytab no-name,97,0,0,0,1
+2026-11-04,CS-cold-stone no-name,76,1,0,0,0
+2026-11-04,D-opening named,36,0,0,0,0
+2026-11-04,SO-spoton-skytab named,1,0,0,0,0
+2026-11-09,H-multi-location no-name,242,8,1,0,3
+2026-11-09,E-pos no-name,202,5,1,0,3
+2026-11-09,D-opening no-name,178,7,2,1,5
+2026-11-09,G-own-ordering no-name,159,2,1,0,2
+2026-11-09,H-multi-location named,107,2,0,0,3
+2026-11-09,E-pos named,90,1,0,0,1
+2026-11-09,G-own-ordering named,77,2,0,0,4
+2026-11-09,SO-spoton-skytab no-name,110,1,1,0,1
+2026-11-09,CS-cold-stone no-name,76,1,0,0,0
+2026-11-09,D-opening named,45,1,1,0,0
+2026-11-09,SO-spoton-skytab named,1,0,0,0,0
