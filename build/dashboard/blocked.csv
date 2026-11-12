@@ -1,13 +1,13 @@
 reason,leads
-no signal,2149
-outside ICP,1021
-one contact per business,499
-marketplace only,405
-already in HubSpot,395
-"held pending reputation: catch-all, to be sent later in source-split batches",291
-failed verification (invalid),158
-wrong department inbox,132
-failed verification (unknown),82
+no signal,2173
+outside ICP,1216
+one contact per business,404
+marketplace only,394
+"held pending reputation: catch-all, to be sent later in source-split batches",312
+failed verification (invalid),168
+wrong department inbox,133
+already in HubSpot,131
+failed verification (unknown),90
 "filing from 2024, too old to claim they have not opened yet",49
-not an operator,45
-suppressed: marked do not contact,9
+not an operator,46
+suppressed: not an operator,34

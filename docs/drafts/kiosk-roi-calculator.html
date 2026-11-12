@@ -1,0 +1,193 @@
+<title>Pye Kiosk Payback</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Mono:wght@500&display=swap">
+<style>
+/* Layout: Pye's black top bar, a big light-weight headline like lp.mypyepos.com,
+   inputs on the left as slider rows, a black result panel on the right in Pye pink. */
+:root{
+  --pink:#ef098f; --pink-deep:#c8077a; --pink-soft:#fde7f3; --navy:#2e469e; --navy-soft:#e8ecf8;
+  --bg:#ffffff; --surface:#f6f6f8; --ink:#000000; --muted:#707070; --line:#e4e4e8;
+  --panel:#000000; --panel-ink:#ffffff; --panel-muted:#a3a3ab; --panel-line:#2a2a30;
+  --flag:#8a5a00; --flag-soft:#fff4dc;
+  --sans:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"Roboto Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --pink:#ff3aa8; --pink-deep:#ef098f; --pink-soft:#3a0f27; --navy:#8ea2ec; --navy-soft:#1b2240;
+  --bg:#0c0c0e; --surface:#16161a; --ink:#f4f4f6; --muted:#a0a0a8; --line:#2a2a30;
+  --panel:#1c1c22; --panel-ink:#ffffff; --panel-muted:#a3a3ab; --panel-line:#34343c;
+  --flag:#f0c46a; --flag-soft:#2e2412; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --pink:#ff3aa8; --pink-deep:#ef098f; --pink-soft:#3a0f27; --navy:#8ea2ec; --navy-soft:#1b2240;
+  --bg:#0c0c0e; --surface:#16161a; --ink:#f4f4f6; --muted:#a0a0a8; --line:#2a2a30;
+  --panel:#1c1c22; --panel-ink:#ffffff; --panel-muted:#a3a3ab; --panel-line:#34343c;
+  --flag:#f0c46a; --flag-soft:#2e2412; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+.pad{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.inner{max-width:1120px;margin:0 auto}
+
+/* top bar */
+.bar{background:#000;color:#fff}
+.bar .inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.mark{display:flex;align-items:center;gap:10px;font:900 26px/1 var(--sans);color:var(--pink);letter-spacing:-.02em;text-decoration:none}
+.mark svg{width:26px;height:26px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--pink);color:#fff;font:700 12.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:12px 20px;border-radius:100px;text-decoration:none;white-space:nowrap;transition:background .15s}
+.pill:hover{background:var(--pink-deep)}
+.pill:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+
+/* hero */
+.hero .inner{padding-block:56px 28px;display:grid;gap:18px}
+.kicker{font:700 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
+h1{font:300 clamp(34px,6vw,60px)/1.05 var(--sans);letter-spacing:-.02em;margin:0;max-width:16ch;text-wrap:balance}
+h1 b{font-weight:500;color:var(--pink)}
+.lede{font-size:18px;color:var(--muted);max-width:56ch;margin:0}
+.draft{display:flex;gap:12px;align-items:flex-start;background:var(--flag-soft);border-left:4px solid var(--flag);padding:12px 16px;border-radius:0 8px 8px 0;font-size:14px;max-width:760px}
+.draft strong{color:var(--flag)}
+
+/* main grid */
+.main .inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:32px;align-items:start;padding-block:12px 64px}
+@media (max-width:900px){.main .inner{grid-template-columns:1fr}}
+
+form{display:grid;gap:20px}
+.group{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 22px 8px}
+.group h2{display:flex;align-items:center;gap:10px;font:500 13px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.group h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--navy)}
+.group.flagged{background:var(--flag-soft);border-color:color-mix(in srgb,var(--flag) 35%,transparent)}
+.group.flagged h2 .dot{background:var(--flag)}
+.group.flagged h2 em{font-style:normal;color:var(--flag);margin-left:auto;letter-spacing:.06em}
+
+.ctl{display:grid;gap:8px;padding-block:14px;border-top:1px solid var(--line)}
+.group h2 + .ctl{border-top:0}
+.ctl .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.ctl label{font-weight:500}
+.ctl small{display:block;color:var(--muted);font-size:13px;font-weight:400}
+.num{display:flex;align-items:center;gap:2px;background:var(--bg);border:1px solid var(--line);border-radius:100px;padding:4px 12px;min-width:0}
+.num span{color:var(--muted);font:500 14px var(--mono)}
+.num input{width:78px;border:0;background:transparent;color:var(--ink);font:500 15px var(--mono);text-align:right;padding:4px 0;font-variant-numeric:tabular-nums}
+.num input:focus{outline:none}
+.num:focus-within{border-color:var(--pink);box-shadow:0 0 0 3px var(--pink-soft)}
+
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;background:linear-gradient(var(--pink),var(--pink)) 0/var(--fill,50%) 100% no-repeat,var(--line);cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--pink);box-shadow:0 1px 4px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:5px solid var(--pink);box-shadow:0 1px 4px rgba(0,0,0,.25)}
+input[type=range]:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
+
+/* result panel */
+.panel{background:var(--panel);color:var(--panel-ink);border-radius:20px;padding:28px;display:grid;gap:22px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 20px);font-variant-numeric:tabular-nums}
+.panel .label{font:500 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--panel-muted)}
+.hero-num{display:grid;gap:6px}
+.hero-num .n{font:700 clamp(44px,7vw,64px)/1 var(--sans);letter-spacing:-.03em;color:var(--pink)}
+.hero-num .s{color:var(--panel-muted);font-size:14px}
+.stack{display:flex;height:12px;border-radius:12px;overflow:hidden;background:var(--panel-line)}
+.stack i{display:block;height:100%;transition:width .35s ease}
+.stack .a{background:var(--pink)}
+.stack .b{background:#8ea2ec}
+.rows{display:grid;gap:0}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding-block:11px;border-top:1px solid var(--panel-line);font-size:15px}
+.rows div:first-child{border-top:0}
+.rows .k{display:flex;align-items:center;gap:10px;color:var(--panel-muted)}
+.rows .k i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.rows .v{font-weight:500}
+.rows .neg{color:#ff8fc8}
+.pay{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;color:#000;border-radius:14px;padding:16px 18px}
+.pay .n{font:700 28px/1 var(--sans);letter-spacing:-.02em}
+.pay .t{font-size:13px;color:#555;max-width:22ch;text-align:right}
+.panel .pill{justify-content:center;padding:15px 20px;font-size:13px}
+.fine{color:var(--muted);font-size:13px;max-width:72ch;padding-bottom:40px}
+@media (prefers-reduced-motion:reduce){.stack i{transition:none}}
+</style>
+
+<div class="bar pad"><div class="inner">
+  <span class="mark" aria-label="Pye">
+    <svg viewBox="0 0 26 26" aria-hidden="true"><path fill="currentColor" d="M3 6.5 13 2l10 4.5L13 11Z"/><path fill="currentColor" opacity=".75" d="M3 12 13 16.5 23 12v3.6L13 20 3 15.6Z"/><path fill="currentColor" opacity=".5" d="M3 18.4 13 22.9 23 18.4V22L13 26.5 3 22Z"/></svg>
+    Pye
+  </span>
+  <a class="pill" href="https://meetings.hubspot.com/jegil" target="_blank" rel="noopener">Speak to a specialist</a>
+</div></div>
+
+<section class="hero pad"><div class="inner">
+  <span class="kicker">Kiosk payback</span>
+  <h1>See what a kiosk adds to <b>your counter</b></h1>
+  <p class="lede">Move the sliders to match one of your stores. The panel shows the extra sales, the register hours you get back, and how fast Pye pays for itself.</p>
+  <div class="draft"><span><strong>Draft for Jègil.</strong> The three amber inputs are placeholders, not Pye claims. Replace them with real figures before this page goes in any email.</span></div>
+</div></section>
+
+<section class="main pad"><div class="inner">
+  <form id="calc" novalidate>
+    <div class="group">
+      <h2><span class="dot"></span>Your store</h2>
+      <div class="ctl"><div class="top"><label for="orders">Orders a day<small>Counter and pickup, one store</small></label><div class="num"><input id="orders-n" data-for="orders" type="number" inputmode="numeric" aria-label="Orders a day"></div></div><input id="orders" type="range" min="50" max="1000" step="10" value="250"></div>
+      <div class="ctl"><div class="top"><label for="ticket">Average order<small>Before tax</small></label><div class="num"><span>$</span><input id="ticket-n" data-for="ticket" type="number" inputmode="decimal" aria-label="Average order"></div></div><input id="ticket" type="range" min="5" max="60" step="0.5" value="14"></div>
+      <div class="ctl"><div class="top"><label for="days">Days open a month</label><div class="num"><input id="days-n" data-for="days" type="number" inputmode="numeric" aria-label="Days open a month"></div></div><input id="days" type="range" min="10" max="31" step="1" value="30"></div>
+      <div class="ctl"><div class="top"><label for="stores">Stores<small>Same numbers at each</small></label><div class="num"><input id="stores-n" data-for="stores" type="number" inputmode="numeric" aria-label="Stores"></div></div><input id="stores" type="range" min="1" max="25" step="1" value="1"></div>
+    </div>
+
+    <div class="group">
+      <h2><span class="dot"></span>Counter staff</h2>
+      <div class="ctl"><div class="top"><label for="wage">Cashier pay per hour<small>Including payroll tax</small></label><div class="num"><span>$</span><input id="wage-n" data-for="wage" type="number" inputmode="decimal" aria-label="Cashier pay per hour"></div></div><input id="wage" type="range" min="8" max="35" step="0.5" value="17"></div>
+      <div class="ctl"><div class="top"><label for="hours">Register hours freed a day<small>Moved to prep or the line</small></label><div class="num"><input id="hours-n" data-for="hours" type="number" inputmode="decimal" aria-label="Register hours freed a day"><span>h</span></div></div><input id="hours" type="range" min="0" max="16" step="1" value="6"></div>
+    </div>
+
+    <div class="group flagged">
+      <h2><span class="dot"></span>Kiosk assumptions<em>Jègil to confirm</em></h2>
+      <div class="ctl"><div class="top"><label for="share">Orders placed at the kiosk<small>Share of all orders</small></label><div class="num"><input id="share-n" data-for="share" type="number" inputmode="numeric" aria-label="Orders placed at the kiosk"><span>%</span></div></div><input id="share" type="range" min="0" max="100" step="5" value="40"></div>
+      <div class="ctl"><div class="top"><label for="uplift">Bigger order at the kiosk<small>Lift from upsell prompts</small></label><div class="num"><input id="uplift-n" data-for="uplift" type="number" inputmode="numeric" aria-label="Bigger order at the kiosk"><span>%</span></div></div><input id="uplift" type="range" min="0" max="40" step="1" value="10"></div>
+      <div class="ctl"><div class="top"><label for="cost">Pye cost a month, per store<small>Placeholder until Jègil sets it</small></label><div class="num"><span>$</span><input id="cost-n" data-for="cost" type="number" inputmode="numeric" aria-label="Pye cost a month per store"></div></div><input id="cost" type="range" min="0" max="1500" step="25" value="0"></div>
+    </div>
+  </form>
+
+  <aside class="panel" aria-live="polite">
+    <div class="hero-num">
+      <span class="label">Monthly gain, before Pye</span>
+      <span class="n" id="gain">$0</span>
+      <span class="s" id="gain-sub">1 store, 30 days</span>
+    </div>
+    <div class="stack" aria-hidden="true"><i class="a" id="bar-a"></i><i class="b" id="bar-b"></i></div>
+    <div class="rows">
+      <div><span class="k"><i style="background:var(--pink)"></i>Added sales</span><span class="v" id="sales">$0</span></div>
+      <div><span class="k"><i style="background:#8ea2ec"></i>Staff time value</span><span class="v" id="labor">$0</span></div>
+      <div><span class="k">Kiosk orders</span><span class="v" id="korders">0</span></div>
+      <div><span class="k">Extra per kiosk order</span><span class="v" id="extra">$0.00</span></div>
+      <div><span class="k">Pye cost</span><span class="v" id="cost-out">not set</span></div>
+      <div><span class="k">Net a month</span><span class="v" id="net">$0</span></div>
+    </div>
+    <div class="pay"><span class="n" id="payback">n/a</span><span class="t" id="paytext">Set Pye's monthly price to see payback</span></div>
+    <a class="pill" href="https://meetings.hubspot.com/jegil" target="_blank" rel="noopener">Book a 15-minute walkthrough</a>
+  </aside>
+</div></section>
+
+<p class="fine pad inner">Added sales are extra revenue, not profit. Staff time is valued at the cashier's pay rate; most operators move those hours to prep or the line rather than cutting shifts. Default values are illustrative only.</p>
+
+<script>
+const ids=['orders','ticket','days','stores','wage','hours','share','uplift','cost'];
+const $=id=>document.getElementById(id);
+const usd=(n,d=0)=>(n<0?'-':'')+'$'+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+// the typed box is the source of truth, so values past the slider's range still count
+const v=id=>{const x=parseFloat($(id+'-n').value);return isFinite(x)&&x>0?x:0};
+function paint(r){const p=(r.value-r.min)/(r.max-r.min)*100;r.style.setProperty('--fill',Math.max(0,Math.min(100,p))+'%')}
+function calc(){
+  const stores=Math.max(1,Math.round(v('stores'))),days=v('days'),orders=v('orders');
+  const share=Math.min(v('share'),100)/100,uplift=v('uplift')/100,ticket=v('ticket');
+  const kOrders=orders*share*days*stores,extra=ticket*uplift,sales=kOrders*extra;
+  const labor=v('hours')*days*stores*v('wage'),cost=v('cost')*stores,gain=sales+labor,net=gain-cost;
+  $('gain').textContent=usd(gain);
+  $('gain-sub').textContent=stores+(stores===1?' store, ':' stores, ')+days+' days';
+  $('sales').textContent=usd(sales);$('labor').textContent=usd(labor);
+  $('korders').textContent=Math.round(kOrders).toLocaleString('en-US');
+  $('extra').textContent=usd(extra,2);
+  $('cost-out').textContent=cost?'-'+usd(cost):'not set';
+  const n=$('net');n.textContent=usd(net);n.classList.toggle('neg',net<0);
+  $('bar-a').style.width=(gain?sales/gain*100:0)+'%';$('bar-b').style.width=(gain?labor/gain*100:0)+'%';
+  if(!cost){$('payback').textContent='n/a';$('paytext').textContent="Set Pye's monthly price to see payback";}
+  else if(gain<=0){$('payback').textContent='n/a';$('paytext').textContent='No gain with these numbers';}
+  else{const d=Math.ceil(cost/(gain/30));$('payback').textContent=d+(d===1?' day':' days');$('paytext').textContent='to earn back a month of Pye';}
+}
+ids.forEach(id=>{
+  const r=$(id),n=$(id+'-n');n.value=r.value;paint(r);
+  r.addEventListener('input',()=>{n.value=r.value;paint(r);calc()});
+  n.addEventListener('input',()=>{const x=parseFloat(n.value);if(isFinite(x)){r.value=x;paint(r)}calc()});
+});
+$('calc').addEventListener('submit',e=>e.preventDefault());
+calc();
+</script>

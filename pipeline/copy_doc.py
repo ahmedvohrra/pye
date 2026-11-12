@@ -47,9 +47,13 @@ ORDER = ['H - they run several locations',
 # The build's source keys, in the words the document should use.
 SOURCE_NAME = {
     'osm_discovery': 'OpenStreetMap, operators whose 3-15 stores share a site',
+    'leads_finder': 'Named owners at those OSM operators, via Apify Leads Finder',
+    'liquor_licence': 'State liquor licence data (NY, TX, CO), grouped into operators',
     'our_scrape': "City licence records plus the restaurant's own site",
     'littrell': "Littrell's Brizo export, re-cleaned",
     'fdd': 'Franchise filings, Item 20',
+    'pos_storefront': 'SkyTab and SpotOn online storefronts (Wayback) plus an OSM POS sweep',
+    'sd_permits': 'San Diego County food permits, owner email on the permit',
 }
 
 NOT_LIVE = ['A - hiring counter staff',

@@ -96,6 +96,106 @@ MESSAGES = {
             "Best,\n"
             "Rodrigo"),
     },
+    # Ahmed approved both in chat on 2026-11-12 and said send, scheduled for
+    # 10:00 in the lead's time. Shortened from Jegil's drafts.
+    'mrgyros4': {
+        'to': 'mrgyrosofindianapolis@gmail.com',
+        'who': 'Mr. Gyros, Indianapolis (SkyTab)',
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1cbf7-36e3-7b56-8abe-eca75457c9ad',
+        'text': (
+            "Hi there,\n\n"
+            "Understood, margins are tight everywhere right now.\n\n"
+            "The kiosk is meant to pay for itself through bigger orders and "
+            "fewer hours on the register, but only if the number works for "
+            "you. What monthly price would make it worth a look? If there's "
+            "a way to get there, I'll find it.\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    'malelani': {
+        'to': 'malelanicafe.com@gmail.com',
+        'who': 'Dexter, Malelani Cafe, Philadelphia (SpotOn)',
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@trypye.com',
+        'subject': 'Re: your SpotOn setup',
+        'reply_to_uuid': '01a1cc5a-790b-761f-8b9b-910473c91a94',
+        'text': (
+            "Hi Dexter,\n\n"
+            "Rough number: $179/month, $0 upfront. That covers the kiosk, "
+            "which takes cash and card, and the software.\n\n"
+            "It's just the monthly fee. You keep SpotOn and your current "
+            "processing rates.\n\n"
+            "If that's in range, a 10-minute demo shows the rest: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    # Ahmed approved these exact words in chat on 2026-11-11 and said send.
+    # Pricing from Jegil's own reply, tightened. He asked for processing
+    # cost and monthly/yearly fees, "all the details".
+    'mrgyros3': {
+        'to': 'mrgyrosofindianapolis@gmail.com',
+        'who': 'Mr. Gyros, Indianapolis (SkyTab)',
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1cbb8-323f-73a5-be02-35054099f83e',
+        'text': (
+            "Hi there,\n\n"
+            "Here's everything.\n\n"
+            "Card processing: nothing changes. Kiosk sales run through your "
+            "existing Shift4 account at the rates you already pay, subject to "
+            "Shift4 confirming it at setup.\n\n"
+            "Pricing, three ways:\n"
+            "- 24 months: $249/month, $0 upfront\n"
+            "- 36 months: $199/month, $0 upfront\n"
+            "- Buy outright: $3,800, then $89/month for the software\n\n"
+            "The two monthly plans include the kiosk and the software, with "
+            "no separate software fee.\n\n"
+            "What you get:\n"
+            "- Countertop kiosk that takes cash and card, including split "
+            "payments\n"
+            "- Direct SkyTab integration\n"
+            "- Automatic upsells on every order\n"
+            "- Remote management and reporting\n"
+            "- 24/7 support\n"
+            "- Lifetime hardware warranty while your subscription is active\n\n"
+            "Taxes, shipping or installation, if any apply, are listed before "
+            "you sign.\n\n"
+            "If one of these fits, a 15-minute demo is the next step: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    # Ahmed approved these exact words in chat on 2026-11-11 and said send.
+    # He asked to "write the jist of it" after the booking link. No name
+    # on file or in his replies, so "Hi there" stays.
+    'mrgyros2': {
+        'to': 'mrgyrosofindianapolis@gmail.com',
+        'who': 'Mr. Gyros, Indianapolis (SkyTab)',
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1cb7d-7447-72e7-aeaa-fab73bf4fc59',
+        'text': (
+            "Hi there,\n\n"
+            "Here's the short version:\n\n"
+            "- A self-order kiosk at your counter. Customers order and pay on "
+            "it, card or cash, and it gives change.\n"
+            "- Orders go straight into SkyTab like any other ticket, so your "
+            "menu and reporting stay as they are.\n"
+            "- No upfront hardware cost. We make our money on the software "
+            "and the card processing.\n"
+            "- Photos and details here: "
+            "https://lp.mypyepos.com/quick-service-restaurant/\n\n"
+            "If it looks like a fit, happy to walk you through the numbers "
+            "for your store: https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
     # Ahmed approved these exact words in chat on 2026-11-11 ("good to
     # send"). Replied "Yes I am interested." two minutes after touch 2.
     'mrgyros': {

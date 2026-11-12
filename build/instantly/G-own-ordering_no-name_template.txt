@@ -1,4 +1,4 @@
-CAMPAIGN: G-own-ordering_no-name  (205 leads)
+CAMPAIGN: G-own-ordering_no-name  (220 leads)
 Paste each step into Instantly. Delays: step 2 +3 days, step 3 +4 days, step 4 +7 days.
 Steps 2-4: leave the subject EMPTY so they send as replies in the same thread.
 

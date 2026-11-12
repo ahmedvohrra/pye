@@ -23,9 +23,21 @@ These came from Ahmed and hold for every session.
 
 - **Never spend money or burn API credits without asking first.** That includes
   Serper searches, MillionVerifier, Apify runs and Apollo.
-- **Never email a client or a lead.** Drafting is fine. Sending is not.
+- **Never email a client or a lead on your own.** Drafting is fine. A reply
+  to a lead may be sent only when Ahmed has approved the exact words in chat
+  and said to send it, and only through `pipeline/send_followups.py` (text
+  fixed in `MESSAGES`, logged to `build/followups-sent.log`). Never compose
+  or change text at send time, never email Jègil or any client. Changed by
+  Ahmed on 2026-11-04.
 - **Never extract phone numbers.** It costs credits and we cannot call anyone.
-- **Open an Apify actor for Ahmed to run himself** rather than running it.
+  One exception (Ahmed, 2026-11-12): for a lead who has replied with
+  interest, the business's own published phone may be looked up by hand
+  from its website, free, so Jègil can call. Never in bulk, never from a
+  paid tool, never a personal mobile.
+- **Apify actors may be run through the API** with the token in `.env`
+  (Ahmed, 2026-11-07, replacing "open it for Ahmed to run himself"). Read the
+  actor's live price first, run a small test before a full run, stay inside
+  the budget Ahmed has topped up, and never request phone numbers.
 - **Read a paid API's live price before spending.** Do not trust a hardcoded
   price in our own code.
 - Delete junk this session created. Never touch Jègil's original data.
@@ -104,6 +116,24 @@ live HubSpot (batch read by email, 100 a call) before uploading them.
 
 Of the send-ready list, 61% passes on unit count and never touches POS
 detection at all. So vendor fingerprints matter far less than they look.
+
+## Dunkin': non-traditional locations only (Jègil, 2026-11-06)
+
+Pye can install only in Dunkin' stores at **non-traditional locations**:
+inside gas stations and travel plazas, college campuses, casinos, stadiums,
+airports and similar host sites. **A standalone Dunkin' cannot be signed.**
+The Dunkin' deal closing that weekend qualified because the operator has
+locations in gas stations.
+
+This reverses part of `NOT_PROSPECT` in `fdd_operating.py`: for Dunkin',
+travel plazas, fuel retailers and contract caterers (Pilot, Applegreen,
+Compass, Sodexo, Aramark, universities, casinos) are the target, not noise.
+Commissaries are still not stores. Most Dunkin' signed-not-open rows show no
+location type. **Ahmed's call, 2026-11-06: keep emailing Dunkin' operators
+anyway, copy unchanged**, because one operator often runs both standalone
+and host-site stores (the closing deal did). Host-site evidence (a fuel or
+venue company email, or an address OSM tags as fuel, campus, airport) is for
+ranking and targeting, not for blocking.
 
 ## Vendor fingerprints need an anchor and stored evidence
 

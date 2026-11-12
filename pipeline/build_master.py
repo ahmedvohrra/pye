@@ -248,6 +248,68 @@ def main():
             pos_vendor=r.get('pos_vendor'), pos_confidence=r.get('pos_confidence'),
             pos_evidence=(r.get('pos_evidence') or '')[:200])
 
+    # 3c. Named owners at those same OSM operators, from Apify Leads Finder
+    # (apify_leads_finder.py, 2026-11-07). 92% of the operators publish only a
+    # contact form, so 3b reaches few of them. One best contact per operator
+    # (owner > founder > c_suite > partner > vp > director), only where the
+    # contact's own company domain is the operator's website, so the store
+    # count belongs to them. Management companies with a different domain
+    # were dropped: we cannot say which stores they run.
+    for r in load('data/locations/leads_finder_contacts.csv'):
+        first_state = (r.get('states') or '').split(':')[0].strip()
+        first_city = ''
+        for ev in (r.get('evidence') or '').split('|'):
+            town, _, tail = ev.strip().rpartition(',')
+            bits = tail.split()
+            if town and town != '?' and bits and bits[0] == first_state:
+                first_city = town.strip()
+                break
+        add(m, r['email'], 'leads_finder', **provenance.carry(r),
+            first_name=r.get('first_name'), last_name=r.get('last_name'),
+            title=r.get('title'), restaurant=r.get('name'),
+            website=r.get('website'), city=first_city, state=first_state,
+            segment='multi-location', unit_count=r.get('units_osm'),
+            units_seen=r.get('units_osm'),
+            units_evidence=('osm (discovery): ' + (r.get('evidence') or ''))[:300],
+            pos_vendor=r.get('pos_vendor'), pos_confidence=r.get('pos_confidence'),
+            pos_evidence=(r.get('pos_evidence') or '')[:200])
+
+    # 3d. Operators found in state liquor licence open data (NY SLA, TX TABC,
+    # Colorado), 2026-11-09. Licences were grouped into operators by trade
+    # name, legal owner and (Texas) mailing address; a group needed 3+
+    # premises and a shared owner or mailing address, or the brand inside the
+    # owner LLC names. Website from a domain guess checked against the page,
+    # or OSM's website tag for a venue of the same name in the same city;
+    # email published on that site. Chains and non-restaurants removed by
+    # hand. Group files: data/licences/.
+    for r in load('data/locations/liquor_licence_operators.csv'):
+        add(m, r['email'], 'liquor_licence', **provenance.carry(r),
+            restaurant=r.get('name'), website=r.get('website'),
+            city=r.get('city'), state=r.get('state'),
+            segment='multi-location', unit_count=r.get('units'),
+            units_seen=r.get('units'),
+            units_evidence=(r.get('units_evidence') or '')[:300],
+            legal_entity=(r.get('licence_owners') or '').split(' | ')[0],
+            # The scan kept the vendor but not its confidence, and some of
+            # these vendors are ordering marketplaces. Left blank so a
+            # DoorDash link cannot become "we can see their POS".
+            pos_vendor=r.get('pos_vendor'),
+            pos_evidence=(r.get('pos_evidence') or '')[:200])
+
+    # 3e. San Diego County food facility permits (Socrata r2v4-ba3x),
+    # 2026-11-12. Every permit names its owner and carries the owner's own
+    # email, so no website guessing. Grouped by owner email and owner name;
+    # 3-20 active restaurant permits; chains, fuel, grocers, institutions and
+    # corporate licensing inboxes removed. Live HubSpot checked, verified.
+    for r in load('data/locations/sd_permit_operators.csv'):
+        add(m, r['email'], 'sd_permits',
+            restaurant=r.get('name'), website=r.get('website'),
+            city=r.get('city'), state=r.get('state'),
+            segment='multi-location', unit_count=r.get('units'),
+            units_seen=r.get('units'),
+            units_evidence=(r.get('units_evidence') or '')[:300],
+            legal_entity=(r.get('licence_owners') or '').split(' | ')[0])
+
     # 4. POS detection is per domain, so it applies to every row on that domain
     pos = {}
     for r in load('data/littrell/littrell_pos.csv'):
@@ -692,6 +754,31 @@ def main():
         pd_n += 1
     if pd_n:
         print('   %d added: found by searching their POS directory' % pd_n)
+
+    # Same idea, bigger net (2026-11-12). Every SkyTab and SpotOn online
+    # storefront the Wayback Machine ever captured (online.skytab.com resolved
+    # through its public store API, order.spoton.com slugs carry name, city
+    # and state), plus a homepage scan of 77k single-site OSM restaurant
+    # sites for an anchored order.spoton.com / online.skytab.com /
+    # onlineordering.rmpos.com link. Site found from OSM or a domain guess
+    # checked against the page; rows whose site now shows another POS were
+    # dropped. Live HubSpot checked, verified before merging (Ahmed approved).
+    ps_n = 0
+    for r in load('data/locations/pos_storefront_leads.csv'):
+        if not (r.get('email') or '').strip():
+            continue
+        add(m, r['email'], 'pos_storefront',
+            restaurant=r.get('restaurant'), website=r.get('website'),
+            city=r.get('city'), state=r.get('state'),
+            pos_vendor=r.get('pos_vendor'),
+            pos_evidence=(r.get('pos_evidence') or '')[:200],
+            pos_confidence='high',
+            segment='independent',
+            signal='online ordering: %s' % (r.get('pos_vendor') or ''),
+            sequence='SO - found by their POS')
+        ps_n += 1
+    if ps_n:
+        print('   %d added: Shift4/SpotOn storefronts and OSM POS sweep' % ps_n)
 
 
     # 4j. MillionVerifier results (2026-09-26). Verifying 1,369 addresses found

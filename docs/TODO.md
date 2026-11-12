@@ -15,6 +15,15 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Later: SBA PPP loan data (parked by Ahmed, 2026-11-11)
+
+Free public CSVs at data.sba.gov/dataset/ppp-foia: 13 files, about 420 MB
+each, 5.4 GB in total. Filter NAICS 722 for business name, address and jobs
+reported, then group by name and address to find multi-unit operators and
+their size. Borrower names are mostly LLCs, so never feed them to
+domain-keyed enrichment. Use them for sizing, or to match against trade names
+we already hold. Not downloaded. Ask before pulling it, because of the size.
+
 ## Apollo: owner emails for leads where we reached the wrong person (2026-11-05)
 
 Apollo costs credits, so read the live price and get Ahmed's yes before
@@ -44,6 +53,23 @@ folder (`uk_pilot_batch3.csv`, `UK-PLAN.md`, `UK-DATA-SOURCES.md`).
   `geo_filter.py` allow list, and a lawyer check on the freemail reading of PECR.
 
 ---
+
+## Dunkin' multi-unit groups: free web search measured (2026-11-06)
+
+Pye works with Dunkin', so the 383 Dunkin' groups running 3-20 stores
+(`data/fdd/fdd_operating_entities.csv`) are the best fit we have, but the
+filing prints almost no emails (5 of 9,621 outlets). Free web search on the
+top 100 found: owner names for 45 (33 high or medium confidence), a company
+website for 14, and only 2 usable published emails, both generic
+(`contact@wolakgroup.com`, `info@kpvllc.com`). Small groups are mostly
+invisible online. Several filing entities belong to much larger groups
+(Wolak about 100 stores, Quality Brand Group 182, Catalano about 67).
+
+Only 9 groups have a confident owner name plus a real domain, the one case
+where a person database measured 60%. That file is ready for Ahmed to run
+himself: `build/dunkin_groups_lookup.csv`. Faber, Coe & Gregg runs airport and transit
+counters, which the handoff treats as not a prospect. Free search is not
+worth running on the remaining 283 groups.
 
 ## Littrell catch-all test, 30 rows (released 2026-11-05)
 

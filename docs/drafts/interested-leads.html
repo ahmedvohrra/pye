@@ -1,0 +1,219 @@
+<title>Pye Interested Leads</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@500&display=swap">
+<style>
+/* Layout: Pye black bar, short intro, one card per lead with a fact grid; a compact table at the end */
+:root{
+  --pink:#ef098f; --pink-soft:#fde7f3; --navy:#2e469e; --navy-soft:#e8ecf8;
+  --bg:#ffffff; --surface:#f6f6f8; --ink:#000; --muted:#6b6b72; --line:#e4e4e8;
+  --hot:#c8077a; --warm:#2e469e; --wait:#8a5a00; --wait-soft:#fff4dc;
+  --sans:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"Roboto Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --pink:#ff3aa8; --pink-soft:#3a0f27; --navy:#8ea2ec; --navy-soft:#1b2240;
+  --bg:#0c0c0e; --surface:#16161a; --ink:#f4f4f6; --muted:#a0a0a8; --line:#2a2a30;
+  --hot:#ff3aa8; --warm:#8ea2ec; --wait:#f0c46a; --wait-soft:#2e2412; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --pink:#ff3aa8; --pink-soft:#3a0f27; --navy:#8ea2ec; --navy-soft:#1b2240;
+  --bg:#0c0c0e; --surface:#16161a; --ink:#f4f4f6; --muted:#a0a0a8; --line:#2a2a30;
+  --hot:#ff3aa8; --warm:#8ea2ec; --wait:#f0c46a; --wait-soft:#2e2412; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans)}
+.pad{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.inner{max-width:1100px;margin:0 auto}
+.bar{background:#000;color:#fff}
+.bar .inner{display:flex;align-items:center;gap:10px;padding-block:14px;font:900 24px/1 var(--sans);color:#ef098f}
+.bar small{font:500 12px var(--sans);color:#a3a3ab;letter-spacing:.1em;text-transform:uppercase;margin-left:auto}
+header .inner{padding-block:40px 20px;display:grid;gap:12px}
+.kicker{font:700 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
+h1{font:300 clamp(30px,5vw,46px)/1.1 var(--sans);margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1 b{font-weight:500;color:var(--pink)}
+.lede{color:var(--muted);max-width:66ch;margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;font:600 11.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:100px;white-space:nowrap}
+.p-hot{background:var(--pink-soft);color:var(--hot)}
+.p-warm{background:var(--navy-soft);color:var(--warm)}
+.p-wait{background:var(--wait-soft);color:var(--wait)}
+.p-pos{background:var(--surface);color:var(--ink);border:1px solid var(--line);text-transform:none;letter-spacing:0;font-weight:500}
+main .inner{display:grid;gap:18px;padding-block:8px 40px}
+h2.sec{font:500 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 0 2px}
+.card{border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:grid;gap:14px;background:var(--bg)}
+.card.hot{border-left:5px solid var(--hot)}
+.card.warm{border-left:5px solid var(--warm)}
+.card.wait{border-left:5px solid var(--wait)}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 14px}
+.top h3{font:500 21px/1.2 var(--sans);margin:0}
+.top .who{color:var(--muted)}
+.top .tags{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fact{background:var(--surface);border-radius:10px;padding:10px 12px;min-width:0}
+.fact .k{font:500 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.fact .v{font-weight:500;overflow-wrap:anywhere}
+.fact .v.mono{font:500 15px var(--mono);font-variant-numeric:tabular-nums}
+.fact .s{font-size:12.5px;color:var(--muted);margin-top:3px;overflow-wrap:anywhere}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:820px){.story{grid-template-columns:1fr}}
+.story div .k{font:500 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.story p{margin:0}
+.next{background:var(--pink-soft);border-radius:10px;padding:10px 14px}
+.next b{color:var(--hot)}
+.note{font-size:13px;color:var(--wait)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:13.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 11px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--surface)}
+td.mono{font:500 13px var(--mono);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+footer{color:var(--muted);font-size:13px;padding-bottom:40px}
+</style>
+
+<div class="bar pad"><div class="inner">Pye <small>Interested leads · 12 Nov 2026</small></div></div>
+
+<header class="pad"><div class="inner">
+  <span class="kicker">Call list for Jègil</span>
+  <h1>Leads who said <b>tell me more</b></h1>
+  <p class="lede">Everyone from the cold email campaign who replied with interest, what they run, what they asked, what we already sent, and the best number to call. Phones are each business's own published number, taken from its website.</p>
+  <div class="legend"><span class="pill p-hot">Call first</span><span class="pill p-warm">Warm</span><span class="pill p-wait">No phone yet</span></div>
+</div></header>
+
+<main class="pad"><div class="inner">
+
+<h2 class="sec">Call first</h2>
+
+<article class="card hot">
+  <div class="top"><h3>Mr. Gyro's</h3><span class="who">Indianapolis, IN</span><div class="tags"><span class="pill p-hot">Call first</span><span class="pill p-pos">SkyTab</span></div></div>
+  <div class="facts">
+    <div class="fact"><div class="k">Phone</div><div class="v mono">(317) 388-9788</div><div class="s">mrgyrosofindy.com</div></div>
+    <div class="fact"><div class="k">Locations</div><div class="v">1</div><div class="s">5358 W 38th St</div></div>
+    <div class="fact"><div class="k">POS</div><div class="v">SkyTab (Shift4 Dine)</div><div class="s">online.skytab.com/s/mrgyros on their site</div></div>
+    <div class="fact"><div class="k">How we found them</div><div class="v">SkyTab ordering directory</div><div class="s">Sequence SO, mailbox littrell@pyekiosks.com</div></div>
+  </div>
+  <div class="story">
+    <div><div class="k">What they asked</div><p>Card processing cost, and monthly or yearly fees. "Give me all the details so I don't waste your time."</p></div>
+    <div><div class="k">What we sent</div><p>Three replies on 11 Nov, each confirmed delivered to their address.</p></div>
+  </div>
+  <div class="next"><b>Next:</b> call to walk through pricing live. They want straight numbers.</div>
+</article>
+
+<article class="card hot">
+  <div class="top"><h3>Derek Stonebarger</h3><span class="who">Arty's Steakhouse and reBar, Las Vegas, NV</span><div class="tags"><span class="pill p-hot">Call first</span><span class="pill p-pos">ChowNow ordering</span></div></div>
+  <div class="facts">
+    <div class="fact"><div class="k">Phone</div><div class="v mono">(702) 683-6096</div><div class="s">Arty's, artyslv.com/contact</div></div>
+    <div class="fact"><div class="k">Second phone</div><div class="v mono">(702) 998-8777</div><div class="s">reBar general line, rebarlv.com</div></div>
+    <div class="fact"><div class="k">Venues</div><div class="v">4</div><div class="s">Arty's (restaurant), reBar, Davy's, BARTER (bars)</div></div>
+    <div class="fact"><div class="k">How we found them</div><div class="v">Our web scrape</div><div class="s">Sequence G, own online ordering, mailbox rodrigo@pyekiosks.com</div></div>
+  </div>
+  <div class="story">
+    <div><div class="k">What they asked</div><p>Where he can see Pye working in Las Vegas. His venues use SmartTab and Toast.</p></div>
+    <div><div class="k">What we sent</div><p>11 Nov: your free 90-day trial offer, shipping and installation included, with local Vegas representation. Confirmed delivered.</p></div>
+  </div>
+  <div class="next"><b>Next:</b> call to set the trial up at Arty's Steakhouse, the restaurant. The other three are bars.</div>
+</article>
+
+<article class="card hot">
+  <div class="top"><h3>Dexter</h3><span class="who">Malelani Cafe, Mt Airy, Philadelphia, PA</span><div class="tags"><span class="pill p-hot">Call first</span><span class="pill p-pos">SpotOn</span></div></div>
+  <div class="facts">
+    <div class="fact"><div class="k">Phone</div><div class="v mono">(267) 766-2396</div><div class="s">malelani.cafe</div></div>
+    <div class="fact"><div class="k">Locations</div><div class="v">1</div><div class="s">6734 Germantown Ave</div></div>
+    <div class="fact"><div class="k">POS</div><div class="v">SpotOn</div><div class="s">order.spoton.com link on their site</div></div>
+    <div class="fact"><div class="k">How we found them</div><div class="v">SpotOn ordering directory</div><div class="s">Sequence SO, mailbox littrell@trypye.com</div></div>
+  </div>
+  <div class="story">
+    <div><div class="k">What they asked</div><p>What it costs.</p></div>
+    <div><div class="k">What we sent</div><p>About $179 a month, $0 upfront, kiosk takes cash and card, keeps SpotOn and current card rates. Scheduled for 10am ET, 12 Nov.</p></div>
+  </div>
+  <div class="next"><b>Next:</b> call a day after the price email lands.</div>
+</article>
+
+<h2 class="sec">Warm</h2>
+
+<article class="card warm">
+  <div class="top"><h3>Bobby</h3><span class="who">Manny &amp; Olga's Pizza, Washington DC and Maryland</span><div class="tags"><span class="pill p-warm">Warm</span><span class="pill p-pos">HungerRush</span></div></div>
+  <div class="facts">
+    <div class="fact"><div class="k">Phone</div><div class="v mono">(301) 608-8050</div><div class="s">Silver Spring store page, mannyandolgas.com</div></div>
+    <div class="fact"><div class="k">Locations</div><div class="v">9</div><div class="s">DC and Maryland, per their locations page</div></div>
+    <div class="fact"><div class="k">POS</div><div class="v">HungerRush</div><div class="s">mannyandolgas.hungerrush.com ordering</div></div>
+    <div class="fact"><div class="k">How we found them</div><div class="v">OpenStreetMap</div><div class="s">Sequence E, we can see their POS</div></div>
+  </div>
+  <div class="story">
+    <div><div class="k">What they asked</div><p>21 Oct: what it looks like and what it costs.</p></div>
+    <div><div class="k">What we sent</div><p>A testimonial on 27 Oct and a follow-up on 3 Nov. He still has not been given a price.</p></div>
+  </div>
+  <div class="next"><b>Next:</b> lead with the price. Nine stores makes this the biggest account on the list.</div>
+</article>
+
+<article class="card warm">
+  <div class="top"><h3>Kay Williams, CEO</h3><span class="who">Luxe Daqs, Angleton, TX</span><div class="tags"><span class="pill p-warm">Warm</span><span class="pill p-pos">SkyTab</span></div></div>
+  <div class="facts">
+    <div class="fact"><div class="k">Phone</div><div class="v mono">(855) 265-3487</div><div class="s">luxedaqs.com. The call button dials …3784; use the number shown</div></div>
+    <div class="fact"><div class="k">Locations</div><div class="v">1 known</div><div class="s">1004 N Velasco St, Suite B</div></div>
+    <div class="fact"><div class="k">POS</div><div class="v">SkyTab (Shift4 Dine)</div><div class="s">She named it in her reply</div></div>
+    <div class="fact"><div class="k">How we found them</div><div class="v">SkyTab ordering directory</div><div class="s">Sequence SO</div></div>
+  </div>
+  <div class="story">
+    <div><div class="k">What they asked</div><p>Does the kiosk only work with SkyTab? She replied within 36 minutes of the first email.</p></div>
+    <div><div class="k">What we sent</div><p>Answered on 3 Nov, follow-up with a booking link on 10 Nov.</p></div>
+  </div>
+  <div class="next"><b>Next:</b> short call to book a time. She is the decision maker.</div>
+</article>
+
+<article class="card warm">
+  <div class="top"><h3>Falafel City</h3><span class="who">San Francisco, CA</span><div class="tags"><span class="pill p-warm">Warm</span><span class="pill p-pos">DoorDash online ordering</span></div></div>
+  <div class="facts">
+    <div class="fact"><div class="k">Phone</div><div class="v mono">(415) 655-3285</div><div class="s">From their website (fcorner.com) in an earlier scrape</div></div>
+    <div class="fact"><div class="k">Locations</div><div class="v">Unknown</div><div class="s">An "18 locations" figure belonged to Falafel Corner, Sacramento. Do not use it.</div></div>
+    <div class="fact"><div class="k">POS</div><div class="v">Not known</div><div class="s">Only DoorDash ordering seen on the site</div></div>
+    <div class="fact"><div class="k">How we found them</div><div class="v">Our web scrape</div><div class="s">Sequence H, multi-location</div></div>
+  </div>
+  <div class="story">
+    <div><div class="k">What they asked</div><p>28 Oct: cost per transaction, and whether there is a contract.</p></div>
+    <div><div class="k">What we sent</div><p>Fees answered; the contract question was never answered. Follow-up sent 10 Nov.</p></div>
+  </div>
+  <div class="next"><b>Next:</b> open with the contract terms, then confirm how many stores they run.</div>
+</article>
+
+<h2 class="sec">Opening new stores, no public phone yet</h2>
+
+<article class="card wait">
+  <div class="top"><h3>Jasraj Deol</h3><span class="who">CA Tiger Foods &amp; Retail LLC, California</span><div class="tags"><span class="pill p-wait">Meeting booked</span><span class="pill p-pos">Dunkin'</span></div></div>
+  <div class="story">
+    <div><div class="k">Context</div><p>From Dunkin's 2026 franchise filing (developers table). Booked a meeting from a personal address, jasrajdeol265@gmail.com; we mailed rajdeol73@gmail.com. HubSpot stage: opportunity.</p></div>
+    <div><div class="k">Next</div><p>Meeting held or scheduled through HubSpot. No call needed from this list.</p></div>
+  </div>
+</article>
+
+<article class="card wait">
+  <div class="top"><h3>Runizee Investment</h3><span class="who">New Dunkin', Alabama</span><div class="tags"><span class="pill p-wait">No phone yet</span><span class="pill p-pos">Dunkin'</span></div></div>
+  <div class="story">
+    <div><div class="k">Context</div><p>From Dunkin's franchise filing, a store signed but not yet open. Asked for more info on 15 Oct and waited 12 days for an answer. Follow-up sent 3 Nov.</p></div>
+    <div><div class="k">Next</div><p>Email only for now. Dunkin' lets Pye install at non-traditional sites (gas stations, campuses), so ask where the store is.</p></div>
+  </div>
+</article>
+
+<article class="card wait">
+  <div class="top"><h3>Dana</h3><span class="who">New Baskin-Robbins, California</span><div class="tags"><span class="pill p-wait">No phone yet</span><span class="pill p-pos">Baskin-Robbins</span></div></div>
+  <div class="story">
+    <div><div class="k">Context</div><p>From the franchise filing. Asked whether Pye is an approved Baskin-Robbins vendor; equipment is already ordered. Replies sent 4 and 5 Nov.</p></div>
+    <div><div class="k">Next</div><p>Needs Jègil's answer on Baskin-Robbins vendor approval.</p></div>
+  </div>
+</article>
+
+<h2 class="sec">At a glance</h2>
+<div class="tablewrap"><table>
+  <thead><tr><th>Lead</th><th>City</th><th>Locations</th><th>POS</th><th>Phone</th><th>Phone source</th><th>Asked</th><th>Status</th></tr></thead>
+  <tbody>
+    <tr><td>Mr. Gyro's</td><td>Indianapolis, IN</td><td>1</td><td>SkyTab</td><td class="mono">(317) 388-9788</td><td>mrgyrosofindy.com</td><td>Processing and fees</td><td><span class="pill p-hot">Call first</span></td></tr>
+    <tr><td>Derek, Arty's / reBar</td><td>Las Vegas, NV</td><td>4 venues</td><td>SmartTab, Toast</td><td class="mono">(702) 683-6096</td><td>artyslv.com</td><td>Where to see it in Vegas</td><td><span class="pill p-hot">Call first</span></td></tr>
+    <tr><td>Dexter, Malelani Cafe</td><td>Philadelphia, PA</td><td>1</td><td>SpotOn</td><td class="mono">(267) 766-2396</td><td>malelani.cafe</td><td>Price</td><td><span class="pill p-hot">Call first</span></td></tr>
+    <tr><td>Bobby, Manny &amp; Olga's</td><td>DC / MD</td><td>9</td><td>HungerRush</td><td class="mono">(301) 608-8050</td><td>mannyandolgas.com</td><td>Look and price</td><td><span class="pill p-warm">Warm</span></td></tr>
+    <tr><td>Kay Williams, Luxe Daqs</td><td>Angleton, TX</td><td>1 known</td><td>SkyTab</td><td class="mono">(855) 265-3487</td><td>luxedaqs.com</td><td>SkyTab only?</td><td><span class="pill p-warm">Warm</span></td></tr>
+    <tr><td>Falafel City</td><td>San Francisco, CA</td><td>Unknown</td><td>Not known</td><td class="mono">(415) 655-3285</td><td>fcorner.com</td><td>Per-transaction cost, contract</td><td><span class="pill p-warm">Warm</span></td></tr>
+    <tr><td>Jasraj Deol</td><td>California</td><td>Opening</td><td>Dunkin'</td><td>n/a</td><td>n/a</td><td>Booked a meeting</td><td><span class="pill p-wait">Meeting</span></td></tr>
+    <tr><td>Runizee Investment</td><td>Alabama</td><td>Opening</td><td>Dunkin'</td><td>n/a</td><td>n/a</td><td>More info</td><td><span class="pill p-wait">Email</span></td></tr>
+    <tr><td>Dana</td><td>California</td><td>Opening</td><td>Baskin-Robbins</td><td>n/a</td><td>n/a</td><td>Approved vendor?</td><td><span class="pill p-wait">Email</span></td></tr>
+  </tbody>
+</table></div>
+
+<footer>Sources: Pye campaign replies, Instantly, the lead master and each business's website, checked 12 Nov 2026. Phone numbers are business lines published on the restaurant's own site.</footer>
+</div></main>

@@ -65,7 +65,14 @@ def held(cid):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--only', default='',
+                    help='only export files whose name starts with this, e.g. SO-')
+    ap.add_argument('--emails', default='',
+                    help='file of addresses; only these are added')
     a = ap.parse_args()
+    only_emails = None
+    if a.emails:
+        only_emails = {l.strip().lower() for l in open(a.emails, encoding='utf-8') if l.strip()}
 
     campaigns = {}
     for _ in range(4):
@@ -80,6 +87,8 @@ def main():
     grand_add = 0
     for path in sorted(glob.glob(os.path.join(OUT, '*_leads.csv'))):
         short = os.path.basename(path).replace('_leads.csv', '')
+        if a.only and not short.startswith(a.only):
+            continue
         name = 'Pye ' + short.replace('_', ' ')
         if not name.startswith('Pye '):
             sys.exit('refusing a campaign name outside the Pye set: %r' % name)
@@ -91,6 +100,8 @@ def main():
             rows = list(csv.DictReader(fh))
         there = held(cid)
         add = [r for r in rows if r['Email'].lower() not in there]
+        if only_emails is not None:
+            add = [r for r in add if r['Email'].lower() in only_emails]
         print('%-34s export %4d   in Instantly %4d   to add %3d'
               % (name, len(rows), len(there), len(add)), flush=True)
         for r in add[:8]:
