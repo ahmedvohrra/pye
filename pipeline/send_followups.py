@@ -98,6 +98,60 @@ MESSAGES = {
     },
     # Ahmed approved both in chat on 2026-11-12 and said send, scheduled for
     # 10:00 in the lead's time. Shortened from Jegil's drafts.
+    # Approved word for word by Ahmed on 2026-11-16, after the SDR calls
+    # (Kay no answer, Mr. Gyro's no answer, Derek voicemail). No mention of
+    # the calls, on Ahmed's instruction.
+    'luxe4': {
+        'to': 'lawonda@luxedaqs.com',
+        'who': 'Kay Williams, Luxe Daqs, Angleton TX',
+        'zone': 'US Central',
+        'eaccount': 'jegil@getpye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a17de9-a644-78e7-8948-730f1b9b1ffd',
+        'text': (
+            "Hi Kay,\n\n"
+            "Following up on your question about SkyTab. Pye runs right on "
+            "top of your SkyTab, so your menu, prices and reports stay "
+            "exactly where they are.\n\n"
+            "Worth 15 minutes this week? You can pick a time here: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,"
+        ),
+    },
+    'mrgyros5': {
+        'to': 'mrgyrosofindianapolis@gmail.com',
+        'who': 'Mr. Gyros, Indianapolis (SkyTab)',
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1cbf7-36e3-7b56-8abe-eca75457c9ad',
+        'text': (
+            "Hi there,\n\n"
+            "Circling back on your questions about the monthly cost and card "
+            "fees. Happy to walk you through the full numbers in a quick "
+            "call, whenever suits you.\n\n"
+            "Here is your menu on a Pye kiosk, running on SkyTab: "
+            "https://pye-kiosk-preview.vercel.app/mr-gyros/\n\n"
+            "You can pick a time here: https://meetings.hubspot.com/jegil\n\n"
+            "Best,"
+        ),
+    },
+    'rebar4': {
+        'to': 'rebarderek@gmail.com',
+        'who': "Derek Stonebarger, reBar / Arty's / BARTER / Davy's, Las Vegas",
+        'zone': 'US Pacific',
+        'eaccount': 'rodrigo@pyekiosks.com',
+        'subject': 'Re: the counter at reBar',
+        'reply_to_uuid': '01a1c690-a33c-73ec-b382-9505589a9744',
+        'text': (
+            "Hi Derek,\n\n"
+            "Checking in on the 90-day trial for Arty's. Shipping and install "
+            "are covered.\n\n"
+            "Does a 15-minute call this week work? "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,"
+        ),
+    },
     'mrgyros4': {
         'to': 'mrgyrosofindianapolis@gmail.com',
         'who': 'Mr. Gyros, Indianapolis (SkyTab)',
@@ -130,6 +184,23 @@ MESSAGES = {
             "processing rates.\n\n"
             "If that's in range, a 10-minute demo shows the rest: "
             "https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    # Dexter replied 2026-11-12 15:48 UTC: "Dont want a kiosk right now but
+    # maybe in the future". Approved by Ahmed 2026-11-12.
+    'malelani2': {
+        'to': 'malelanicafe.com@gmail.com',
+        'who': 'Dexter, Malelani Cafe, Philadelphia (SpotOn)',
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@trypye.com',
+        'subject': 'Re: your SpotOn setup',
+        'reply_to_uuid': '01a1d072-46ae-7104-91ec-7cae94323114',
+        'text': (
+            "Thanks Dexter, appreciate the straight answer. Out of curiosity, "
+            "what's the main thing holding it off right now: timing, cost, "
+            "or something else? Happy to check back in a few months either "
+            "way.\n\n"
             "Best,\n"
             "Littrell"),
     },

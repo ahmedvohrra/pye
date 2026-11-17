@@ -15,6 +15,169 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Next session, first (Ahmed, 2026-11-16)
+
+- **Email follow-ups to the interested leads.** Pye SDRs may call them too,
+  so also email: Mr. Gyro's, Manny & Olga's, Luxe Daqs, Falafel City, Derek
+  (Arty's), the Dunkin' and Baskin leads. Check Instantly for any reply
+  nobody has answered since the 2026-11-13 sweep (only Dexter was open then).
+  Drafts only; Ahmed approves the exact words; send via send_followups.py.
+- **Inbox placement test.** Run a small test campaign to Ahmed's own
+  inboxes (Gmail, Outlook, Yahoo if he has one) from every sending mailbox,
+  with the real touch 1 and touch 3 copy, and record inbox, promotions or
+  spam per mailbox. Check whether Instantly's own inbox placement test
+  feature is on our plan before building one. Paid seed tools (GlockApps,
+  MailReach) only with Ahmed's yes and a live price check.
+- **Apify cost per lead, written up properly.** Numbers from earlier work:
+  Leads Finder about $0.04 a lead (about 70% email hit on multi-unit groups,
+  about 1% on single sites), Google Search about $0.08, Google Maps about
+  $0.40, job-board scrapers 0 usable leads. No interested reply has come from
+  an Apify lead yet. Re-check each figure against the Apify run history
+  before quoting it to Jegil.
+
+## Kiosk pages: match Jegil's preferred UI flow (Jegil, 2026-11-14)
+
+Jegil: "This is the best UI to use to add customer menu. This flow." Figma
+prototype, Full Flow, starting node 354:42:
+https://www.figma.com/proto/DrGloXH1GkYEtXe5M2Tk2M/Py-Kiosk?node-id=354-42&starting-point-node-id=354%3A42&show-proto-sidebar=1
+
+Rebuild docs/drafts/mockups/template.html (used by pipeline/kiosk_pages.py)
+to follow it, then rebuild all six pages and redeploy
+pye-kiosk-preview.vercel.app. What the screenshots show:
+- Category menu: categories down a left sidebar with photos, the selected
+  one highlighted in the brand colour, items as large photo cards on the
+  right. Top bar: Home, Back, search, signed-in name.
+- Item customise screen: "Included Toppings" (tap to remove), "Add Extra
+  Toppings" with prices and +/- quantity, a REQUIRED "Sauces" group (pick
+  up to N), then quantity, running total, ADD TO CART.
+- Upsell modal "You Might Also Like": two product cards with photo, name,
+  price and ADD, plus a SKIP button.
+- Bottom bar: "My Order: Eat In", basket, sub-total, expand arrow.
+- Footer "Powered by Pye" and version number, as now.
+Our menu data has no modifiers yet, so the customise step needs a few
+real options per lead (sizes, add-ons, sauces from their own menu).
+
+## Routines so Ahmed can run the campaign from his phone (Ahmed, 2026-11-15)
+
+Why: Ahmed does not have Claude Code on his phone and is not always at the
+laptop. Run these on the Oracle box under cron (like meeting_alert.py), not on
+the laptop, so they work when it is off. Times are PKT.
+
+**1. Weekly runway report** (Sunday night)
+- Per campaign and overall: leads not yet contacted, touches left (from
+  Instantly step analytics), sends per day at current mailbox capacity.
+- Forecast for the coming week: how many touch 1s, follow-ups and total
+  emails go out each day.
+- "Runs dry on" date: when touch 1s run out and when all touches finish.
+  Warn when fewer than ~10 sending days of new leads are left.
+- Send-ready leads not yet uploaded, and held pools that could be released
+  (catch-alls, second contacts, unknowns).
+- 2026-11-14 baseline: about 5,750 touches left, about 21 sending days at
+  270 a day.
+
+**2. Daily replies digest** (run at 11:30 PKT, after the US day)
+- Pull the day's replies from Instantly. Sort them: interested,
+  question or objection, referral, not now, no, unsubscribe, auto reply,
+  bounce.
+- For each one that needs an answer, draft a reply (objection handling for
+  price, POS, "not now"). Drafts only. Nothing goes to a lead. Ahmed
+  approves the exact words, and sending stays in send_followups.py.
+- Add referrals to data/referrals.csv. Log no's and opt-outs in
+  replies.csv and suppress.csv (opt-outs suppressed at once, no's flagged
+  for Ahmed).
+- Deliverability for the day: sent, bounced, bounce rate per mailbox and
+  campaign. Alert if bounce goes over 2% or a mailbox is disconnected.
+- Email the digest only to ahmedarkham@gmail.com. Never to Jegil, a client
+  or a lead. Needs a sender (a Gmail app password or an SMTP key, stored in
+  the box's .env) and Ahmed's yes on how it is sent.
+
+**Other routines to consider**
+- Interested lead follow-through (daily): any interested lead with no
+  meeting and no call after 24 hours goes to the top of the digest.
+- Weekly FDD filings sweep (see "Sources" in the plan below).
+- Weekly HubSpot recheck: re-run the live HubSpot check on queued leads so
+  a contact Jegil starts working is pulled before we mail them.
+- Weekly scoreboard refresh for Jegil (pipeline/scoreboard_data.py), so the
+  link always shows the latest numbers.
+- Mailbox health (daily): flag any Instantly account that is paused,
+  disconnected or below its warmup score.
+
+## Plan: how to make the campaign better (Ahmed, 2026-11-14)
+
+Planning list, not started. Numbers as of 2026-11-12 scoreboard: 1,600
+reached, 1.06% human reply, 0.65% bounce, 9 interested, 1 meeting. About
+5,750 touches are queued, roughly 21 sending days at 270 a day.
+
+**Conversion: interested leads are not becoming meetings (9 to 1)**
+- Jegil calls every interested lead within 24 hours. Sheet with phones:
+  docs/drafts/interested-leads.xlsx.
+- Interested reply in Instantly creates a HubSpot deal and a call task for
+  Jegil automatically (token has deals write).
+- On a booked meeting, add the contact's HubSpot visit history to the Slack
+  alert in pipeline/meeting_alert.py (see "page history" below).
+- "Not right now" replies (Dexter) go to a 60-90 day nurture subsequence.
+
+**Copy**
+- Rewrite H (multi-location) touch 1. 1,220 emails, 1 human reply. Angle:
+  one-store 90-day pilot, labor saved per location, ROI calculator link.
+- Add one plain price line to every sequence ($0 hardware, one monthly fee,
+  no contract). Every interested lead asked about price. Confirm the real
+  terms with Jegil first.
+- A/B test new H copy against the old one in Instantly before full rollout.
+
+**Who gets mailed first**
+- Raise daily limits for D (opening franchisees) and SO (single-site
+  SkyTab/SpotOn), both about 2.5% reply. Lower H until the new copy is in.
+- Do not buy more data now. The queue is already four weeks long.
+
+**Volume**
+- Add 9 mailboxes (about $40 setup, $70 a month) only after the H copy is
+  fixed. Takes the queue from about 4 weeks to about 2.
+
+**Sources (free first)**
+- Weekly Claude routine for new FDD filings (WI, MN, CA registries): pull
+  Item 20 signed-not-open, dedupe, ICP check, report. Stop before
+  verification and upload; those need Ahmed's yes.
+- More SkyTab/SpotOn directory sweeps.
+- Texas mixed beverage receipts (multi-unit groups), Florida DBPR new owner
+  licences, Franchise Times Restaurant 200. Untested.
+- Hold Apify spend until multi-unit copy works. Leads Finder is the best
+  actor (~$0.04 a lead) but has produced 0 interested so far.
+- Cash-only and Asian restaurant segment (OSM payment:cash=only, "cash only"
+  on websites). Not started.
+
+**Personalized kiosk pages** (sample: pye-preview-stone-creek.vercel.app)
+- Test on 20 Toast/SkyTab multi-unit leads, link in touch 2 only. Needs
+  Jegil's yes.
+- Host on a Pye subdomain (e.g. demo.mypyepos.com), not vercel.app, which
+  spam filters treat as a free host. Needs a DNS record from Jegil.
+- A visit to a lead's own page posts to Slack ("Stone Creek opened their
+  page"). Each page belongs to one lead, so no tracking pixel is needed.
+- Keep pages noindex and send each only to its own business.
+
+**Tracking**
+- Instantly link tracking: on only for the touch that carries a link, and
+  only with our own custom tracking domain, never Instantly's shared one.
+  Open tracking stays off.
+- HubSpot page history: contacts read gives hs_analytics_num_page_views,
+  hs_analytics_num_visits, first and last URL, source and last visit time.
+  HubSpot fills these only once a visitor is identified (meeting booked or
+  form filled), and then links earlier visits from the same browser. Never
+  put an email address in a link URL to force identification.
+
+**Housekeeping**
+- Canada upload (below). Commit outstanding work. Vercel 2FA (Ahmed).
+- Ask Jegil to allow artifact sharing outside mypyepos and Remote Control.
+
+## Next: upload Canada leads (Ahmed, 2026-11-14)
+
+Found on 2026-11-14: Pye CA-A-multi-store and Pye CA-B-pos hold 0 leads, and
+CA-C-shift4 holds 4 with 1 sent, so Canada is not mailing at all. About 156
+verified Canada leads exist. Upload them to the three CA campaigns. Before the
+upload: check live HubSpot, confirm CASL provenance columns (email_source_url
+and the rest) are filled, and confirm the America/Detroit 13:00-14:30
+schedule. Read back afterwards. Parked until the session limit resets.
+
 ## Later: SBA PPP loan data (parked by Ahmed, 2026-11-11)
 
 Free public CSVs at data.sba.gov/dataset/ppp-foia: 13 files, about 420 MB

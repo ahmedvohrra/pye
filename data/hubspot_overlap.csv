@@ -361,6 +361,7 @@ same person,catering@wunussbaum.com,Wu + Nussbaum,E - we can see their POS,,,lea
 same person,yoshinofresnogm@gmail.com,Yoshino Japanese Restaurant,E - we can see their POS,PHU YOSHINO,Yoshino Japanese Restaurant,lead,2025-11-12T01:11:18.167Z
 same person,info@yubu.nyc,Yubu,E - we can see their POS,,,lead,2025-05-16T18:18:15.050Z
 same person,info@aldilatrattoria.com,al di la Trattoria,E - we can see their POS,,,lead,2025-05-16T18:16:49.197Z
+same person,tmansfield@corelifeeatery.com,CoreLife Eatery,G - they pay for their own ordering,Todd Mansfield,,lead,2025-05-16T18:16:58.591Z
 same person,wmartinez@asianbox.com,Asian Box,G - they pay for their own ordering,Wendy Martinez,Asian Box,lead,2026-06-17T01:33:19.971Z
 same person,msantana@blasdellpizza.com,Blasdell Pizza,G - they pay for their own ordering,Mary Santana,,lead,2025-05-16T18:16:59.895Z
 same person,rschuler@bodegataqueria.com,Bodega Taqueria y Tequila Fort Lauderdale,G - they pay for their own ordering,ROBERT SCHULER,BODEGA TAQUERIA Y TEQUILA,lead,2025-05-07T21:23:33.691Z
@@ -428,6 +429,20 @@ same person,jimmy@udomthai.com,Udom Thai,G - they pay for their own ordering,,,l
 same person,hello@urbancoveseaport.com,Urban Cove Society & Kitchen,G - they pay for their own ordering,,,lead,2025-05-16T18:18:02.605Z
 same person,info@vtrestaurantpizzeria.com,V&T Pizzeria,G - they pay for their own ordering,,,lead,2025-05-16T18:18:26.015Z
 same person,stephanie@worldwrapps.com,World Wrapps,G - they pay for their own ordering,Stephanie Medlock,World Wrapps,lead,2026-06-17T01:33:05.030Z
+same person,nikki@crustpizzaco.com,Crust Pizza Co,H - they run several locations,NIKKI BENTLEY,CRUST PIZZA CO,lead,2025-05-07T21:23:32.484Z
+same person,dany@lebanesetaverna.com,Lebanese Taverna,H - they run several locations,DANY ABI-NAJM,LEBANESE TAVERNA MARKET,lead,2025-05-07T21:26:50.544Z
+same person,jennifer@potomacpizza.com,Potomac Pizza,H - they run several locations,JENNIFER MATHESON,RESTAURANT ZONE INC,lead,2025-05-07T21:26:51.417Z
+same person,clint.penfield@smallssliders.com,Smalls Sliders,H - they run several locations,Clint Penfield,Smalls Sliders,lead,2025-09-04T16:33:16.515Z
+same person,chris@tricky-fish.com,Tricky Fish,H - they run several locations,CHRIS DEGAN,TRICKY FISH,lead,2025-05-07T21:20:21.818Z
+same person,info@cafedolcevita.com,CAFE DOLCE VITA,H - they run several locations,,,lead,2025-05-16T18:16:58.130Z
+same person,info@cafemadisonalbany.com,CAFE MADISON,H - they run several locations,,,lead,2025-05-16T18:16:56.223Z
+same person,info@fairpour.com,FairPour Coffee Roasters,H - they run several locations,,,lead,2025-05-16T18:17:21.223Z
+same person,lestourgeonseafoodcompany@gmail.com,LESTOURGEON SEAFOOD COMPANY,H - they run several locations,,LeStourgeon Seafood Co. - Portland 1010 Railroad Avenue,lead,2026-06-17T01:33:35.767Z
+same person,mainstreethf@gmail.com,MAIN STREET RESTAURANT,H - they run several locations,,,lead,2025-05-16T18:16:47.200Z
+same person,info@simopizza.com,SIMO PIZZA,H - they run several locations,,,lead,2025-05-16T18:17:46.985Z
+same person,contact@sushilinny.com,SUSHI LIN,H - they run several locations,,,lead,2025-05-16T18:17:57.175Z
+same person,thecabinnycatskills@gmail.com,THE CABIN,H - they run several locations,,,lead,2025-05-16T18:18:17.396Z
+same person,smkelley1189@gmail.com,THE DARK HORSE TAVERN,H - they run several locations,,,lead,2025-05-16T18:17:07.667Z
 same person,oriel@2brospizza.com,2 Bros Pizza,H - they run several locations,Oriel Halali,,lead,2025-05-16T18:16:48.465Z
 same person,jesse@backyardtaco.com,Backyard Taco,H - they run several locations,JESSE SCHWARZ,BACKYARD TACO,lead,2025-05-07T21:23:33.750Z
 same person,mvoorhees@becksprime.com,Becks Prime,H - they run several locations,MOLLY VOORHEES,BECKS PRIME,lead,2025-05-07T21:23:32.607Z
@@ -489,6 +504,7 @@ same person,eastvillage@timhowanusa.com,Tim Ho Wan,H - they run several location
 same person,info@varietycoffeeroasters.com,Variety Coffee Roasters,H - they run several locations,,,lead,2025-05-16T18:18:08.833Z
 same person,villagesquarepizza@gmail.com,Village Square Pizza,H - they run several locations,,,lead,2025-05-16T18:18:11.744Z
 same person,juanc@churrofactory.com,XURRO,H - they run several locations,Juan Covarrubias,Churro Factory,salesqualifiedlead,2021-09-30T23:12:13.170Z
+same person,tacoselgordobc@gmail.com,Tacos El Gordo,H - they run several locations,MIGUEL ROJAS,TACOS EL GORDO,lead,2025-05-07T21:20:19.946Z
 same person,anokha2009@gmail.com,ANOKHA CUISINE OF INDIA,SO - found by their POS,,Anokha Cuisine of India,lead,2026-01-22T23:53:39.349Z
 same person,antojostf@gmail.com,ANTOJOS EATERY AND CAFE,SO - found by their POS,,Antojo's,lead,2025-11-12T01:11:18.626Z
 same person,thevista.ads@gmail.com,Around the Corner Restaurant,SO - found by their POS,,Around the Corner Restaurant,lead,2025-11-12T01:11:18.988Z
@@ -529,6 +545,79 @@ same person,christy@simplebrewcoffee.com,The Simple Brew - OKC LOCATION,SO - fou
 same person,tractorscag@gmail.com,Tractors Classic American Grill,SO - found by their POS,,Tractors Classic American Grill,lead,2026-06-17T01:31:53.018Z
 same person,lopezb4985@gmail.com,Viva Pizzeria & Ristorante,SO - found by their POS,,Viva Pizzeria & Ristorante,lead,2025-11-12T01:11:19.183Z
 same person,watami2018@gmail.com,Watami Sushi & Noodles,SO - found by their POS,YA GOODRUM,Watami Sushi And Noodles,lead,2025-11-12T01:11:18.846Z
+same person,abetterbitealb@gmail.com,A Better Bite,SO - found by their POS,,Better Bite,lead,2025-05-16T18:17:00.425Z
+same person,gpsokaris.atsp@gmail.com,Across The Street Pub,SO - found by their POS,,Across The Street Pub,lead,2025-05-16T18:16:49.478Z
+same person,alainasalehouse@gmail.com,Alaina's Ale House,SO - found by their POS,RYAN MORAN,Alaina's Ale House,lead,2025-11-12T01:11:18.959Z
+same person,andrews_eats@outlook.com,Andrews Eats,SO - found by their POS,,Andrew's Eats,lead,2025-11-12T01:11:18.267Z
+same person,bageluniversity@gmail.com,Bagel University,SO - found by their POS,,Bagel University,lead,2026-01-17T17:40:58.452Z
+same person,balajibhavanjc@gmail.com,Balaji Bhavan,SO - found by their POS,BALAJI MANA,Balaji Bhavan,lead,2025-11-12T01:11:18.815Z
+same person,bannthaiinc@gmail.com,Bann Thai,SO - found by their POS,DEVON WHITSELL,Bann Thai,lead,2025-11-12T01:11:18.100Z
+same person,beantowngrill17@gmail.com,Bean Town Grill,SO - found by their POS,,Bean Town Grill,lead,2025-11-12T01:11:18.620Z
+same person,countryjason@hotmail.com,Bogarts,SO - found by their POS,JASON JONES,Bogarts Restaurant,lead,2025-11-12T01:11:18.954Z
+same person,bravoavo22@gmail.com,Bravo Avo,SO - found by their POS,,Bravo Avo,lead,2025-11-12T01:11:18.614Z
+same person,brickandbarrel599@gmail.com,Brick & Barrel,SO - found by their POS,,Brick and Barrel Cross Keys,lead,2025-11-12T01:11:19.080Z
+same person,brickyardmke@gmail.com,Brickyard Pub & Beer Garden,SO - found by their POS,,Brickyard Pub,lead,2025-11-12T01:11:19.244Z
+same person,bululutropical.sb@gmail.com,Bululu Tropical,SO - found by their POS,JULIA ORTEGA,Bululu Tropical,lead,2025-11-12T01:11:18.532Z
+same person,caliendos1555@gmail.com,Caliendo's,SO - found by their POS,Caliendos Friends,Caliendo's Restaurant & Bar,lead,2026-01-22T23:53:56.395Z
+same person,casaitalianarestaurant@gmail.com,Casa Italiana Restaurant,SO - found by their POS,,Casa Italiana Restaurant,lead,2026-01-22T23:54:00.604Z
+same person,centralpub1001@gmail.com,Central Pub,SO - found by their POS,,Central Pub,lead,2025-11-12T01:11:19.546Z
+same person,centuryinncatering@gmail.com,Century Inn,SO - found by their POS,,Century Inn,lead,2026-01-17T17:40:59.139Z
+same person,chappyssocialhouse@gmail.com,Chappys Social House,SO - found by their POS,,Chappys Social House,lead,2025-11-12T01:11:18.869Z
+same person,cthwebacct@gmail.com,Charlies Tap House,SO - found by their POS,,Charlie's Tap House,lead,2026-01-17T17:40:57.931Z
+same person,christopherseats@gmail.com,Christopher's Eats,SO - found by their POS,CHRISTOPHER DIXON,Christopher's Eats,lead,2025-11-12T01:11:19.152Z
+same person,cubanitaskitchen@gmail.com,Cubanitas Kitchen,SO - found by their POS,,Cubanitas Kitchen,lead,2025-11-12T01:11:18.527Z
+same person,cullhouseinfo@gmail.com,Cull House,SO - found by their POS,,,lead,2025-05-16T18:18:09.704Z
+same person,dadscopakediner@gmail.com,Dad's Copake Diner,SO - found by their POS,,Dad's Copake Diner,lead,2025-05-16T18:17:23.094Z
+same person,dimaggiopizzeria@gmail.com,Dimaggio's Pizzeria,SO - found by their POS,Greg Pierantoni,Log Cabin Bar & Grill,lead,2025-11-12T01:11:18.847Z
+same person,donestebanmexicanrestaurant@gmail.com,Don Esteban Mexican Restaurant,SO - found by their POS,,Don Esteban Mexican Restaurant,lead,2025-11-12T01:11:19.007Z
+same person,easystreetcafebg@gmail.com,Easystreet Cafe,SO - found by their POS,,Grumpy Dave's Pub,lead,2025-11-12T01:11:18.963Z
+same person,edsbistrolaporte@gmail.com,Ed's Bistro,SO - found by their POS,,Ed's Bistro,lead,2025-11-12T01:11:19.004Z
+same person,elchaparromexicanbar@gmail.com,El Chaparro Mexican Bar and Grill,SO - found by their POS,BETTY HERNANDEZ,El Chaparro Mexican Bar & Grill,lead,2025-11-12T01:11:18.996Z
+same person,eltraviezocafe@gmail.com,El Traviezo Mexican Restaurant,SO - found by their POS,,El Traviezo Mexican Food,lead,2025-11-12T01:11:18.624Z
+same person,enzospizzabuddlake@gmail.com,Enzo's Ristorante & Pizzeria,SO - found by their POS,ERNIE BUONINCONTRI,Enzo's Ristorante & Pizzeria,lead,2025-11-12T01:11:18.834Z
+same person,farmshouse1001@gmail.com,Farms house Restaurant,SO - found by their POS,JACKIE PALMER,Farm's House Restaurant,lead,2025-11-12T01:11:18.520Z
+same person,friscobasecamp@gmail.com,Frisco Basecamp,SO - found by their POS,,Frisco BaseCamp,lead,2026-01-17T17:40:58.005Z
+same person,galiciarestaurantroc@gmail.com,Galicia Restaurant,SO - found by their POS,,,lead,2025-05-16T18:17:33.615Z
+same person,germantownpubnashville@gmail.com,Germantown Pub,SO - found by their POS,,Germantown Pub,lead,2026-01-17T17:40:59.125Z
+same person,grazianopizeriaandgrill@gmail.com,Graziano's Pizzeria & Grill,SO - found by their POS,Graziano Pizeria & Grill Friends,Graziano's Pizzeria & Grill,lead,2026-01-22T23:54:04.094Z
+same person,jake.greekislands@gmail.com,Greek Islands Grill,SO - found by their POS,,Greek Islands Grill,lead,2025-11-12T01:11:18.066Z
+same person,greenwoodinn@msn.com,Greenwood Inn,SO - found by their POS,Greenwood Friends,The Greenwood Inn,lead,2026-01-22T23:53:39.347Z
+same person,groundup1926@gmail.com,Ground Up Café & Coffee,SO - found by their POS,,Ground Up Cafe and Coffee,lead,2025-11-12T01:11:19.012Z
+same person,eddimohammed@gmail.com,Habiba Mediterranean Restaurant,SO - found by their POS,,Habiba Mediterranean Restaurant,lead,2025-11-12T01:11:18.973Z
+same person,myitalianfriendsplace@gmail.com,Hudson Bagels,SO - found by their POS,,Hudson Bagels,lead,2025-05-16T18:17:31.843Z
+same person,irongatecafe@gmail.com,Iron Gate Cafe,SO - found by their POS,,Iron Gate Cafe,lead,2025-05-16T18:17:12.676Z
+same person,jackacudas@gmail.com,Jackacuda's Seafood and Sushi,SO - found by their POS,CHRISTOPHER RUYAN,Jackacuda's Seafood & Sushi,lead,2025-11-12T01:11:18.603Z
+same person,jpshotchicken@gmail.com,Jps Hot Chicken,SO - found by their POS,,JP's Hot Chicken,lead,2025-11-12T01:11:18.275Z
+same person,kobesanmarcos@gmail.com,Kobe Japanese Steak House,SO - found by their POS,Kobe,Kobe Japanese Steak House,lead,2026-01-22T23:54:09.184Z
+same person,lahanashua@gmail.com,La Hacienda Del Rio,SO - found by their POS,NABINA BARUN,La Hacienda Del Rio,lead,2025-11-12T01:11:18.802Z
+same person,lagersinn@gmail.com,Lager's Inn,SO - found by their POS,,Lager's Inn,lead,2026-01-17T17:40:57.668Z
+same person,madisontheatre518@gmail.com,Madison Theatre,SO - found by their POS,,,lead,2025-05-16T18:20:05.957Z
+same person,marinasbistrochicago@gmail.com,Marinas Bistro & Rum Bar,SO - found by their POS,,Marina's Bistro and Rum Bar,lead,2025-11-12T01:11:18.259Z
+same person,maxsesca@gmail.com,Maxs Esca Restaurant,SO - found by their POS,,,lead,2025-05-16T18:17:35.318Z
+same person,bulentdervis73@gmail.com,Meaux Jeaux Pizza,SO - found by their POS,,Meaux Jeaux Pizza,lead,2025-11-12T01:11:18.657Z
+same person,mongiellospizza@gmail.com,Mongiello's Pizza and Wings,SO - found by their POS,,Mongiello's Pizza and Wings,lead,2026-01-22T23:53:47.410Z
+same person,smithlegacyrestaurant@gmail.com,Our Legacy Restaurant,SO - found by their POS,,Our Legacy Restaurant,lead,2025-11-12T01:11:19.607Z
+same person,peggyskitchentable@gmail.com,Peggy's Kitchen Table,SO - found by their POS,,Peggy's Kitchen Table,lead,2025-11-12T01:11:18.830Z
+same person,pizzazillany@gmail.com,Pizza Zilla,SO - found by their POS,,Pizza Zilla,lead,2025-05-16T18:18:01.841Z
+same person,plateiagr@gmail.com,Plateia GR,SO - found by their POS,,Plateia GR,lead,2025-05-16T18:17:50.343Z
+same person,portfisherman@gmail.com,Portuguese Fisherman,SO - found by their POS,,Portuguese Fisherman,lead,2025-11-12T01:11:18.782Z
+same person,remosofny@gmail.com,Remo's of NY,SO - found by their POS,,Remo's of NY,lead,2026-01-22T23:53:26.083Z
+same person,roxannesmarket@gmail.com,Roxanne's Market,SO - found by their POS,,Roxanne's Market,lead,2025-11-12T01:11:19.033Z
+same person,saltybreadpizzacafe@gmail.com,Salty Bread Pizza Cafe,SO - found by their POS,,Salty Bread Pizza Cafe,lead,2025-05-16T18:18:04.276Z
+same person,santinoslittleitalymke@gmail.com,Santino's Little Italy,SO - found by their POS,,Santino's Little Italy,lead,2025-11-12T01:11:19.250Z
+same person,sofiscafebroward@gmail.com,Sofis Cafe,SO - found by their POS,Petrika Pacani,CASA BISTRO,lead,2025-11-12T01:11:18.071Z
+same person,sweetcarolinabarbecue@gmail.com,Sweet Carolina Barbecue,SO - found by their POS,,Sweet Carolina Barbecue Company,lead,2025-11-12T01:11:18.805Z
+same person,swingneat@gmail.com,Swing N Eat,SO - found by their POS,Usha Patel,Bombay Burrito,lead,2025-11-12T01:11:18.964Z
+same person,thecrookedcrowmke@gmail.com,The Crooked Crow,SO - found by their POS,,The Crooked Crow,lead,2025-11-12T01:11:19.191Z
+same person,theglenhavenhotel@gmail.com,The Glen Haven,SO - found by their POS,,Glen Haven Hotel,lead,2025-11-12T01:11:18.833Z
+same person,thegrillatwaterford@gmail.com,The Grill at Waterford,SO - found by their POS,SARA ATKINSON,The Grill at Waterford,lead,2025-11-12T01:11:19.563Z
+same person,themadisonhop@gmail.com,The Madison Hop,SO - found by their POS,,The Madison Hop,lead,2025-05-16T18:20:17.546Z
+same person,template.placeholder@gmail.com,The Mantu,SO - found by their POS,Ray Noppe,The Mantu,lead,2025-05-16T18:16:49.098Z
+same person,therusticdivide@gmail.com,The Rustic Divide,SO - found by their POS,,The Rustic Divide Restaurant,lead,2025-11-12T01:11:18.610Z
+same person,verabarandgrill@gmail.com,Vera Bar and Grill,SO - found by their POS,,Filippis Pizza Grotto,lead,2025-11-12T01:11:18.784Z
+same person,zerillospizza@gmail.com,Zerillos Pizza,SO - found by their POS,,Zerillo's Pizza,lead,2025-11-12T01:11:18.506Z
+same person,makmakeatery@gmail.com,makmak EATERY,SO - found by their POS,,Makmak Eatery,lead,2025-11-12T01:11:18.982Z
+same person,john.scott@angrychickz.com,Angry Chickz,,John Scott,Angry Chickz,lead,2025-09-04T17:49:53.526Z
 same person,keishon@bklyncombine.com,BKLYN Blend,,Keishon Warren,,lead,2025-05-16T18:16:55.830Z
 same person,yolanda@bakedbymelissa.com,Baked By Melissa,,Yolanda Y'Lone Slocum,,lead,2025-05-16T18:16:56.681Z
 same person,lneiderfer@bangobowls.com,Bango Bowls,,Lauren Neiderfer,,lead,2025-05-16T18:16:53.655Z
@@ -1042,6 +1131,11 @@ same company,don.wood@sodexo.com,Dunkin',D - opening a location,,Sodexo,lead,
 same company,avni@annamgmt.com,Dunkin',D - opening a location,,Annamanagement,salesqualifiedlead,
 same company,jcrews@inspirebrands.com,Dunkin',D - opening a location,,Inspire Brands,lead,
 same company,mears-denise@aramark.com,Dunkin',D - opening a location,,aramark,lead,
+same company,calvin@cascadiapizzaco.com,Cascadia Pizza Co.,E - we can see their POS,,Cascadia Pizza Co.,lead,
+same company,aubrey@enospizza.com,Eno's Pizza Tavern,E - we can see their POS,,Eno's Pizza Tavern,lead,
+same company,brian@famoustoastery.com,Famous Toastery,E - we can see their POS,,Famous Toastery,lead,
+same company,peter@tacobamba.com,Taco Bamba,E - we can see their POS,,Taco Bamba,lead,
+same company,mindy@yayatea.com,Yaya Tea,E - we can see their POS,,Yaya Tea,lead,
 same company,mike@americansocialbar.com,American Social,E - we can see their POS,,American Social,lead,
 same company,tj@americansocialbar.com,American Social,E - we can see their POS,,American Social,lead,
 same company,rick@americansocialbar.com,American Social,E - we can see their POS,,American Social,lead,
@@ -1170,6 +1264,14 @@ same company,info@thewestbrooklyn.com,The West,E - we can see their POS,,The Wes
 same company,info@trestlesf.com,Trestle,E - we can see their POS,,Trestle,lead,
 same company,oakland@wisesonsdeli.com,Wise Sons,E - we can see their POS,,Wise Sons Jewish Delicatessen,lead,
 same company,pastrami@wisesonsdeli.com,Wise Sons,E - we can see their POS,,Wise Sons Jewish Delicatessen,lead,
+same company,bryan@kitava.com,Kitava Kitchen,G - they pay for their own ordering,,Kitava,lead,
+same company,jsaphier@mastrosrestaurants.com,Mastro's Steakhouse,G - they pay for their own ordering,,Mastro's Restaurants,lead,
+same company,jmorgan@chopshopco.com,Original ChopShop,G - they pay for their own ordering,,Original ChopShop,lead,
+same company,mwright@parryspizza.com,Parry's Pizzeria & Taphouse,G - they pay for their own ordering,,Parry's Pizzeria & Taphouse,lead,
+same company,baylea@soulmans.com,Soulman's Bar-B-Que,G - they pay for their own ordering,,Soulman's Bar-B-Que,lead,
+same company,kruoff@tpbbl.com,Turning Point,G - they pay for their own ordering,,tpbbl.com,lead,
+same company,sara@whiterhinocoffee.com,White Rhino Coffee,G - they pay for their own ordering,,White Rhino Coffee,lead,
+same company,eric@wingerbros.com,Wingers,G - they pay for their own ordering,,Wingers,lead,
 same company,jessica@bareblends.com,BARE Blends,G - they pay for their own ordering,,BARE Blends,opportunity,
 same company,patrick.thayer@eatbirdcall.com,Birdcall,G - they pay for their own ordering,,Birdcall,lead,
 same company,patrick.strange@boomerjacks.com,BoomerJack's Grill,G - they pay for their own ordering,,BoomerJack's Grill & Bar,lead,
@@ -1235,6 +1337,36 @@ same company,tamevents@lawrysonline.com,Tam O'Shanter,G - they pay for their own
 same company,info@thedenonsunset.com,The Den On Sunset,G - they pay for their own ordering,,The Den On Sunset,lead,
 same company,highlandpark@triplebeampizza.com,Triple Beam Pizza,G - they pay for their own ordering,,Triple Beam Pizza,lead,
 same company,privateevents@ililirestaurants.com,ilili,G - they pay for their own ordering,,ilili,lead,
+same company,arianna@13coins.com,13 Coins,H - they run several locations,,13 Coins Restaurant,lead,
+same company,paul@bigwhiskeys.com,Big Whiskey's American Restaurant & Bar,H - they run several locations,,Big Whiskey's,lead,
+same company,buzz@boloco.com,Boloco,H - they run several locations,,Boloco,lead,
+same company,ehorsley@brixxpizza.com,Brixx,H - they run several locations,,Brixx Wood Fired Pizza + Craft Bar,lead,
+same company,sam@brookrest.com,Brookfields,H - they run several locations,,Brookfields,lead,
+same company,sheree@caffeladro.com,Caffe Ladro,H - they run several locations,,Caffe Ladro,lead,
+same company,dustin@docbsfreshkitchen.com,Doc B's Fresh Kitchen,H - they run several locations,,Doc B's Fresh Kitchen,lead,
+same company,mbrasseaux@dotsdiner.com,Dots Diner,H - they run several locations,,Dots Diner,lead,
+same company,jthelen@dukesseafood.com,Duke's Seafood,H - they run several locations,,Duke's Seafood,lead,
+same company,theot@elizabar.com,Eli's Bar 91,H - they run several locations,,Eli Zabar,lead,
+same company,miguel@loscucos.com,Los Cucos Mexican Cafe,H - they run several locations,,Los Cucos Mexican Cafe,lead,
+same company,sammy@manhattanpizza.com,Manhattan Pizza,H - they run several locations,,Manhattan Pizza,lead,
+same company,cater@laharanch.com,Mariano's Hacienda,H - they run several locations,,La Hacienda Ranch,lead,
+same company,ivette@masonslobster.com,Mason's Famous Lobster Rolls,H - they run several locations,,Mason's Famous Lobster Rolls,lead,
+same company,jon@ohsobrewery.com,OHSO Brewery,H - they run several locations,,O.H.S.O. Brewery,lead,
+same company,tshay@springfields.com,Rachel's Roadhouse,H - they run several locations,,Springfield Restaurant Group,lead,
+same company,rico@carcolellc.com,Riko's Pizza,H - they run several locations,,,lead,
+same company,kevin@sevenmilecafe.com,Seven Mile Cafe,H - they run several locations,,Seven Mile Cafe,lead,
+same company,harry.whitsell@sixtyvines.com,Sixty Vines,H - they run several locations,,Sixty Vines,lead,
+same company,kharris@smokeymosbbq.com,Smokey Mo's BBQ,H - they run several locations,,Smokey Mo's BBQ,lead,
+same company,diana@sweetparis.com,Sweet Paris Crêperie & Café,H - they run several locations,,Sweet Paris,lead,
+same company,scott@tacodeli.com,Tacodeli,H - they run several locations,,Tacodeli,lead,
+same company,dung@theboilingcrab.com,The Boiling Crab,H - they run several locations,,The Boiling Crab,lead,
+same company,dawn@tokyojoes.com,Tokyo Joe's,H - they run several locations,,Tokyo Joe,lead,
+same company,avo@zrgconcepts.com,Zalat Pizza,H - they run several locations,,,lead,
+same company,mfuentes@bludornrestaurant.com,BLUDORN RESTAURANT,H - they run several locations,,Bludorn Restaurant,lead,
+same company,marketing@brewingz.com,BREWINGZ,H - they run several locations,,BreWingZ Sports Restaurant & Bar,lead,
+same company,marketing@oliveandfinch.com,OLIVE & FINCH,H - they run several locations,,Olive & Finch,lead,
+same company,roaringforkaustin@roaringfork.com,ROARING FORK,H - they run several locations,,Roaring Fork,lead,
+same company,info@royalbluegrocery.com,ROYAL BLUE GROCERY,H - they run several locations,,Royal Blue Grocery,opportunity,
 same company,reyna.villa@barrioqueen.com,Barrio Queen,H - they run several locations,,Barrio Queen,lead,
 same company,mgeiszler@becksprime.com,Becks Prime,H - they run several locations,,Becks Prime,lead,
 same company,pbrittain@becksprime.com,Becks Prime,H - they run several locations,,Becks Prime,lead,
@@ -1379,6 +1511,12 @@ same company,tellus@themelt.com,The Melt,H - they run several locations,,The Mel
 same company,catering@thesmithrestaurant.com,The Smith,H - they run several locations,,The Smith Restaurant,lead,
 same company,ascheer@trulucks.com,Truluck's,H - they run several locations,,Trulucks,lead,
 same company,41st@wolfgangssteakhouse.net,Wolfgang’s Steakhouse,H - they run several locations,,Wolfgang's Steakhouse,lead,
+same company,85us_acctaps@85cbakerycafe.com,85 C Bakery Cafe,H - they run several locations,,85C Bakery Cafe,lead,
+same company,clayton@boardandbrew.com,Board And Brew,H - they run several locations,,Board & Brew,lead,
+same company,cpk0071@cpk.com,California Pizza Kitchen,H - they run several locations,,California Pizza Kitchen,lead,
+same company,coordinator@onobbq.com,Ono Hawaiian Bbq,H - they run several locations,,Ono Hawaiian BBQ,lead,
+same company,katie.mccullum@texasroadhouse.com,Texas Roadhouse,H - they run several locations,,Texas Roadhouse,lead,
+same company,briana.lee@yummisushi.net,Yummi Sushi,H - they run several locations,,yummi-sushi,lead,
 same company,mike.jones@biglakebrewing.com,Big Lake Brewing,SO - found by their POS,,Big Lake Brewing,lead,
 same company,jay@chicagoculinarykitchen.com,Chicago Culinary Kitchen - Order,SO - found by their POS,,Chicago Culinary Kitchen,lead,
 same company,info@franksandoutback.com,Frank's & Frank's Outback,SO - found by their POS,,Franks and Franks Outback,lead,
@@ -1387,11 +1525,38 @@ same company,chrystal@pecanstreetbrewing.com,Pecan Street,SO - found by their PO
 same company,info@shahiindiagrill.com,Shahi India Grill,SO - found by their POS,,Shahi Indian Grill,lead,
 same company,phc@thepastahouse.com,The Pasta House S. Lindbergh,SO - found by their POS,,Pasta House Co,lead,
 same company,info@untamedcoffeeco.com,UNTAMED COFFEE,SO - found by their POS,,Untamed Coffee Co,lead,
+same company,info@bask46.com,Bask46,SO - found by their POS,,BASK46,lead,
+same company,chris@boundarywaterscatering.com,Boundary Waters Catering,SO - found by their POS,,,lead,
+same company,manager@bridgesbargrill.com,Bridges Bar & Grill,SO - found by their POS,,Bridges Bar & Grill,lead,
+same company,auburn@eddiescalzones.com,Eddies Calzones,SO - found by their POS,,Eddie's Calzones,lead,
+same company,info@elpatio.com,El Patio,SO - found by their POS,,El Patio,lead,
+same company,info@ginaspizza.com,Ginas Pizza,SO - found by their POS,,Gina's Pizza,lead,
+same company,info@ilbellagio.com,Il Bellagio,SO - found by their POS,,Il Bellagio,lead,
+same company,info@jestersdoubled.com,Jester's Double D,SO - found by their POS,,Jester's Double D Pizza,lead,
+same company,eat@jubileejuice.com,Jubilee Juice & Grill,SO - found by their POS,,Jubilee Juice & Grill,lead,
+same company,infonathansbbq@nathansbbq.com,Nathan's BBQ,SO - found by their POS,,Nathansbbq,lead,
+same company,nativenights@thenativecafe.com,Native Cafe,SO - found by their POS,,Native Cafe,lead,
+same company,info@pazzoonorange.com,Pazzo On Orange,SO - found by their POS,,Pazzo On Orange,lead,
+same company,info@thepromisedlandinn.com,Promised Land Inn,SO - found by their POS,,Promised Land Inn,lead,
+same company,info@taphousesportsgrill.com,Tap House Sports Grill,SO - found by their POS,,,opportunity,
+same company,events@thebrixtonsm.com,The Brixton,SO - found by their POS,,The Brixton SM,lead,
+same company,joseph@thespanishtraveler.com,The Spanish Traveler,SO - found by their POS,,The Spanish Traveler,lead,
+same company,sales@watersedgeatgiovannis.com,The Waters Edge at Giovanni's,SO - found by their POS,,The Waters Edge at Giovanni's,lead,
+same company,info@vivamargarita.com,Viva Margarita,SO - found by their POS,,Viva Margarita,lead,
+same company,info@wallingtondiner.com,Wallington  Diner,SO - found by their POS,,,lead,
+same company,robert@wokabob.com,Wokabob,SO - found by their POS,,Wokabob,lead,
+same company,info@morfireseattle.com,morfire,SO - found by their POS,,Morfire,lead,
 same company,legal@fatburger.com,Fatburger,,,Fatburger,lead,
 same company,legal@fatbrands.com,Great American Cookies,,,FAT Brands,lead,
 same company,legal@ckr.com,Hardee's,,,CKE Restaurants,lead,
 same company,legal@ljsilvers.com,Long John Silver's,,,Long John Silver's,lead,
 same company,lease.accounting@yum.com,Taco Bell,,,"Yum Brands, Inc.",opportunity,
+same company,mike.garcia@artichokepizza.com,Artichoke Basille's Pizza,,,Artichoke Basille's Pizza,opportunity,
+same company,richelle@chopstop.com,Chop Stop,,,Chop Stop,lead,
+same company,manbir@currypizzahouse.com,Curry Pizza House,,,Curry Pizza House,lead,
+same company,matt.didier@exploretock.com,Noodle In A Haystack,,,Tock,lead,
+same company,ppetrilli@chipotle.com,Taïm,,,Chipotle,lead,
+same company,caroline.green@wolfgangpuck.com,Wolfgang Puck Express,,,Wolfgang Puck,lead,
 same company,tarun@amber-india.com,Amber India Restaurant,,,Amber India,lead,
 same company,jeep@asianmint.com,Asian Mint,,,Asian Mint,lead,
 same company,elliot@sharkeez.net,Baja Sharkeez,,,Baja Sharkeez,lead,

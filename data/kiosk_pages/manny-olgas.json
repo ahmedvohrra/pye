@@ -1,0 +1,75 @@
+{
+  "name": "Manny & Olga's",
+  "greet": "Bobby",
+  "possessive": "your",
+  "colors": {"c1": "#01a44f", "c2": "#017a3b", "c3": "#f6bb06"},
+  "logo_url": "https://www.mannyandolgas.com/wp-content/uploads/2024/11/73388MannyOlgaPizza_Logo.png",
+  "logo_text": "Manny & Olga's",
+  "room": "https://www.mannyandolgas.com/wp-content/uploads/2025/02/unnamed-8.webp",
+  "room_tag": "Manny & Olga's, Park View",
+  "hero_img": "https://www.mannyandolgas.com/wp-content/uploads/2025/02/58770Food_display_2-scaled-1.webp",
+  "terminal": "PYE PAY",
+  "for_line": "Bobby, Manny & Olga's Pizza",
+  "sub_line": "9 stores across DC and Montgomery County",
+  "kicker": "Your Park View store, with a Pye kiosk",
+  "lede": "Your deluxe pizzas, Manny's subs and gyros, on a kiosk at the counter. Pye works alongside HungerRush, so your online and app orders stay where they are. Tap the screen and order something.",
+  "ticks": [
+    "Walk-ins order on the kiosk while your crew makes dough and pizzas.",
+    "It offers wings with every large pizza, at every store, every time.",
+    "Start in one store. Roll out to all nine with the same menu."
+  ],
+  "promo": ["Pizza + Wings", "Add 7 Buffalo Wings to any large pie"],
+  "mode_here": "Dine In",
+  "done_text": "Your order is in. We will call your number when it is ready.",
+  "categories": [
+    {"name": "Deluxe Pizza", "items": [
+      {"name": "The Original Pizza", "desc": "Large 14\". Pepperoni, sausage, mushrooms", "price": 22.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/01/qn9nGeeQqiSDqKjbiFzF_The-Original-Pizza-scaled-1-1024x768.webp"},
+      {"name": "My Big Fat Greek Pizza", "desc": "Large 14\". Gyro meat, feta, spinach, olives", "price": 22.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2026/10/My-Big-Fat-Greek-Pizza-1-1-scaled.webp"},
+      {"name": "Olga's Favorite Pizza", "desc": "Large 14\". Ground beef, tomato, feta, olives", "price": 22.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2026/10/Olgas-Favorite-Pizza.webp"},
+      {"name": "Grandma's White Pizza", "desc": "Large 14\". Feta, chicken, spinach, garlic", "price": 23.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2026/10/Grandmas-White-Pizza-scaled.webp"}
+    ]},
+    {"name": "Manny's Subs", "items": [
+      {"name": "Steak & Cheese Sub", "desc": "Half. Ribeye, provolone, toasted roll", "price": 9.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2024/12/37197steak__cheese-1-2-1.webp"},
+      {"name": "Philly Steak & Cheese", "desc": "Half. Ribeye, peppers, mushrooms", "price": 10.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2024/12/Sr21YwciSzqm2O21QWZE_Philly_Steak__Cheese-1536x1152-1-1-1024x768.webp"},
+      {"name": "Chicken Parmesan Sub", "desc": "Half. Marinara, mozzarella", "price": 9.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2024/12/43813Chicken_Parmesan_Sub-1536x1152-1-1-1024x768.webp"}
+    ]},
+    {"name": "Gyros & Souvlaki", "items": [
+      {"name": "Gyro Sandwich", "desc": "Lamb and beef, feta, tzatziki, pita", "price": 9.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/01/OhS5rFtrQvK1MDTf0w3x_Gyro-2048x1536-1-1024x768.webp"},
+      {"name": "Gyro Platter", "desc": "Gyro with feta, tzatziki and fries", "price": 10.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2026/10/Gyro-Platter-1.webp"},
+      {"name": "Chicken Souvlaki", "desc": "Grilled chicken, feta, tzatziki", "price": 10.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/01/Screenshot-2024-11-15-at-2.47.06%E2%80%AFPM.webp"}
+    ]},
+    {"name": "Wings & Sides", "items": [
+      {"name": "Buffalo Wings (7)", "desc": "Hot, mild, BBQ, Old Bay, garlic parm", "price": 10.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/01/gqRlLZUFR9WRZ2fXBktc_Mild_wings_with_fries-scaled-1-1024x768.webp"},
+      {"name": "Greek Fries", "desc": "Fries with feta and Greek seasoning", "price": 7.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2026/10/Greek-Fries-scaled.webp"},
+      {"name": "Garlic Bread with Cheese", "desc": "Fresh from the oven", "price": 5.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/01/Screenshot-2024-11-15-at-2.54.35%E2%80%AFPM.webp"},
+      {"name": "Baklava", "desc": "Honey, walnuts, phyllo", "price": 5.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/01/Screenshot-2024-11-15-at-3.09.44%E2%80%AFPM.webp"}
+    ]}
+  ],
+  "popular": ["The Original Pizza", "My Big Fat Greek Pizza", "Steak & Cheese Sub"],
+  "upsells": [
+    {"when": ["Deluxe Pizza"], "title": "Add wings?", "text": "Add 7 Buffalo Wings, any flavor, for $10.99", "price": 10.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/01/gqRlLZUFR9WRZ2fXBktc_Mild_wings_with_fries-scaled-1-1024x768.webp"},
+    {"when": ["Manny's Subs", "Gyros & Souvlaki"], "title": "Add Greek Fries?", "text": "Add Greek Fries for $7.99", "price": 7.99, "photo": "https://www.mannyandolgas.com/wp-content/uploads/2026/10/Greek-Fries-scaled.webp"}
+  ],
+  "loc_head": "Nine stores, one menu to manage",
+  "loc_sub": "Start with one kiosk in your busiest store. Same menu and prices in every store, so a change shows up everywhere at once.",
+  "locations": [
+    {"name": "Park View / Petworth", "detail": "3624 Georgia Ave NW", "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/02/unnamed-8.webp"},
+    {"name": "Bethesda", "detail": "8118 Woodmont Ave", "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/02/unnamed-7.webp"},
+    {"name": "H St NE", "detail": "1409 H St NE", "photo": "https://www.mannyandolgas.com/wp-content/uploads/2025/02/unnamed-10.webp"},
+    {"name": "14th & T St NW", "detail": "1841 14th Street NW", "photo": null},
+    {"name": "Georgetown / Foggy Bottom", "detail": "1641 Wisconsin Ave NW", "photo": null},
+    {"name": "Rhode Island Ave NE", "detail": "2117 Rhode Island Ave NE", "photo": null},
+    {"name": "Silver Spring / Takoma Park", "detail": "8107 Fenton St", "photo": null},
+    {"name": "Wheaton / Kensington", "detail": "11222 Georgia Avenue", "photo": null},
+    {"name": "Hill East SE", "detail": "1430 Pennsylvania Ave SE", "photo": null}
+  ],
+  "math": [
+    ["$22.99 → $33.98", "A large pie that brings wings", "A large Original is $22.99. With 7 Buffalo Wings the ticket is $33.98. The kiosk asks on every pizza."],
+    ["1 in 5", "Across nine stores", "If one walk-in pizza order in five adds wings, that is $10.99 on one ticket in five, in nine stores, every day."],
+    ["0", "Changes to HungerRush", "Your online ordering, app and text-to-order stay as they are. The kiosk just takes the counter."]
+  ],
+  "final_head": "Want to see it running in one of your stores?",
+  "final_small": "One store to start. Same menu everywhere after that. Keep it only if it pays.",
+  "tax": 0.10,
+  "note": "Menu, prices and photos from mannyandolgas.com (fetched 2026-11-15). The HungerRush ordering page could not be read, so live prices may differ. The site has no interior photos; the store photo is the Park View storefront."
+}

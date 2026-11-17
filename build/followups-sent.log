@@ -25,3 +25,15 @@
 2026-11-11T17:44:46	mrgyros2	VERIFIED	to=mrgyrosofindianapolis@gmail.com
 2026-11-11T18:49:26	mrgyros3	SENT	mrgyrosofindianapolis@gmail.com	
 2026-11-11T18:49:25	mrgyros3	VERIFIED	to=mrgyrosofindianapolis@gmail.com
+2026-11-12T15:02:14	mrgyros4	SENT	mrgyrosofindianapolis@gmail.com	
+2026-11-12T15:02:14	mrgyros4	VERIFIED	to=mrgyrosofindianapolis@gmail.com
+2026-11-12T15:04:34	malelani	SENT	malelanicafe.com@gmail.com	
+2026-11-12T15:04:34	malelani	VERIFIED	to=malelanicafe.com@gmail.com
+2026-11-12T18:59:22	malelani2	FAILED	malelanicafe.com@gmail.com	{"_status": 400, "_error": {"statusCode": 400, "error": "Bad Request", "message": "ACC_UNKNOWN_ERROR"}}
+2026-11-13T21:52:18	malelani2	SENT	malelanicafe.com@gmail.com	
+2026-11-13T21:52:19	malelani2	VERIFIED	to=malelanicafe.com@gmail.com
+2026-11-16T18:10:30	luxe4	SENT	lawonda@luxedaqs.com	
+2026-11-16T18:11:07	mrgyros5	SENT	mrgyrosofindianapolis@gmail.com	
+2026-11-16T18:11:07	mrgyros5	VERIFIED	to=mrgyrosofindianapolis@gmail.com
+2026-11-16T18:11:18	rebar4	SENT	rebarderek@gmail.com	
+2026-11-16T18:11:17	rebar4	VERIFIED	to=rebarderek@gmail.com

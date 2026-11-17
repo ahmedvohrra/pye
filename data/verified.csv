@@ -4743,3 +4743,74 @@ coordinator@onobbq.com,ok,ok,False,False,sd_permits,
 daniel@jmvalley.com,catch_all,ok,False,False,sd_permits,
 healthinspections@jacksons.com,ok,ok,False,False,sd_permits,
 f.mohrez@hasoil.com,invalid,unknown,False,False,sd_permits,
+kwillson@crispellis.com,ok,ok,False,False,littrell,E - we can see their POS
+mark@crispellis.com,ok,ok,False,False,littrell,E - we can see their POS
+jeff.chean@groundworkcoffee.com,catch_all,ok,False,False,littrell,E - we can see their POS
+robinharris@usa.com,unknown,greylisted,False,True,fdd,D - opening a location
+nelson@honestmarys.com,ok,ok,False,False,littrell,E - we can see their POS
+khatera@honeysucklegelato.com,ok,ok,False,False,littrell,E - we can see their POS
+h.woodward@angrycrabshack.com,ok,ok,False,False,fdd,D - opening a location
+r.lord@angrycrabshack.com,ok,ok,False,False,fdd,D - opening a location
+nate@flyerspizza.com,ok,ok,False,False,littrell,E - we can see their POS
+wes@honeysucklegelato.com,invalid,no_mailbox,False,False,littrell,E - we can see their POS
+michael@kirbyicehouse.com,ok,ok,False,False,littrell,E - we can see their POS
+tiffany.lockamy@lafarmbakery.com,invalid,no_mailbox,False,False,littrell,E - we can see their POS
+tonyhamilton@eatyourpizza.com,catch_all,ok,False,False,littrell,E - we can see their POS
+sidney@sessionswcd.com,invalid,no_mailbox,False,False,littrell,E - we can see their POS
+jkahoonei@vesselkitchen.com,catch_all,ok,False,False,littrell,E - we can see their POS
+w.gardner@angrycrabshack.com,ok,ok,False,False,fdd,D - opening a location
+j.novak@angrycrabshack.com,invalid,no_mailbox,False,False,fdd,D - opening a location
+max@sessionswcd.com,ok,ok,False,False,littrell,E - we can see their POS
+bmorgan@martinsbbqjoint.com,ok,ok,False,False,littrell,E - we can see their POS
+joseph@vesselkitchen.com,catch_all,ok,False,False,littrell,E - we can see their POS
+roee@vesselkitchen.com,catch_all,ok,False,False,littrell,E - we can see their POS
+sales@honeysucklegelato.com,ok,ok,True,False,osm_discovery,E - we can see their POS
+tbenoit@hottable.com,ok,ok,False,False,littrell,G - they pay for their own ordering
+oakland@wisesonsdeli.com,catch_all,ok,False,False,our_scrape,E - we can see their POS
+pastrami@wisesonsdeli.com,catch_all,ok,False,False,our_scrape,E - we can see their POS
+gfrey@tuttabella.com,ok,ok,False,False,littrell,G - they pay for their own ordering
+info@sweetfin.com,catch_all,ok,True,False,our_scrape,G - they pay for their own ordering
+steve@sweetcowicecream.com,ok,ok,False,False,littrell,E - we can see their POS
+pbrittain@becksprime.com,ok,ok,False,False,littrell,H - they run several locations
+info@highwirecoffee.com,ok,ok,True,False,our_scrape,E - we can see their POS
+j.arnold@angrycrabshack.com,ok,ok,False,False,fdd,D - opening a location
+tim@bigshoulderscoffee.com,ok,ok,False,False,littrell,H - they run several locations
+aileen@bricktops.com,ok,ok,False,False,littrell,H - they run several locations
+wgirard@tuttabella.com,ok,ok,False,False,littrell,G - they pay for their own ordering
+jsweeney@caffeumbria.com,ok,ok,False,False,littrell,H - they run several locations
+rschindel@chichospizza.com,ok,ok,False,False,littrell,H - they run several locations
+aaron@ddir.com,ok,ok,False,False,littrell,H - they run several locations
+pete@caffeumbria.com,ok,ok,False,False,littrell,H - they run several locations
+antonio@caffeumbria.com,ok,ok,False,False,littrell,H - they run several locations
+mvoorhees@becksprime.com,ok,ok,False,False,littrell,H - they run several locations
+kmcgill@fadoirishpub.com,ok,ok,False,False,littrell,H - they run several locations
+andie@gordotaqueria.com,ok,ok,False,False,littrell,H - they run several locations
+kstutesman@tuttabella.com,ok,ok,False,False,littrell,G - they pay for their own ordering
+walt@ddir.com,ok,ok,False,False,littrell,H - they run several locations
+peter@roccostacos.com,ok,ok,False,False,littrell,H - they run several locations
+emanuele@caffeumbria.com,ok,ok,False,False,littrell,H - they run several locations
+larry@roccostacos.com,ok,ok,False,False,littrell,H - they run several locations
+raymond@roccostacos.com,ok,ok,False,False,littrell,H - they run several locations
+mzellers@tuttabella.com,ok,ok,False,False,littrell,G - they pay for their own ordering
+michael@roccostacos.com,ok,ok,False,False,littrell,H - they run several locations
+doug@ddir.com,ok,ok,False,False,littrell,H - they run several locations
+leticia@telefericbarcelona.com,catch_all,ok,False,False,littrell,H - they run several locations
+ryan.gonor@thefriendlytoast.com,ok,ok,False,False,littrell,H - they run several locations
+gcatanzaro@wetwillies.com,ok,ok,False,False,littrell,H - they run several locations
+wdickinson@wetwillies.com,ok,ok,False,False,littrell,H - they run several locations
+emilyr@stumptowncoffee.com,ok,ok,False,False,littrell,H - they run several locations
+sara@thirstymoosetaphouse.com,ok,ok,False,False,littrell,H - they run several locations
+info@bellagiospizza.com,ok,ok,True,False,osm_discovery,H - they run several locations
+hannah.mcdonnell@eatfreshkitchen.com,ok,ok,False,False,osm_discovery,H - they run several locations
+info@joevangogh.com,invalid,no_mailbox,True,False,osm_discovery,H - they run several locations
+information@bigshoulderscoffee.com,ok,ok,True,False,our_scrape,H - they run several locations
+info@cholitalinda.com,ok,ok,True,False,our_scrape,H - they run several locations
+shaunh@greenmill.com,catch_all,ok,False,False,littrell,H - they run several locations
+riralasvegas@rira.com,catch_all,ok,False,False,our_scrape,H - they run several locations
+info@stumptowncoffee.com,ok,ok,True,False,our_scrape,H - they run several locations
+greenlea@greenmill.com,catch_all,ok,False,False,littrell,H - they run several locations
+donotreply@idahopizzacompany.com,invalid,no_mailbox,False,False,osm_discovery,H - they run several locations
+ccollins@wetwillies.com,ok,ok,False,False,littrell,H - they run several locations
+marketing@telefericbarcelona.com,invalid,unknown,True,False,osm_discovery,H - they run several locations
+rich@hottable.com,unknown,mail_service_unavailable,False,False,littrell,G - they pay for their own ordering
+scarter@greenmill.com,unknown,timeout,False,False,littrell,H - they run several locations

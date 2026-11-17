@@ -1,0 +1,68 @@
+{
+  "name": "Arty's",
+  "greet": "Derek",
+  "possessive": "your group's",
+  "colors": {"c1": "#CC454B", "c2": "#4A0407", "c3": "#f2c14e"},
+  "logo_url": "https://img1.wsimg.com/isteam/ip/38da30aa-ac48-4925-b1a2-8e93b1304c78/artys_logo.png",
+  "logo_text": "Arty's",
+  "room": "https://img1.wsimg.com/isteam/ip/38da30aa-ac48-4925-b1a2-8e93b1304c78/INT_CU_ARTYS.png",
+  "room_tag": "Arty's Steakhouse, Sahara Ave",
+  "hero_img": "https://img1.wsimg.com/isteam/ip/38da30aa-ac48-4925-b1a2-8e93b1304c78/EXTERIOR_SAHARA_ARTYS.png",
+  "terminal": "PYE PAY",
+  "for_line": "Derek Stonebarger, Arty's, reBar and Davy's",
+  "sub_line": "Las Vegas. Arty's opening fall '26",
+  "kicker": "Arty's on Sahara, with a Pye kiosk",
+  "lede": "This runs the reBar and Davy's menu you already serve, so you can see how Arty's could take orders from day one. With about 200 seats at the bar, the kiosk takes food orders while your bartenders pour. Tap the screen and order something.",
+  "ticks": [
+    "Food orders go to the kitchen without waiting for a bartender.",
+    "It offers a Dew and a Brew with every order of wings.",
+    "Same kiosk and menu for Arty's, reBar and Davy's."
+  ],
+  "promo": ["Game night", "Wings + a Dew and a Brew"],
+  "mode_here": "At the Bar",
+  "done_text": "Your order is in the kitchen. We will bring it to you.",
+  "categories": [
+    {"name": "To Share", "items": [
+      {"name": "Super Chicken Nachos", "desc": "Chicken, spicy queso, cotija, pico, jalapenos", "price": 13, "photo": null},
+      {"name": "German Pretzel w/ Cheese", "desc": "Warm pretzel, spicy queso, mustard aioli", "price": 8, "photo": null},
+      {"name": "Buffalo Chicken Mac 'n Cheese", "desc": "Beer mac, chicken, buffalo sauce", "price": 13, "photo": null},
+      {"name": "Cheesy Garlic Bread", "desc": "With ranch for dipping", "price": 7, "photo": null}
+    ]},
+    {"name": "Sandwiches", "items": [
+      {"name": "Davy's BLT", "desc": "Crispy bacon, lettuce, tomato, Davy's sauce", "price": 12, "photo": null},
+      {"name": "Cuban Sandwich", "desc": "Roast pork, ham, pickles, provolone", "price": 13, "photo": null},
+      {"name": "The Porky Pig", "desc": "Pulled pork, ancho chili BBQ, crispy onions", "price": 12, "photo": null}
+    ]},
+    {"name": "Wings", "items": [
+      {"name": "Wings, Half Order", "desc": "3/4 lb twice-baked, one sauce", "price": 12, "photo": null},
+      {"name": "Wings, Full Order", "desc": "1.5 lb twice-baked, two sauces", "price": 20, "photo": null}
+    ]},
+    {"name": "Drinks", "items": [
+      {"name": "Dew and a Brew", "desc": "Irish whiskey shot + light draft", "price": 7, "photo": null},
+      {"name": "Fierro Mexican Lager", "desc": "North 5th Brewing, Las Vegas", "price": 5, "photo": null},
+      {"name": "Nevada Old Fashioned", "desc": "Bourbon, bitters, orange peel", "price": 10, "photo": null},
+      {"name": "Moscow Mule", "desc": "Vodka, lime, ginger beer", "price": 10, "photo": null}
+    ]}
+  ],
+  "popular": ["Super Chicken Nachos", "Wings, Half Order", "Cuban Sandwich"],
+  "upsells": [
+    {"when": ["Wings", "To Share"], "title": "Make it game night?", "text": "Add a Dew and a Brew for $7.00", "price": 7, "photo": null},
+    {"when": ["Sandwiches"], "title": "Add a cold one?", "text": "Add a Fierro Mexican Lager for $5.00", "price": 5, "photo": null}
+  ],
+  "loc_head": "One kiosk setup for every venue",
+  "loc_sub": "Start at Arty's on opening day, or try it first at reBar. Same menu tools everywhere.",
+  "locations": [
+    {"name": "Arty's Steakhouse", "detail": "953 E. Sahara Ave. Opening fall '26", "photo": "https://img1.wsimg.com/isteam/ip/38da30aa-ac48-4925-b1a2-8e93b1304c78/EXTERIOR_SAHARA_ARTYS.png"},
+    {"name": "reBar", "detail": "1225 S Main St, Arts District", "photo": null},
+    {"name": "Davy's", "detail": "Next door to reBar on Main St", "photo": null}
+  ],
+  "math": [
+    ["$12 → $19", "Wings that bring a drink", "Half wings are $12. With a Dew and a Brew the ticket is $19. The kiosk asks on every wings order."],
+    ["200", "Seats at the Arty's bar", "When the bar is three deep, food orders still go in from the kiosk instead of waiting for a bartender."],
+    ["Day 1", "Live when you open", "Set it up before the soft open, so Arty's never runs without it."]
+  ],
+  "final_head": "Want to see it before Arty's opens?",
+  "final_small": "Free 90-day trial, shipping and install included, as discussed.",
+  "tax": 0.08375,
+  "note": "Arty's is not open yet. Menu and prices are reBar/Davy's (menu dated May 2025, from rebarlv.com). Photos from artyslv.com; the interior shot is pre-opening. The ChowNow page could not be read, so there are no item photos."
+}

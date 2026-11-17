@@ -1,0 +1,182 @@
+{
+  "name": "Mr. Gyro's",
+  "possessive": "your",
+  "live": true,
+  "greet": "Mr. Gyro's",
+  "colors": {
+    "c1": "#A50606",
+    "c2": "#7a0404",
+    "c3": "#E8C713"
+  },
+  "logo_url": "https://static.spotapps.co/website_images/ab_websites/349800_website_v1/1logo.png",
+  "logo_text": "Mr. Gyro's",
+  "room": "https://static.spotapps.co/spots/53/4f70cff32640d78d212bdd5fd18193/full",
+  "room_tag": "Mr. Gyro's, West 38th St",
+  "hero_img": "https://static.spotapps.co/spots/66/1931ff770a4ada9c572fb393c74e10/full",
+  "terminal": "SKYTAB",
+  "for_line": "Mr. Gyro's, Indianapolis",
+  "sub_line": "Runs on SkyTab, open until 2am on weekends",
+  "kicker": "Your West 38th St dining room, with a Pye kiosk",
+  "lede": "Your gyros, your chicken over rice and your Chicago dogs, on a kiosk that plugs into the SkyTab you already use. Tap the screen and order something.",
+  "ticks": [
+    "Orders go straight into SkyTab and your kitchen printer.",
+    "It offers the $3 combo on every gyro and burger, even at 1am.",
+    "Late-night rush? The kiosk takes the line while your crew cooks."
+  ],
+  "promo": [
+    "Make it a combo",
+    "Fries and a soft drink, $3 more"
+  ],
+  "mode_here": "Dine In",
+  "done_text": "Your order is in the kitchen. We will call your number.",
+  "categories": [
+    {
+      "name": "Gyros & Greek",
+      "items": [
+        {
+          "name": "Gyros on Pita",
+          "desc": "Gyro meat, tomato, onion, tzatziki",
+          "price": 9.99,
+          "photo": "https://static.spotapps.co/spots/66/1931ff770a4ada9c572fb393c74e10/full"
+        },
+        {
+          "name": "Gyros Plate",
+          "desc": "With Greek salad or French fries",
+          "price": 14.99,
+          "photo": "https://static.spotapps.co/spots/b6/98b95603a946769941dd49cb9a71d9/full"
+        },
+        {
+          "name": "Greek Salad with Gyros",
+          "desc": "Cucumber, olives, feta, gyro meat, pita",
+          "price": 13.99,
+          "photo": "https://static.spotapps.co/spots/3e/37d0e356da463383c204b0a23ae752/full"
+        }
+      ]
+    },
+    {
+      "name": "Over Rice",
+      "items": [
+        {
+          "name": "Chicken Over Rice",
+          "desc": "With salad, sauce and a soda",
+          "price": 12.99,
+          "photo": "https://static.spotapps.co/spots/a9/7315fd410d497b8030fe6ae872b032/full"
+        },
+        {
+          "name": "Baked Chicken (3 pcs)",
+          "desc": "With rice and salad",
+          "price": 10.99,
+          "photo": "https://static.spotapps.co/spots/df/b502cd97b944ea9fb79c27bd94c5b9/full"
+        }
+      ]
+    },
+    {
+      "name": "Chicago & Burgers",
+      "items": [
+        {
+          "name": "Vienna Chicago Hot Dog",
+          "desc": "Classic Vienna beef Chicago dog",
+          "price": 4.99,
+          "photo": "https://static.spotapps.co/spots/2b/37b226661a429aaf098a8ebf0f6c54/full"
+        },
+        {
+          "name": "Italian Beef & Sausage Combo",
+          "desc": "Peppers, fries and a soft drink",
+          "price": 14.99,
+          "photo": "https://static.spotapps.co/spots/83/3fa7d9eda448e3ae1f01124ae3bd91/full"
+        },
+        {
+          "name": "Smash Burger",
+          "desc": "Onions, pickles, secret sauce",
+          "price": 6.0,
+          "photo": "https://static.spotapps.co/spots/8d/f1e5372db04ab3af4ef6621b3c2b46/full"
+        },
+        {
+          "name": "Philly Cheesesteak",
+          "desc": "8-inch beef or chicken",
+          "price": 9.99,
+          "photo": "https://static.spotapps.co/spots/9b/cc5de5f41743ec82401bc7c4fa764d/full"
+        }
+      ]
+    },
+    {
+      "name": "Wings & Drinks",
+      "items": [
+        {
+          "name": "Lemon Pepper Wings (6)",
+          "desc": "Crispy, tossed in lemon pepper",
+          "price": 8.99,
+          "photo": "https://static.spotapps.co/spots/48/78daef1668432bab224d1bbdad8633/full"
+        },
+        {
+          "name": "Smoothie (Medium)",
+          "desc": "Strawberry, mango, pineapple or banana",
+          "price": 8.99,
+          "photo": "https://static.spotapps.co/spots/10/f9360df2504dab9722bd8a553d4480/full"
+        },
+        {
+          "name": "Milkshake (Medium)",
+          "desc": "Strawberry, chocolate or vanilla",
+          "price": 7.99,
+          "photo": "https://static.spotapps.co/spots/cb/9e113b25f14036b7bd7196979d43ba/full"
+        }
+      ]
+    }
+  ],
+  "popular": [
+    "Gyros on Pita",
+    "Chicken Over Rice",
+    "Italian Beef & Sausage Combo"
+  ],
+  "upsells": [
+    {
+      "when": [
+        "Gyros & Greek",
+        "Chicago & Burgers"
+      ],
+      "title": "Make it a combo?",
+      "text": "Add French fries and a soft drink for $3.00",
+      "price": 3.0,
+      "photo": "https://static.spotapps.co/spots/b6/98b95603a946769941dd49cb9a71d9/full"
+    },
+    {
+      "when": [
+        "Over Rice"
+      ],
+      "title": "Add something sweet?",
+      "text": "Add a medium milkshake for $7.99",
+      "price": 7.99,
+      "photo": "https://static.spotapps.co/spots/cb/9e113b25f14036b7bd7196979d43ba/full"
+    }
+  ],
+  "loc_head": "One store, open late, one less line",
+  "loc_sub": "Dine-in, drive-thru and late-night walk-ins all hit the same counter. The kiosk takes the walk-ins.",
+  "locations": [
+    {
+      "name": "West 38th Street",
+      "detail": "Dining room and drive-thru",
+      "photo": "https://static.spotapps.co/spots/7f/addd57f3194c0bb891b35bfd27b677/full"
+    }
+  ],
+  "math": [
+    [
+      "$9.99 → $12.99",
+      "A gyro that becomes a combo",
+      "Your menu already prices the combo at $3 more. The kiosk offers it on every gyro, every time."
+    ],
+    [
+      "1 in 3",
+      "Is a realistic take rate",
+      "If one gyro order in three takes the combo, that is $1 more on every gyro you sell, on average."
+    ],
+    [
+      "0",
+      "Changes to SkyTab",
+      "Pye plugs into the SkyTab you already have. Same menu, same printer, same reports."
+    ]
+  ],
+  "final_head": "Want to see it running at West 38th?",
+  "final_small": "Works with SkyTab. One kiosk to start. Keep it only if it pays.",
+  "tax": 0.07,
+  "note": "Menu, prices and photos from mrgyrosofindy.com (fetched 2026-11-15). The SkyTab ordering page could not be checked, so live prices may differ. Items without a matching photo were removed."
+}
