@@ -31,6 +31,78 @@ LOG = os.path.join(HERE, '..', 'build', 'followups-sent.log')
 # 2 November. Replying to it keeps the follow-up in the same thread rather
 # than starting a new one the lead has no context for.
 MESSAGES = {
+    # juiceland: words edited by Ahmed 2026-11-17 (timing or budget).
+    # manny4 / falafel4: Ahmed 2026-11-17, no price quote, plain follow-up;
+    # ask Falafel City for their POS. runizee4: Ahmed said go ahead.
+    # DRAFTED 2026-11-17, NOT APPROVED YET. Do not --send until Ahmed approves
+    # the exact words in chat. JuiceLand said "no immediate need" on 11-13;
+    # the other three have had 3+ emails from us with no reply since October.
+    'juiceland': {
+        'to': 'contact@juiceland.com',
+        'who': 'Julia, JuiceLand, Austin TX',
+        'zone': 'US Central',
+        'eaccount': 'jegil@pyekiosks.com',
+        'subject': 'Re: the counter at JuiceLand',
+        'reply_to_uuid': '01a1d643-e22a-78a9-b556-d855438b37a2',
+        'text': (
+            "Thanks for getting back to us, Julia, and no rush at all.\n\n"
+            "One quick question though: what's holding it back, the timing "
+            "or the budget?\n\n"
+            "Jegil"),
+    },
+    'manny4': {
+        'to': 'info@mannyandolgas.com',
+        'who': "Bobby, Manny & Olga's Pizza, Silver Spring MD",
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: Re: your HungerRush setup',
+        'reply_to_uuid': '01a1604a-c786-7392-b584-67735bd9bb7f',
+        # 2026-11-17: Ahmed asked to add the rebuilt kiosk page (Jegil's
+        # feedback: less text, Pye's real customise screen). Redrafted, not
+        # yet approved.
+        'text': (
+            "Hi Bobby,\n\n"
+            "Here is your menu on a Pye kiosk. Tap the screen and try an "
+            "order: https://pye-kiosk-preview.vercel.app/manny-olgas/\n\n"
+            "If you'd like to see it in person, pick a 10-minute slot here: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    'falafel4': {
+        'to': 'falafelcitysf@gmail.com',
+        'who': 'Falafel City, San Francisco',
+        'zone': 'US Pacific',
+        'eaccount': 'littrell@getpye.com',
+        'subject': 'Re: the counter at Falafel City',
+        'reply_to_uuid': '01a183a9-f7c3-7623-bd36-68d22f37575a',
+        'text': (
+            "Hi there,\n\n"
+            "Quick one so I can give you real numbers on cost and contract: "
+            "which POS do you use at the counter today?\n\n"
+            "Or if a call is easier, pick a 10-minute slot here: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Littrell"),
+    },
+    'runizee4': {
+        'to': 'runizeelinvestment@gmail.com',
+        'who': "Runizee, new Dunkin', Alabama",
+        'zone': 'US Central',
+        'eaccount': 'rodrigo@trypye.com',
+        'subject': 'Re: your new location',
+        'reply_to_uuid': '01a1413e-fbd6-7eb7-9f10-7077699e5f83',
+        'text': (
+            "Hi there,\n\n"
+            "Following up on my note about your Dunkin' location. Here is "
+            "your menu on a Pye kiosk. Tap the screen and try an order: "
+            "https://pye-kiosk-preview.vercel.app/runizee/\n\n"
+            "Kiosks pay off fastest in busy spots like gas stations and "
+            "travel plazas. If you'd like to talk it through, pick a "
+            "10-minute slot here: https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Rodrigo"),
+    },
     # Ahmed approved these exact words in chat on 2026-11-04 and said to send.
     # Dana asked whether we are an approved Baskin-Robbins vendor; we are not.
     'dana': {

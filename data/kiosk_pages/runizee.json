@@ -1,0 +1,273 @@
+{
+  "name": "Dunkin'",
+  "greet": "Runizee",
+  "possessive": "your Dunkin'",
+  "live": true,
+  "colors": {
+    "c1": "#FF671F",
+    "c2": "#C8106E",
+    "c3": "#FFD100"
+  },
+  "logo_url": "https://news.dunkindonuts.com/media/themes/638531a8b3aed3201b2014ff/fonts/dunkin-logo-color-outline.svg",
+  "logo_text": "Dunkin'",
+  "room": "https://iprsoftwaremedia.com/285/files/20264/e3e22686867c0ea3ad37d23760698abf/Dunkin%27%20Iced%20Coffee%20Day.jpeg",
+  "room_tag": "Your new Dunkin', Alabama",
+  "hero_img": "https://iprsoftwaremedia.com/285/files/20247/66cf24f03d63324e317a03ec_6%20Meal%20Deal/6%20Meal%20Deal_429b2e76-7591-4df6-abc6-f4cf621ee6ce-prv.png?v=429b2e76-7591-4df6-abc6-f4cf621ee6ce",
+  "terminal": "PYE PAY",
+  "for_line": "Runizee Investment, new Dunkin'",
+  "sub_line": "Alabama. A kiosk from the day you open.",
+  "kicker": "Your new Dunkin', with a Pye kiosk",
+  "lede": "Your coffee, donuts and breakfast sandwiches on a kiosk at the counter. Tap the screen and order something.",
+  "ticks": [
+    "Guests order here while your crew makes drinks.",
+    "It offers a donut with every coffee.",
+    "Already running in the Dunkin' at Meadowlands Racetrack."
+  ],
+  "ticks_short": [
+    "Guests order here while your crew makes drinks.",
+    "It offers a donut with every coffee.",
+    "Already running in the Dunkin' at Meadowlands Racetrack."
+  ],
+  "promo": [
+    "$6 Meal Deal",
+    "Bacon, egg and cheese, hash browns and a medium coffee"
+  ],
+  "mode_here": "Eat In",
+  "done_text": "Your order is in. We will call your name when it is ready.",
+  "categories": [
+    {
+      "name": "Coffee",
+      "items": [
+        {
+          "name": "Iced Coffee",
+          "desc": "Dunkin' Original Blend, brewed hot and poured over ice",
+          "price": 3.49,
+          "photo": "https://iprsoftwaremedia.com/285/files/20247/66cf25803d63324e327a03e3_Dunkin%27%20Iced%20Almond%20Spice%20Coffee/Dunkin%27%20Iced%20Almond%20Spice%20Coffee_f9f3089c-fb57-48b0-b31b-c69edebb8ed4-prv.jpg?v=f9f3089c-fb57-48b0-b31b-c69edebb8ed4"
+        },
+        {
+          "name": "Iced Dunkalatte",
+          "desc": "Coffee milk and espresso over ice",
+          "price": 4.49,
+          "photo": "https://iprsoftwaremedia.com/285/files/20247/66cf25893d63324e317a03f4_Dunkin%27%20Iced%20Dunkalatte/Dunkin%27%20Iced%20Dunkalatte_0937bcbb-fb9e-493f-a082-6b26d244a125-prv.jpg?v=0937bcbb-fb9e-493f-a082-6b26d244a125"
+        },
+        {
+          "name": "Cookie Butter Cloud Latte",
+          "desc": "Espresso, cookie butter syrup and milk, cookie butter cold foam",
+          "price": 5.49,
+          "photo": "https://iprsoftwaremedia.com/285/files/20269/13a66fe771eed8c4b0ed84af1a019696/6ae0e83e3d63328befc02872_Cookie%20Butter%20Cloud%20Latte%202/Cookie%20Butter%20Cloud%20Latte%202_ec62ea33-db12-4de5-b36f-a95243d50967-prv.png?v=ec62ea33-db12-4de5-b36f-a95243d50967"
+        },
+        {
+          "name": "Toasted White Chocolate Cloud Latte",
+          "desc": "Espresso, toasted white chocolate and milk, cold foam",
+          "price": 5.49,
+          "photo": "https://iprsoftwaremedia.com/285/files/20269/a18b859f8d0f85691c1330118585853e/6ae0e8603d63327d4bc0250a_Toasted%20White%20Chocolate%20Cloud%20Latte%202/Toasted%20White%20Chocolate%20Cloud%20Latte%202_9914ced5-a092-4c39-9593-7f336a37ae69-prv.png?v=9914ced5-a092-4c39-9593-7f336a37ae69"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast",
+      "items": [
+        {
+          "name": "Bacon, Egg & Cheese",
+          "desc": "Bacon, egg and American cheese",
+          "price": 5.29,
+          "photo": "https://iprsoftwaremedia.com/285/files/20247/66cf259a3d63324e2e7a03d8_Dunkin%27%20Maple%20Sugar%20Bacon%20Breakfast%20Sandwich/Dunkin%27%20Maple%20Sugar%20Bacon%20Breakfast%20Sandwich_f46c9691-9ccd-47e7-b373-1d57ff56f7d1-prv.jpg?v=f46c9691-9ccd-47e7-b373-1d57ff56f7d1",
+          "included": [
+            "Bacon",
+            "Egg",
+            "Cheese"
+          ],
+          "choose": [
+            {
+              "title": "Bread",
+              "required": true,
+              "max": 1,
+              "options": [
+                "Croissant",
+                "English Muffin",
+                "Bagel",
+                "Sourdough"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wake-Up Wrap",
+          "desc": "Egg, cheese and bacon in a warm tortilla",
+          "price": 2.69,
+          "photo": "https://iprsoftwaremedia.com/285/files/20247/66cf26683d63324e337a03f5_Dunkin%27%20Maple%20Sugar%20Bacon%20Wake-Up%20Wrap/Dunkin%27%20Maple%20Sugar%20Bacon%20Wake-Up%20Wrap_2af9d6bc-26f9-4d9d-a60b-bd1d01937ab7-prv.png?v=2af9d6bc-26f9-4d9d-a60b-bd1d01937ab7",
+          "included": [
+            "Bacon",
+            "Egg",
+            "Cheese"
+          ]
+        },
+        {
+          "name": "Loaded Hash Browns",
+          "desc": "Hash browns with cheese and bacon",
+          "price": 4.49,
+          "photo": "https://iprsoftwaremedia.com/285/files/20247/66cf25913d63324e337a03ef_Dunkin%27%20Loaded%20Hashbrowns/Dunkin%27%20Loaded%20Hashbrowns_b93bde00-4c9c-43c1-b0c3-fd4ec7609627-prv.jpg?v=b93bde00-4c9c-43c1-b0c3-fd4ec7609627"
+        }
+      ]
+    },
+    {
+      "name": "Donuts",
+      "items": [
+        {
+          "name": "Sprinkle Donut",
+          "desc": "Frosted with rainbow sprinkles",
+          "price": 1.69,
+          "photo": "https://iprsoftwaremedia.com/285/files/20264/28dad640e2925a51f1c4225df0e9f22f/Dunkin%27%20National%20Donut%20Day%206.5.png"
+        },
+        {
+          "name": "Apple Cider Donut",
+          "desc": "Cake donut rolled in cinnamon sugar",
+          "price": 1.79,
+          "photo": "https://iprsoftwaremedia.com/285/files/20247/66cf257c3d63324e2d7a03d7_Dunkin%27%20Apple%20Cider%20Donut/Dunkin%27%20Apple%20Cider%20Donut_c8bc8793-a93a-47e2-967e-2e1254944779-prv.jpg?v=c8bc8793-a93a-47e2-967e-2e1254944779"
+        },
+        {
+          "name": "MUNCHKINS (10)",
+          "desc": "Ten donut hole treats, mixed",
+          "price": 3.49,
+          "photo": "https://iprsoftwaremedia.com/285/files/20263/7bef2486c1675cd4d969c257b09363cf/69eb7f703d6332a32dd7abf2_Fruit%20Punch%20Donut%20_%20MUNCHKINS_2/Fruit%20Punch%20Donut%20_%20MUNCHKINS_2_1eb0d5c0-7644-4a93-847d-945c2eb16226-prv.png?v=1eb0d5c0-7644-4a93-847d-945c2eb16226"
+        }
+      ]
+    },
+    {
+      "name": "Refreshers",
+      "items": [
+        {
+          "name": "Black Cherry Refresher",
+          "desc": "Black cherry flavored, with green tea",
+          "price": 3.99,
+          "photo": "https://iprsoftwaremedia.com/285/files/20263/2713f021b3db275794147475401e77e9/69eb7f193d6332d966d7abd0_Black%20Cherry%20Refresher%20Lineup/Black%20Cherry%20Refresher%20Lineup_1503343b-f7f9-4f4a-bbc9-9c74481b5a3c-prv.png?v=1503343b-f7f9-4f4a-bbc9-9c74481b5a3c"
+        }
+      ]
+    }
+  ],
+  "mods": [
+    {
+      "when": [
+        "Refreshers"
+      ],
+      "choose": [
+        {
+          "title": "Size",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "name": "Small",
+              "price": 0
+            },
+            {
+              "name": "Medium",
+              "price": 0.7
+            },
+            {
+              "name": "Large",
+              "price": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "when": [
+        "Coffee"
+      ],
+      "choose": [
+        {
+          "title": "Size",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "name": "Small",
+              "price": 0
+            },
+            {
+              "name": "Medium",
+              "price": 0.7
+            },
+            {
+              "name": "Large",
+              "price": 1.2
+            }
+          ]
+        },
+        {
+          "title": "Milk",
+          "required": false,
+          "max": 1,
+          "options": [
+            "Whole Milk",
+            "Skim Milk",
+            "Oat Milk",
+            "Almond Milk"
+          ]
+        }
+      ]
+    }
+  ],
+  "popular": [
+    "Iced Coffee",
+    "Bacon, Egg & Cheese",
+    "Cookie Butter Cloud Latte"
+  ],
+  "upsells": [
+    {
+      "when": [
+        "Coffee",
+        "Refreshers"
+      ],
+      "title": "Add a donut?",
+      "text": "Add a Sprinkle Donut for $1.69",
+      "price": 1.69,
+      "photo": "https://iprsoftwaremedia.com/285/files/20264/28dad640e2925a51f1c4225df0e9f22f/Dunkin%27%20National%20Donut%20Day%206.5.png",
+      "card_name": "Sprinkle Donut"
+    },
+    {
+      "when": [
+        "Breakfast"
+      ],
+      "title": "Add an iced coffee?",
+      "text": "Add an Iced Coffee for $3.49",
+      "price": 3.49,
+      "photo": "https://iprsoftwaremedia.com/285/files/20247/66cf25803d63324e327a03e3_Dunkin%27%20Iced%20Almond%20Spice%20Coffee/Dunkin%27%20Iced%20Almond%20Spice%20Coffee_f9f3089c-fb57-48b0-b31b-c69edebb8ed4-prv.jpg?v=f9f3089c-fb57-48b0-b31b-c69edebb8ed4",
+      "card_name": "Iced Coffee"
+    }
+  ],
+  "loc_head": "One new store, a kiosk from day one",
+  "loc_sub": "Kiosks pay off fastest where the line is busiest: gas stations, travel plazas and campuses. Guests order themselves while your crew makes drinks.",
+  "locations": [
+    {
+      "name": "Your new Dunkin'",
+      "detail": "Alabama",
+      "photo": "https://iprsoftwaremedia.com/285/files/20264/e3e22686867c0ea3ad37d23760698abf/Dunkin%27%20Iced%20Coffee%20Day.jpeg"
+    }
+  ],
+  "math": [
+    [
+      "$3.49 → $5.18",
+      "A coffee that brings a donut",
+      "The kiosk offers a donut with every coffee, every time, even when the line is out the door."
+    ],
+    [
+      "1 in 4",
+      "Is a realistic take rate",
+      "If one coffee order in four adds a donut, that is about 42 cents more on every coffee you sell."
+    ],
+    [
+      "0",
+      "New staff to hire",
+      "The kiosk takes orders from the day it is switched on, while a new crew learns the counter."
+    ]
+  ],
+  "final_head": "Want to see it before you open?",
+  "final_small": "One kiosk to start. Keep it only if it pays.",
+  "tax": 0.09,
+  "note": "Runizee Investment is opening a Dunkin' in Alabama (Dunkin' FDD, developers table); the store address is not known. dunkindonuts.com blocks automated reads, so photos and the $6 Meal Deal come from news.dunkindonuts.com press releases. Item prices are typical Dunkin' prices, not this store's; franchisees set their own. Size and milk options are standard Dunkin' choices with sample size prices.",
+  "req_label": "Special Requests",
+  "req_hint": "I.e. light ice, extra hot"
+}

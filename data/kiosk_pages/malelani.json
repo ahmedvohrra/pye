@@ -1,7 +1,11 @@
 {
   "name": "Malelani Cafe",
   "greet": "Dexter",
-  "colors": {"c1": "#d06f1a", "c2": "#1f9e86", "c3": "#85cebc"},
+  "colors": {
+    "c1": "#d06f1a",
+    "c2": "#1f9e86",
+    "c3": "#85cebc"
+  },
   "logo_url": "https://static.spotapps.co/website_images/ab_websites/730715_website_v1/logo.png",
   "logo_text": "Malelani Cafe",
   "room": "https://static.spotapps.co/spots/03/c17789ad84450cac0a9aad6279208b/full",
@@ -17,46 +21,198 @@
     "It offers the +$6 combo on every bowl and pita.",
     "Vegan, vegetarian and GF labels on every item, so fewer questions at the counter."
   ],
-  "promo": ["Make it a combo", "Add a side and a drink, +$6"],
+  "promo": [
+    "Make it a combo",
+    "Add a side and a drink, +$6"
+  ],
   "mode_here": "Eat Here",
   "done_text": "Your order is in the kitchen. We will call your name.",
   "categories": [
-    {"name": "Bowls", "items": [
-      {"name": "Falafel Bowl", "desc": "Greens, roasted eggplant, tahini. Vegan, GF", "price": 14.50, "photo": null},
-      {"name": "Spicy Tuna Bowl", "desc": "Poke tuna, avocado, spicy aioli, sesame", "price": 16.50, "photo": "https://static.spotapps.co/spots/18/cddf7e67ad4f518310177597f3f15f/full"},
-      {"name": "Cured Salmon Bowl", "desc": "Cucumber, feta, tzatziki. GF", "price": 16.50, "photo": "https://static.spotapps.co/spots/8f/5354e33ffa4f1eb04311d46ffb4174/full"},
-      {"name": "Volcano Bowl", "desc": "Grilled chicken, jalapeno, hot sauce. Extra hot", "price": 16.50, "photo": "https://static.spotapps.co/spots/1e/e5e0ef346e4727a8f4c038086ea08f/full"}
-    ]},
-    {"name": "Pitas", "items": [
-      {"name": "Spicy Chicken Pita", "desc": "Grilled chicken, avocado, feta, spicy aioli", "price": 16.00, "photo": "https://static.spotapps.co/spots/fc/82517cc44c4d12bbe73bfc16d3eaea/full"},
-      {"name": "Chicken Shawarma Pita", "desc": "Grilled chicken, roasted eggplant, tahini", "price": 15.00, "photo": null},
-      {"name": "Falafel Pita", "desc": "Falafel, eggplant, tahini, greens. Vegan", "price": 14.00, "photo": null}
-    ]},
-    {"name": "To Share", "items": [
-      {"name": "Hummus & Pita", "desc": "Hummus duo, pita, carrot, cucumber. Vegan", "price": 7.00, "photo": "https://static.spotapps.co/spots/02/658d670e7e4748abbf60970a993d17/full"},
-      {"name": "The Big Dipper", "desc": "Three house dips with pita. Vegan", "price": 10.00, "photo": null},
-      {"name": "Falafel Platter", "desc": "Falafel, eggplant, tahini, sides, pita", "price": 18.00, "photo": "https://static.spotapps.co/spots/a2/6177262200428ea959367dd19a574e/full"}
-    ]},
-    {"name": "Desserts", "items": [
-      {"name": "Baklava", "desc": "Honey and nut phyllo pastry", "price": 5.00, "photo": null},
-      {"name": "Tiramisu", "desc": "House tiramisu", "price": 6.00, "photo": null},
-      {"name": "Baklava Cheesecake", "desc": "Cheesecake on a baklava crust", "price": 7.00, "photo": "https://static.spotapps.co/spots/8d/13e151f8d74137b6b5fad248aee9e3/full"}
-    ]}
+    {
+      "name": "Bowls",
+      "items": [
+        {
+          "name": "Falafel Bowl",
+          "desc": "Greens, roasted eggplant, tahini. Vegan, GF",
+          "price": 14.5,
+          "photo": null,
+          "included": [
+            "Greens",
+            "Roasted eggplant",
+            "Tahini"
+          ]
+        },
+        {
+          "name": "Spicy Tuna Bowl",
+          "desc": "Poke tuna, avocado, spicy aioli, sesame",
+          "price": 16.5,
+          "photo": "https://static.spotapps.co/spots/18/cddf7e67ad4f518310177597f3f15f/full",
+          "included": [
+            "Avocado",
+            "Spicy aioli",
+            "Sesame"
+          ]
+        },
+        {
+          "name": "Cured Salmon Bowl",
+          "desc": "Cucumber, feta, tzatziki. GF",
+          "price": 16.5,
+          "photo": "https://static.spotapps.co/spots/8f/5354e33ffa4f1eb04311d46ffb4174/full",
+          "included": [
+            "Cucumber",
+            "Feta",
+            "Tzatziki"
+          ]
+        },
+        {
+          "name": "Volcano Bowl",
+          "desc": "Grilled chicken, jalapeno, hot sauce. Extra hot",
+          "price": 16.5,
+          "photo": "https://static.spotapps.co/spots/1e/e5e0ef346e4727a8f4c038086ea08f/full",
+          "included": [
+            "Jalapeno",
+            "Hot sauce"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pitas",
+      "items": [
+        {
+          "name": "Spicy Chicken Pita",
+          "desc": "Grilled chicken, avocado, feta, spicy aioli",
+          "price": 16.0,
+          "photo": "https://static.spotapps.co/spots/fc/82517cc44c4d12bbe73bfc16d3eaea/full",
+          "included": [
+            "Avocado",
+            "Feta",
+            "Spicy aioli"
+          ]
+        },
+        {
+          "name": "Chicken Shawarma Pita",
+          "desc": "Grilled chicken, roasted eggplant, tahini",
+          "price": 15.0,
+          "photo": null,
+          "included": [
+            "Roasted eggplant",
+            "Tahini"
+          ]
+        },
+        {
+          "name": "Falafel Pita",
+          "desc": "Falafel, eggplant, tahini, greens. Vegan",
+          "price": 14.0,
+          "photo": null,
+          "included": [
+            "Eggplant",
+            "Tahini",
+            "Greens"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "To Share",
+      "items": [
+        {
+          "name": "Hummus & Pita",
+          "desc": "Hummus duo, pita, carrot, cucumber. Vegan",
+          "price": 7.0,
+          "photo": "https://static.spotapps.co/spots/02/658d670e7e4748abbf60970a993d17/full"
+        },
+        {
+          "name": "The Big Dipper",
+          "desc": "Three house dips with pita. Vegan",
+          "price": 10.0,
+          "photo": null
+        },
+        {
+          "name": "Falafel Platter",
+          "desc": "Falafel, eggplant, tahini, sides, pita",
+          "price": 18.0,
+          "photo": "https://static.spotapps.co/spots/a2/6177262200428ea959367dd19a574e/full"
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Baklava",
+          "desc": "Honey and nut phyllo pastry",
+          "price": 5.0,
+          "photo": null
+        },
+        {
+          "name": "Tiramisu",
+          "desc": "House tiramisu",
+          "price": 6.0,
+          "photo": null
+        },
+        {
+          "name": "Baklava Cheesecake",
+          "desc": "Cheesecake on a baklava crust",
+          "price": 7.0,
+          "photo": "https://static.spotapps.co/spots/8d/13e151f8d74137b6b5fad248aee9e3/full"
+        }
+      ]
+    }
   ],
-  "popular": ["Spicy Tuna Bowl", "Spicy Chicken Pita", "Baklava Cheesecake"],
+  "popular": [
+    "Spicy Tuna Bowl",
+    "Spicy Chicken Pita",
+    "Baklava Cheesecake"
+  ],
   "upsells": [
-    {"when": ["Bowls", "Pitas"], "title": "Make it a combo?", "text": "Add a side and a drink for $6.00", "price": 6.00, "photo": null},
-    {"when": ["To Share"], "title": "Something sweet?", "text": "Add a Baklava Cheesecake for $7.00", "price": 7.00, "photo": "https://static.spotapps.co/spots/8d/13e151f8d74137b6b5fad248aee9e3/full"}
+    {
+      "when": [
+        "Bowls",
+        "Pitas"
+      ],
+      "title": "Make it a combo?",
+      "text": "Add a side and a drink for $6.00",
+      "price": 6.0,
+      "photo": null,
+      "card_name": "Make it a combo (side + drink)"
+    },
+    {
+      "when": [
+        "To Share"
+      ],
+      "title": "Something sweet?",
+      "text": "Add a Baklava Cheesecake for $7.00",
+      "price": 7.0,
+      "photo": "https://static.spotapps.co/spots/8d/13e151f8d74137b6b5fad248aee9e3/full",
+      "card_name": "Baklava Cheesecake"
+    }
   ],
   "loc_head": "One cafe, one counter, one more way to order",
   "loc_sub": "The kiosk takes walk-in orders while your team makes bowls. Your SpotOn online ordering stays as it is.",
   "locations": [
-    {"name": "Germantown Ave, Mt. Airy", "detail": "6734 Germantown Ave", "photo": "https://static.spotapps.co/spots/03/c17789ad84450cac0a9aad6279208b/full"}
+    {
+      "name": "Germantown Ave, Mt. Airy",
+      "detail": "6734 Germantown Ave",
+      "photo": "https://static.spotapps.co/spots/03/c17789ad84450cac0a9aad6279208b/full"
+    }
   ],
   "math": [
-    ["$14.50 → $20.50", "A bowl that becomes a combo", "Your menu already prices the combo at +$6. The kiosk offers it on every bowl and pita."],
-    ["1 in 4", "Is enough to matter", "If one bowl order in four takes the combo, that is $1.50 more on every bowl you sell, on average."],
-    ["0", "Changes to SpotOn", "Pye plugs into the SpotOn you already have. Same menu, same kitchen tickets."]
+    [
+      "$14.50 → $20.50",
+      "A bowl that becomes a combo",
+      "Your menu already prices the combo at +$6. The kiosk offers it on every bowl and pita."
+    ],
+    [
+      "1 in 4",
+      "Is enough to matter",
+      "If one bowl order in four takes the combo, that is $1.50 more on every bowl you sell, on average."
+    ],
+    [
+      "0",
+      "Changes to SpotOn",
+      "Pye plugs into the SpotOn you already have. Same menu, same kitchen tickets."
+    ]
   ],
   "final_head": "Want to see it with your menu, when the time is right?",
   "final_small": "Works with SpotOn. One kiosk. Keep it only if it pays.",

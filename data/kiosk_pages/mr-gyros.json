@@ -37,13 +37,29 @@
           "name": "Gyros on Pita",
           "desc": "Gyro meat, tomato, onion, tzatziki",
           "price": 9.99,
-          "photo": "https://static.spotapps.co/spots/66/1931ff770a4ada9c572fb393c74e10/full"
+          "photo": "https://static.spotapps.co/spots/66/1931ff770a4ada9c572fb393c74e10/full",
+          "included": [
+            "Tomato",
+            "Onion",
+            "Tzatziki"
+          ]
         },
         {
           "name": "Gyros Plate",
           "desc": "With Greek salad or French fries",
           "price": 14.99,
-          "photo": "https://static.spotapps.co/spots/b6/98b95603a946769941dd49cb9a71d9/full"
+          "photo": "https://static.spotapps.co/spots/b6/98b95603a946769941dd49cb9a71d9/full",
+          "choose": [
+            {
+              "title": "Side",
+              "required": true,
+              "max": 1,
+              "options": [
+                "Greek salad",
+                "French fries"
+              ]
+            }
+          ]
         },
         {
           "name": "Greek Salad with Gyros",
@@ -89,13 +105,29 @@
           "name": "Smash Burger",
           "desc": "Onions, pickles, secret sauce",
           "price": 6.0,
-          "photo": "https://static.spotapps.co/spots/8d/f1e5372db04ab3af4ef6621b3c2b46/full"
+          "photo": "https://static.spotapps.co/spots/8d/f1e5372db04ab3af4ef6621b3c2b46/full",
+          "included": [
+            "Onions",
+            "Pickles",
+            "Secret sauce"
+          ]
         },
         {
           "name": "Philly Cheesesteak",
           "desc": "8-inch beef or chicken",
           "price": 9.99,
-          "photo": "https://static.spotapps.co/spots/9b/cc5de5f41743ec82401bc7c4fa764d/full"
+          "photo": "https://static.spotapps.co/spots/9b/cc5de5f41743ec82401bc7c4fa764d/full",
+          "choose": [
+            {
+              "title": "Meat",
+              "required": true,
+              "max": 1,
+              "options": [
+                "Beef",
+                "Chicken"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -112,13 +144,38 @@
           "name": "Smoothie (Medium)",
           "desc": "Strawberry, mango, pineapple or banana",
           "price": 8.99,
-          "photo": "https://static.spotapps.co/spots/10/f9360df2504dab9722bd8a553d4480/full"
+          "photo": "https://static.spotapps.co/spots/10/f9360df2504dab9722bd8a553d4480/full",
+          "choose": [
+            {
+              "title": "Flavor",
+              "required": true,
+              "max": 1,
+              "options": [
+                "Strawberry",
+                "Mango",
+                "Pineapple",
+                "Banana"
+              ]
+            }
+          ]
         },
         {
           "name": "Milkshake (Medium)",
           "desc": "Strawberry, chocolate or vanilla",
           "price": 7.99,
-          "photo": "https://static.spotapps.co/spots/cb/9e113b25f14036b7bd7196979d43ba/full"
+          "photo": "https://static.spotapps.co/spots/cb/9e113b25f14036b7bd7196979d43ba/full",
+          "choose": [
+            {
+              "title": "Flavor",
+              "required": true,
+              "max": 1,
+              "options": [
+                "Strawberry",
+                "Chocolate",
+                "Vanilla"
+              ]
+            }
+          ]
         }
       ]
     }
@@ -137,7 +194,8 @@
       "title": "Make it a combo?",
       "text": "Add French fries and a soft drink for $3.00",
       "price": 3.0,
-      "photo": "https://static.spotapps.co/spots/b6/98b95603a946769941dd49cb9a71d9/full"
+      "photo": "https://static.spotapps.co/spots/b6/98b95603a946769941dd49cb9a71d9/full",
+      "card_name": "Make it a combo (fries + soft drink)"
     },
     {
       "when": [
@@ -146,7 +204,8 @@
       "title": "Add something sweet?",
       "text": "Add a medium milkshake for $7.99",
       "price": 7.99,
-      "photo": "https://static.spotapps.co/spots/cb/9e113b25f14036b7bd7196979d43ba/full"
+      "photo": "https://static.spotapps.co/spots/cb/9e113b25f14036b7bd7196979d43ba/full",
+      "card_name": "Milkshake (Medium)"
     }
   ],
   "loc_head": "One store, open late, one less line",
@@ -178,5 +237,19 @@
   "final_head": "Want to see it running at West 38th?",
   "final_small": "Works with SkyTab. One kiosk to start. Keep it only if it pays.",
   "tax": 0.07,
-  "note": "Menu, prices and photos from mrgyrosofindy.com (fetched 2026-11-15). The SkyTab ordering page could not be checked, so live prices may differ. Items without a matching photo were removed."
+  "note": "Menu, prices and photos from mrgyrosofindy.com (fetched 2026-11-15). The SkyTab ordering page could not be checked, so live prices may differ. Items without a matching photo were removed.",
+  "mods": [
+    {
+      "items": [
+        "Gyros on Pita",
+        "Smash Burger"
+      ],
+      "extras": [
+        {
+          "name": "Make it a combo (fries + soft drink)",
+          "price": 3.0
+        }
+      ]
+    }
+  ]
 }

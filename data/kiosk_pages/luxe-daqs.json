@@ -2,7 +2,11 @@
   "name": "Luxe Daqs",
   "greet": "Kay",
   "possessive": "your",
-  "colors": {"c1": "#ED4075", "c2": "#1b1b22", "c3": "#21D3EC"},
+  "colors": {
+    "c1": "#ED4075",
+    "c2": "#1b1b22",
+    "c3": "#21D3EC"
+  },
   "logo_url": "https://developers-marketplace.s3.amazonaws.com/production/mars/images/6ffaa5c0-9dac-409a-87ef-57e1204d2b7a.png",
   "logo_text": "Luxe Daqs",
   "room": null,
@@ -18,39 +22,152 @@
     "Two brands, one kiosk: Daqs and Snaq's on the same screen.",
     "It offers a cookie or a dirty soda with every combo."
   ],
-  "promo": ["Combo time", "Wings or tacos with a 16oz daq"],
+  "promo": [
+    "Combo time",
+    "Wings or tacos with a 16oz daq"
+  ],
   "mode_here": "Order Here",
   "done_text": "Your order is in. We will call your number at the window.",
   "categories": [
-    {"name": "Combos", "items": [
-      {"name": "Combo #1", "desc": "10 wings, fries, 16oz alcohol-free daq", "price": 19.00, "photo": "https://static.wixstatic.com/media/be673a_5d89d8b91e7f48f8a9b6f9637238bda3~mv2.jpg"},
-      {"name": "Combo #2", "desc": "2 signature tacos, 16oz alcohol-free daq", "price": 16.00, "photo": "https://static.wixstatic.com/media/be673a_d778ee97a0374a728c057456d396b2b7~mv2.jpg"},
-      {"name": "Combo #3", "desc": "Luxe Nachos or Frito Pie, 16oz alcohol-free daq", "price": 18.00, "photo": "https://static.wixstatic.com/media/be673a_ba4c352f0c1f43689f83be219f3253d7~mv2.jpg"},
-      {"name": "Combo #4", "desc": "2 breakfast tacos and a regular coffee", "price": 8.00, "photo": "https://static.wixstatic.com/media/be673a_df8156f575fe48acb483527296b0a59f~mv2.jpg"}
-    ]},
-    {"name": "Sweets", "items": [
-      {"name": "Chocolate Chunk Cookie", "desc": "4 inch, baked to order", "price": 4.00, "photo": "https://static.wixstatic.com/media/be673a_158c395fdfd344fa8a3b67ad2b47c6d4~mv2.jpg"},
-      {"name": "Luxe Cookie", "desc": "4 inch, rotating flavor", "price": 4.00, "photo": null}
-    ]},
-    {"name": "Sodas", "items": [
-      {"name": "Infused Flavor Soda", "desc": "Sprite, Dr Pepper or Coke with a flavor shot", "price": 3.00, "photo": "https://static.wixstatic.com/media/be673a_63302beb36a84dd3a79881d9e305e92a~mv2.jpg"},
-      {"name": "Dirty Soda with Cream", "desc": "Flavored soda finished with cream", "price": 5.00, "photo": "https://static.wixstatic.com/media/be673a_be93a16837444c019a9ea5b9cfe226bb~mv2.jpg"}
-    ]}
+    {
+      "name": "Combos",
+      "items": [
+        {
+          "name": "Combo #1",
+          "desc": "10 wings, fries, 16oz alcohol-free daq",
+          "price": 19.0,
+          "photo": "https://static.wixstatic.com/media/be673a_5d89d8b91e7f48f8a9b6f9637238bda3~mv2.jpg"
+        },
+        {
+          "name": "Combo #2",
+          "desc": "2 signature tacos, 16oz alcohol-free daq",
+          "price": 16.0,
+          "photo": "https://static.wixstatic.com/media/be673a_d778ee97a0374a728c057456d396b2b7~mv2.jpg"
+        },
+        {
+          "name": "Combo #3",
+          "desc": "Luxe Nachos or Frito Pie, 16oz alcohol-free daq",
+          "price": 18.0,
+          "photo": "https://static.wixstatic.com/media/be673a_ba4c352f0c1f43689f83be219f3253d7~mv2.jpg",
+          "choose": [
+            {
+              "title": "Choose one",
+              "required": true,
+              "max": 1,
+              "options": [
+                "Luxe Nachos",
+                "Frito Pie"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Combo #4",
+          "desc": "2 breakfast tacos and a regular coffee",
+          "price": 8.0,
+          "photo": "https://static.wixstatic.com/media/be673a_df8156f575fe48acb483527296b0a59f~mv2.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sweets",
+      "items": [
+        {
+          "name": "Chocolate Chunk Cookie",
+          "desc": "4 inch, baked to order",
+          "price": 4.0,
+          "photo": "https://static.wixstatic.com/media/be673a_158c395fdfd344fa8a3b67ad2b47c6d4~mv2.jpg"
+        },
+        {
+          "name": "Luxe Cookie",
+          "desc": "4 inch, rotating flavor",
+          "price": 4.0,
+          "photo": null
+        }
+      ]
+    },
+    {
+      "name": "Sodas",
+      "items": [
+        {
+          "name": "Infused Flavor Soda",
+          "desc": "Sprite, Dr Pepper or Coke with a flavor shot",
+          "price": 3.0,
+          "photo": "https://static.wixstatic.com/media/be673a_63302beb36a84dd3a79881d9e305e92a~mv2.jpg",
+          "choose": [
+            {
+              "title": "Soda",
+              "required": true,
+              "max": 1,
+              "options": [
+                "Sprite",
+                "Dr Pepper",
+                "Coke"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dirty Soda with Cream",
+          "desc": "Flavored soda finished with cream",
+          "price": 5.0,
+          "photo": "https://static.wixstatic.com/media/be673a_be93a16837444c019a9ea5b9cfe226bb~mv2.jpg"
+        }
+      ]
+    }
   ],
-  "popular": ["Combo #1", "Combo #2", "Dirty Soda with Cream"],
+  "popular": [
+    "Combo #1",
+    "Combo #2",
+    "Dirty Soda with Cream"
+  ],
   "upsells": [
-    {"when": ["Combos"], "title": "Something sweet?", "text": "Add a Chocolate Chunk Cookie for $4.00", "price": 4.00, "photo": "https://static.wixstatic.com/media/be673a_158c395fdfd344fa8a3b67ad2b47c6d4~mv2.jpg"},
-    {"when": ["Sweets"], "title": "Add a drink?", "text": "Add a Dirty Soda with Cream for $5.00", "price": 5.00, "photo": "https://static.wixstatic.com/media/be673a_be93a16837444c019a9ea5b9cfe226bb~mv2.jpg"}
+    {
+      "when": [
+        "Combos"
+      ],
+      "title": "Something sweet?",
+      "text": "Add a Chocolate Chunk Cookie for $4.00",
+      "price": 4.0,
+      "photo": "https://static.wixstatic.com/media/be673a_158c395fdfd344fa8a3b67ad2b47c6d4~mv2.jpg",
+      "card_name": "Chocolate Chunk Cookie"
+    },
+    {
+      "when": [
+        "Sweets"
+      ],
+      "title": "Add a drink?",
+      "text": "Add a Dirty Soda with Cream for $5.00",
+      "price": 5.0,
+      "photo": "https://static.wixstatic.com/media/be673a_be93a16837444c019a9ea5b9cfe226bb~mv2.jpg",
+      "card_name": "Dirty Soda with Cream"
+    }
   ],
   "loc_head": "One storefront, two brands, one kiosk",
   "loc_sub": "Walk-ins order on the kiosk while your team works the drive-thru window.",
   "locations": [
-    {"name": "N Velasco St, Angleton", "detail": "Luxe Daqs and Luxe Snaq's", "photo": "https://static.wixstatic.com/media/be673a_735da226d8d64ae99da508a63fa0b46c~mv2.jpg"}
+    {
+      "name": "N Velasco St, Angleton",
+      "detail": "Luxe Daqs and Luxe Snaq's",
+      "photo": "https://static.wixstatic.com/media/be673a_735da226d8d64ae99da508a63fa0b46c~mv2.jpg"
+    }
   ],
   "math": [
-    ["$16 → $20", "A combo that brings a cookie", "Combo #2 is $16. With a Chocolate Chunk Cookie it is $20. The kiosk asks on every combo."],
-    ["1 in 4", "Is enough to matter", "If one combo in four adds a cookie, that is $1 more on every combo you sell, on average."],
-    ["0", "Changes to SkyTab", "Pye plugs into the SkyTab you already use, and works with other POS systems too."]
+    [
+      "$16 → $20",
+      "A combo that brings a cookie",
+      "Combo #2 is $16. With a Chocolate Chunk Cookie it is $20. The kiosk asks on every combo."
+    ],
+    [
+      "1 in 4",
+      "Is enough to matter",
+      "If one combo in four adds a cookie, that is $1 more on every combo you sell, on average."
+    ],
+    [
+      "0",
+      "Changes to SkyTab",
+      "Pye plugs into the SkyTab you already use, and works with other POS systems too."
+    ]
   ],
   "final_head": "Want to see it running at your window?",
   "final_small": "Works with SkyTab. One kiosk. Keep it only if it pays.",
