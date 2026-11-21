@@ -29,11 +29,15 @@ These came from Ahmed and hold for every session.
   fixed in `MESSAGES`, logged to `build/followups-sent.log`). Never compose
   or change text at send time, never email Jègil or any client. Changed by
   Ahmed on 2026-11-04.
-- **Never extract phone numbers.** It costs credits and we cannot call anyone.
-  One exception (Ahmed, 2026-11-12): for a lead who has replied with
-  interest, the business's own published phone may be looked up by hand
-  from its website, free, so Jègil can call. Never in bulk, never from a
-  paid tool, never a personal mobile.
+- **Phone numbers: business lines from the restaurant's own website only.**
+  (Ahmed, 2026-11-18, replacing "never extract phone numbers"; Jègil's SDRs
+  now call.) A business's own published phone, taken from its own website
+  (`phone_source` = `their site (tel)` or `their site (text)`), may go on an
+  SDR call list for Jègil. Never a personal mobile, never a number with no
+  known source, never FDD franchisee phones (often personal cells), never
+  from a paid tool or a paid enrichment run. US mobiles fall under TCPA, so
+  when in doubt leave the number out. For a lead who replied with interest,
+  the business number may still be looked up by hand on its website.
 - **Apify actors may be run through the API** with the token in `.env`
   (Ahmed, 2026-11-07, replacing "open it for Ahmed to run himself"). Read the
   actor's live price first, run a small test before a full run, stay inside
@@ -109,9 +113,12 @@ live HubSpot (batch read by email, 100 a call) before uploading them.
 
 - 3 or more units passes on size alone, **whatever POS they run**
 - a single site passes only on Shift4 or SpotOn
-- Shift4 brands are SkyTab, Shift4, Harbortouch, POSitouch, Restaurant Manager
-  and Future POS. SkyTab was renamed **Shift4 Dine on 2026-05-12**, branding
-  only, integrations unchanged
+- Shift4 brands are SkyTab, Shift4, Harbortouch, POSitouch, Restaurant Manager,
+  Future POS and **Focus POS** (Focus added by Jègil 2026-11-19: "1 for
+  Shift4, Focus POS, Restaurant Manager, POSitouch, Future POS, SkyTab and
+  SpotOn; all other POS + 3 locations"). SkyTab was renamed **Shift4 Dine on
+  2026-05-12**, branding only, integrations unchanged. `pos_detect.py` has no
+  Focus POS fingerprint yet, so no row is detected as Focus today
 - franchisees opening a store (sequence D and CS) pass with no units or POS
 
 Of the send-ready list, 61% passes on unit count and never touches POS
@@ -197,5 +204,7 @@ the Spam Act both want exactly that, so Canada needs it built first.
 ## Writing for Ahmed and for Jègil
 
 Lean, subtle copy. Candid feedback, including when something I built is wrong.
+**Messages for Jègil and leads: short, concise, simple English** (Ahmed,
+2026-11-17). Short sentences, plain words, no jargon, a few lines at most.
 **No em-dashes.** For client messages, show the message in chat rather than
 writing a markdown file. Do not re-raise the "limited free kiosks" line.

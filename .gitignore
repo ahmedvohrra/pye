@@ -19,3 +19,22 @@ build/apify/
 __pycache__/
 *.pyc
 ~$*
+
+# Vercel link and the generated scoreboard page (rebuilt by scoreboard_site.py)
+site/.vercel/
+site/public/
+
+# Raw API dumps and scratch work (2026-11-21): dumps can carry API keys
+# scraped from other sites, and all of these can be fetched again.
+build/apify_*.json
+build/*_raw.json
+build/leadsfinder_new.json
+build/lf_*.json
+build/liquor_lf_best.json
+build/placement_test.json
+build/sf_parts*/
+build/*_test*.csv
+build/*_test*.json
+data/inspections/
+build/_fdd*.pdf
+build/_fdd*.tmp

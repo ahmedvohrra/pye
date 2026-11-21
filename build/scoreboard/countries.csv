@@ -1,4 +1,0 @@
-country,leads_found,verified_or_ready,added_to_campaigns,emails_sent,note
-US,6956,1825,,4106,Live since September.
-UK,675,188,154,60,Companies House plus council and hygiene data. Pilot started.
-Canada,267,156,279,,"City licence data (Vancouver, Toronto, Calgary, Edmonton, Victoria and more). CASL-clean, each email saved with the page it came from. Campaign count includes later licence scans."

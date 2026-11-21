@@ -1,2 +1,2 @@
-as_of,emails_sent,people_reached,people_replied,interested,said_no,not_yet_read,auto_replies,meetings,bounced,bounce_rate,finished_all_touches,send_ready,emails_owed,runs_dry_on
-2026-11-11,4166,1416,16,4,12,16,21,1,24,0.58,691,1825,3134,2026-12-02
+as_of,people_reached,emails_sent,people_replied,interested,meetings,reply_rate,bounce_rate,send_ready,new_this_week,canada_verified
+2026-11-12,1600,4466,17,9,1,1.06,0.65,2282,463,156

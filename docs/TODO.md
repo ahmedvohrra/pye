@@ -17,6 +17,19 @@ To rebuild everything after changing any pipeline step:
 
 ## Next session, first (Ahmed, 2026-11-16)
 
+- **Capacity, not a bug (checked 2026-11-17).** 9 mailboxes x 30 = 270 a
+  day hard cap. Instantly sends due follow-ups before new leads, and Monday
+  carries the weekend backlog, so 2026-11-16 was all follow-ups (11-13 had
+  166 new). 1,167 leads in active campaigns have never been mailed (H
+  no-name 294, SO 268, E no-name 185, CA-A 243, CA-B 43, UK 109). At steady
+  state only about 67 new leads start a day. Ahmed to choose: more
+  mailboxes, or pull the uncontacted H leads (0.2% reply) so SO/D/E start
+  sooner. Note CA-A and CA-B are ACTIVE with 286 uploaded leads, so Canada
+  will start sending once capacity frees; confirm that is wanted (CASL).
+- Kay (luxe4) delivery confirmed in Instantly 2026-11-17. Brassica "Stop"
+  added to suppress.csv. Pizza Luce: Sally left, points to area manager
+  mbrundage@pizzaluce.com (possible new lead, Ahmed's call).
+
 - **Email follow-ups to the interested leads.** Pye SDRs may call them too,
   so also email: Mr. Gyro's, Manny & Olga's, Luxe Daqs, Falafel City, Derek
   (Arty's), the Dunkin' and Baskin leads. Check Instantly for any reply
@@ -58,6 +71,120 @@ Our menu data has no modifiers yet, so the customise step needs a few
 real options per lead (sizes, add-ons, sauces from their own menu).
 
 ## Routines so Ahmed can run the campaign from his phone (Ahmed, 2026-11-15)
+
+**Touch 4 removed from all 15 campaigns (Ahmed, 2026-11-17).** Reply rate
+by touch was 1.10%, 0.76%, 0.53%, 0.48%, and follow-ups were eating all 270
+daily sends. Old sequences are backed up in
+build/sequences-backup-2026-11-17.json. Leads finish after touch 3.
+Forecast: overdue touch 2s and 3s still fill this week; touch 1s resume
+about Mon 23 Nov.
+
+**Revisit campaign (later).** For leads that finished without replying,
+about 1-2 months after their last touch. New angle and new copy, not the old
+"I'll leave it here" breakup. Sends from ahmed.vohra@mypyepos.com, which is
+in warmup now and in no campaign. Keep it at a low volume: mypyepos.com is
+Pye's main domain.
+
+**Replies digest v2 (2026-11-17)**, per Ahmed: auto replies hidden,
+referrals added to data/referrals.csv on their own, opt-outs and no's go to
+suppress.csv plus the Instantly blocklist (`collect --apply`), positive
+replies first, interested leads (data/interested.csv plus anything Instantly
+marks interested) with the date of our last email. Demo v2 sent to Ahmed.
+
+**Suggestions from the practices research (2026-11-17), not started.**
+Full report: docs/analysis/cold-email-practices-2026-11-17.md. Ahmed will
+ask to see these later. Ranked by expected effect on meetings:
+1. Interested to meeting (1 of 9 today): price sheet from Jegil,
+   pre-approved reply templates (docs/drafts/reply-templates.md), answer
+   within an hour of US business time, offer two times, Jegil calls same day.
+2. Real monthly price in touch 1 or 2; drop "You don't pay for the
+   hardware. We do." (FTC case against Toast's "$0 hardware").
+3. Shift volume to SO, D/FDD and pos_directory; cut H multi-location;
+   stop new Littrell uploads (4.5% bounce).
+4. Replace "Worth ten minutes?" with an interest ask; move the cash
+   paragraph into touch 1 (3 of 9 interested came from it).
+5. Touch 3 links: test without the calendar and landing links (A/B, not a
+   blind removal); keep tracking off; watch bounce per campaign (G named
+   and H named above 2%).
+Kiosk pages: use in replies to interested leads, not in cold touches.
+
+**CTA decision (Ahmed, 2026-11-17):** touch 1 ends "Want me to send a
+mockup of your menu on the kiosk?", touch 2 keeps "Worth ten minutes?",
+touch 3 unchanged. A yes needs a kiosk page within 24 hours (pipeline/
+kiosk_pages.py, about 30-60 minutes each). No ROI calculator for now: no
+price to plug in until Jegil's sheet, a link in cold mail, and owners
+discount vendor calculators. Use one ROI sentence with real numbers in the
+reply instead.
+
+More suggestions (2026-11-17, from the main session):
+6. Instant alert on an interested reply (Instantly webhook -> n8n on the
+   Oracle box -> Slack/WhatsApp to Ahmed and Jegil). The 11:30 PKT digest
+   lands 12+ hours after a US reply; speed decides meetings.
+7. Move both routines to the Oracle box so they run with the laptop off.
+8. Ask Jegil which lists he imported into HubSpot in June/July (SkyTab
+   storefronts overlap heavily) and whether Pye SDRs are calling them, so we
+   stop finding leads we cannot mail and do not double-touch his.
+9. Close the loop: tag every HubSpot deal with our source and sequence, so
+   the weekly analysis ranks sources by meetings and deals, not replies.
+10. Signal lines in copy: SO names their online ordering page, D names the
+    opening, using data we already store.
+11. Store email provenance (page, date) on every new row. Unlocks Canada
+    (CASL) and makes complaints answerable.
+12. Inbox placement test before any volume increase.
+13. Commit the outstanding work; nothing since 049b126 apart from cleanup.
+
+**SO copy v2 live (Ahmed approved 2026-11-19)**, both SO campaigns, via
+`pipeline/so_copy_v2.py`, read back OK. Touch 1: subject "{{Restaurant}}'s
+{{POS}} setup", kiosk on top of their POS, cash and change, "No upfront
+cost", CTA "Want me to send a mockup of your menu on the kiosk?". Touch 2:
+"No upfront cost", CTA "Worth ten minutes?". Touch 3 unchanged. Old copy in
+`build/sequences-backup-so-v1-2026-11-19.json`. Baseline to beat (old SO
+copy, Sep to Nov): 444 reached, 6 replies, 3 interested. Not an A/B: SO
+volume (~420 leads) is far below the ~1,700 per arm a reply-rate test needs.
+A mockup "yes" needs a kiosk page within 24 hours.
+
+**Inbox placement self-test: Saturday 2026-11-21 (Ahmed).** Free. Run
+`python pipeline/placement_selftest.py create`: 9 one-mailbox campaigns send
+the live SO touch 1 to ahmedarkham+pt-<mailbox>@gmail.com. Saturday because
+campaigns send Mon-Fri, so every mailbox has free capacity. Ahmed reads where
+each lands (Primary, Promotions, Updates, Spam; Gmail search
+`to:ahmedarkham+pt`), then `... delete`. Started 2026-11-18 and cancelled
+before anything sent. DNS check done 2026-11-18: the three sending domains
+pass SPF, DKIM, DMARC, MX; mypyepos.com fails DKIM and DMARC (Jegil's DNS),
+fix before the revisit mailbox sends.
+
+**Routines scheduled 2026-11-17** (desktop app scheduled tasks, run only
+while the laptop and app are on; the Oracle box cron idea is still open):
+pye-daily-replies-digest daily 11:30 PKT, pye-weekly-runway Sunday 22:00 PKT.
+The runway routine also republishes the live page
+https://claude.ai/artifact/PqC3HgJPsEyYwR9NzZWzuj (built by
+pipeline/runway_page.py). Both email ahmedarkham@gmail.com only.
+
+**Open from 2026-11-17**
+- Runway report now shows Apify money left, leads it could buy, MV credits,
+  and a "find more leads now?" verdict (yes when 10 or fewer sending days of
+  touch 1s are queued; find-verify-upload takes about 5).
+- APIFY_TOKEN_2 is Ahmed's personal free account: commented out in .env,
+  not used by Pye code. Keep it out.
+- Use the ~$9.42 left on the Pye Apify account before it resets on
+  2026-11-23. Leads Finder live price 2026-11-17: $0.002 a lead fetched plus
+  $0.02 a start. Target to be chosen by Ahmed (SkyTab/SpotOn directory vs
+  multi-unit, which still replies at 0.2%).
+- Follow-ups on hold: manny4 and falafel4 wait for Jegil to confirm
+  pricing ($179/month vs "processing is where we earn", and whether the
+  90-day trial is for everyone). runizee4 waits: Jegil's HubSpot has
+  Runizee (AL Hari Investments, Dunkin' 2026 FDD developers list) as an SQL.
+- Pending pools not in Instantly: 277 second contacts not verified, 303
+  catch-alls held, 88 unknown. No first contacts are send-ready.
+- Dealer campaign: plan next (docs/drafts/dealers/).
+
+**In progress 2026-11-17.** Built: pipeline/runway_report.py,
+pipeline/replies_digest.py (collect, Claude fills drafts, render) and
+pipeline/mail_ahmed.py (Gmail SMTP, recipient fixed to ahmedarkham@gmail.com).
+Ahmed asked for both reports to be sent to him once by hand now, for a demo
+review, before the schedule goes live. Blocked on GMAIL_USER and
+GMAIL_APP_PASSWORD in .env (Ahmed adds them himself). Then schedule:
+runway Sunday night, digest daily 11:30 PKT.
 
 Why: Ahmed does not have Claude Code on his phone and is not always at the
 laptop. Run these on the Oracle box under cron (like meeting_alert.py), not on

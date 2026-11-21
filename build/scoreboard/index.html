@@ -1,114 +1,85 @@
 <meta name="dash-one-writer">
 <style>
   .pye { font-family: Roboto, var(--font-anthropic-sans); --pye-pink: #EF098F; --pye-navy: #2E469E; }
-  .pye h1 { font-family: Roboto, var(--font-anthropic-serif); font-weight: 500; font-size: var(--cds-font-size-title); margin: 0; letter-spacing: -0.01em; }
-  .pye h1 .pye-dot { color: var(--pye-pink); }
-  .pye-take { font-size: var(--cds-font-size-body); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-lg); max-width: 64ch; line-height: 1.5; }
-  .pye-take b { color: var(--color-fg); font-weight: 600; font-variant-numeric: tabular-nums; }
-  .pye-asof { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
-  .pye-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: var(--cds-gap-md); margin-bottom: var(--cds-gap-lg); }
-  .pye-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
-  .pye-tile.pye-hero { border-color: var(--pye-pink); box-shadow: inset 0 3px 0 var(--pye-pink); }
+  .pye h1 { font-family: Roboto, var(--font-anthropic-sans); font-weight: 600; font-size: var(--cds-font-size-title); margin: 0; }
+  .pye h1 span { color: var(--pye-pink); }
+  .pye-asof { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-lg); }
+  .pye-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: var(--cds-gap-sm); margin-bottom: var(--cds-gap-lg); }
+  .pye-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); min-width: 0; }
+  .pye-tile.hero { border-color: var(--pye-pink); box-shadow: inset 0 3px 0 var(--pye-pink); }
   .pye-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: block; }
-  .pye-num { font-size: var(--cds-font-size-title); font-weight: 500; font-variant-numeric: tabular-nums; display: block; margin-top: var(--cds-gap-xs); line-height: 1.1; }
-  .pye-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: block; margin-top: var(--cds-gap-xs); }
-  .pye-sub b { color: var(--color-fg); font-weight: 600; }
-  .pye-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; margin-bottom: var(--cds-gap-lg); position: relative; }
-  .pye-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
-  .pye-card > p { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
-  .pye-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-lg); }
-  .pye-grid > .pye-card { margin-bottom: 0; }
-  .pye-funnel { min-height: 13rem; position: relative; }
-  .pye-funnel svg { display: block; overflow: visible; }
+  .pye-num { font-size: var(--cds-font-size-title); font-weight: 600; font-variant-numeric: tabular-nums; display: block; margin-top: 2px; line-height: 1.15; }
+  .pye-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: block; }
+  .pye-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; margin-bottom: var(--cds-gap-lg); }
+  .pye-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-sm); }
   .pye-scroll { overflow-x: auto; }
   .pye table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
-  .pye th, .pye td { text-align: right; padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
-  .pye th:first-child, .pye td:first-child { text-align: left; white-space: normal; }
+  .pye th, .pye td { text-align: right; padding: 6px var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .pye th:first-child, .pye td:first-child { text-align: left; white-space: normal; min-width: 11rem; }
   .pye th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
-  .pye td.pye-note { text-align: left; white-space: normal; color: var(--color-fg-muted); min-width: 14rem; }
+  .pye td.hit { color: var(--pye-pink); font-weight: 600; }
+  .pye-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--cds-gap-lg); margin-bottom: var(--cds-gap-lg); }
+  .pye-two > .pye-card { margin-bottom: 0; }
+  .pye-bars { display: grid; grid-template-columns: minmax(0, 9.5rem) 1fr auto; gap: 6px var(--cds-gap-sm); align-items: center; font-size: var(--cds-font-size-caption); }
+  .pye-bars .track { height: 10px; border-radius: 5px; background: var(--color-border-line); overflow: hidden; }
+  .pye-bars .fill { height: 100%; border-radius: 5px; background: var(--pye-navy); }
+  .pye-bars .fill.key { background: var(--pye-pink); }
+  .pye-bars .n { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; }
+  .pye-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 0; }
+  .pye-line { font-size: var(--cds-font-size-body); margin: 0 0 var(--cds-gap-sm); line-height: 1.5; }
+  .pye-line b { font-variant-numeric: tabular-nums; }
+  .pye-quiet { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); border-left: 3px solid var(--pye-pink); padding-left: var(--cds-pad-sm); margin: 0; }
+  .pye td.wrap { white-space: normal; text-align: left; min-width: 10rem; }
+  .pye td.phone { font-family: "Roboto Mono", ui-monospace, monospace; }
+  .pye td small { display: block; color: var(--color-fg-muted); }
   .pye-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); border: 1px solid currentColor; white-space: nowrap; }
-  .pye-pill.ok { color: var(--color-ok); }
-  .pye-pill.warn { color: var(--color-warn); }
-  .pye-pill.bad { color: var(--color-bad); }
-  .pye-pill.quiet { color: var(--color-fg-muted); }
-  .pye-bar { height: 8px; border-radius: 4px; background: var(--pye-pink); display: block; min-width: 2px; }
-  .pye-bar.ready { background: var(--pye-navy); }
-  .pye-barcell { width: 40%; min-width: 6rem; }
-  .pye-legend { display: flex; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: var(--cds-gap-sm); flex-wrap: wrap; }
-  .pye-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
-  .pye-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; }
-  .pye details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-md); }
-  .pye details dt { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); margin-top: var(--cds-gap-sm); }
-  .pye details dd { margin: 0; max-width: 70ch; }
+  .pye-pill.hot { color: var(--pye-pink); }
+  .pye-pill.warm { color: var(--pye-navy); }
+  .pye-pill.meet { color: var(--color-ok); }
+  .pye-pill.wait { color: var(--color-fg-muted); }
   [data-dash-source-state=refreshing] { opacity: .5; }
 </style>
 
 <div class="pye">
-  <header id="top">
-    <h1>Pye outbound<span class="pye-dot">.</span></h1>
-    <p class="pye-asof">Numbers as of <span data-draw="num" data-source="totals" data-field="as_of" data-row="0">—</span>. Cold email only, US first, UK and Canada starting.</p>
-    <p class="pye-take" id="takeaway">We have sent <b data-draw="num" data-source="totals" data-field="emails_sent" data-row="0">—</b> emails to <b data-draw="num" data-source="totals" data-field="people_reached" data-row="0">—</b> restaurant operators. <b data-draw="num" data-source="totals" data-field="people_replied" data-row="0">—</b> people wrote back, <b data-draw="num" data-source="totals" data-field="interested" data-row="0">—</b> were interested, and <b data-draw="num" data-source="totals" data-field="meetings" data-row="0">—</b> booked a meeting. <b data-draw="num" data-source="totals" data-field="send_ready" data-row="0">—</b> more leads are ready to go.</p>
-  </header>
+  <h1 id="title">Pye outbound<span>.</span></h1>
+  <p class="pye-asof">Numbers as of <span data-draw="num" data-source="totals" data-field="as_of" data-row="0">—</span></p>
 
   <section class="pye-tiles" id="headline">
-    <div class="pye-tile"><span class="pye-label">Emails sent</span><span class="pye-num" data-draw="num" data-source="totals" data-field="emails_sent" data-row="0">—</span><span class="pye-sub">across all steps of each sequence</span></div>
-    <div class="pye-tile"><span class="pye-label">People reached</span><span class="pye-num" data-draw="num" data-source="totals" data-field="people_reached" data-row="0">—</span><span class="pye-sub"><b data-draw="num" data-source="totals" data-field="finished_all_touches" data-row="0">—</b> got all four emails</span></div>
-    <div class="pye-tile"><span class="pye-label">People who replied</span><span class="pye-num" data-draw="num" data-source="totals" data-field="people_replied" data-row="0">—</span><span class="pye-sub"><b data-draw="num" data-source="totals" data-field="interested" data-row="0">—</b> interested, <b data-draw="num" data-source="totals" data-field="said_no" data-row="0">—</b> said no</span></div>
-    <div class="pye-tile pye-hero"><span class="pye-label">Meetings booked</span><span class="pye-num" data-draw="num" data-source="totals" data-field="meetings" data-row="0">—</span><span class="pye-sub">from the campaign</span></div>
+    <div class="pye-tile"><span class="pye-label">Contacts reached</span><span class="pye-num" data-draw="num" data-source="totals" data-field="people_reached" data-row="0">—</span></div>
+    <div class="pye-tile"><span class="pye-label">Emails sent</span><span class="pye-num" data-draw="num" data-source="totals" data-field="emails_sent" data-row="0">—</span></div>
+    <div class="pye-tile"><span class="pye-label">People replied</span><span class="pye-num" data-draw="num" data-source="totals" data-field="people_replied" data-row="0">—</span><span class="pye-sub"><span data-draw="num" data-source="totals" data-field="reply_rate" data-row="0">—</span>% reply rate</span></div>
+    <div class="pye-tile"><span class="pye-label">Interested</span><span class="pye-num" data-draw="num" data-source="totals" data-field="interested" data-row="0">—</span><span class="pye-sub">asked for price, info or a trial</span></div>
     <div class="pye-tile"><span class="pye-label">Bounce rate</span><span class="pye-num"><span data-draw="num" data-source="totals" data-field="bounce_rate" data-row="0">—</span>%</span><span class="pye-sub">under 2% is healthy</span></div>
-    <div class="pye-tile"><span class="pye-label">Leads ready to send</span><span class="pye-num" data-draw="num" data-source="totals" data-field="send_ready" data-row="0">—</span><span class="pye-sub">enough until <b data-draw="date" data-source="totals" data-field="runs_dry_on" data-row="0">—</b></span></div>
   </section>
 
-  <section class="pye-card" id="funnel">
-    <h2>From email to meeting</h2>
-    <p>Each bar is a step. Replies and meetings are small next to sends, which is normal for cold email.</p>
-    <div class="pye-funnel" data-draw="funnel" data-source="totals"></div>
-  </section>
-
-  <section class="pye-card" id="countries">
-    <h2>By country</h2>
-    <p>The US is live. UK and Canada leads are being found and checked now, starting small.</p>
+  <section class="pye-card" id="segments">
+    <h2>By ICP segment</h2>
     <div class="pye-scroll">
-      <table data-source="countries" data-row-key="country">
-        <thead><tr><th data-field="country">Country</th><th data-field="leads_found">Leads found</th><th data-field="verified_or_ready">Checked and ready</th><th data-field="added_to_campaigns">In campaigns</th><th data-field="emails_sent">Emails sent</th><th data-field="note">Where they come from</th></tr></thead>
-        <tbody data-draw="countries"></tbody>
+      <table data-source="segments" data-row-key="segment">
+        <thead><tr><th data-field="segment">Segment</th><th data-field="contacts_loaded">Contacts loaded</th><th data-field="reached">Reached</th><th data-field="replied">Replied</th><th data-field="interested">Interested</th><th data-field="meetings">Meetings</th><th data-field="reply_rate">Reply rate</th><th data-field="bounce_rate">Bounce rate</th></tr></thead>
+        <tbody data-draw="segments"></tbody>
       </table>
     </div>
   </section>
 
-  <section class="pye-card" id="campaigns">
-    <h2>Each campaign</h2>
-    <p>One campaign per reason we are writing. "Named" means the email greets a person by name.</p>
-    <div class="pye-scroll">
-      <table data-source="campaigns" data-row-key="campaign">
-        <thead><tr><th data-field="campaign">Campaign</th><th data-source="campaign_status" data-field="status">How it is going</th><th data-field="sent">Sent</th><th data-field="reached">Reached</th><th data-field="people_replied">Replied</th><th data-field="auto_replies">Auto-replies</th><th data-field="bounced">Bounced</th></tr></thead>
-        <tbody data-draw="campaigns"></tbody>
-      </table>
-    </div>
-  </section>
+  <div class="pye-two">
+    <section class="pye-card" id="sites">
+      <h2>Size of the leads that fit</h2>
+      <div class="pye-bars" data-draw="bars" data-group="Sites" data-source="breakdown"></div>
+      <p class="pye-note">Every lead that fits the target, mailed or still to send. Site counts are what we could see, so they are a floor.</p>
+    </section>
+    <section class="pye-card" id="pos">
+      <h2>Their POS</h2>
+      <div class="pye-bars" data-draw="bars" data-group="POS" data-source="breakdown"></div>
+      <p class="pye-note">Detected from each restaurant's own website. Pink is where Pye fits a single site.</p>
+    </section>
+  </div>
 
-  <section class="pye-card" id="sources">
-    <h2>Where the leads come from</h2>
-    <p>Leads found from each source, and how many passed every check and are ready to email.</p>
-    <div class="pye-legend"><span><i style="background:var(--pye-pink)"></i>Found</span><span><i style="background:var(--pye-navy)"></i>Ready to send</span></div>
-    <div class="pye-scroll">
-      <table data-source="sources" data-row-key="source">
-        <thead><tr><th data-field="source">Source</th><th data-field="found">Found</th><th data-field="send_ready">Ready</th><th class="pye-barcell"></th></tr></thead>
-        <tbody data-draw="sources"></tbody>
-      </table>
-    </div>
+  <section class="pye-card" id="pipeline">
+    <h2>Leads in the pipeline</h2>
+    <p class="pye-line"><b data-draw="num" data-source="totals" data-field="send_ready" data-row="0">—</b> ready to send now. <b data-draw="num" data-source="totals" data-field="new_this_week" data-row="0">—</b> new this week: <span data-draw="newlist" data-source="breakdown">—</span>. Canada: <b data-draw="num" data-source="totals" data-field="canada_verified" data-row="0">—</b> leads with a verified email, first sends starting.</p>
+    <p class="pye-quiet">Clicks and opens are not tracked on purpose: tracking pixels and rewritten links push cold email into spam. We measure replies and meetings instead.</p>
   </section>
-
-  <details id="definitions">
-    <summary>What the words mean</summary>
-    <dl>
-      <dt>Reached</dt><dd>A person who got at least one email. Sent counts every email, so it is bigger.</dd>
-      <dt>Replied</dt><dd>A real person wrote back, read and labelled by hand. Auto-replies such as out-of-office are counted apart. The campaign table uses Instantly's own count, so its replies can add up to less than the headline until each reply is read.</dd>
-      <dt>Meetings booked</dt><dd>A meeting on Jegil's calendar from someone we emailed, including people who booked from a different address.</dd>
-      <dt>Ready to send</dt><dd>Verified email, fits the target (3 or more locations, or one location on Shift4 or SpotOn, or a franchisee opening a store), and not already in HubSpot.</dd>
-      <dt>Bounce rate</dt><dd>Emails that could not be delivered. Below 2% keeps the sending accounts healthy.</dd>
-    </dl>
-  </details>
 </div>
 
 <script>
@@ -117,108 +88,70 @@
     if (field === 'as_of') return d3.utcFormat('%b %-d, %Y')(new Date(v + 'T00:00:00Z'));
     const n = +v;
     if (Number.isNaN(n)) return String(v);
-    return field === 'bounce_rate' ? d3.format('.2~f')(n) : d3.format(',')(n);
+    return /rate/.test(field) ? d3.format('.2~f')(n) : d3.format(',')(n);
   };
   window.pyeRow = (id) => { const d = dash.data(id); return d.status === 'ok' && d.data.length ? d.data[0] : null; };
-
-  dash.calc('campaign_status', {
-    title: 'How each campaign is going',
-    description: 'A plain label from replies and bounces per person reached.',
-    inputs: ['campaigns'],
-    fn: (campaigns) => campaigns.map((c) => {
-      const reached = +c.reached, replied = +c.people_replied, bounced = +c.bounced;
-      let status = 'No replies yet';
-      if (reached && bounced / reached > 0.02) status = 'Watch bounces';
-      else if (replied > 0) status = 'Getting replies';
-      else if (reached < 100) status = 'Too early to tell';
-      return { campaign: c.campaign, status };
-    }),
-  });
 
   dash.draw('num', (el) => {
     const r = pyeRow(el.dataset.source);
     el.textContent = r ? pyeFmt(r[el.dataset.field], el.dataset.field) : '—';
   });
-  dash.draw('date', (el) => {
-    const r = pyeRow(el.dataset.source);
-    const v = r && r[el.dataset.field];
-    el.textContent = v ? d3.utcFormat('%b %-d')(new Date(v + 'T00:00:00Z')) : '—';
+
+  dash.draw('segments', (tb) => {
+    const d = dash.data('segments');
+    tb.replaceChildren();
+    if (d.status !== 'ok') return;
+    for (const r of d.data) {
+      const tr = tb.insertRow();
+      tr.insertCell().textContent = r.segment;
+      for (const f of ['contacts_loaded', 'reached', 'replied', 'interested', 'meetings', 'reply_rate', 'bounce_rate']) {
+        const c = tr.insertCell();
+        const v = pyeFmt(r[f], f);
+        c.textContent = /rate/.test(f) && v !== '—' ? v + '%' : v;
+        if ((f === 'interested' || f === 'meetings') && +r[f] > 0) c.className = 'hit';
+      }
+    }
   });
 
-  dash.draw('funnel', (el) => {
-    const r = pyeRow('totals');
+  dash.draw('leads', (tb) => {
+    const d = dash.data('leads');
+    tb.replaceChildren();
+    if (d.status !== 'ok') return;
+    const cls = (s) => /call/i.test(s) ? 'hot' : /meeting/i.test(s) ? 'meet' : /warm/i.test(s) ? 'warm' : 'wait';
+    for (const r of d.data) {
+      const tr = tb.insertRow();
+      const b = tr.insertCell(); b.className = 'wrap'; b.textContent = r.business;
+      if (r.lead && !/unnamed/i.test(r.lead)) { const s = document.createElement('small'); s.textContent = r.lead; b.append(s); }
+      const st = tr.insertCell(); st.style.textAlign = 'left';
+      const p = document.createElement('span'); p.className = 'pye-pill ' + cls(r.status || ''); p.textContent = r.status || ''; st.append(p);
+      for (const f of ['city', 'locations', 'pos']) { const c = tr.insertCell(); c.className = 'wrap'; c.textContent = r[f] || ''; }
+      const ph = tr.insertCell(); ph.className = 'phone'; ph.textContent = r.phone || 'email only';
+      for (const f of ['asked', 'next_step']) { const c = tr.insertCell(); c.className = 'wrap'; c.textContent = r[f] || ''; }
+    }
+  });
+
+  dash.draw('bars', (el) => {
+    const d = dash.data('breakdown');
     el.replaceChildren();
-    if (!r) { el.textContent = dash.data('totals').status === 'error' ? 'Failed to load' : '—'; return; }
-    const steps = [
-      ['Emails sent', 'emails_sent'], ['People reached', 'people_reached'],
-      ['Replied', 'people_replied'], ['Interested', 'interested'], ['Meetings', 'meetings'],
-    ].map(([label, f]) => ({ label, f, v: +r[f] }));
-    const w = el.clientWidth || 600, rowH = 38, labelW = Math.min(130, w * 0.32), numW = 64;
-    const h = steps.length * rowH;
-    const x = d3.scaleSqrt().domain([0, d3.max(steps, (s) => s.v) || 1]).range([0, Math.max(40, w - labelW - numW)]);
-    const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
-      .attr('role', 'img').attr('aria-label', steps.map((s) => `${s.label} ${s.v}`).join(', '));
-    const tip = d3.select(el).append('div').attr('class', 'pye-tip').property('hidden', true);
-    const g = svg.selectAll('g').data(steps).join('g').attr('transform', (d, i) => `translate(0,${i * rowH})`);
-    g.append('text').attr('x', 0).attr('y', rowH / 2).attr('dy', '0.35em')
-      .style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').text((d) => d.label);
-    g.append('rect').attr('x', labelW).attr('y', 7).attr('height', rowH - 14).attr('rx', 4)
-      .attr('width', (d) => Math.max(3, x(d.v)))
-      .style('fill', (d, i) => i >= 3 ? 'var(--pye-pink)' : 'var(--pye-navy)')
-      .on('pointermove', (ev, d) => {
-        const [mx, my] = d3.pointer(ev, el);
-        const pct = d.f === 'emails_sent' ? '' : ` (${d3.format('.1~%')(d.v / (+r.people_reached || 1))} of reached)`;
-        tip.property('hidden', false).text(`${d.label}: ${d3.format(',')(d.v)}${d.f === 'people_reached' ? '' : pct}`)
-          .style('left', Math.min(mx + 12, w - 180) + 'px').style('top', (my - 30) + 'px');
-      })
-      .on('pointerleave', () => tip.property('hidden', true));
-    g.append('text').attr('x', (d) => labelW + Math.max(3, x(d.v)) + 8).attr('y', rowH / 2).attr('dy', '0.35em')
-      .style('fill', 'var(--color-fg)').style('font-weight', 600).style('font-size', 'var(--cds-font-size-caption)')
-      .style('font-variant-numeric', 'tabular-nums').text((d) => d3.format(',')(d.v));
-  });
-
-  dash.draw('countries', (tb) => {
-    const d = dash.data('countries');
-    tb.replaceChildren();
-    if (d.status !== 'ok') return;
-    for (const r of d.data) {
-      const tr = tb.insertRow();
-      tr.insertCell().textContent = r.country;
-      for (const f of ['leads_found', 'verified_or_ready', 'added_to_campaigns', 'emails_sent']) tr.insertCell().textContent = pyeFmt(r[f], f);
-      const n = tr.insertCell(); n.className = 'pye-note'; n.textContent = r.note || '';
+    if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Failed to load' : '—'; return; }
+    const rows = d.data.filter((r) => r.group === el.dataset.group);
+    const max = d3.max(rows, (r) => +r.leads) || 1;
+    const key = new Set(['Shift4 (SkyTab)', 'SpotOn', '10 or more sites', '3 to 9 sites']);
+    for (const r of rows) {
+      const lab = document.createElement('span'); lab.textContent = r.label;
+      const tr = document.createElement('span'); tr.className = 'track';
+      const f = document.createElement('span'); f.className = 'fill' + (key.has(r.label) ? ' key' : '');
+      f.style.display = 'block'; f.style.width = Math.max(1, 100 * r.leads / max) + '%';
+      tr.append(f);
+      const n = document.createElement('span'); n.className = 'n'; n.textContent = d3.format(',')(+r.leads);
+      el.append(lab, tr, n);
     }
   });
 
-  dash.draw('campaigns', (tb) => {
-    const d = dash.data('campaigns'), s = dash.data('campaign_status');
-    tb.replaceChildren();
-    if (d.status !== 'ok') return;
-    const st = new Map((s.data || []).map((x) => [x.campaign, x.status]));
-    const cls = { 'Getting replies': 'ok', 'Watch bounces': 'bad', 'No replies yet': 'warn', 'Too early to tell': 'quiet' };
-    for (const r of d.data) {
-      const tr = tb.insertRow();
-      tr.insertCell().textContent = r.campaign + (r.country === 'UK' ? ' (UK)' : '');
-      const c = tr.insertCell(); c.style.textAlign = 'left';
-      const label = st.get(r.campaign);
-      if (label) { const p = document.createElement('span'); p.className = 'pye-pill ' + (cls[label] || 'quiet'); p.textContent = label; c.append(p); }
-      for (const f of ['sent', 'reached', 'people_replied', 'auto_replies', 'bounced']) tr.insertCell().textContent = pyeFmt(r[f], f);
-    }
-  });
-
-  dash.draw('sources', (tb) => {
-    const d = dash.data('sources');
-    tb.replaceChildren();
-    if (d.status !== 'ok') return;
-    const max = d3.max(d.data, (r) => +r.found) || 1;
-    for (const r of d.data) {
-      const tr = tb.insertRow();
-      tr.insertCell().textContent = r.source;
-      tr.insertCell().textContent = pyeFmt(r.found, 'found');
-      tr.insertCell().textContent = pyeFmt(r.send_ready, 'send_ready');
-      const bc = tr.insertCell(); bc.className = 'pye-barcell';
-      const a = document.createElement('span'); a.className = 'pye-bar'; a.style.width = (100 * r.found / max) + '%';
-      const b = document.createElement('span'); b.className = 'pye-bar ready'; b.style.width = (100 * r.send_ready / max) + '%'; b.style.marginTop = '3px';
-      bc.append(a, b);
-    }
+  dash.draw('newlist', (el) => {
+    const d = dash.data('breakdown');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    el.textContent = d.data.filter((r) => r.group === 'New this week')
+      .map((r) => `${d3.format(',')(+r.leads)} ${r.label}`).join(' and ') || '—';
   });
 </script>

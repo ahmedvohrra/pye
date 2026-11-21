@@ -31,6 +31,9 @@ def search(**params):
     s=new_session()
     p={'doSearch':'true','documentType':'Clean FDD'}; p.update({k:v for k,v in params.items() if v})
     r=s.get(ROOT+'/franchise-registrations',params=p,timeout=120)
+    if r.status_code==429:
+        # rate limited: an empty page here used to look like "no filings"
+        raise RuntimeError('CARDS rate limited (429), try again later')
     form=formfields(r.text); recs=parse_rows(r.text); seen={x['doc'] for x in recs}
     guard=0
     while guard<40:
@@ -38,6 +41,8 @@ def search(**params):
         form['pageNumber']=str(int(form.get('pageNumber','1'))+1)
         rr=s.post(ROOT+'/api/documents/next-page',data=form,
                   headers={'HX-Request':'true','Referer':r.url,'Origin':ROOT},timeout=240)
+        if rr.status_code==429:
+            raise RuntimeError('CARDS rate limited (429) on page %s, try again later' % form['pageNumber'])
         nf=formfields(rr.text)
         if nf.get('pageToken'): form['pageToken']=nf['pageToken']
         if nf.get('pageNumber'): form['pageNumber']=nf['pageNumber']

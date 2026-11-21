@@ -1,0 +1,62 @@
+<title>Pye Runway</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* One column report: summary tiles, then the week, the campaigns, the verdict. */
+:root{--bg:#fbfbfc;--fg:#16161a;--muted:#62636b;--line:#e3e4e8;--panel:#f1f1f4;
+  --pink:#d6087f;--good:#1a7f37;--bad:#b42318;--badbg:#fdecea;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--head:"Space Grotesk","Inter",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121216;--fg:#ececf1;--muted:#a0a1aa;
+  --line:#2c2c34;--panel:#1c1c22;--pink:#ff4fb0;--good:#4cc46e;--bad:#ff7b72;--badbg:#3a1d1d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121216;--fg:#ececf1;--muted:#a0a1aa;--line:#2c2c34;--panel:#1c1c22;
+  --pink:#ff4fb0;--good:#4cc46e;--bad:#ff7b72;--badbg:#3a1d1d;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:400 15px/1.55 var(--body)}
+.wrap{max-width:760px;margin:0 auto;padding-block:28px 48px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h2{font:700 clamp(24px,4vw,32px)/1.15 var(--head);margin:0 0 6px;text-wrap:balance}
+h2::before{content:"pye";display:block;font:700 13px/1 var(--head);letter-spacing:.08em;color:var(--pink);margin-bottom:10px}
+h3{font:600 17px/1.3 var(--head);margin:32px 0 10px}
+p{margin:0 0 12px;max-width:65ch}
+.wrap>p:first-of-type{color:var(--muted)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font:600 12px/1.2 var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+table.tiles td{background:var(--panel);border:0;text-align:left;vertical-align:top;color:var(--muted);font-size:13px}
+table.tiles td b{display:block;font:700 26px/1.1 var(--head);color:var(--fg)}
+table.tiles tr:last-child td b{display:inline;font:600 15px var(--body)}
+table.tiles tr:last-child td{color:var(--fg);font-size:14px}
+.yes{color:var(--bad)}.no{color:var(--good)}
+.warn{background:var(--badbg);padding:10px 12px;border-radius:8px}
+ul{padding-left:20px;margin:0}li{margin:4px 0}
+.foot{color:var(--muted);font-size:12px;margin-top:28px}
+</style>
+<div class="wrap">
+<h2>Pye runway, week of 17 Nov 2026</h2>
+<p>Capacity 270 emails a sending day (Mon-Fri). Follow-ups go first.</p>
+
+<div class="scroll"><table class="tiles">
+<tr><td><b>4,317</b><br>touches left</td><td><b>1,163</b><br>leads not mailed yet</td>
+<td><b>13</b><br>sending days of new leads</td></tr>
+<tr><td colspan="3">Last touch 1 goes out: <b>2026-12-03</b>. Every touch finished by: <b>2026-12-10</b>.</td></tr></table></div>
+<h3>This week vs last week</h3><div class="scroll"><table><tr><th>Week</th><th>Emails sent</th><th>New leads reached</th><th>Replies</th><th>Auto replies</th><th>Interested</th></tr><tr><td>This week, 11 Nov to 17 Nov</td><td>1317</td><td>497</td><td>8 (1.6%)</td><td>10</td><td>1 (0.2%)</td></tr><tr><td>Week before, 04 Nov to 10 Nov</td><td>1028</td><td>230</td><td>12 (5.2%)</td><td>9</td><td>2 (0.9%)</td></tr></table></div><p class="foot">Replies and interested as a share of new leads reached that week. Interested counts leads marked interested in Instantly that week.</p>
+<h3>New leads added this week</h3><p><b>714</b> uploaded in the last 7 days: SO-spoton-skytab no-name 344, H-multi-location no-name 232, UK-multi-site 48, H-multi-location named 23, E-pos no-name 21, G-own-ordering no-name 14, E-pos named 14, CA-A-multi-store 8, D-opening no-name 5, CA-B-pos 4, CA-C-shift4 1</p>
+<h3>Next 5 sending days</h3>
+<div class="scroll"><table><tr>
+<th>Day</th><th>Touch 1</th><th>Follow-ups</th><th>Total</th></tr><tr><td>Tue 17 Nov</td><td>0</td><td>270</td><td>270</td></tr><tr><td>Wed 18 Nov</td><td>161</td><td>109</td><td>270</td></tr><tr><td>Thu 19 Nov</td><td>164</td><td>106</td><td>270</td></tr><tr><td>Fri 20 Nov</td><td>91</td><td>179</td><td>270</td></tr><tr><td>Mon 23 Nov</td><td>0</td><td>270</td><td>270</td></tr></table></div>
+<h3>Per campaign</h3>
+<div class="scroll"><table><tr>
+<th>Campaign</th><th>Active</th><th>Not mailed</th><th>Touches left</th><th>Finished</th></tr><tr><td>H-multi-location no-name</td><td>356</td><td>294</td><td>988</td><td>247</td></tr><tr><td>SO-spoton-skytab no-name</td><td>352</td><td>268</td><td>953</td><td>75</td></tr><tr><td>CA-A-multi-store</td><td>243</td><td>243</td><td>729</td><td>0</td></tr><tr><td>E-pos no-name</td><td>251</td><td>185</td><td>665</td><td>205</td></tr><tr><td>UK-multi-site</td><td>169</td><td>109</td><td>412</td><td>34</td></tr><tr><td>G-own-ordering no-name</td><td>74</td><td>13</td><td>134</td><td>156</td></tr><tr><td>H-multi-location named</td><td>77</td><td>5</td><td>134</td><td>121</td></tr><tr><td>CA-B-pos</td><td>43</td><td>43</td><td>129</td><td>0</td></tr><tr><td>D-opening no-name</td><td>72</td><td>0</td><td>117</td><td>157</td></tr><tr><td>E-pos named</td><td>25</td><td>0</td><td>35</td><td>104</td></tr><tr><td>CA-C-shift4</td><td>4</td><td>3</td><td>11</td><td>0</td></tr><tr><td>G-own-ordering named</td><td>8</td><td>0</td><td>10</td><td>75</td></tr></table></div>
+<h3>Should we find more leads now?</h3>
+<p><b class="no">Not yet.</b> 13 sending days of touch 1s are already queued. New leads now would only wait in line. Start again when this drops to 10.</p>
+<ul><li>APIFY_TOKEN: $2.31 left of $40, resets 2026-11-23</li>
+<li>Apify left in total: <b>$2.31</b>, about <b>57</b> leads with an email
+at $0.04 each (Leads Finder, multi-unit groups; fewer survive verification and the ICP check)</li>
+<li>MillionVerifier credits: <b>6613</b></li></ul>
+<h3>Not in Instantly yet</h3>
+<p>Send-ready in the master, not uploaded: <b>115</b><br>
+Held pools that could be released: failed verification (unknown) 90, one contact per business 10</p>
+<p class="foot">Forecast assumes today's capacity and that every active lead gets all 3 touches
+(replies stop a sequence early, so real numbers run a little lower). Made by pipeline/runway_report.py.</p>
+</div>

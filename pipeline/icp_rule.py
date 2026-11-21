@@ -21,8 +21,12 @@ import argparse
 import collections
 import csv
 
+# Jegil, 2026-11-19: single site passes on "Shift4, Focus POS, Restaurant
+# Manager, POSitouch, Future POS, SkyTab and SpotOn"; all other POS need 3+.
+# Focus POS is new to this list (Shift4 owns it). Harbortouch stays: it is
+# the old name of Shift4's own POS.
 SHIFT4 = {'SkyTab', 'Shift4', 'Harbortouch', 'POSitouch', 'Restaurant Manager',
-          'Future POS'}
+          'Future POS', 'Focus POS'}
 SINGLE_OK = SHIFT4 | {'SpotOn'}
 MIN_UNITS = 3
 

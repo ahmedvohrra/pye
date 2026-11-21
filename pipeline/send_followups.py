@@ -30,6 +30,35 @@ LOG = os.path.join(HERE, '..', 'build', 'followups-sent.log')
 # reply_to_uuid is the last message in each thread, read from the unibox on
 # 2 November. Replying to it keeps the follow-up in the same thread rather
 # than starting a new one the lead has no context for.
+# Ciaran's photo email, version A (Eclair + Creme Lite Deluxe), words from
+# Ahmed 2026-11-19. Photos are Pye's own, from mypyepos.com.
+KETTLE2A_TEXT = (
+    "Hi Ciaran,\n\n"
+    "Sure. Here's the Eclair, our countertop kiosk: "
+    "https://mypyepos.com/products/eclair/\n\n"
+    "And the Crème Lite Deluxe, our floor stand: "
+    "https://mypyepos.com/products/creme-lite-deluxe-3in1-card-cash-only/\n\n"
+    "Happy to go over them on a quick call whenever suits you.\n\n"
+    "Best,\n"
+    "Rodrigo")
+# Width per photo: the Lite Deluxe file is only 180px wide, so it is shown
+# at its own size; stretched to 240 it looked blurry in the 2026-11-19 test.
+_IMG = ('<img src="%s" alt="%s" width="%d" '
+        'style="display:block;width:%dpx;max-width:100%%;height:auto;margin:8px 0 14px">')
+KETTLE2A_HTML = (
+    "Hi Ciaran,<br><br>"
+    "Sure. Here's the Eclair, our countertop kiosk: "
+    '<a href="https://mypyepos.com/products/eclair/">https://mypyepos.com/products/eclair/</a><br>'
+    + _IMG % ('https://mypyepos.com/assets/images/eclair.png', 'Pye Eclair countertop kiosk', 240, 240) +
+    "And the Crème Lite Deluxe, our floor stand: "
+    '<a href="https://mypyepos.com/products/creme-lite-deluxe-3in1-card-cash-only/">'
+    "https://mypyepos.com/products/creme-lite-deluxe-3in1-card-cash-only/</a><br>"
+    + _IMG % ('https://mypyepos.com/assets/images/header-cremeLite-deluxe.png',
+              'Pye Creme Lite Deluxe floor stand kiosk', 180, 180) +
+    "Happy to go over them on a quick call whenever suits you.<br><br>"
+    "Best,<br>"
+    "Rodrigo")
+
 MESSAGES = {
     # juiceland: words edited by Ahmed 2026-11-17 (timing or budget).
     # manny4 / falafel4: Ahmed 2026-11-17, no price quote, plain follow-up;
@@ -85,6 +114,75 @@ MESSAGES = {
             "Best,\n"
             "Littrell"),
     },
+    # Ciaran asked "what's the cost?" 2026-11-19 15:34 UTC. Exact words
+    # approved by Ahmed 2026-11-19 after Jegil's edit (floor stand or
+    # countertop; ask for a day and time).
+    'kettle': {
+        'to': 'ciaran.kettle@gmail.com',
+        'who': 'Ciaran, Kettle, Havertown PA (SkyTab)',
+        'zone': 'US Eastern',
+        'eaccount': 'rodrigo@trypye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1f471-bc7a-78de-83e9-130f3df57dc8',
+        'text': (
+            "Hi Ciaran,\n\n"
+            "There's no upfront cost, and we cover the kiosk hardware. The "
+            "monthly price depends on how many kiosks you need and whether "
+            "you'd like a floor stand or countertop.\n\n"
+            "Which day and time work best for a quick call? Or you can pick "
+            "a time here: https://meetings.hubspot.com/jegil"),
+    },
+    # Ciaran asked "Can you send me photos" 2026-11-19 17:55 UTC. Exact words
+    # approved by Ahmed 2026-11-19 ("okay good"), send 15 minutes later.
+    'kettle2': {
+        'to': 'ciaran.kettle@gmail.com',
+        'who': 'Ciaran, Kettle, Havertown PA (SkyTab)',
+        'zone': 'US Eastern',
+        'eaccount': 'rodrigo@trypye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1f4f2-90c8-7cfb-885f-129f73c842ce',
+        'text': KETTLE2A_TEXT,
+        'html': KETTLE2A_HTML,
+    },
+    # Test of kettle2 version A with inline photos, sent to Ahmed's own test
+    # address on his request (2026-11-19) to see how it lands. Not a lead.
+    'kettle2_test': {
+        'to': 'ahmedarkham@gmail.com',
+        'who': "Ahmed (test of Ciaran's photo email)",
+        'zone': 'US Eastern',
+        'eaccount': 'rodrigo@getpye.com',
+        'subject': 'Re: the counter at Vohra Test Kitchen',
+        'reply_to_uuid': '01a13144-dad6-7024-8262-eee5782f036d',
+        'text': KETTLE2A_TEXT,
+        'html': KETTLE2A_HTML,
+    },
+    'kettle2_test2': {
+        'to': 'ahmedarkham@gmail.com',
+        'who': "Ahmed (test 2: Lite Deluxe photo at native size)",
+        'zone': 'US Eastern',
+        'eaccount': 'rodrigo@getpye.com',
+        'subject': 'Re: the counter at Vohra Test Kitchen',
+        'reply_to_uuid': '01a13144-dad6-7024-8262-eee5782f036d',
+        'text': KETTLE2A_TEXT,
+        'html': KETTLE2A_HTML,
+    },
+    # Ciaran: "Call me at 2.30" 2026-11-19 19:05 UTC; no number on file.
+    # Exact words approved by Ahmed 2026-11-19 ("Haan, abhi bhejo").
+    'kettle3': {
+        'to': 'ciaran.kettle@gmail.com',
+        'who': 'Ciaran, Kettle, Havertown PA (SkyTab)',
+        'zone': 'US Eastern',
+        'eaccount': 'rodrigo@trypye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1f532-d124-7dff-ad73-cd934f206889',
+        'text': (
+            "Hi Ciaran,\n\n"
+            "Sounds good. What's the best number to reach you at 2:30?\n\n"
+            "If that time gets tight, you can also pick a slot here: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Best,\n"
+            "Rodrigo"),
+    },
     'runizee4': {
         'to': 'runizeelinvestment@gmail.com',
         'who': "Runizee, new Dunkin', Alabama",
@@ -102,6 +200,26 @@ MESSAGES = {
             "10-minute slot here: https://meetings.hubspot.com/jegil\n\n"
             "Best,\n"
             "Rodrigo"),
+    },
+    # Ahmed approved these exact words in chat on 2026-11-19 and said to send
+    # (landing page line added by Ahmed later). Bann Thai replied "Sure" to "Want me to show
+    # how it sits alongside SkyTab?"
+    'bannthai': {
+        'to': 'bannthaiinc@gmail.com',
+        'who': 'Bann Thai, Edwardsville IL (SkyTab)',
+        'zone': 'US Central',
+        'eaccount': 'littrell@getpye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1f383-95d1-7cde-bfef-ba15649d5780',
+        'text': (
+            "Great. Here is what it looks like: "
+            "https://lp.mypyepos.com/quick-service-restaurant/\n\n"
+            "The quickest way to see it with SkyTab is a 15 minute call.\n\n"
+            "Pick any time that suits you here: "
+            "https://meetings.hubspot.com/jegil\n\n"
+            "Or send me a number and a good time, and we'll call you.\n\n"
+            "Best,\n"
+            "Littrell"),
     },
     # Ahmed approved these exact words in chat on 2026-11-04 and said to send.
     # Dana asked whether we are an approved Baskin-Robbins vendor; we are not.
@@ -714,8 +832,10 @@ def main():
             'reply_to_uuid': m['reply_to_uuid'],
             'eaccount': m['eaccount'],
             'subject': m['subject'],
+            # An entry may carry its own 'html' (e.g. product photos inline,
+            # 2026-11-19); 'text' stays the plain version of the same words.
             'body': {'text': m['text'],
-                     'html': m['text'].replace('\n', '<br>')},
+                     'html': m.get('html') or m['text'].replace('\n', '<br>')},
         })
         bad = isinstance(r, dict) and r.get('_error')
         note(k, m, r if bad else True)
