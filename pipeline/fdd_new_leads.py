@@ -36,8 +36,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--brands-from', required=True, help='an fdd-new-<date>.csv report')
     a = ap.parse_args()
+    import fdd_new_filings as FN
+    # second gate: a brand already let into the universe can still be a gym or
+    # a trampoline park (2026-11-21: 55 of 57 "leads" were), so check again
     brands = {r['brand'].strip().upper() for r in csv.DictReader(open(a.brands_from, encoding='utf-8'))
-              if r['status'] == 'new brand'}
+              if r['status'] == 'new brand'
+              and not FN.NOT_FOOD.search(r['brand'] + ' ' + r.get('franchisor', ''))}
     have_e, _ = SL.held()
     have_e |= {(r.get('email') or '').strip().lower()
                for r in csv.DictReader(open(LEADS, encoding='utf-8'))}
