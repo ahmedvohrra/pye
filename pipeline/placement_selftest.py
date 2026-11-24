@@ -24,6 +24,10 @@ from instantly_api import api, paged                       # noqa: E402
 STATE = os.path.join(HERE, '..', 'build', 'placement_test.json')
 SOURCE = 'Pye SO-spoton-skytab no-name'
 TO = 'ahmedarkham+pt-{tag}@gmail.com'
+if '--to' in sys.argv:              # e.g. --to muhammad.ahmed6@jazz.com.pk
+    _u, _d = sys.argv[sys.argv.index('--to') + 1].split('@')
+    TO = _u + '+pt-{tag}@' + _d
+STATE = STATE.replace('.json', '_%s.json' % (TO.split('+')[0] if 'gmail' in TO else TO.split('@')[1].split('.')[0])) if '--to' in sys.argv else STATE
 VARS = {'POS': 'SkyTab', 'Restaurant': 'Test Kitchen',
         'Proof': '30 Burgers runs Pye in all seventeen of their restaurants.'}
 
@@ -31,7 +35,10 @@ VARS = {'POS': 'SkyTab', 'Restaurant': 'Test Kitchen',
 def create():
     camps = paged('/api/v2/campaigns')
     src = next(c for c in camps if c['name'] == SOURCE)
-    senders = sorted({e for c in camps if c.get('status') == 1 for e in c.get('email_list') or []})
+    # every sending mailbox on the three cold domains, including any taken out
+    # of campaigns (2026-11-21: pyekiosks.com), so its placement is tested too
+    senders = sorted(a['email'] for a in paged('/api/v2/accounts')
+                     if a['email'].lower().split('@')[1] in ('pyekiosks.com', 'trypye.com', 'getpye.com'))
     touch1 = src['sequences'][0]['steps'][0]
     step = {'type': 'email', 'delay': 0, 'variants': [touch1['variants'][0]]}
     sched = {'schedules': [{'name': 'any time', 'timing': {'from': '00:00', 'to': '23:59'},

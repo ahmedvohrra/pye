@@ -305,6 +305,13 @@ def render(today, capacity, per, days, ready, held, cr, fun=None):
                                for p in sorted(added, key=lambda p: -p['added_week']))
                    if added else '<b style="color:#c00">None.</b> Nothing new went into Instantly this week.')
                 + '</p>')
+    bl = cr.get('blacklist') or {}
+    bl_html = ('<h3>Domain blacklist (SURBL)</h3><p>' + '<br>'.join(
+        '%s: %s' % (d, ('<b style="color:#c00">%s</b>' % e(s)) if s.startswith('LISTED')
+                    else ('<b style="color:#1a7f37">clean</b>' if s == 'clean' else e(s)))
+        for d, s in bl.items())
+        + '<br><span style="color:#888;font-size:12px">pyekiosks.com stays out of campaigns '
+          '(warmup only) until it shows clean.</span></p>') if bl else ''
     return f"""<html><body style="font-family:Arial,sans-serif;max-width:640px;color:#222">
 <h2 style="margin-bottom:4px">Pye runway, week of {today.strftime('%d %b %Y')}</h2>
 <p style="color:#666;margin-top:0">Capacity {capacity} emails a sending day (Mon-Fri). Follow-ups go first.</p>
@@ -315,6 +322,7 @@ def render(today, capacity, per, days, ready, held, cr, fun=None):
 <tr><td colspan="3">Last touch 1 goes out: <b>{e(str(last_new))}</b>. Every touch finished by: <b>{e(end)}</b>.</td></tr></table>
 {fun_html}
 {add_html}
+{bl_html}
 <h3>Next 5 sending days</h3>
 <table cellpadding="5" border="1" style="border-collapse:collapse;width:100%"><tr style="background:#eee">
 <th align=left>Day</th><th>Touch 1</th><th>Follow-ups</th><th>Total</th></tr>{wk}</table>
@@ -335,12 +343,37 @@ Held pools that could be released: {e(heldtxt)}</p>
 </body></html>"""
 
 
+SENDING_DOMAINS = ('trypye.com', 'getpye.com', 'pyekiosks.com')
+
+
+def blacklist():
+    """SURBL check of the sending domains (pyekiosks.com listed ABUSE since Nov 2026).
+    SURBL answers 127.0.0.x when listed, NXDOMAIN when clean. Public resolver
+    9.9.9.9 is used because SURBL refuses some big resolvers."""
+    try:
+        import dns.resolver
+    except ImportError:
+        return {d: 'not checked (dnspython missing)' for d in SENDING_DOMAINS}
+    r = dns.resolver.Resolver(configure=False)
+    r.nameservers, r.lifetime = ['9.9.9.9'], 10
+    out = {}
+    for d in SENDING_DOMAINS:
+        try:
+            out[d] = 'LISTED (%s)' % r.resolve(d + '.multi.surbl.org', 'A')[0].to_text()
+        except dns.resolver.NXDOMAIN:
+            out[d] = 'clean'
+        except Exception as ex:
+            out[d] = 'not checked (%s)' % type(ex).__name__
+    return out
+
+
 def build(today=None):
     today = today or dt.date.today()
     camps, capacity, queue, per, in_inst = gather()
     days = simulate(queue, capacity, today)
     ready, held = master_pools(in_inst)
     cr = credits()
+    cr['blacklist'] = blacklist()
     page = render(today, capacity, per, days, ready, held, cr, funnel(today))
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, 'runway-%s.html' % today.isoformat())

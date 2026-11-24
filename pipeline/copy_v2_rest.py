@@ -76,6 +76,9 @@ def main():
             if not c:
                 print('skip, not found:', name)
                 continue
+            if 'No upfront cost' in c['sequences'][0]['steps'][0]['variants'][0]['body']:
+                print('%-32s already on v2, skipped' % name)
+                continue
             backup.append({'id': c['id'], 'name': name, 'sequences': c['sequences']})
             seq = json.loads(json.dumps(c['sequences']))
             st = seq[0]['steps']
@@ -87,8 +90,11 @@ def main():
             todo.append((key, c, seq))
             print('%-32s all replacements matched once' % name)
     path = os.path.join(HERE, '..', 'build', 'sequences-backup-v1-rest-%s.json' % dt.date.today())
-    if not os.path.exists(path):
-        json.dump(backup, open(path, 'w', encoding='utf-8'), indent=1)
+    if os.path.exists(path):                      # keep earlier backups, add new ones
+        old = json.load(open(path, encoding='utf-8'))
+        have = {b['id'] for b in old}
+        backup = old + [b for b in backup if b['id'] not in have]
+    json.dump(backup, open(path, 'w', encoding='utf-8'), indent=1)
     print('backup ->', path)
     if not go:
         return

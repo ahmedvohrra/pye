@@ -15,6 +15,36 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Deliverability (Ahmed, 2026-11-22)
+
+**Done**
+- pyekiosks.com held: on SURBL ABUSE (127.0.0.64). Its 3 mailboxes warm up only, in no active
+  campaign. Weekly runway report now checks SURBL for all 3 domains (`runway_report.blacklist()`).
+- 6 trypye/getpye mailboxes: cut to 25/day on 2026-11-22, back to 30/day the same day after both
+  domains scored 10/10 on mail-tester (Ahmed). 180/day total. pyekiosks stays at 25 (warmup only).
+  Warmup on, score 100. If the re-test shows Outlook below 80%, drop to 25 again.
+- Tests: Instantly seed test 97% inbox (Google Workspace 99%, Gmail 94%, Outlook 81% on 16 seeds).
+  mail-tester: trypye 10/10, getpye 10/10 (touch 3 with links), pyekiosks 8.3 (SURBL -1.9).
+  SPF/DKIM/DMARC pass, DKIM signs as our domain, no IP blacklist, Microsoft SCL 1. Bounce 0.5%.
+- Spamhaus DBL and URIBL clean for all 3 domains. Link domain mypyepos.com clean.
+- Google Postmaster (ahmedarkham, `/u/1`): trypye.com verified, getpye.com added, not verified.
+- Postmark free DMARC weekly digest signed up for both domains, to ahmedarkham. Tokens in `.env`.
+- Scripts: `pipeline/instantly_placement.py`, `pipeline/mailtester_send.py`.
+  Research: `docs/analysis/deliverability-research-2026-11-22.md`.
+
+**Pending**
+- DNS done 2026-11-23 and checked live: both `_dmarc` records carry the Postmark rua
+  (p=quarantine kept), getpye CNAME `fghictwqleip` resolves. Left: click Verify on getpye.com
+  in Postmaster (ahmedarkham, `/v2/u/1/manage_domains`, row menu).
+- Read the Postmark digest weekly once reports arrive.
+- mypyepos.com (Jègil's main domain, linked in touch 3) has no DKIM and no DMARC. Ask Jègil.
+- **Re-test around 2026-12-08** with the last free Instantly test (`instantly_placement.py create`).
+  jegil@getpye's leg of the first test was stuck on `daily_limits_hit`.
+- `send_followups.py` replies from pyekiosks mailboxes (warm threads): those emails lose 1.9
+  SpamAssassin points to SURBL. Ahmed to decide; not changed.
+- Paid, only if Outlook stays weak on the re-test: pilot 2-3 mailboxes outside GoDaddy
+  (direct Microsoft 365 or Google Workspace) on a new domain. Ask before spending.
+
 ## Next session, first (Ahmed, 2026-11-16)
 
 - **Capacity, not a bug (checked 2026-11-17).** 9 mailboxes x 30 = 270 a

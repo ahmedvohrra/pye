@@ -1,139 +1,159 @@
 {
- "generated_at": "2026-11-16 12:15",
+ "generated_at": "2026-11-23 10:35",
  "open_tracking": false,
  "totals": {
-  "sent": 4974,
-  "reached": 1909,
-  "human": 12,
-  "robot": 44,
-  "bounced": 35,
-  "completed": 790
+  "sent": 6293,
+  "reached": 2372,
+  "human": 17,
+  "robot": 51,
+  "bounced": 42,
+  "completed": 1340
  },
- "bounce_rate": 0.7,
- "reply_rate": 0.94,
+ "bounce_rate": 0.67,
+ "reply_rate": 0.93,
  "replies": {
   "total": 53,
-  "a_person": 18,
+  "a_person": 22,
   "an_autoresponder": 21,
-  "interested": 5,
-  "said_no": 13,
-  "not_yet_read": 14
+  "interested": 8,
+  "said_no": 14,
+  "not_yet_read": 10
  },
  "campaigns": [
   {
    "name": "H-multi-location no-name",
-   "sent": 912,
-   "reached": 321,
+   "sent": 1157,
+   "reached": 457,
    "human": 0,
-   "robot": 16,
-   "bounced": 9,
-   "completed": 193,
+   "robot": 18,
+   "bounced": 12,
+   "completed": 251,
    "reply_rate": 0.0
   },
   {
    "name": "E-pos no-name",
-   "sent": 819,
-   "reached": 278,
-   "human": 2,
-   "robot": 4,
-   "bounced": 4,
-   "completed": 161,
-   "reply_rate": 0.72
+   "sent": 1043,
+   "reached": 396,
+   "human": 3,
+   "robot": 5,
+   "bounced": 6,
+   "completed": 212,
+   "reply_rate": 0.76
   },
   {
    "name": "D-opening no-name",
-   "sent": 682,
+   "sent": 795,
    "reached": 259,
-   "human": 6,
+   "human": 7,
    "robot": 1,
    "bounced": 5,
-   "completed": 114,
-   "reply_rate": 2.32
+   "completed": 163,
+   "reply_rate": 2.7
   },
   {
    "name": "G-own-ordering no-name",
-   "sent": 570,
-   "reached": 224,
+   "sent": 672,
+   "reached": 237,
    "human": 0,
-   "robot": 6,
+   "robot": 7,
    "bounced": 3,
-   "completed": 59,
+   "completed": 158,
    "reply_rate": 0.0
   },
   {
    "name": "H-multi-location named",
-   "sent": 475,
-   "reached": 199,
+   "sent": 596,
+   "reached": 204,
    "human": 0,
    "robot": 2,
    "bounced": 6,
-   "completed": 68,
-   "reply_rate": 0.0
-  },
-  {
-   "name": "E-pos named",
-   "sent": 356,
-   "reached": 127,
-   "human": 0,
-   "robot": 2,
-   "bounced": 2,
-   "completed": 54,
+   "completed": 127,
    "reply_rate": 0.0
   },
   {
    "name": "SO-spoton-skytab no-name",
-   "sent": 352,
-   "reached": 194,
-   "human": 2,
+   "sent": 586,
+   "reached": 302,
+   "human": 5,
    "robot": 1,
-   "bounced": 1,
-   "completed": 28,
-   "reply_rate": 1.03
+   "bounced": 2,
+   "completed": 78,
+   "reply_rate": 1.66
+  },
+  {
+   "name": "E-pos named",
+   "sent": 427,
+   "reached": 131,
+   "human": 0,
+   "robot": 2,
+   "bounced": 2,
+   "completed": 111,
+   "reply_rate": 0.0
   },
   {
    "name": "G-own-ordering named",
-   "sent": 261,
+   "sent": 298,
    "reached": 89,
    "human": 0,
    "robot": 3,
    "bounced": 4,
-   "completed": 39,
+   "completed": 78,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "UK-multi-site",
+   "sent": 270,
+   "reached": 155,
+   "human": 0,
+   "robot": 12,
+   "bounced": 2,
+   "completed": 42,
    "reply_rate": 0.0
   },
   {
    "name": "CS-cold-stone no-name",
-   "sent": 257,
+   "sent": 258,
    "reached": 76,
    "human": 1,
    "robot": 0,
    "bounced": 0,
-   "completed": 29,
+   "completed": 75,
    "reply_rate": 1.32
   },
   {
    "name": "D-opening named",
-   "sent": 168,
+   "sent": 169,
    "reached": 45,
    "human": 1,
    "robot": 0,
    "bounced": 0,
-   "completed": 36,
+   "completed": 45,
    "reply_rate": 2.22
   },
   {
-   "name": "UK-multi-site",
-   "sent": 120,
-   "reached": 95,
+   "name": "CA-A-multi-store",
+   "sent": 10,
+   "reached": 10,
    "human": 0,
-   "robot": 9,
-   "bounced": 1,
-   "completed": 9,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "CA-B-pos",
+   "sent": 6,
+   "reached": 6,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
    "reply_rate": 0.0
   },
   {
    "name": "CA-C-shift4",
-   "sent": 1,
-   "reached": 1,
+   "sent": 5,
+   "reached": 4,
    "human": 0,
    "robot": 0,
    "bounced": 0,
@@ -166,8 +186,8 @@
   }
  ],
  "list": {
-  "total": 7622,
-  "send_ready": 2423,
+  "total": 7623,
+  "send_ready": 2421,
   "blocked": [
    [
     "no signal",
@@ -182,16 +202,16 @@
     393
    ],
    [
-    "one contact per business",
-    355
+    "held pending reputation: catch-all, to be sent later in source-split batches",
+    336
    ],
    [
-    "held pending reputation: catch-all, to be sent later in source-split batches",
-    324
+    "one contact per business",
+    334
    ],
    [
     "failed verification (invalid)",
-    168
+    175
    ],
    [
     "wrong department inbox",
@@ -199,11 +219,11 @@
    ],
    [
     "already in HubSpot",
-    131
+    132
    ],
    [
     "failed verification (unknown)",
-    90
+    93
    ],
    [
     "filing from 2024, too old to claim they have not opened yet",
@@ -220,11 +240,11 @@
   ]
  },
  "runway": {
-  "owed_emails": 4718,
-  "owed_total": 9692,
+  "owed_emails": 3391,
+  "owed_total": 9684,
   "per_day": 270,
-  "sending_days_left": 18,
-  "dry_on": "2026-12-16",
+  "sending_days_left": 13,
+  "dry_on": "2026-12-15",
   "mailboxes": 9,
   "per_mailbox": 30
  }
