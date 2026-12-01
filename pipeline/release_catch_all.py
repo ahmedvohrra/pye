@@ -41,7 +41,7 @@ HOLD = 'held pending reputation'
 
 # Untested sources first, so each batch buys a number we do not have yet.
 # Littrell is last on measured evidence, not a hunch.
-ORDER = ['our_scrape', 'osm_discovery', 'leads_finder', 'liquor_licence', 'fdd', 'pos_directory', 'pos_storefront', 'sd_permits',
+ORDER = ['our_scrape', 'osm_discovery', 'leads_finder', 'liquor_licence', 'fdd', 'pos_directory', 'pos_storefront', 'sd_permits', 'prospeo',
          'apollo_skytab', 'littrell']
 
 

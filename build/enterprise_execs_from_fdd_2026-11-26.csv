@@ -1,0 +1,99 @@
+email,first_name,last_name,title,company_name,company_domain,city,state,lf_status,mv_result,role
+tom.robertson@anotherbrokenegg.com,Thomas,Robertson,Chief Operating Officer,Another Broken Egg Cafe,anotherbrokenegg.com,Orlando,Florida,valid,ok,franchisor exec
+jorge.salvat@anotherbrokenegg.com,Jorge,Salvat,CEO,Another Broken Egg Cafe,anotherbrokenegg.com,,,valid,ok,franchisor exec
+scott@royalaloha.com,Scott,Snyder,Chief Executive Officer,Bad Ass Coffee of Hawaii,badasscoffee.com,Denver,Colorado,valid,ok,franchisor exec
+downing@barberitos.com,Downing,Barber,Founder and CEO,"Barberitos Franchising, Inc.",barberitos.com,Athens,Georgia,valid,ok,franchisor exec
+mmrlik@barlouie.com,Michael,Mrlik,Chief Operating Officer,Bar Louie,barlouie.com,Austin,Texas,valid,ok,franchisor exec
+coswald@barlouie.com,Chase,Oswald,Vice President,Bar Louie,barlouie.com,Evansville,Indiana,valid,ok,franchisor exec
+bwright@barlouie.com,Brian,Wright,CEO,Bar Louie,barlouie.com,Norwell,Massachusetts,valid,ok,franchisor exec
+markg@barrybagels.com,Mark,G,President & CEO,Barry Bagels,barrybagels.com,Sylvania,Ohio,valid,ok,franchisor exec
+mnurchowdhury@bentosushi.com,Michelle,Nur-Chowdhury,Vice President Operations,Bento Sushi,bentosushi.com,Philadelphia,Pennsylvania,valid,ok,franchisor exec
+kvalvur@bentosushi.com,Ken,Valvur,President,Ontario Spring Water Sake Company,bentosushi.com,Toronto,Ontario,valid,ok,franchisor exec
+jlorence@bobbysburgers.com,Josh,L,Chief Operating Officer,Bobby's Burgers by Bobby Flay,bobbysburgers.com,,,valid,ok,franchisor exec
+patric@bobbysburgers.com,Patric,Knapp,Vice President Of Operations,Bobby's Burgers by Bobby Flay,bobbysburgers.com,Charlotte,North Carolina,valid,ok,franchisor exec
+michael@bobbysburgers.com,Michael,Mcgill,President,Bobby's Burgers by Bobby Flay,bobbysburgers.com,Charlotte,North Carolina,valid,ok,franchisor exec
+sfelson@buona.com,Steve,Felson,Senior Vice President Operations And Training,The Buona Companies,buona.com,Chicago,Illinois,valid,ok,franchisor exec
+jb3@buona.com,Joe,Buonavolanto,Executive Vice President,The Buona Companies,buona.com,Chicago,Illinois,valid,ok,franchisor exec
+phil_greifeld@captainds.com,Phil,Greifeld,Chief Executive Officer and President,Captain D's,captainds.com,Nashville,Tennessee,valid,ok,franchisor exec
+mark_earnest@captainds.com,Mark,Earnest,Vice President of Quality Assurance,Captain D's,captainds.com,Nashville,Tennessee,valid,ok,franchisor exec
+brian_studdard@captainds.com,Brian,Studdard,Founder and Chief Executive Officer,Heartland Management Group,captainds.com,Kansas City,Missouri,valid,ok,franchisor exec
+jedmiston@carvel.com,Jeff,Edmiston,Vice President Operations,Carvel,carvel.com,Atlanta,Georgia,valid,ok,franchisor exec
+erin.hasselgren@cornerbakerycafe.com,Erin,Hasselgren,President,Corner Bakery,cornerbakerycafe.com,Chicago,Illinois,valid,ok,franchisor exec
+msanchez@cousinsmainelobster.com,Matilde,S,Chief Operating Officer,COUSINS MAINE LOBSTER LLC,cousinsmainelobster.com,Hightstown,New Jersey,valid,ok,franchisor exec
+hilary.krekling@cousinssubs.com,Hilary,Krekling,Vice President Operations,"Cousins Submarines, Inc.",cousinssubs.com,Milwaukee,Wisconsin,valid,ok,franchisor exec
+cspecht@cousinssubs.com,christine,specht,President and Chief Executive Officer,cousins submarines inc,cousinssubs.com,Milwaukee,Wisconsin,valid,ok,franchisor exec
+christine.specht@cousinssubs.com,Christine,Specht,Chief Executive Officer,"Cousins Submarines, Inc.",cousinssubs.com,Milwaukee,Wisconsin,valid,ok,franchisor exec
+scott@dbcr.com,Scott,Gloya,President,Daybreak Coffee,daybreakcoffee.com,Lubbock,Texas,valid,ok,franchisor exec
+dbarwig@dippindots.com,Doug,Barwig,Vice President of Operations,"Dippin' Dots, LLC",dippindots.com,Los Angeles,California,valid,ok,franchisor exec
+amanda@donutnv.com,Amanda,Gingold,Co-founder,DonutNV,donutnv.com,Clermont,Florida,valid,ok,franchisor exec
+alex@donutnv.com,Alex,Gingold,Co-founder,DonutNV,donutnv.com,Clermont,Florida,valid,ok,franchisor exec
+dmailey@duckdonuts.com,Devon,Mailey,Interim CEO / CFO,Duck Donuts,duckdonuts.com,Camp Hill,Pennsylvania,valid,ok,franchisor exec
+bhamm@duckdonuts.com,betsy,hamm,CEO,duck donuts,duckdonuts.com,Harrisburg,Pennsylvania,valid,ok,franchisor exec
+ameade@dunnbrothers.com,Andrew,Meade,Vice President Of Operations,Dunn Brothers Coffee,dunnbrothers.com,Minneapolis,Minnesota,valid,ok,franchisor exec
+banderson@dunnbrothers.com,Ben,Anderson,President,Dunn Brothers Coffee,dunnbrothers.com,,,valid,ok,franchisor exec
+al.hank@famousdaves.com,Al,Hank,Chief Operating Officer / Co-Chief Operations Officer,BBQ Holdings,famousdaves.com,,,valid,ok,franchisor exec
+andy@fatburger.com,Andy,Wiederhorn,CEO,Fat Burger Corporation,fatburger.com,Mountain View,California,valid,ok,franchisor exec
+andy.wiederhorn@fatburger.com,Andy,Wiederhorn,Chief Executive Officer,Fatburger,fatburger.com,,,valid,ok,franchisor exec
+bsimon@fiveguys.com,Brian,Simon,Vice President of Business Systems and Optimization,Five Guys Enterprises,fiveguys.com,Pickens,South Carolina,valid,ok,franchisor exec
+steller@fiveguys.com,Steve,Teller,"Vice President, Digital Strategy",Five Guys Enterprises,fiveguys.com,,,valid,ok,franchisor exec
+mdemers@fiveguys.com,Matthew,Demers,Vice President Field Operations,Five Guys Enterprises,fiveguys.com,Cumming,Georgia,valid,ok,franchisor exec
+abatch@rksks.com,Angela,Batch,Vice President Operations,Freddy's Frozen Custard & Steakburgers,freddys.com,Bristol,Tennessee,valid,ok,franchisor exec
+adam@gogreekyogurt.com,Adam,Wilks,President,Go Greek Yogurt,gogreekyogurt.com,Las Vegas,Nevada,valid,ok,franchisor exec
+lmcgraw@hisshosushi.com,Lauren,Kraemer,Vice President Of Operational Innovation,Hissho Sushi Inc.,hisshosushi.com,Charlotte,North Carolina,valid,ok,franchisor exec
+soekyi@hisshosushi.com,Soe,Kyi,Vice President Field Operations,Hissho Sushi Inc.,hisshosushi.com,Charlotte,North Carolina,valid,ok,franchisor exec
+philipmaung@hisshosushi.com,Philip,Maung,Founder,Hissho Sushi Inc.,hisshosushi.com,Bellevue,Washington,valid,ok,franchisor exec
+jcaplan@hooters.com,Jeff,Caplan,Senior Vice President / Chief Information Officer,Hooters of America,hooters.com,Marietta,Georgia,valid,ok,franchisor exec
+smelilli@hooters.com,Sal,Melilli,Chief Executive Officer and President,Hooters of America,hooters.com,,,valid,ok,franchisor exec
+cary.hudson@hooters.com,Cary,Hudson,Vice President & Corporate Controller,Hooters of America,hooters.com,,,valid,ok,franchisor exec
+shannon.mckinney@jackinthebox.com,Shannon,McKinney,Chief Operating Officer,Jack in the Box,jackinthebox.com,,,valid,ok,franchisor exec
+darin.harris@jackinthebox.com,Darin,Harris,CEO,Jack in the Box,jackinthebox.com,San Diego,California,valid,ok,franchisor exec
+reza.khajavi@jackinthebox.com,Reza,Khajavi,CEO and President,Jack in the Box,jackinthebox.com,Bellevue,Washington,valid,ok,franchisor exec
+danielle@jeffsbagelrun.com,Danielle,Perera,Vice President/co-founder,Jeff's Bagel Run,jeffsbagelrun.com,Windermere,Florida,valid,ok,franchisor exec
+adam.caldwell@menchies.com,Adam,Caldwell,Co-Founder and Chief Operations Officer,Menchie's Frozen Yogurt,menchies.com,,,valid,ok,franchisor exec
+kristin.belg@menchies.com,Kristin,Belg,Vice President,Menchie's Frozen Yogurt,menchies.com,,California,valid,ok,franchisor exec
+scott@modpizza.com,Scott,Svenson,Co-founder And Ceo,MOD Pizza,modpizza.com,Medina,Washington,valid,ok,franchisor exec
+jdikos@modpizza.com,john,dikos,VP Strategic Partnerships,mod pizza,modpizza.com,Seattle,Washington,not_checked_yet,ok,franchisor exec
+kelly.zwolinski@nothingbundtcakes.com,Kelly,Zwolinski,Vice President Of Operations,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok,franchisor exec
+scott.vogel@nothingbundtcakes.com,Scott,Vogel,Vice President,Nothing Bundt Cakes,nothingbundtcakes.com,Grand Rapids,Michigan,valid,ok,franchisor exec
+curtis.hudson@nothingbundtcakes.com,Curtis,Hudson,Vice President Financial Planning & Analysis,Nothing Bundt Cakes,nothingbundtcakes.com,Dallas,Texas,valid,ok,franchisor exec
+loric@pancheros.com,Lori,Cominsky,Vice President - Company Operations And Training,Pancheros Mexican Grill,pancheros.com,Chicago,Illinois,valid,ok,franchisor exec
+rodneya@pancheros.com,Rodney,Anderson,President,Pancheros Mexican Grill,pancheros.com,Coralville,Iowa,valid,ok,franchisor exec
+jackmoran@parisbaguette.com,Jack,Moran,Global Chief Executive Officer North America and Europe,Paris Baguette,parisbaguette.com,New York,New York,valid,ok,franchisor exec
+dtipton@parisbaguette.com,Darren,Tipton,Chief Executive Officer,paris baguette america,parisbaguette.com,,,valid,ok,franchisor exec
+julieklinger@playabowls.com,Julie,Klinger,Chief Operating Officer,Playa Bowls,playabowls.com,Clermont,Florida,valid,ok,franchisor exec
+abby@playabowls.com,Abby,Taylor,Founder & Cbo,Playa Bowls,playabowls.com,New York,New York,valid,ok,franchisor exec
+ibrahim@qahwahhouse.com,Ibrahim,Alhasbani,Founder,Qahwah House,qahwahhouse.com,Dearborn Heights,Michigan,valid,ok,franchisor exec
+sam@qargocoffee.com,Sam,Shenouda,Chief Executive Officer,Qargo Coffee,qargocoffee.com,Miami,Florida,valid,ok,franchisor exec
+bernadette@qargocoffee.com,Bernadette,Bastorous,President,Qargo Coffee,qargocoffee.com,Miami,Florida,valid,ok,franchisor exec
+tcasey@quiznos.com,Tim,Casey,CEO,quiznos,quiznos.com,,,valid,ok,franchisor exec
+mpisani@robeks.com,Michael,Pisani,Vice President Of Operations,Robeks,robeks.com,San Dimas,California,valid,ok,franchisor exec
+drawnsley@robeks.com,David,Rawnsley,President & CFO,Robeks,robeks.com,Simi Valley,California,valid,ok,franchisor exec
+mbaker@robeks.com,Mitch,Baker,Vice President,Robeks,robeks.com,Los Angeles,California,valid,ok,franchisor exec
+andrew@rushbowls.com,Andrew,Pudalov,"Founder And CEO (franchising, Retail, Wholesale)",Rush Bowls,rushbowls.com,Denver,Colorado,valid,ok,franchisor exec
+kroddy@saladworks.com,Kelly,Roddy,Chief Executive Officer,Saladworks,saladworks.com,Naples,Florida,valid,ok,franchisor exec
+chigh@saladworks.com,Curt,High,President,Saladworks,saladworks.com,Lancaster,Pennsylvania,valid,ok,franchisor exec
+herardi@sbarro.com,Harry,Erardi,Vice President – Training and Operational Support,Sbarro,sbarro.com,Hampton,Pennsylvania,valid,ok,franchisor exec
+jkaram@sbarro.com,Jonathan,Karam,Vice President Operations,Sbarro,sbarro.com,Columbus,Ohio,valid,ok,franchisor exec
+jrodriguez@sbarro.com,Jose,Rodriguez,Vice President Operations - Central,Sbarro,sbarro.com,Temecula,California,valid,ok,franchisor exec
+gschaefer@schlotzskys.com,George,Schaefer,Chief Operating Officer,Patriot Services Network & Nubis Now,schlotzskys.com,Austin,Texas,valid,ok,franchisor exec
+sharris@schlotzskys.com,Shelley,Harris,President of the company's restaurants category,schlotzskys,schlotzskys.com,,,valid,ok,franchisor exec
+camden.kelly@scooterscoffee.com,Camden,Kelly,Executive Vice President - Ep Cafe Llc / Scooters Coffee,Scooter's Coffee,scooterscoffee.com,Port Saint Lucie,Florida,unknown,ok,franchisor exec
+michelle.wickham@scooterscoffee.com,Michelle,Wickham,Vice President Of National Operations,Scooter's Coffee,scooterscoffee.com,Johnston,Iowa,valid,ok,franchisor exec
+john.owen@scooterscoffee.com,John,Owen,Chief Operating Officer,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok,franchisor exec
+p.weyer@shipleydonuts.com,Philip,Weyer,"Vice President, Manufacturing Operations And Sourcing",Shipley Do-Nuts,shipleydonuts.com,Houston,Texas,valid,ok,franchisor exec
+m.kafka@shipleydonuts.com,Matt,Kafka,Chief Operating Officer,Shipley Donuts,shipleydonuts.com,,,valid,ok,franchisor exec
+rose@shipleydonuts.com,Rose,Drolett,Vice President Of Distribution,Shipley Do-Nuts,shipleydonuts.com,Houston,Texas,valid,ok,franchisor exec
+charles.watson@smallssliders.com,Charles,Watson,Chief Executive Officer,Smalls Sliders,smallssliders.com,Atlanta,Georgia,valid,ok,franchisor exec
+brandon.landry@smallssliders.com,Brandon,Landry,Founder & Chairman,Smalls Sliders,smallssliders.com,Baton Rouge,Louisiana,valid,ok,franchisor exec
+jsecor@tacojohns.com,Jackie,Secor,Chief Operating Officer,"Taco John's International, Inc.",tacojohns.com,Brick,New Jersey,valid,ok,franchisor exec
+hneary@tacojohns.com,Heather,Neary,President & CEO,"Taco John's International, Inc.",tacojohns.com,,,valid,ok,franchisor exec
+kevin@teriyakimadness.com,Kevin,Mccarthy,Executive Vice President Of Field Training & Operations,Teriyaki Madness,teriyakimadness.com,Aurora,Colorado,valid,ok,franchisor exec
+erin@teriyakimadness.com,Erin,Hicks,Chief Operating Officer,Teriyaki Madness,teriyakimadness.com,Denver,Colorado,valid,ok,franchisor exec
+eric@teriyakimadness.com,Eric,Garma,Co-founder,Teriyaki Madness,teriyakimadness.com,Las Vegas,Nevada,valid,ok,franchisor exec
+margaret@thehalalguysny.com,Margaret,Carrera,Chief Operating Officer,The Halal Guys Inc.,thehalalguys.com,New York,New York,valid,ok,franchisor exec
+mabouelenein@thehalalguysny.com,Mohamed,Abouelenein,President,The Halal Guys Inc.,thehalalguys.com,,New York,valid,ok,franchisor exec
+aabouelenein@thehalalguysny.com,Ahmed,Abouelenein,CEO,The Halal Guys Inc.,thehalalguys.com,New York,New York,valid,ok,franchisor exec
+andy@wildeggs.com,Andy,Abbajay,CEO,Wild Eggs,wildeggs.com,Louisville,Kentucky,valid,ok,franchisor exec
+dan@wingsover.com,Dan,Leyva,CEO,Wings Over,wingsover.com,,,valid,ok,franchisor exec
+dani.wanner@ziggiscoffee.com,Dani,Wanner,Vice President Operations,Ziggi's Coffee,ziggiscoffee.com,Mead,Colorado,valid,ok,franchisor exec
+camrin.knudsen@ziggiscoffee.com,Camrin,Knudsen,Co-founder,Ziggi's Coffee,ziggiscoffee.com,Mead,Colorado,valid,ok,franchisor exec

@@ -1,0 +1,21 @@
+operator,owner_name,title,company_domain,business_email,source_url,confidence,host_sites
+"Syracuse Foodservice Group, Inc",Edward Wolak,"CEO, The Wolak Group (named permitted operator for this corp)",,,https://opengovny.com/food-service-inspection/294232 ; https://cnybj.com/the-wolak-group-dunkin-donuts-franchisee-formally-opens-new-career-development-center/amp,high,"unknown: Wolak Group runs 90+ Dunkin in CNY, ME, NH; no host-site evidence found"
+"Tasty Delites Northeast, LLC",Jack Griffin,"Brand Officer, Tasty D'Lites (Tasty Restaurant Group; parent Triton Pacific, CEO Craig Faggen)",tastyrg.com,,https://perishablenews.com/retailfoodservice/tasty-restaurant-group-trg-names-jack-griffin-as-brand-officer-for-tasty-dlites/ ; https://www.nrn.com/quick-service/triton-pacific-affiliate-tasty-d-lites-buys-17-dunkin-units-vermont,medium,"unknown: PE-owned, bought 17 VT Dunkin + manufacturing plant Dec 2023"
+"Eastern Iowa Food Service, L.L.C",Dave Reif,"Owner, Reif Oil Co. (parent); Andrea Farley led Dunkin ops in 2011",,,https://www.franchising.com/news/20110718_dunkin_donuts_announces_12_new_restaurants_in_ceda.html ; https://www.fueliowa.com/fueliowa-news.cfm/Article/FUELIOWA-NEWS/FUELIowa-Congratulates-Reif-Oil-Company-on-Ethanol-Marketing-Award/2021-3-8/7,medium,likely yes: subsidiary of fuel retailer Reif Oil (Fast Break c-stores); Dunkin inside stores not confirmed
+"Cape Cod Enterprises, LLC",,,,,https://naicslist.com/company-profile/cape-cod-enterprises-llc-stoneham-ma-02180,,"unknown: Stoneham MA based, no owner found"
+Quality Brand Group Colorado LLC,,,,,https://oysterlink.com/company-profile/quality-brand-group,,"unknown: parent Quality Brand Group, HQ Plano TX, multi-state Dunkin franchisee, PE-backed (aggregator claim); no named exec found"
+"Route 40, LLC",Steve Catalano,"Owner, Catalano Companies (runs Route 65 Management, Dunkin in Middle TN)",,,https://whatnow.com/nashville/restaurants/local-dunkin-franchisee-opening-more-locations-in-middle-tennessee,low,unknown: link inferred from Route-numbered entity names and same cities; not confirmed
+"Donuts Of Rutland, Inc",Laura Merone-Walsh,President (as of 2018),,,https://www.glensfalls.com/glensfallsbusinessjournal/2018/02/dunkin-donuts-shop-fort-ann-15th-owned-rutland-vt-based-franchisee,medium,"unknown: family-owned, VT and NY; source dated 2018"
+"Citi Brands, LLC",Scott Shealy,"VP, Citizens Fuel Co. (Citi Stop c-stores, added Dunkin in 2007)",,,https://cstoredecisions.com/2007/12/31/slam-dunk/,low,likely yes if link holds: Dunkin inside Citi Stop convenience stores in western NC; Citi Brands link not confirmed
+"Mar-Stew, Inc",,,,,https://naicslist.com/company-profile/mar-stew-inc-salem-oh-44460,,unknown: based 885 W State St Salem OH; no officer found
+"D CT HOLDINGS 1, LLC",,,,,,,unknown
+"Hillcrest Marshall, Inc",,,,,,,unknown
+"Winchester Donuts, L.L.C",,,,,,,unknown
+Mission Hill Donuts LLC,,,,,,,unknown
+LIABILITY COMPANY,,,,,,,"unknown: parser bug, operator name truncated"
+"Copley Coffee 2, LLC",,,,,,,unknown
+"United Food Systems, Inc",,,,,,,unknown: Philadelphia stores include airport per listings but operator not tied
+"Dover Donut Shops, Inc",,,,,https://revenue.delaware.gov/business-license-search/page/2883/,,"unknown: DE licence confirms entity, no officer listed"
+Waldwin Concessions LLC,Clayton H.W. Turnbull,"CEO, The Waldwin Group",,,https://baystatebanner.com/2023/12/13/in-the-news-clayton-h-w-turnbull ; https://www.career.com/job/waldwin-concessions/dunkin-s-sales-associate-backbay/j202509021309064121914,medium,"yes: 10+ Dunkin in Logan Airport Terminals A, B, E"
+"Safari Foods, Inc",Gray Daughtridge,President (owner Bill Daughtridge),,,https://www.franchising.com/news/20161114_dunkinrsquo_donuts_announces_plans_for_nine_new_re.html,high,likely yes: division of Daughtridge Gas and Oil; job posts list Daughtridge Gas & Oil as Dunkin employer
+Cope Enterprises LLC,,,,,https://tallo.com/talent/job/human-resources/compensation-or-benefits-manager/pa/wilkes-barre/dunkin-general-manager-tota-6dcca5c7,,unknown: says 44 Dunkin locations; no owner found

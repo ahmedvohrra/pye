@@ -15,6 +15,20 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Copy angle test: parked until v2 has data (Ahmed, 2026-11-25)
+
+Copy v2 went live on SO 2026-11-19 and on E/G/D/H 2026-11-21. Let it run
+2-3 weeks before any new test. Around 2026-12-10, compare v1 vs v2 human
+reply rate per campaign; then, if wanted, add angle B (cashier cost) as a
+touch-1 variant on SO and H. Draft:
+- SO B subject "a cashier for {{Restaurant}}", opener "What does a cashier
+  shift cost {{Restaurant}} on a busy day?", plus "so your staff can stay on
+  the food". Rest as v2.
+- H B subject "the lunch rush at {{Restaurant}}", opener "You run
+  {{Restaurant}} {{Where}}. How many cashier hours does that take each
+  week?", plus "so your team can stay on the food". Rest as v2.
+One test at a time, ~500 leads per variant, judge on human replies.
+
 ## Deliverability (Ahmed, 2026-11-22)
 
 **Done**
@@ -31,6 +45,14 @@ To rebuild everything after changing any pipeline step:
 - Postmark free DMARC weekly digest signed up for both domains, to ahmedarkham. Tokens in `.env`.
 - Scripts: `pipeline/instantly_placement.py`, `pipeline/mailtester_send.py`.
   Research: `docs/analysis/deliverability-research-2026-11-22.md`.
+
+- 2026-11-28: first Postmark DMARC week: trypye 466/473 pass (98.5%), getpye 298/302 (98.7%).
+  Every failure is a lead's own security filter or mail forward re-sending our email (INKY,
+  Proofpoint ppe-hosted, cloud-sec-av, M365 forwards). No spoofing. Placement test finished over
+  5 days (319 seeds): Google 99%, Outlook 79% (23/29). jegil@getpye never sent its leg.
+- Weekly email now has a Deliverability block (`pipeline/deliverability.py`: blacklists, mailboxes,
+  7-day bounces, DMARC pass rate, last placement test). Daily digest shortened, with red alerts
+  for paused campaigns, mailbox down, bounces of 2% or more.
 
 **Pending**
 - DNS done 2026-11-23 and checked live: both `_dmarc` records carry the Postmark rua
@@ -849,3 +871,32 @@ Without the first, any list work risks being aimed at the wrong segment.
 Without the second, nothing can be verified, so nothing can be sent at all.
 
 Everything else on this list is improvement, not launch.
+
+**H copy: Step 2 now leads with cash (Ahmed approved 2026-11-30)**, both H
+campaigns, read back OK. "Most kiosks are card only, so anyone paying cash
+still lines up at the counter. Pye takes the notes, gives the change, and the
+sale lands in your POS like any other. Across all your stores, with no upfront
+cost." Steps 1 and 3 unchanged. Backup: `build/sequences-backup-h-v2-2026-11-30.json`.
+Local `build/instantly/*_template.txt` files are stale; Instantly is the truth.
+Same day, also approved: Step 1 cash line in H, D, G ("takes cash as well as
+card. It gives change too, which most kiosks can't") and cash-first Step 2 in
+D and G. All six campaigns read back OK. Backup: `build/sequences-backup-hdg-2026-11-30.json`.
+Same day: SO/E subject now "{{POS}} at {{Restaurant}}" (was "{{Restaurant}}'s
+{{POS}} setup", which gave "Fellini's's"). UK and CA-A/B/C moved to "gives
+change" + "No upfront cost", cash-first Step 2. CS is completed, left as is.
+Backup: `build/sequences-backup-uk-ca-so-e-2026-11-30.json`.
+2026-11-30 removed information@bigshoulderscoffee.com from H no-name (never emailed; tim@ in H named covers the business). Backup: build/bigshoulders_info_lead_backup.json
+2026-11-30: Step 1 CTA now 'Want me to send a mockup of your menu on the kiosk?' in H (both), UK, CA-A/B/C (SO, E, D, G already had it). Backup: build/sequences-backup-cta-2026-11-30.json. A mockup yes needs a kiosk page within 24h.
+2026-11-30: SO/E Step 1 paragraph now option B: "Pye's kiosk takes cash or card, gives change, and sends every order into {{POS}}. No upfront cost." Backup: build/sequences-backup-so-e-b-2026-11-30.json
+2026-11-30: Option B short Step 1 paragraph rolled to H (both), D no-name, G no-name, UK, CA-A/B/C. Backup: build/sequences-backup-b-all-2026-11-30.json
+
+**Franchisee campaign built, NOT active (2026-11-30/12-01).** "Pye F-franchisee named"
+(7d78bc5f-0893-4b5a-b781-76d2b3b62e7a), 220 leads read back, all vars set. From 311 franchisees:
+dropped Scooter's 67 (drive-thru), Jack in the Box 5 (corporate kiosks), 5 corporate VPs,
+9 in HubSpot, 2 already in Instantly, Hissho Sushi, Black Bear Diner, 1 bad first name.
+Nothing Bundt Cakes is 108 of 220. Copy = today's H style, Step 1 opener
+"You own the {{Brand}}{{Where}}." Activate only after Ahmed OKs the copy.
+Files: build/franchisee_upload_2026-11-30.csv, build/franchisee_dropped_2026-11-30.csv.
+Weekly report now checks lp.mypyepos.com: Safe Browsing, blacklists, casino posts (deliverability.link_site).
+2026-12-01: Pye cash is bills only (no coins, per website session/Ahmed). Removed 'and coins' from UK Step 2 + FU campaigns.
+2026-12-01: 18 'Pye FU-pyekiosks <src> <mailbox>' campaigns ACTIVE, 115 leads moved, each sends source live Step 2 (Re: original subject) then Step 3 from the same pyekiosks mailbox, 10/day each. State: build/pyekiosks_followups_state.json. 2 leads that already had Step 2 were left out.

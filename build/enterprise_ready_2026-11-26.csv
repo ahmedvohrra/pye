@@ -1,0 +1,257 @@
+email,first_name,last_name,title,company_name,company_domain,city,state,lf_status,pick,mv_result
+pkim@americandeli.com,Peter,Kim,President,American Deli,americandeli.com,Los Angeles,California,catch_all,top,catch_all
+ykim@americandeli.com,Yeon,Kim,President,American Deli,americandeli.com,Hattiesburg,Mississippi,valid,top,catch_all
+aa@andpizza.com,Aaron,Archuleta,Vice President Operations,&pizza,andpizza.com,Ashburn,Virginia,valid,ops,ok
+mb@andpizza.com,Mike,Burns,Chief Executive Officer,&pizza,andpizza.com,,,valid,top,ok
+alexa.basinillo@angrychickz.com,Alexa,Basinillo,Director of Digital and Social Marketing,Angry Chickz,angrychickz.com,Fullerton,California,valid,tech,catch_all
+william.lopez@angrychickz.com,William,Lopez,Vice President of Operations,Angry Chickz,angrychickz.com,Los Angeles,California,catch_all,ops,catch_all
+david@angrychickz.com,David,Mkhitaryan,Chief Executive Officer,Angry Chickz,angrychickz.com,Los Angeles,California,catch_all,top,catch_all
+ccheever@aromajoes.com,Courtney,Cheever,Chief Operating Officer,Aroma Joe's Coffee,aromajoes.com,Portland,Maine,valid,ops,ok
+dtucci@aromajoes.com,Dave,Tucci,President,Aroma Joe's Coffee,aromajoes.com,Portland,Maine,valid,top,ok
+apotts@awrestaurants.com,Amanda,Potts,"Vice President, Marketing and Innovation","A&W Restaurants, Inc.",awrestaurants.com,Lexington,Kentucky,valid,tech,ok
+gruth@awrestaurants.com,Genevieve,Ruth,Director of Digital Engagement,"A&W Restaurants, Inc.",awrestaurants.com,Lexington,Kentucky,valid,tech,ok
+rcordray@awrestaurants.com,Randy,Cordray,Vice President of Operations,"A&W Restaurants, Inc.",awrestaurants.com,Berea,Kentucky,valid,ops,ok
+deanne.allegro@betterbuzzcoffee.com,Deanne,Allegro,"Vice President, Product And Innovation",Better Buzz Coffee,betterbuzzcoffee.com,Seattle,Washington,catch_all,tech,catch_all
+joey.espinosa@betterbuzzcoffee.com,Joey,Espinosa,Vice President Of Operations,Better Buzz Coffee,betterbuzzcoffee.com,Los Angeles,California,catch_all,ops,catch_all
+jenn@betterbuzzcoffee.com,Jennifer,Maglio,VP Operations Support,Better Buzz Coffee,betterbuzzcoffee.com,San Diego,California,catch_all,ops,catch_all
+jpechtel@biggby.com,Jake,Pechtel,Director Of Product Management And Digital Customer Experience,BIGGBY COFFEE,biggby.com,Lansing,Michigan,catch_all,tech,catch_all
+leich@biggby.com,Laura,Eich,Vice President Operations,BIGGBY COFFEE,biggby.com,Detroit,Michigan,catch_all,ops,catch_all
+ekaylor@biggby.com,Erin,Kaylor,President And Chief Financial Officer,BIGGBY COFFEE,biggby.com,Hilton Head Island,South Carolina,catch_all,top,catch_all
+jarcher@biscuitville.com,Jeff,Archer,Chief Information Officer,Biscuitville Fresh Southern,biscuitville.com,,,valid,tech,ok
+jbrittain@biscuitville.com,John,Brittain,Vice President Information Technology,Biscuitville Fresh Southern,biscuitville.com,Greensboro,North Carolina,valid,tech,ok
+wdouglas@biscuitville.com,Wilson,Douglas,Director of Digital Omnichannel Marketing,Biscuitville Fresh Southern,biscuitville.com,Winston-Salem,North Carolina,valid,tech,ok
+beto.guajardo@blazepizza.com,Beto,Guajardo,"President and CEO, Blaze Pizza","Blaze Pizza, LLC",blazepizza.com,Atlanta,Georgia,valid,top,ok
+virginia@bluebottlecoffee.com,J,Bauman,Director of Digital Product,Blue Bottle Coffee,bluebottlecoffee.com,Los Angeles,California,catch_all,tech,catch_all
+francisca.hawkins@bluebottlecoffee.com,Francisca,Hawkins,"VP, Digital & Enterprise Technology",Blue Bottle Coffee,bluebottlecoffee.com,Burlingame,California,catch_all,tech,catch_all
+ryan.mundon@bluebottlecoffee.com,Ryan,Mundon,Chief Operating Officer,Blue Bottle Coffee,bluebottlecoffee.com,Seattle,Washington,catch_all,ops,catch_all
+edie.ames@bluestonelane.com,Edie,Ames,Chief Executive Officer,Bluestone Lane,bluestonelane.com,,California,catch_all,top,catch_all
+gwilliams@bojangles.com,Grant,Williams,"VP, Digital & Omnichannel","Bojangles'​ Restaurants, Inc.",bojangles.com,Charlotte,North Carolina,valid,tech,ok
+apadgett@bojangles.com,Adam,Padgett,Vice President of Information Technology,bojangles restaurants inc,bojangles.com,Charlotte,North Carolina,valid,tech,ok
+hsimpson@bojangles.com,Heidi,Simpson,Vice President Operations,"Bojangles'​ Restaurants, Inc.",bojangles.com,Farragut,Tennessee,valid,ops,ok
+steve@bonchon.com,Steven,Chambers,Vice President Operations,Bonchon,bonchon.com,Dallas,Texas,valid,ops,ok
+chris@bubbakoos.com,Chris,Ives,"CEO, President And Burrito Roller",Bubbakoos Burritos,bubbakoos.com,New York,New York,valid,top,ok
+timothys@burgerfi.com,timothy,smith,Chief Operating Officer - Northeast Florida,burgerfi,burgerfi.com,Jacksonville,Florida,not_checked_yet,ops,catch_all
+loup@burgerfi.com,Lou,Palermo,Executive Vice President Financial Operations,Burgerfi,burgerfi.com,Boca Raton,Florida,catch_all,ops,catch_all
+joshua@burgerfi.com,Joshua,Lisenby,Chief Executive Officer,Snyder & Lance,burgerfi.com,Huntsville,Alabama,catch_all,top,catch_all
+heidiho@burgerville.com,Heidi,Horn,Director Performance Marketing & Digital Experience,"Burgerville, LLC",burgerville.com,Portland,Oregon,valid,tech,ok
+janicew@burgerville.com,Janice,Williams,SVP of Operations,"Burgerville, LLC",burgerville.com,Vancouver,Washington,valid,ops,ok
+tpaladini@caferio.com,Todd,Paladini,Chief Technology Officer,Cafe Rio Fresh Modern Mexican,caferio.com,Salt Lake City,Utah,valid,tech,ok
+ahollands@caferio.com,Abe,Hollands,Chief Operating Officer,Cafe Rio Fresh Modern Mexican,caferio.com,Draper,Utah,valid,ops,ok
+wbeaman@cafezupas.com,Westley,Beaman,Chief Information Officer,Cafe Zupas,cafezupas.com,Salt Lake City,Utah,catch_all,tech,catch_all
+cludlow@cafezupas.com,Chris,Ludlow,Chief Operating Officer,Cafe Zupas,cafezupas.com,West Jordan,Utah,catch_all,ops,catch_all
+patrick@cafishgrill.com,Patrick,Waiyawaytar,Vice President Information Technology,California Fish Grill,cafishgrill.com,Newport Beach,California,valid,tech,ok
+bob@cafishgrill.com,Bob,Holden,Chief Executive Officer & President,California Fish Grill,cafishgrill.com,Irvine,California,valid,top,ok
+sara.brandonisio@capriottis.com,Sara,B,Director of Digital Loyalty,Capriotti's Sandwich Shop,capriottis.com,,Washington,catch_all,tech,ok
+jason@capriottis.com,Jason,Smylie,President and principal owner,Capriotti's Sandwich Shop,capriottis.com,Las Vegas,Nevada,valid,top,catch_all
+john.walbrun@cariboucoffee.com,John,Walbrun,Chief Operating Officer,Caribou Coffee,cariboucoffee.com,Minneapolis,Minnesota,valid,ops,ok
+scott.kennedy@cariboucoffee.com,Scott,Kennedy,Chief Executive Officer,Caribou Coffee,cariboucoffee.com,Minneapolis,Minnesota,valid,top,ok
+calisiswanto@charleys.com,Candra,Alisiswanto,President/CFO,Charleys Philly Steaks,charleys.com,Columbus,Ohio,valid,top,ok
+jvulcain@charleys.com,Jessica,Vulcain,President,Charleys Philly Steaks,charleys.com,Fort Lauderdale,Florida,valid,top,ok
+ryles.dodd@chickensaladchick.com,Ryles,Dodd,Chief Information Officer,Chicken Salad Chick,chickensaladchick.com,Woodstock,Georgia,valid,tech,ok
+p.grilli@chickensaladchick.com,Paul,Grilli,Vice President Operations,Chicken Salad Chick,chickensaladchick.com,Dallas,Texas,valid,ops,ok
+steve.cale@chickensaladchick.com,Steve,Cale,Vice President of Operations,Chicken Salad Chick,chickensaladchick.com,Spring Hill,Tennessee,valid,ops,ok
+jose@choptsalad.com,Jose,Hernandez,Regional Vice President Of Operations,Chopt Creative Salad Company,choptsalad.com,New York City,New York,valid,ops,ok
+colin@choptsalad.com,Colin,Mccabe,Co-founder/co-president,Chopt Creative Salad Company,choptsalad.com,New York,New York,valid,top,ok
+aali@churchs.com,Ahnaf,Ali,Sr. Vice President And CIO,Church's Texas Chicken,churchs.com,Miami,Florida,valid,tech,ok
+esmith@churchs.com,Eric,Smith,"Vice President, Calendar Innovation and Field Marketing",Church's Texas Chicken,churchs.com,Atlanta,Georgia,valid,tech,ok
+jjhun@churchs.com,Jay,Jhun,"Vice President, Digital & Loyalty",Church's Texas Chicken,churchs.com,Atlanta,Georgia,catch_all,tech,catch_all
+kbennett@citybbq.com,Kevin,Bennett,Vice President Operations,City Barbeque,citybbq.com,Warren,Indiana,valid,ops,ok
+quinn@cleaneatz.com,Quinn,Newhall,Chief Operating Officer,Clean Eatz,cleaneatz.com,Wilmington,North Carolina,valid,ops,ok
+nmorris@coffeebean.com,Novell,Morris,Vice President Information Technology,The Coffee Bean & Tea Leaf®,coffeebean.com,San Diego,California,valid,tech,ok
+mliterus@cookout.com,Mike,Literus,Chief Executive Officer,Cook Out,cookout.com,Greensboro,North Carolina,catch_all,top,catch_all
+jbrinkerhoff@costavida.com,Josh,Brinkerhoff,Vice President Operations,"Costa Vida, Fresh Mexican Grill",costavida.com,American Fork,Utah,valid,ops,ok
+kenny.prestwich@costavida.com,Kenny,Prestwich,President,Costa Vida,costavida.com,American Fork,Utah,valid,top,ok
+scollins@costavida.com,Sean,Collins,Chief Executive Officer,"Costa Vida, Fresh Mexican Grill",costavida.com,Lehi,Utah,valid,top,ok
+kim@crustpizzaco.com,Kim,Juda,Vice President Operations,Crust Pizza Co.,crustpizzaco.com,Houston,Texas,valid,ops,ok
+leon.davoyan@daveshotchicken.com,Leon,Davoyan,Chief Technology Officer,Dave's Hot Chicken,daveshotchicken.com,Glendale,California,valid,tech,ok
+bill@daveshotchicken.com,William,Phelps,Chief Executive Officer,Dave's Hot Chicken,daveshotchicken.com,Kawaihae,Hawaii,valid,top,ok
+jackley@dickeys.com,J,Ackley,Vice President Spark Technology Development,"Dickey's Barbecue Restaurants, Inc.",dickeys.com,Southlake,Texas,valid,tech,ok
+jshepherd@dickeys.com,Jason,Shepherd,Chief Operating Officer,"Dickey's Barbecue Restaurants, Inc.",dickeys.com,Dallas,Texas,valid,ops,ok
+jcorey@dickeys.com,Jeff,Corey,Vice President Operations,"Dickey's Barbecue Restaurants, Inc.",dickeys.com,Phoenix,Arizona,valid,ops,ok
+jeremy.fletcher@doghaus.com,Jeremy,Fletcher,Vice President of Creative and Innovation,Dog Haus,doghaus.com,Miami,Florida,valid,tech,ok
+quinn.delacroix@doghaus.com,Quinn,La Croix,Vice President Operations,Dog Haus,doghaus.com,Los Angeles,California,valid,ops,ok
+garen@doghaus.com,Garen,Khodaverdian,Chief Operating Officer,Dog Haus,doghaus.com,Redondo Beach,California,valid,ops,ok
+cbergsman@donatos.com,Cheryl,Bergsman,Vice President Operations,Donatos Pizza,donatos.com,Columbus,Ohio,valid,ops,ok
+levi.ayriss@dutchbros.com,Levi,Ayriss,Senior Vice President Of Field Operations,Dutch Bros Coffee,dutchbros.com,Medford,Oregon,valid,ops,ok
+steven.williams@eatandys.com,Steven,Williams,Regional Vice President Of Operations,Andy's Frozen Custard,eatandys.com,Kansas City,Missouri,valid,ops,ok
+andy@eatandys.com,Andy,Kuntz,President And Owner,Andy's Frozen Custard,eatandys.com,Springfield,Missouri,valid,top,ok
+tom@eatandys.com,Tom,Kish,"President, General Manager",Andy's Frozen Custard,eatandys.com,Springfield,Missouri,valid,top,ok
+apadgett@eatatjacks.com,Adam,Padgett,Chief Technology Officer,"Jack's Family Restaurants, LP",eatatjacks.com,Birmingham,Alabama,valid,tech,ok
+vdecampos@eatatjacks.com,Veronica,Campos,Director Of Digital Marketing,"Jack's Family Restaurants, LP",eatatjacks.com,Dallas,Texas,catch_all,tech,catch_all
+slisner@eatatjacks.com,Steve,Lisner,Vice President Operations,"Jack's Family Restaurants, LP",eatatjacks.com,Birmingham,Alabama,valid,ops,ok
+eknott@eatpdq.com,Eric,Knott,Chief Operating Officer,PDQ Restaurants,eatpdq.com,Hollywood,Florida,valid,ops,ok
+lawton@ellianos.com,Lawton,Unrau,President,Ellianos Coffee,ellianos.com,Lake City,Florida,valid,top,ok
+cmatthews@elpolloloco.com,Clark,Matthews,Vice President Information Technology,El Pollo Loco,elpolloloco.com,Orange County,California,not_checked_yet,tech,ok
+rpepper@elpolloloco.com,Rick,Pepper,"Vice President, Operations Services & Training","El Pollo Loco, Inc.",elpolloloco.com,Costa Mesa,California,valid,ops,ok
+mberumen@farmerboys.com,Michael,Berumen,Vice President of Operations,Farmer Boys,farmerboys.com,Riverside,California,valid,ops,ok
+grutter@farmerboys.com,Glen,Rutter,Vice President Operations Support,Farmer Boys,farmerboys.com,Riverside,California,valid,ops,ok
+kclark@farmerboys.com,Ken,Clark,President,Farmer Boys,farmerboys.com,Los Angeles,California,valid,top,ok
+lanette.howard@firehousesubs.com,lanette,howard,Franchise Owner and Chief Operating Officer,firehouse subs,firehousesubs.com,Los Angeles,California,catch_all,ops,catch_all
+paul.belle@firehousesubs.com,Paul,Belle,President,Belle Restaurant Group,firehousesubs.com,Powell,Ohio,not_checked_yet,top,catch_all
+michael.pruitt@firehousesubs.com,Michael,Pruitt,President,Pruitt Foods,firehousesubs.com,Athens,Georgia,not_checked_yet,top,catch_all
+grotcher@flamebroilerusa.com,Gregg,Rotcher,Vice President of Restaurant Operations,Flame Broiler,flamebroilerusa.com,Irvine,California,valid,ops,ok
+john.hufferd@foxtailcoffee.com,John,Hufferd,Chief Operating Officer,Foxtail Coffee Co,foxtailcoffee.com,Winter Park,Florida,valid,ops,ok
+thomas.lane@freebirds.com,Thomas,Lane,Vice President Operations,Freebirds World Burrito,freebirds.com,Austin,Texas,valid,ops,ok
+bblaufuss@godfathers.com,Becky,Blaufuss,"Vice President of Franchise Services, Non-Traditional",Godfather's Pizza,godfathers.com,Omaha,Nebraska,valid,ops,catch_all
+cynthial@goldenchick.com,Cynthia,Loescher,Vice President Information Technology,Golden Chick,goldenchick.com,Plano,Texas,valid,tech,ok
+tonye@goldenchick.com,Tony,Eisermann,Vice President Of Franchise Operations,Golden Chick,goldenchick.com,Houston,Texas,valid,ops,ok
+bobbyb@goldenchick.com,Bobby,Brannon,Vice President Franchise Operations,Golden Chick,goldenchick.com,Dallas,Texas,valid,ops,ok
+jackie@goldenkrust.com,Jackie,Robinson,President & CEO,Golden Krust,goldenkrust.com,Covington,Georgia,catch_all,top,catch_all
+haywood.hawthorne@goldenkrust.com,Haywood,Hawthorne,President,Golden Krust,goldenkrust.com,New York City,New York,catch_all,top,catch_all
+penny@graeters.com,Penny,Richmond,VP Of Retail Operations,Graeter's Ice Cream,graeters.com,Cincinnati,Ohio,valid,ops,ok
+paul.porcino@graeters.com,Paul,Porcino,President,Graeter's Ice Cream,graeters.com,Dayton,Ohio,catch_all,top,ok
+rich@graeters.com,Richard,Graeter,President & CEO,Graeter's Ice Cream,graeters.com,Cincinnati,Ohio,valid,top,ok
+moni@grandmasnoodles.com,Moni,Piz-Wilson,President,Grandma's Frozen Noodles,grandmasnoodles.com,Arvada,Colorado,catch_all,top,catch_all
+jrasmussen@greatharvest.com,Jon,Rasmussen,President/owner,Great Harvest Bread Co.,greatharvest.com,Delafield,Wisconsin,valid,top,ok
+mikef@greatharvest.com,Mike,Ferretti,Chief Executive Officer,Great Harvest Bread Co.,greatharvest.com,Pittsburgh,Pennsylvania,valid,top,ok
+wendym@gusfriedchicken.com,Wendy,McCrory,President,Gus's World Famous Fried Chicken,gusfriedchicken.com,Memphis,Tennessee,valid,top,ok
+mrepetti@habitburger.com,Mike,Repetti,Chief Digital And Technology Officer,Habit Burger & Grill,habitburger.com,Irvine,California,valid,tech,ok
+mross@habitburger.com,Mark,Ross,Director Of IT - Restaurant Technology,Habit Burger & Grill,habitburger.com,Irvine,California,valid,tech,ok
+twarren@habitburger.com,Tony,Warren,Vice President of Operations,Habit Burger & Grill,habitburger.com,West Palm Beach,Florida,valid,ops,ok
+jody@handelsicecream.com,Jody,Nerone,"Vice President, Store Development and Product Innovation",Handel's Homemade Ice Cream,handelsicecream.com,Youngstown,Ohio,valid,tech,ok
+sarah@handelsicecream.com,Sarah,Bradley,VP Of Operations Services,Handel's Homemade Ice Cream,handelsicecream.com,Canfield,Ohio,valid,ops,ok
+drew@hatcreekburgers.com,Drew,Gressett,President,Hat Creek Burger Company,hatcreekburgers.com,Austin,Texas,valid,top,ok
+todd@hattieb.com,Todd,Williams,Co-president & Cfo,Hattie B's Hot Chicken,hattieb.com,Franklin,Tennessee,valid,top,catch_all
+elisia@hawaiianbarbecue.com,Elisia,Flores,Chief Executive Officer,L&L Hawaiian Barbecue,hawaiianbarbecue.com,,Hawaii,valid,top,ok
+chabiger@hawaiianbros.com,Chris,Habiger,Senior Vice President Operations,Hawaiian Bros Island Grill,hawaiianbros.com,Saint Joseph,Missouri,valid,ops,ok
+carrie.miller@highs.com,Carrie,Miller,Vice President Operations,High's,highs.com,Abingdon,Maryland,catch_all,ops,catch_all
+jthomas@honeygrow.com,John,Thomas,VP of Operations Services,honeygrow,honeygrow.com,Philadelphia,Pennsylvania,valid,ops,ok
+kenny.jett@hopdoddy.com,Kenny,Jett,Vice President Of Operations,Hopdoddy Burger Bar,hopdoddy.com,Austin,Texas,valid,ops,ok
+jeff.chandler@hopdoddy.com,Jeff,Chandler,Chief Executive Officer,Hopdoddy Burger Bar,hopdoddy.com,Austin,Texas,valid,top,ok
+brian.aga@hteao.com,Brian,Aga,Senior Vice President Operations,HTeaO,hteao.com,Dallas,Texas,valid,ops,ok
+samantha.kerick@hteao.com,Samantha,Kerick,Senior Vice President Operations,HTeaO,hteao.com,Dallas,Texas,valid,ops,ok
+heath@hteao.com,Heath,Nielsen,President,HTeaO,hteao.com,Dallas,Texas,valid,top,ok
+jhance@hueymagoos.com,Jon,Hance,Vice President of Technology,Huey Magoo’s Restaurants LLC,hueymagoos.com,Clermont,Florida,valid,tech,ok
+stevejackson@hungryhowies.com,Steve,Jackson,Vice President Marketing Technology,Hungry Howie's Pizza,hungryhowies.com,Birmingham,Michigan,valid,tech,ok
+bscavo@hungryhowies.com,Bob,Scavo,Chief Operating Officer,Big Boy Restaurant Group,hungryhowies.com,Detroit,Michigan,valid,ops,ok
+ppfeiffer@hungryhowies.com,Paul,Pfeiffer,"Vice President, Operations",Hungry Howie's Pizza,hungryhowies.com,Detroit,Michigan,valid,ops,ok
+hmfic@hwy55.com,Kenney,Moore,President/Founder,Hwy 55,hwy55.com,Mount Olive,North Carolina,valid,top,ok
+angelica@iamaflowerchild.com,Angelica,Quinones,Chief Executive Officer,Flower Child,iamaflowerchild.com,New York,New York,catch_all,top,catch_all
+info@iinterpret.com,Dyonne,Philpott,President at Iinterpret Inc,Iinterpret Inc.,iinterpret.com,Palo Alto,California,valid,top,ok
+rdennis@insomniacookies.com,Rachard,Dennis,Senior Vice President Operations,Insomnia Cookies,insomniacookies.com,Dallas,Texas,valid,ops,ok
+robert.becquet@jasonsdeli.com,Bob,Becquet,"President Coastal Deli, Inc",Jason's Deli,jasonsdeli.com,Corpus Christi,Texas,valid,top,ok
+jay.tortorice@jasonsdeli.com,Jay,Tortorice,President,Jason's Deli,jasonsdeli.com,Port Arthur,Texas,valid,top,ok
+poe@jenis.com,Poe,Timmons,"Executive Vice President, Chief Operating Officer & Chief Financial Officer",Jeni's Splendid Ice Creams,jenis.com,Columbus,Ohio,valid,ops,ok
+mkeller@jeremiahsice.com,Michael,Keller,CEO and President,Jeremiah's Italian Ice,jeremiahsice.com,Minneapolis,Minnesota,valid,top,ok
+jp@jetspizza.com,Jeff,Phelps,President/Owner,Jets Pizza,jetspizza.com,Jacksonville,Florida,valid,top,ok
+rsriram@justsalad.com,Rishi,Sriram,"Senior Director, Digital",Just Salad,justsalad.com,Chicago,Illinois,valid,tech,catch_all
+jrotter@justsalad.com,Jason,Rotter,"Vice President, Operational Services",Just Salad,justsalad.com,Chicago,Illinois,valid,ops,catch_all
+achavez@justsalad.com,Apolinar,Chavez,Chief Operating Officer,Just Salad,justsalad.com,New York,New York,catch_all,ops,catch_all
+cjenkins@kneaders.com,Chelsie,Jenkins,Vice President of Restaurant Operations,Kneaders Bakery and Cafe,kneaders.com,Herriman,Utah,valid,ops,ok
+mvoelker@krispykreme.com,Mike,Voelker,"Vice President, Global Consumer Experience Technology",Krispy Kreme,krispykreme.com,Charlotte,North Carolina,valid,tech,ok
+kobrien@krispykreme.com,Kelley,O'brien,"Director- Interactive, Digital, Social",Krispy Kreme,krispykreme.com,Winston-Salem,North Carolina,valid,tech,ok
+gabrown@krispykreme.com,Gary,Brown,"Division Vice President, Us Operations At Krispy Kreme",Krispy Kreme,krispykreme.com,Kennett Square,Pennsylvania,valid,ops,ok
+chawkes@lamadeleine.com,Chad,Hawkes,Vice President Operations,la Madeleine Bakery & Cafe,lamadeleine.com,Dallas,Texas,catch_all,ops,catch_all
+bvibe@lamadeleine.com,Bobo,Vibe,Vice President Operations,la Madeleine French Bakery & Cafe,lamadeleine.com,Dallas,Texas,catch_all,ops,catch_all
+jdillon@lamadeleine.com,John,Dillon,President,la Madeleine Bakery & Cafe,lamadeleine.com,Dallas,Texas,valid,top,catch_all
+rkaiser@larosas.com,Rob,Kaiser,Vice President of Operations,"LaRosa's Pizzeria, Inc.",larosas.com,Cincinnati,Ohio,valid,ops,ok
+mmcmahon@larosas.com,Michelle,McMahon,Executive Vice President of Operations,LaRosa's,larosas.com,Cincinnati,Ohio,valid,ops,ok
+mike@ledopizza.com,Michael,Collinson,President,Ledo Pizza,ledopizza.com,Stevensville,Maryland,catch_all,top,catch_all
+emory@ledopizza.com,Emory,Dean,President,Ledo Pizza,ledopizza.com,Leesburg,Virginia,catch_all,top,catch_all
+tim.newton@ljsilvers.com,Tim,Newton,Chief Technology Officer,"Long John Silver's, LLC",ljsilvers.com,Louisville,Kentucky,valid,tech,ok
+christopher.caudill@ljsilvers.com,Christopher,Caudill,"Senior Vice President, Marketing & Innovation","Long John Silver's, LLC",ljsilvers.com,Louisville,Kentucky,valid,tech,ok
+jason.antony@ljsilvers.com,Jason,Antony,Director Of Digital Marketing,"Long John Silver's, LLC",ljsilvers.com,Louisville,Kentucky,valid,tech,ok
+dwilton@lotaburger.com,David,Wilton,Vice President of Operations,Blake's Lotaburger,lotaburger.com,Albuquerque,New Mexico,valid,ops,ok
+bbeckstrom@loumalnatis.com,Ben,Beckstrom,Chief Information Officer,Lou Malnati's Pizzeria,loumalnatis.com,Buffalo Grove,Illinois,catch_all,tech,catch_all
+jdangelo@loumalnatis.com,Jim,D'Angelo,Chief Operating Officer,Lou Malnati's,loumalnatis.com,Chicago,Illinois,catch_all,ops,catch_all
+mstern@loumalnatis.com,Matt,Stern,Vice President Operations,Lou Malnati's Pizzeria,loumalnatis.com,Buffalo Grove,Illinois,catch_all,ops,catch_all
+nick@lulusnoodles.com,Nicholas,Jovanovic,Vice President Operations,Lulu's Thai Noodle Shop,lulusnoodles.com,Kansas City,Missouri,valid,ops,catch_all
+sholliday@lunagrill.com,Steve,Holliday,Chief Operating Officer,Luna Grill,lunagrill.com,,California,valid,ops,ok
+jack@mamannyc.com,Jack,Brennan,Chief Operating Officer,maman,mamannyc.com,New York,New York,valid,ops,ok
+davidbeauregard@mamannyc.com,David,Beauregard,Vice President Operations,maman,mamannyc.com,Sherman,Connecticut,valid,ops,ok
+jwortman@marcos.com,Jason,Wortman,Vice President Franchise Operations,"Marco's Pizza (Marco's Franchising, LLC)",marcos.com,Dallas,Texas,valid,ops,ok
+mbrown@marcos.com,Marie,Brown,Vice President Franchise Relations,"Marco's Pizza (Marco's Franchising, LLC)",marcos.com,Arrington,Tennessee,valid,ops,ok
+amiller@marcos.com,April,Miller,VP of Operations,"Marco's Pizza (Marco's Franchising, LLC)",marcos.com,Salt Lake City,Utah,valid,ops,ok
+nmoore@mazzios.com,Nicole,Moore,Vice President Operations,Mazzio's,mazzios.com,Broken Arrow,Oklahoma,catch_all,ops,ok
+lcarver@mazzios.com,Lori,Carver,President & CEO,Mazzio's LLC,mazzios.com,Tulsa,Oklahoma,catch_all,top,ok
+bpearson@mendocinofarms.com,Brian,Pearson,Chief Technology Officer,Mendocino Farms,mendocinofarms.com,,,valid,tech,ok
+jkisow@mendocinofarms.com,John,Kisow,Vice President Information Technology,Mendocino Farms,mendocinofarms.com,Orange County,California,valid,tech,ok
+smercer@mendocinofarms.com,Stephen,Mercer,Vice President of Operations,Mendocino Farms,mendocinofarms.com,Oakland,California,valid,ops,ok
+jmitchell@mission-bbq.com,Josh,Mitchell,Vice President Of Operations,MISSION BBQ,mission-bbq.com,Kingsville,Maryland,valid,ops,ok
+rriniker@mission-bbq.com,Randy,Riniker,Vice President Of Catering Operations,MISSION BBQ,mission-bbq.com,Pasadena,Maryland,valid,ops,ok
+markmonroe@moes.com,Mark,Monroe,Chief Executive Officer,"Sterling Restaurants LLC, Moe's Southwest Grill",moes.com,Atlanta,Georgia,valid,top,ok
+erashidi@mountainmikespizza.com,Erik,Rashidi,Vice President Information Technology,"Mountain Mike's Pizza, LLC",mountainmikespizza.com,Austin,Texas,valid,tech,ok
+helena.bitter@mrpickles.com,Helena,Bitter,Chief Technology Officer,Mr. Pickle's Franchise Systems,mrpickles.com,Scottsdale,Arizona,valid,tech,ok
+dean.johnson@mrpickles.com,Dean,Johnson,President,Mr. Pickle's Franchise Systems,mrpickles.com,Scottsdale,Arizona,valid,top,ok
+dean@mrpickles.com,Dean,Johnson,President,Mr. Pickle's Franchise Systems LLC,mrpickles.com,Scottsdale,Arizona,valid,top,ok
+nestorn@nandosperiperi.com,Nestor,Nova,"Chief Financial Officer - Vice President of Finance, Accounting and Information Technology",Nando's Peri-Peri USA,nandosperiperi.com,Winter Park,Florida,catch_all,tech,catch_all
+kathleenc@nandosperiperi.com,Kathleen,Chugh,Chief Information Technology Officer,Nando's PERi-PERi USA,nandosperiperi.com,Fort Lauderdale,Florida,valid,tech,catch_all
+gpower@nationsrestaurants.com,Grant,Power,Executive Vice-president,Nation's,nationsrestaurants.com,El Cerrito,California,valid,top,ok
+asmith@nationsrestaurants.com,Adam,Smith,CEO And President,Nation's,nationsrestaurants.com,Stevenson Ranch,California,valid,top,ok
+jon.asher@nekterjuicebar.com,Jon,Asher,Chief Technology Officer,Nekter Juice Bar,nekterjuicebar.com,Huntington Beach,California,catch_all,tech,catch_all
+yaghighy@nekterjuicebar.com,Yasser,Aghighy,Chief Information Officer,Nekter Juice Bar,nekterjuicebar.com,Mission Viejo,California,catch_all,tech,catch_all
+natalie@nekterjuicebar.com,Natalie,Green,Chief Operating Officer,Nekter Juice Bar,nekterjuicebar.com,Costa Mesa,California,catch_all,ops,catch_all
+adam@newks.com,Adam,Karveller,Chief Technology Officer,Newk's Eatery,newks.com,Jackson,Mississippi,valid,tech,ok
+frodriguez@noodles.com,Frank,Rodriguez,Senior Vice President of Operations,Noodles & Company,noodles.com,Broomfield,Colorado,valid,ops,ok
+jwarne@ocharleys.com,Jeff,Warne,President,O'Charley's,ocharleys.com,Nashville,Tennessee,catch_all,top,catch_all
+kamille.pullara@ocharleys.com,Kamille,Pullara,Chief Executive Officer,O'Charley's,ocharleys.com,Virginia Beach,Virginia,catch_all,top,catch_all
+joe@onohawaiianbbq.com,Joe,Liang,President,Ono Hawaiian BBQ,onohawaiianbbq.com,Diamond Bar,California,valid,top,ok
+mike@paninikabobgrill.com,Mike,Rafipoor,Chief Executive Officer,Panini Kabob Grill,paninikabobgrill.com,Costa Mesa,California,valid,top,ok
+bzandi@papaginos.com,Ben,Zandi,Executive Vice President of Operations,Papa Gino's,papaginos.com,,,valid,ops,ok
+jdanks@parlordoughnuts.com,Joe,Danks,Chief Operating Officer,Parlor Doughnuts,parlordoughnuts.com,Evansville,Indiana,catch_all,ops,catch_all
+asmith1@peets.com,Allan,Smith,Svp And Chief Information Officer,Peet's Coffee,peets.com,San Francisco,California,catch_all,tech,catch_all
+sadya@peets.com,Sireesha,Adya,Director Of Digital Marketing,Peet's Coffee,peets.com,San Francisco,California,catch_all,tech,catch_all
+linda.nelson@peiwei.com,Linda,Nelson,Chief Operating Officer,Pei Wei,peiwei.com,,,valid,ops,ok
+robert.hersh@peiwei.com,Robert,Hersh,VP Operations Excellence,Pei Wei,peiwei.com,Jacksonville,Florida,valid,ops,ok
+jason.daniel@peiwei.com,Jason,Daniel,Vice President Operations,Pei Wei,peiwei.com,Austin,Texas,valid,ops,ok
+anditrindlemersch@philzcoffee.com,Andi,Mersch,Vice President Coffee Operations & Sustainability,Philz Coffee,philzcoffee.com,San Francisco,California,valid,ops,ok
+maheshsadarangani@philzcoffee.com,Mahesh,Sadarangani,Chief Executive Officer,Philz Coffee,philzcoffee.com,,,valid,top,ok
+jacobjaber@philzcoffee.com,Jacob,Jaber,Co-Founder + Chief Executive Officer,Philz Coffee,philzcoffee.com,San Francisco,California,valid,top,ok
+muhammad@pizzabolis.com,muhammad,hussein,President,pizza bolis,pizzabolis.com,Gaithersburg,Maryland,catch_all,top,catch_all
+dundalkmd@pizzabolis.com,Omar,Bashir,Chief Executive Officer,Pizza Boli's,pizzabolis.com,Perry Hall,Maryland,catch_all,top,catch_all
+knejad@pizzaguys.com,Kamiar,Nejad,Vice President of Innovation,Pizza Guys Franchises Inc.,pizzaguys.com,Sacramento,California,valid,tech,ok
+vtimmer@pollotropical.com,vicky,timmer,Vice President of Brand Operations,pollo tropical,pollotropical.com,Fort Worth,Texas,catch_all,ops,catch_all
+wromeo@pollotropical.com,Willie,Romeo,"Senior Vice President, Restaurant Operations at Pollo Tropical",Pollo Tropiocal,pollotropical.com,Pompano Beach,Florida,catch_all,ops,catch_all
+kcorreia@portillos.com,Keith,Correia,Chief Information Officer,Portillo's,portillos.com,Oak Brook,Illinois,valid,tech,ok
+jeff.douglas@potbelly.com,Jeff,Douglas,Senior Vice President and Chief Information Officer,Potbelly Sandwich Works,potbelly.com,Chicago,Illinois,valid,tech,ok
+yosra.saleh@potbelly.com,Yosra,Saleh,Vice President Of Digital Marketing,Potbelly Sandwich Works,potbelly.com,Atlanta,Georgia,valid,tech,ok
+ryan.cesaitis@potbelly.com,Ryan,Cesaitis,VP Of Company Operations,Potbelly Sandwich Works,potbelly.com,,Florida,valid,ops,ok
+asim@primohoagies.com,Asim,Qamar,Vice President Operations,"PrimoHoagies Franchising, Inc.",primohoagies.com,Dallas,Texas,valid,ops,ok
+zane.donahoo@pterrys.com,Zane,Donahoo,VP of Technology and Digital Marketing,P. Terry's Burger Stand,pterrys.com,Austin,Texas,valid,tech,ok
+erosenzweig@rubios.com,Eric,Rosenzweig,Chief Technology Officer,Rubio's Restaurant Group,rubios.com,San Diego,California,valid,tech,ok
+dbetland@rubios.com,David,Betland,Director Of Digital Marketing,Rubio's Restaurant Group,rubios.com,Minneapolis,Minnesota,valid,tech,ok
+maguilar@rubios.com,Michael,Aguilar,Vice President Information Technology,"Rubio's Restaurants, Inc.",rubios.com,San Diego,California,valid,tech,ok
+ktoney@saladandgo.com,Kelsey,Toney,Vice President Of Innovation & Commercialization,Salad and Go,saladandgo.com,Dallas,Texas,valid,tech,ok
+twakeford@saladandgo.com,Tricia,Wakeford,Vice President Of Technology,Salad and Go,saladandgo.com,Flower Mound,Texas,valid,tech,ok
+mlangford@saladandgo.com,Mandra,Langford,Vice President Operations,Salad and Go,saladandgo.com,Dallas,Texas,valid,ops,ok
+sseymour@salata.com,Sammy,Seymour,Vice President Of Operations,Salata,salata.com,Houston,Texas,valid,ops,ok
+kim@saltandstraw.com,Kim,Malek,President and CEO,Salt & Straw,saltandstraw.com,Portland,Oregon,valid,top,ok
+mgrundgeiger@shakeys.com,Michael,Grundgeiger,President & COO,Shakey's USA,shakeys.com,Alhambra,California,valid,ops,ok
+plsterwerf@skylinechili.com,Petra,Sterwerf,Sr. Vice President Production Operations,Skyline Chili,skylinechili.com,Cincinnati,Ohio,valid,ops,ok
+jmbohn@skylinechili.com,Joel,Bohn,"Vice President, Company Restaurant Operations",Skyline Chili,skylinechili.com,Cincinnati,Ohio,valid,ops,ok
+christina@slimchickens.com,Christina,Vaughan,Chief Operating Officer,Slim Chickens,slimchickens.com,Kansas City,Missouri,valid,ops,ok
+dustin@slimchickens.com,Dustin,Tremellen,Vice President Franchise Performance And Growth,Slim Chickens,slimchickens.com,Fort Lauderdale,Florida,valid,ops,ok
+shakon@slimchickens.com,Shakon,Turner,Vice President Domestic Franchise Growth,Slim Chickens,slimchickens.com,Dallas,Texas,valid,ops,ok
+gavin.felder@smoothieking.com,Gavin,Felder,President,Smoothie King (SKFI),smoothieking.com,,,valid,top,ok
+alexander.uy@steaknshake.com,Alexander,Uy,Regional Vice President of Operations,steak n shake,steaknshake.com,Buffalo,New York,catch_all,ops,catch_all
+john.goodman@steaknshake.com,John,Goodman,Division President,Steak N Shake,steaknshake.com,Jacksonville,Florida,catch_all,top,catch_all
+stacy.penix@steaknshake.com,Stacy,Penix,Division President,Steak N Shake,steaknshake.com,Battle Creek,Michigan,catch_all,top,catch_all
+dan@suburbantoppers.com,Dan,Murray,Founder & President,Suburban Toppers,suburbantoppers.com,Denver,Colorado,catch_all,top,catch_all
+ucamacho@tacocabana.com,Ulyses,Camacho,President And Chief Operating Officer,Taco Cabana,tacocabana.com,Houston,Texas,catch_all,ops,catch_all
+ttaft@tacocabana.com,tim,taft,President & CEO,taco cabana,tacocabana.com,,,catch_all,top,catch_all
+mcharm@tacocabana.com,Mike,Charm,Chief Executive Officer,Taco Cabana,tacocabana.com,Austin,Texas,catch_all,top,catch_all
+buddy@tacomamaonline.com,Buddy,White,Vice President Operations,Taco Mama,tacomamaonline.com,Harvest,Alabama,catch_all,ops,catch_all
+allison.landry@tattebakery.com,Allie,Landry,Director of Digital Commerce,Tatte Bakery & Cafe,tattebakery.com,Boston,Massachusetts,valid,tech,ok
+eric.tranfaglia@tattebakery.com,Eric,Tranfaglia,"VP, Culinary Services & Operations",Tatte Bakery & Cafe,tattebakery.com,Needham,Massachusetts,valid,ops,ok
+ame.hull@tattebakery.com,Ame,Hull,Chief Operating Officer,Tatte Bakery & Cafe,tattebakery.com,Franklin,Tennessee,valid,ops,ok
+dsimpson@tazikis.com,Dan,Simpson,Chief Executive Officer,Taziki's Mediterranean Cafe,tazikis.com,Nashville,Tennessee,valid,top,ok
+tena.laws@thehumanbean.com,Tena,Laws,Director Of Field And Digital Marketing,The Human Bean,thehumanbean.com,Central Point,Oregon,valid,tech,catch_all
+christine.dalrymple@thehumanbean.com,Christine,Dalrymple,"Vice President, Operations",The Human Bean,thehumanbean.com,Vancouver,Washington,valid,ops,catch_all
+brian.thompson@tijuanaflats.com,brian,thompson,Regional Vice President of Operations,tijuana flats texmex,tijuanaflats.com,Palm Harbor,Florida,valid,ops,ok
+glenn.lunde@togos.com,Glenn,Lunde,Chief Executive Officer and Board Member,Togo's Eateries,togos.com,Danville,California,valid,top,ok
+sgittrich@toppers.com,Scott,Gittrich,Chief Executive Officer,Toppers Pizza Inc.,toppers.com,Whitewater,Wisconsin,valid,top,ok
+thai.tran@torchystacos.com,Thai,Tran,Chief Technology Officer,Torchy's Tacos,torchystacos.com,Dallas,Texas,valid,tech,ok
+ed.malloy@torchystacos.com,Ed,Malloy,Principal and President,Linked Chain Consultants,torchystacos.com,Atlanta,Georgia,valid,top,ok
+paul@unclecharleys.com,Paul,Beranek,President,Uncle Charley's Sausage,unclecharleys.com,Pittsburgh,Pennsylvania,valid,top,ok
+gilbert@urbanecafe.com,Gilbert,Avila,Chief Operating Officer,Urbane Cafe,urbanecafe.com,Burbank,California,valid,ops,ok
+jodonnell@urbanplates.com,Joe,O'Donnell,President,Urban Plates,urbanplates.com,San Diego,California,valid,top,ok
+jenna@vanleeuwenicecream.com,Jenna,Pezzolo,Executive Vice President Of Retail Operations,Van Leeuwen Ice Cream,vanleeuwenicecream.com,Red Bank,New Jersey,valid,ops,ok
+acompani@wabagrill.com,Afshin,Compani,Chief Operating Officer,WaBa Grill Franchise Corp.,wabagrill.com,Laguna Niguel,California,valid,ops,ok
+kyle@wabagrill.com,Kyle,Lee,Chief Executive Officer,Waba Grill Franchise Corp.,wabagrill.com,Los Angeles,California,valid,top,ok
+jeucalitto@waybackburgers.com,John,Eucalitto,Chief Executive Officer,Wayback Burgers,waybackburgers.com,Cheshire,Connecticut,valid,top,ok
+phil.holliday@wetzels.com,Phil,Holliday,Vice President Operations,"Wetzel's Pretzels, LLC",wetzels.com,Pasadena,California,valid,ops,ok
+walter.lorenzetti@wetzels.com,Walter,Lorenzetti,Vice President Of Franchise Operations - Wetzel's Pretzels,"Wetzel's Pretzels, LLC",wetzels.com,Marlboro Township,New Jersey,valid,ops,ok
+satoshi.nishimori@yoshinoyaamerica.com,Satoshi,Nishimori,Vp Operations Planning,Yoshinoya America,yoshinoyaamerica.com,Torrance,California,catch_all,ops,catch_all
+yerling.vallejos@yoshinoyaamerica.com,Yerling,Vallejos,"Head Of Operations, Vice President Company And Franchise Operations",Yoshinoya America,yoshinoyaamerica.com,,California,catch_all,ops,catch_all
+andrew.hatzis@yoshinoyaamerica.com,andrew,hatzis,"Vice President, Operations Services",yoshinoya america,yoshinoyaamerica.com,,California,catch_all,ops,catch_all
+lwatase@yumyumdonuts.com,Lincoln,Watase,President,Yum Yum Donut Shops Inc,yumyumdonuts.com,Los Angeles,California,valid,top,ok

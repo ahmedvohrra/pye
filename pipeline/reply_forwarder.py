@@ -40,6 +40,14 @@ SENDING
     "Unable to sign without access token"; re-authorising it needs an
     interactive Google login.
 
+NEWSLETTER FILTER (live in the "New replies" code node, 2026-11-28)
+    A lead's own Black Friday newsletter reached a mailbox and was forwarded
+    to Jegil as a reply. The node now skips an inbound mail whose subject has
+    no "Re:" AND whose body carries an unsubscribe or mailing-list marker
+    (unsubscribe, kmail-lists, list-manage.com, mailchimp, klaviyo, manage
+    preferences, view in browser). Skipped ids are marked seen. This script
+    does not rewrite that node, so the filter survives a re-run.
+
 DEDUPE, AND WHY THE ORDER OF NODES MATTERS
     Seen reply ids live in the workflow's static data. The node that records
     them sits AFTER the send, so a failed send marks nothing and the next

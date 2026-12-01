@@ -72,7 +72,9 @@ NOT_FOOD = re.compile(r'\binn\b|hotel|suites|motel|lodge|resort|studios|rent a c
                       # leaked through on the 2026-11-21 run
                       r'adventure park|trampoline|urban air|\biv\b|hydrate|iv bar|grout|'
                       r'spenga|cycle|boxing|martial|swim|sports|soccer|skate|'
-                      r'bounce|playground|escape room|bowling|axe|tattoo|lash|brow|tan\b', re.I)
+                      r'bounce|playground|escape room|bowling|axe|tattoo|lash|brow|tan\b|'
+                      # leaked through on the 2026-11-28 run
+                      r'filta|environmental|kitchen solutions', re.I)
 
 
 SUFFIX = re.compile(r'\b(franchising|franchise|franchisor|systems?|international|intl|'

@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-23 10:35",
+ "generated_at": "2026-11-30 10:19",
  "open_tracking": false,
  "totals": {
-  "sent": 6293,
-  "reached": 2372,
-  "human": 17,
-  "robot": 51,
-  "bounced": 42,
-  "completed": 1340
+  "sent": 6833,
+  "reached": 2375,
+  "human": 19,
+  "robot": 56,
+  "bounced": 44,
+  "completed": 1800
  },
- "bounce_rate": 0.67,
+ "bounce_rate": 0.64,
  "reply_rate": 0.93,
  "replies": {
   "total": 53,
@@ -22,92 +22,92 @@
  "campaigns": [
   {
    "name": "H-multi-location no-name",
-   "sent": 1157,
+   "sent": 1236,
    "reached": 457,
    "human": 0,
    "robot": 18,
-   "bounced": 12,
-   "completed": 251,
+   "bounced": 13,
+   "completed": 310,
    "reply_rate": 0.0
   },
   {
    "name": "E-pos no-name",
-   "sent": 1043,
+   "sent": 1114,
    "reached": 396,
    "human": 3,
-   "robot": 5,
+   "robot": 6,
    "bounced": 6,
-   "completed": 212,
+   "completed": 273,
    "reply_rate": 0.76
   },
   {
    "name": "D-opening no-name",
-   "sent": 795,
+   "sent": 860,
    "reached": 259,
    "human": 7,
    "robot": 1,
    "bounced": 5,
-   "completed": 163,
+   "completed": 228,
    "reply_rate": 2.7
   },
   {
    "name": "G-own-ordering no-name",
-   "sent": 672,
+   "sent": 742,
    "reached": 237,
-   "human": 0,
+   "human": 1,
    "robot": 7,
    "bounced": 3,
-   "completed": 158,
-   "reply_rate": 0.0
+   "completed": 219,
+   "reply_rate": 0.42
   },
   {
    "name": "H-multi-location named",
-   "sent": 596,
-   "reached": 204,
+   "sent": 667,
+   "reached": 207,
    "human": 0,
-   "robot": 2,
+   "robot": 5,
    "bounced": 6,
-   "completed": 127,
+   "completed": 193,
    "reply_rate": 0.0
   },
   {
    "name": "SO-spoton-skytab no-name",
-   "sent": 586,
+   "sent": 657,
    "reached": 302,
-   "human": 5,
+   "human": 6,
    "robot": 1,
    "bounced": 2,
-   "completed": 78,
-   "reply_rate": 1.66
+   "completed": 149,
+   "reply_rate": 1.99
   },
   {
    "name": "E-pos named",
-   "sent": 427,
+   "sent": 445,
    "reached": 131,
    "human": 0,
    "robot": 2,
    "bounced": 2,
-   "completed": 111,
-   "reply_rate": 0.0
-  },
-  {
-   "name": "G-own-ordering named",
-   "sent": 298,
-   "reached": 89,
-   "human": 0,
-   "robot": 3,
-   "bounced": 4,
-   "completed": 78,
+   "completed": 129,
    "reply_rate": 0.0
   },
   {
    "name": "UK-multi-site",
-   "sent": 270,
+   "sent": 360,
    "reached": 155,
    "human": 0,
-   "robot": 12,
-   "bounced": 2,
-   "completed": 42,
+   "robot": 13,
+   "bounced": 3,
+   "completed": 96,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "G-own-ordering named",
+   "sent": 303,
+   "reached": 89,
+   "human": 0,
+   "robot": 3,
+   "bounced": 4,
+   "completed": 83,
    "reply_rate": 0.0
   },
   {
@@ -186,8 +186,8 @@
   }
  ],
  "list": {
-  "total": 7623,
-  "send_ready": 2421,
+  "total": 7724,
+  "send_ready": 2473,
   "blocked": [
    [
     "no signal",
@@ -195,7 +195,7 @@
    ],
    [
     "outside ICP",
-    1218
+    1262
    ],
    [
     "marketplace only",
@@ -203,11 +203,11 @@
    ],
    [
     "held pending reputation: catch-all, to be sent later in source-split batches",
-    336
+    337
    ],
    [
     "one contact per business",
-    334
+    333
    ],
    [
     "failed verification (invalid)",
@@ -240,11 +240,11 @@
   ]
  },
  "runway": {
-  "owed_emails": 3391,
-  "owed_total": 9684,
+  "owed_emails": 3059,
+  "owed_total": 9892,
   "per_day": 270,
-  "sending_days_left": 13,
-  "dry_on": "2026-12-15",
+  "sending_days_left": 12,
+  "dry_on": "2026-12-21",
   "mailboxes": 9,
   "per_mailbox": 30
  }

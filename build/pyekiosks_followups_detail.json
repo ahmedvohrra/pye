@@ -1,0 +1,1172 @@
+[
+ {
+  "campaign": "Pye UK-multi-site",
+  "email": "info@venue5.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Venue 5",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye UK-multi-site",
+  "email": "hello@colombokitchen.co.uk",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Colombo Kitchen",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye UK-multi-site",
+  "email": "customer@lefeast.co.uk",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Le Feast",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye UK-multi-site",
+  "email": "admin@coffeerules.uk",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Coffee Rules",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye UK-multi-site",
+  "email": "hello@sourdoughsophia.co.uk",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Sourdough Sophia",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye UK-multi-site",
+  "email": "hello@naanstaap.co.uk",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Naan Staap",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye CA-B-pos",
+  "email": "granville@goodcobars.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "your Square setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye CA-B-pos",
+  "email": "bby@cockneykings.ca",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "your Clover setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye CA-B-pos",
+  "email": "alma@jositaliandeli.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "your Toast setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye CA-A-multi-store",
+  "email": "marketing@bigwayhotpot.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Big Way Hot Pot",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye CA-A-multi-store",
+  "email": "info@breka.ca",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Breka Bakery & Cafe",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye CA-A-multi-store",
+  "email": "info@noodlebox.ca",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at NoodleBox",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye CA-C-shift4",
+  "email": "cellarpub@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Shift4 Dine at Cellar Pub & Grill",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye CA-C-shift4",
+  "email": "jacoblounge@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Shift4 Dine at Jacob's Lounge",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "the.yard.haledon@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "unwinedinthepines@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "zestybitespvd@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "annaleyva040@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "bebapmn@yahoo.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "contact@paradisedeligrill.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "fozziessmokinbarbq@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "info@blacksburgwinelab.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "info@commonsgvl.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "info@mypeters.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "infosythaitroy@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "peakthailombard@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Peak Thai's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "recipesfh@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Recipes Restaurant's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "rrdavis5656@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Brickside Bar & Grille's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "scooterssbg@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Scooters Sports Bar & Grill's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "shrieellc@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Maa Kitchen's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "sushionc@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Sushi O's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "wingit307@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Wing N It's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "wingnutscape@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Wingnuts Pub and Grub's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "buck@mtwashingtontavern.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Mt Washington Tavern's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "devida@thethreebearslodge.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "3 Bears Lodge's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "dj@eatwabisabi.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Wabi Sabi's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "friends@passagekavalounge.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Passage Kava Lounge's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "gabrielle@greenlinecafe.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Green Line Cafe's Square setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "hello@mediciroasting.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Medici Roasting's Square setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "hola@visitjugos.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Jugos's Square setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "ilda@tacodale.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Taco Dale's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "info@atlasbrewworks.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Atlas Brew Works's Toast setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "info@boosphilly.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Boo's Philly Cheesesteaks Silverlake's Square setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye E-pos no-name",
+  "email": "info@cake-crumbs.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Cake Crumbs Bakery and Cafe's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "clove@gilroygarlicfestival.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "2",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 2,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "cmlaila@hotmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "2",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 2,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "cristiel@mexicojoes.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "cubanitaskitchen@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "cullhouseinfo@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "dannysbarbque@yahoo.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "dccompaniessd@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "dellepianesedona@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "dimaggiopizzeria@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "dominic.mamaluigis@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "echotapgrillenj@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "edsbistrolaporte@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "elbuensabordominicano@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "eltoromexicangrillok@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "events@blockbrewingcompany.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "events@thebrixtonsm.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "galaxybngkilleen@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "your SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "galiciarestaurantroc@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Galicia Restaurant's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "germantownpubnashville@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Germantown Pub's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "greatpizzacompany@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Great Pizza's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "greenwoodinn@msn.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Greenwood Inn's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "gyrocityboston@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Gyro City's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "hello@westhilldeli.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "West Hill Deli's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "highoctanegirls@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "High Octane's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "himalayank@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Himalayan Kitchen's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@amphoranh.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Amphora Restaurant's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@blueridgeseafood.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Blue Ridge Seafood's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@cafesmitten.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Caf\u00e9 Smitten's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@delicesarrasin.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "D\u00e9lice & Sarrasin's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@ilbellagio.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Il Bellagio's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@ironstreetdistillery.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Iron Street Distillery's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@koobikland.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Koobikland's SpotOn setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@mirandamexicanrestaurant.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Miranda Mexican Restaurant's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@persisindiangrill.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Persis Indian Grill's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@popssteaks.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Pop's Steaks's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@thethompsonskitchen.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "The Thompsons Kitchen's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@upcountryprovisions.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Upcountry Provisions's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye SO-spoton-skytab no-name",
+  "email": "info@vivamargarita.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "Viva Margarita's SkyTab setup",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "bfranz@minskys.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Minsky's Pizza",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "cater@laharanch.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Mariano's Hacienda",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "ehett@josepeppers.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Jose Pepper's",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "jjarvis@telesis-inc.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Lazlo's Brewery and Grill",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "jthelen@dukesseafood.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Duke's Seafood",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "mbehan@cbjsizzle.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Black Rock",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "mrspops11@aol.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Pop's Italian Beef",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "rhughes@grillsmith.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Grillsmith",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "vscavio@nycap.rr.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Paesan's Pizza",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "zhongming@cannectllc.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Feng Cha",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "619tacos@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Robertos Taco Shop",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "akpeter1@aol.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Broncos Mexican Food",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "albertoa2@icloud.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-19",
+  "orig_subject": "the counter at Farmers Table",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "alfioconti80@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at La Dolce Vita Ristorante",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "arce.managinggroup.llc@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at La Michoacana Ice Cream",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "cathy@wingsnthings.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Wings N Things",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "cbc1551@beshayenterprises.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Corner Bakery Cafe",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "chulatacosllc@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Chula Tacos",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "coordinator@onobbq.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Ono Hawaiian BBQ",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "cpk0071@cpk.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at California Pizza Kitchen",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "danny_suedamian@yahoo.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Los Titos Mexican Food",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "dingtea.hdl@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at R And B Tea",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "ekkapun7@hotmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Pinto Thai Bistro",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "frank@sushiloungesd.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Encinitas Sushi Lounge",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "gabe@thenakedcafe.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Naked Cafe",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "gary.tully@opabites.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Nick The Greek",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "healthinspections@jacksons.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Jacksons Food Stores",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "houston.striggow@susiecakes.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Susie Cakes Bakery",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "ihop0824@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at International House Of Pancakes",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "jfreyberg@thecrosbyclub.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at The Crosby",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "jimi.maldonado@gmail.com",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Corner Pizza",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "johnkeonitoma@aol.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Z Sunrize Cafe",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "jpfink64@gmail.com",
+  "last_from": "rodrigo@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Madison",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "jwork@integritygolf.us",
+  "last_from": "littrell@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Monserate Winery",
+  "sent_count": 1,
+  "replied": false
+ },
+ {
+  "campaign": "Pye H-multi-location no-name",
+  "email": "lbookkeeping3@gmail.com",
+  "last_from": "jegil@pyekiosks.com",
+  "last_step": "1",
+  "last_sent": "2026-11-20",
+  "orig_subject": "the counter at Su Pan Bakery Poway",
+  "sent_count": 1,
+  "replied": false
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "c71269b4-eb72-49ca-a3cf-1e68eb8d2746",
+  "name": "Pye UK-multi-site"
+ },
+ {
+  "id": "bbbb5066-f04d-49bb-8373-23b50c0be9dc",
+  "name": "Pye G-own-ordering no-name"
+ },
+ {
+  "id": "a3e81a4f-eadb-469e-85b4-1835235d221a",
+  "name": "Pye CA-B-pos"
+ },
+ {
+  "id": "8feb4bda-d0da-40a8-b773-c5f366c7ef27",
+  "name": "Pye CA-A-multi-store"
+ },
+ {
+  "id": "748705e6-39cc-4ed2-b043-59470775de8f",
+  "name": "Pye CA-C-shift4"
+ },
+ {
+  "id": "72c01b1b-3fa3-4748-8812-2cf7cd3a2b9f",
+  "name": "Pye E-pos no-name"
+ },
+ {
+  "id": "43cad7f0-4b23-4094-b13e-18d407022b1f",
+  "name": "Pye SO-spoton-skytab no-name"
+ },
+ {
+  "id": "3a94427d-10ff-46f7-bf4d-847f5b1df025",
+  "name": "Pye D-opening no-name"
+ },
+ {
+  "id": "1b6a6775-daf4-42f4-81ae-93c155d71f22",
+  "name": "Pye H-multi-location named"
+ },
+ {
+  "id": "1838b8ec-cc25-4062-934e-84400e15db40",
+  "name": "Pye H-multi-location no-name"
+ }
+]

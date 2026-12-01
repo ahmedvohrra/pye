@@ -36,9 +36,11 @@ def main():
     ap.add_argument('domains')
     ap.add_argument('-o', '--out', required=True)
     ap.add_argument('--cap', type=float, default=5.0, help='max USD for the run')
+    ap.add_argument('--titles', help='file of job titles, one per line (big chains: keeps the pull small)')
     a = ap.parse_args()
 
     doms = sorted({d.strip().lower() for d in open(a.domains, encoding='utf-8') if d.strip()})
+    titles = [t.strip() for t in open(a.titles, encoding='utf-8') if t.strip()] if a.titles else []
     h = {'Authorization': 'Bearer ' + token()}
     # One search over 1,391 domains timed out at the provider ("narrow it
     # with more filters"), so the list goes in batches, each its own run.
@@ -57,7 +59,8 @@ def main():
                           params={'maxTotalChargeUsd': a.cap - spent}, headers=h, timeout=60,
                           json={'companyDomains': chunk, 'seniority': SENIORITY,
                                 'maxLeads': 5000, 'onlyWithPhone': False,
-                                'includeInvalidEmails': False}).json()
+                                'includeInvalidEmails': False, 'emailThemNow': False,
+                                **({'jobTitles': titles, 'country': ['United States']} if titles else {})}).json()
         if 'error' in r:
             raise SystemExit(r['error'])
         run = r['data']

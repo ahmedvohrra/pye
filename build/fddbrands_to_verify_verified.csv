@@ -1,0 +1,820 @@
+email,first_name,last_name,title,company_name,company_domain,city,state,lf_status,mv_result
+jnusbaum@barrybagels.com,James,Nusbaum,Ceo/owner,Barry Bagels,barrybagels.com,Toledo,Ohio,valid,ok
+g.overholt@bordermagic.com,Galen,Overholt,Manager And Owner With Go Concrete,Border Magic Franchise,bordermagic.com,Donalds,South Carolina,valid,ok
+blewis@barrybagels.com,Brian,Lewis,Franchise Owner,Barry Bagels,barrybagels.com,Louisville,Kentucky,valid,ok
+alalani@fruttabowls.com,Aahil,Lalani,Franchise Owner,Frutta Bowls,fruttabowls.com,Atlanta,Georgia,valid,ok
+danielle@jeffsbagelrun.com,Danielle,Perera,Vice President/co-founder,Jeff's Bagel Run,jeffsbagelrun.com,Windermere,Florida,valid,ok
+jboyd@kitchentuneup.com,Joe,Boyd,Multi Unit Franchise Owner - Bath Tune-up Houston Sugar Land,Kitchen Tune-Up Franchise System,kitchentuneup.com,Houston,Texas,valid,ok
+aboyd@kitchentuneup.com,Amanda,Boyd,"Franchise Owner Kitchen Tune-up Sugar Land, Tx",Kitchen Tune-Up Franchise System,kitchentuneup.com,Houston,Texas,valid,ok
+mkendrick@barberitos.com,Maggie,Kendrick,Owner,Barberitos,barberitos.com,Kingsport,Tennessee,valid,ok
+pmorrison@kitchentuneup.com,Phillip,Morrison,Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Olathe,Kansas,valid,ok
+ataylor@kitchentuneup.com,Alan,Taylor,Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Denver,Colorado,valid,ok
+khall@kitchentuneup.com,Karen,Hall,"Co-owner, Kitchen Tune-up Buffalo, Ny",Kitchen Tune-Up Franchise System,kitchentuneup.com,,New York,valid,ok
+tfinkenstadt@kitchentuneup.com,Todd,Finkenstadt,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Glen Rock,New Jersey,valid,ok
+taube@kitchentuneup.com,Tom,Taube,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Charlotte,North Carolina,valid,ok
+jraams@kitchentuneup.com,John,Raams,Company Owner - Kitchen Tuneup - Montgomery Tx,Kitchen Tune-Up Franchise System,kitchentuneup.com,Montgomery,Texas,valid,ok
+lochoa@kitchentuneup.com,Leandro,Ochoa,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Atlanta,Georgia,valid,ok
+fponde@kitchentuneup.com,Francisco,Ponde,"Co-owner Kitchen Tune-up Weston, Fl",Kitchen Tune-Up Franchise System,kitchentuneup.com,Fort Lauderdale,Florida,valid,ok
+ajmalone@kitchentuneup.com,Amanda,Malone,"Franchise Owner - Kitchen Tune-up Ann Arbor, Mi",Kitchen Tune-Up Franchise System,kitchentuneup.com,Ann Arbor,Michigan,valid,ok
+gmirise@kitchentuneup.com,Greg,Mirise,"Owner (Kitchen Tune-Up Avon, IN)",Kitchen Tune-Up Franchise System,kitchentuneup.com,Avon,Indiana,valid,ok
+jgonzalez@kitchentuneup.com,Jenny,Gonzalez,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,,South Carolina,valid,ok
+jstritch@kitchentuneup.com,Jack,Stritch,"Franchise Owner, Kitchen Tune-up Franklin, Tn",Kitchen Tune-Up Franchise System,kitchentuneup.com,Franklin,Tennessee,valid,ok
+jcrespi@kitchentuneup.com,Juan,Crespi,Local Owner - Kitchen Tune Up Of Mckinney,Kitchen Tune-Up Franchise System,kitchentuneup.com,Mckinney,Texas,valid,ok
+prysavy@kitchentuneup.com,Pam,Rysavy,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Rapid City,South Dakota,valid,ok
+jtwinters@kitchentuneup.com,Joel,Winters,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Castle Rock,Colorado,valid,ok
+david@kitchentuneup.com,Dave,Haglund,Founder & Chairman Of The Board,Kitchen Tune-Up Franchise System,kitchentuneup.com,Aberdeen,South Dakota,valid,ok
+mfields@kitchentuneup.com,Matthew,Fields,Owner - Kitchen Tune-up West Chester Mason,Kitchen Tune-Up Franchise System,kitchentuneup.com,Cincinnati,Ohio,valid,ok
+mpetty@kitchentuneup.com,Mitch,Petty,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Billings,Montana,valid,ok
+rzamora@kitchentuneup.com,Rudy,Zamora,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,San Antonio,Texas,valid,ok
+jpropps@kitchentuneup.com,Jenny,Propps,"Franchise Owner, CEO",Kitchen Tune-Up Franchise System,kitchentuneup.com,Niceville,Florida,valid,ok
+ksteese@kitchentuneup.com,Katlin,Steese,"Franchise Owner, Kitchen Tune-up Knoxville, Tn",Kitchen Tune-Up Franchise System,kitchentuneup.com,Knoxville,Tennessee,valid,ok
+cvincent@kitchentuneup.com,Chase,Vincent,Franchise Owner - Kitchen Tune-up Louisville,Kitchen Tune-Up Franchise System,kitchentuneup.com,Louisville,Kentucky,valid,ok
+bpingon@kitchentuneup.com,Brian,Pingon,President & Director Of Operations - Kitchen Tune-up Of Olney,Kitchen Tune-Up Franchise System,kitchentuneup.com,Baltimore,Maryland,valid,ok
+kpope@deltaco.com,Kevin,Pope,Vice President Operations Innovation,Del Taco,deltaco.com,Lake Forest,California,valid,catch_all
+ofreyre@kitchentuneup.com,Oliver,Freyre,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Idaho Falls,Idaho,valid,ok
+hlarson@kitchentuneup.com,Heather,Larson,"Franchise Owner Kitchen Tune-up Grand Junction, Co",Kitchen Tune-Up Franchise System,kitchentuneup.com,Grand Junction,Colorado,valid,ok
+lborcyk@kitchentuneup.com,Lauren,Borcyk,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Omaha,Nebraska,valid,ok
+jtrull@kitchentuneup.com,John,Trull,Chief Executive & Local Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Ocean Isle Beach,North Carolina,valid,ok
+cmaser@kitchentuneup.com,Cynthia,Maser,Franchise Owner-kitchen Tune-up Pittsburgh Pa,Kitchen Tune-Up Franchise System,kitchentuneup.com,Pittsburgh,Pennsylvania,valid,ok
+plee@kitchentuneup.com,Parker,Lee,Franchise Owner - Kitchen Tune-up Fresno,Kitchen Tune-Up Franchise System,kitchentuneup.com,Fresno,California,valid,ok
+jeff.toren@kitchentuneup.com,Jeff,Toren,Franchise Owner- Kitchen Tune-up Of Mainline Philadelphia,Kitchen Tune-Up Franchise System,kitchentuneup.com,Malvern,Pennsylvania,valid,ok
+msaltamartini@kitchentuneup.com,Mark,Saltamartini,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,,,valid,ok
+jlethbridge@kitchentuneup.com,Jacob,Lethbridge,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Spotsylvania Courthouse,Virginia,valid,ok
+cpineda@kitchentuneup.com,Carlos,Pineda,Franchise Owner At Kitchen Tune-up,Kitchen Tune-Up Franchise System,kitchentuneup.com,Atlanta,Georgia,valid,ok
+aleskiv@kitchentuneup.com,Andrey,Leskiv,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Cleveland,Ohio,valid,ok
+cduguay@kitchentuneup.com,Cory,Dine-duguay,"Franchise Owner - Kitchen Tune-up Roanoke, Va",Kitchen Tune-Up Franchise System,kitchentuneup.com,Roanoke,Virginia,valid,ok
+jstriffler@kitchentuneup.com,Joe,Striffler,Small Business Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Wilmington,North Carolina,valid,ok
+jchenault@kitchentuneup.com,Jeff,Chenault,"Franchise Owner-kitchen Tune-up Noblesville, In",Kitchen Tune-Up Franchise System,kitchentuneup.com,Noblesville,Indiana,valid,ok
+heidi@kitchentuneup.com,Heidi,Morrissey,President,Kitchen Tune-Up Franchise System,kitchentuneup.com,Aberdeen,South Dakota,valid,ok
+kwilbur@kitchentuneup.com,Kimberly,V,Franchise Owner - Irvine & Dana Point,Kitchen Tune-Up Franchise System,kitchentuneup.com,Dana Point,California,valid,ok
+abridges@kitchentuneup.com,Albert,Bridges,"Owner-kitchen Tune Up Richmond , Va",Kitchen Tune-Up Franchise System,kitchentuneup.com,Richmond,Virginia,valid,ok
+msweeney@kitchentuneup.com,Michele,Sweeney,"Owner Kitchen Tune-up Novi, Mi",Kitchen Tune-Up Franchise System,kitchentuneup.com,White Lake Charter Township,Michigan,valid,ok
+cwright@kitchentuneup.com,Cynthia,Wright,Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Seattle,Washington,valid,ok
+jlessner@kitchentuneup.com,Justin,Lessner,"Franchise Owner - Kitchen Tune-up Madison, Wi",Kitchen Tune-Up Franchise System,kitchentuneup.com,Deerfield,Wisconsin,valid,ok
+jswanson@kitchentuneup.com,Jesse,Swanson,Owner/president,Kitchen Tune-Up Franchise System,kitchentuneup.com,Charleston,South Carolina,valid,ok
+ssanghavi@kitchentuneup.com,Sid,Sanghavi,Co-owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Round Rock,Texas,valid,ok
+rjimenez@kitchentuneup.com,Rudy,Jimenez,Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Wichita,Kansas,valid,ok
+laman@kitchentuneup.com,Lynn,Aman,Business Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Aberdeen,South Dakota,valid,ok
+rrysavy@kitchentuneup.com,Russ,Rysavy,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Rapid City,South Dakota,valid,ok
+terryw@kitchentuneup.com,Terry,Wojcickij,"Franchise Owner - Kitchen Tune-up Port Huron, Mi",Kitchen Tune-Up Franchise System,kitchentuneup.com,Fort Gratiot Township,Michigan,valid,ok
+jwidmer@kitchentuneup.com,James,Widmer,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Myrtle Beach,South Carolina,valid,ok
+hlash@kitchentuneup.com,Heather,Lash,Business Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,North Canton,Ohio,valid,ok
+philipmaung@hisshosushi.com,Philip,Maung,Founder,Hissho Sushi Inc.,hisshosushi.com,Bellevue,Washington,valid,ok
+tmansfield@corelifeeatery.com,Todd,Mansfield,Co Founder,CoreLife Eatery,corelifeeatery.com,Syracuse,New York,valid,ok
+jcaplan@hooters.com,Jeff,Caplan,Senior Vice President / Chief Information Officer,Hooters of America,hooters.com,Marietta,Georgia,valid,ok
+mwilken@hisshosushi.com,Mathew,Wilken,CFO / President,Hissho Sushi Inc.,hisshosushi.com,Charlotte,North Carolina,valid,ok
+leslie.dehoff@barmethod.com,Leslie,Dehoff,Co-owner,The Bar Method,barmethod.com,,,valid,ok
+cgraves@athleticrepublic.com,Charlie,Graves,CEO,Athletic Republic,athleticrepublic.com,Park City,Utah,valid,ok
+fmc@amorino.com,Federico,Cutroni,Owner,Amorino,amorino.com,New York,New York,valid,ok
+dberlekamp@kitchentuneup.com,Dawn,Berlekamp,Owner - Kitchen Tune-up Cleveland West,Kitchen Tune-Up Franchise System,kitchentuneup.com,Lakewood,Ohio,valid,ok
+dmccurry@kitchentuneup.com,Derrick,Mccurry,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Beaverton,Oregon,valid,ok
+jcampbell@kitchentuneup.com,John,Campbell,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Phoenix,Arizona,valid,ok
+rstrainis@kitchentuneup.com,Ronnie,Strainis,Business Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,,Indiana,valid,ok
+carolyn@barmethod.com,Carolyn,Billings,Owner,The Bar Method,barmethod.com,Seattle,Washington,valid,ok
+twise@auntieannes.com,Tara,Wise,Vice President Operations,Auntie Anne's,auntieannes.com,Lancaster,Pennsylvania,valid,unknown
+bdehart@barlouie.com,Brian,Dehart,Vice President of Franchise Operations,Bar Louie,barlouie.com,Geneva,Illinois,valid,ok
+coswald@barlouie.com,Chase,Oswald,Vice President,Bar Louie,barlouie.com,Evansville,Indiana,valid,ok
+bwright@barlouie.com,Brian,Wright,CEO,Bar Louie,barlouie.com,Norwell,Massachusetts,valid,ok
+jesse.zwak@jlbeers.com,Jesse,Zwak,Owner,JL Beers,jlbeers.com,Minot,North Dakota,valid,ok
+mmrlik@barlouie.com,Michael,Mrlik,Chief Operating Officer,Bar Louie,barlouie.com,Austin,Texas,valid,ok
+cduncan@fiveguys.com,Chris,Duncan,Vice President of Global Payroll,Five Guys Enterprises,fiveguys.com,Fairfax,Virginia,valid,ok
+ssteele@fiveguys.com,Steven,Steele,Vice President of Culture,Five Guys Enterprises,fiveguys.com,Anne Arundel,Maryland,valid,ok
+bsimon@fiveguys.com,Brian,Simon,Vice President of Business Systems and Optimization,Five Guys Enterprises,fiveguys.com,Pickens,South Carolina,valid,ok
+landon.owen@fruttabowls.com,Landon,Owen,Owner,Frutta Bowls,fruttabowls.com,Paducah,Kentucky,valid,ok
+dcrawford@fruttabowls.com,Daniel,Crawford,Owner/operator,Frutta Bowls,fruttabowls.com,,Alabama,valid,ok
+ankeny@fruttabowls.com,Irangel,Gonzalez,Business Owner,Frutta Bowls,fruttabowls.com,Des Moines,Iowa,valid,ok
+dbeem@hisshosushi.com,Dan,Beem,CEO,Hissho Sushi Inc.,hisshosushi.com,Charlotte,North Carolina,valid,ok
+jimsalerno@carvel.com,Jim,Salerno,"President, Carvel",Carvel,carvel.com,Fort Myers,Florida,valid,unknown
+sfelson@buona.com,Steve,Felson,Senior Vice President Operations And Training,The Buona Companies,buona.com,Chicago,Illinois,valid,ok
+carlobuona@buona.com,Carlo,Buonavolanto,Owner,The Buona Companies,buona.com,Berwyn,Illinois,valid,ok
+murrayisrael@carvel.com,Murray,Israel,Owner,Carvel,carvel.com,Smyrna,Georgia,valid,ok
+sacevedo@coldstonecreamery.com,Sheryl,Acevedo,Owner,Cold Stone Creamery,coldstonecreamery.com,Rockwall,Texas,valid,ok
+jb3@buona.com,Joe,Buonavolanto,Executive Vice President,The Buona Companies,buona.com,Chicago,Illinois,valid,ok
+soekyi@hisshosushi.com,Soe,Kyi,Vice President Field Operations,Hissho Sushi Inc.,hisshosushi.com,Charlotte,North Carolina,valid,ok
+erin.hasselgren@cornerbakerycafe.com,Erin,Hasselgren,President,Corner Bakery,cornerbakerycafe.com,Chicago,Illinois,valid,ok
+sheisner@dippindots.com,Steve,Heisner,Vice President Of Administration,"Dippin'​ Dots, LLC",dippindots.com,Paducah,Kentucky,valid,ok
+michelle@cookieadvantage.com,Michelle,Shah,Owner,Cookie Advantage Colorado,cookieadvantage.com,Colorado Springs,Colorado,valid,ok
+lmcgraw@hisshosushi.com,Lauren,Kraemer,Vice President Of Operational Innovation,Hissho Sushi Inc.,hisshosushi.com,Charlotte,North Carolina,valid,ok
+markg@barrybagels.com,Mark,G,President & CEO,Barry Bagels,barrybagels.com,Sylvania,Ohio,valid,ok
+erik.denson@chilis.com,Erik,Denson,Managing Partner,Chili's,chilis.com,Fort Worth,Texas,valid,ok
+christian.crimmins@chilis.com,Christian,Crimmins,Managing Partner,Chili's,chilis.com,New York,New York,valid,ok
+shelly.comer@chilis.com,Shelly,Comer,General Managing Partner,Chili's,chilis.com,Orlando,Florida,valid,ok
+alan.kaplan@chilis.com,Alan,Kaplan,Managing Partner,Chili's,chilis.com,Fort Worth,Texas,valid,ok
+kyle.bell@chilis.com,Kyle,Bell,Managing Partner,Chili's,chilis.com,Sykesville,Maryland,valid,ok
+eric.quillin@chilis.com,Eric,Quillin,Managing Partner,Chili's,chilis.com,San Diego,California,valid,ok
+tricia.watkins@chilis.com,Tricia,Watkins,Managing Partner,Chili's,chilis.com,Houston,Texas,valid,ok
+scott.bates@chilis.com,Scott,Bates,Managing Partner,Chili's,chilis.com,Pottsboro,Texas,valid,ok
+karey.omalley@chilis.com,Karey,Omalley,Managing Partner,Chili's,chilis.com,Gainesville,Virginia,valid,ok
+bert.white@chilis.com,Bert,White,Managing Partner,Chili's,chilis.com,Fort Worth,Texas,valid,ok
+robert_jones@captainds.com,Robert,Jones,Vice President Franchise Operations,Captain D's,captainds.com,Nashville,Tennessee,valid,ok
+milianak@barmethod.com,Miliana,Katic,Owner,The Bar Method,barmethod.com,Los Angeles,California,valid,ok
+gina.striffler@barmethod.com,Gina,Striffler,Owner,The Bar Method,barmethod.com,Summit,New Jersey,valid,ok
+laura@barmethod.com,Laura,Kozusko,Owner,The Bar Method,barmethod.com,Austin,Texas,valid,ok
+carrieg@barmethod.com,Carrie,Goodwin,Owner,The Bar Method,barmethod.com,Salt Lake City,Utah,valid,ok
+shirley@barmethod.com,Shirley,Morris,Owner,The Bar Method,barmethod.com,New York,New York,valid,ok
+carolynw@barmethod.com,Carolyn,Williams,Vancouver Franchise Owner,The Bar Method,barmethod.com,Vancouver,British Columbia,valid,ok
+katie@hydrateivbar.com,Katie,Gillberg,Founder,Hydrate IV Bar,hydrateivbar.com,Denver,Colorado,valid,catch_all
+stephanie@bodyrok.com,Stephanie,Roush,Owner,BODYROK,bodyrok.com,Scottsdale,Arizona,valid,ok
+baileyw@bodyrok.com,Bailey,Wolanek,Franchise Owner,BODYROK,bodyrok.com,Birmingham,Alabama,valid,ok
+laura@kitchentuneup.com,Laura,Mathis,Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Flagstaff,Arizona,valid,ok
+matt@kitchentuneup.com,Matt,Mcclure,Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Chandler,Arizona,valid,ok
+jmazzarella@cinnabon.com,Joe,Mazzarella,Franchise Owner,Cinnabon,cinnabon.com,Scranton,Pennsylvania,valid,ok
+ginaw@barmethod.com,Gina,Williams,Co Owner Of Bar Method,The Bar Method,barmethod.com,Chatham,New Jersey,valid,ok
+marisa.dezego@barmethod.com,Marisa,Zego,Owner,The Bar Method,barmethod.com,New York,New York,valid,ok
+kylew@bodyrok.com,Kyle,Wilson,Franchise Owner,BODYROK,bodyrok.com,San Francisco,California,valid,ok
+kiara@bodyrok.com,Kiara,Wilson,Franchise Owner,BODYROK,bodyrok.com,San Francisco,California,valid,ok
+jordi@bodyrok.com,Jordi,Dalmau,Franchise Owner,BODYROK,bodyrok.com,Miami,Florida,valid,ok
+sinead@bodyrok.com,Sinead,Mcmanus,Business Owner,BODYROK,bodyrok.com,Charlotte,North Carolina,valid,ok
+cameron@bodyrok.com,Cameron,Klaus,Studio Owner,BODYROK,bodyrok.com,Los Angeles,California,valid,ok
+meredith@bodyrok.com,Meredith,Lobb,Owner & Operator,BODYROK,bodyrok.com,Atlanta,Georgia,valid,ok
+mandy.cylc@barmethod.com,Amanda,Cylc,Owner,The Bar Method,barmethod.com,Wexford,Pennsylvania,valid,ok
+kevin.townsend@jackinthebox.com,Kevin,Townsend,Franchise Owner,Jack in the Box,jackinthebox.com,,,valid,ok
+steller@fiveguys.com,Steve,Teller,"Vice President, Digital Strategy",Five Guys Enterprises,fiveguys.com,,,valid,ok
+mdemers@fiveguys.com,Matthew,Demers,Vice President Field Operations,Five Guys Enterprises,fiveguys.com,Cumming,Georgia,valid,ok
+hilary.krekling@cousinssubs.com,Hilary,Krekling,Vice President Operations,"Cousins Submarines, Inc.",cousinssubs.com,Milwaukee,Wisconsin,valid,ok
+dsnyder@deltaco.com,David,Snyder,Senior Vice President and Chief Information Officer,Del Taco,deltaco.com,Mission Viejo,California,valid,catch_all
+cspecht@cousinssubs.com,christine,specht,President and Chief Executive Officer,cousins submarines inc,cousinssubs.com,Milwaukee,Wisconsin,valid,ok
+phil_greifeld@captainds.com,Phil,Greifeld,Chief Executive Officer and President,Captain D's,captainds.com,Nashville,Tennessee,valid,ok
+docallaghan@deltaco.com,David,Ocallaghan,Vice President of Company Operations at del Taco Restaurants Inc,Del Taco LLC,deltaco.com,Escondido,California,valid,catch_all
+mfreeman@mcalistersdeli.com,Michael,Freeman,Vice President Operations,Mcalister's Deli,mcalistersdeli.com,Atlanta,Georgia,valid,unknown
+spike@linex.com,Spike,Magnuson,President,LC Coffee Distrubution,linex.com,Chehalis,Washington,not_checked_yet,invalid
+rich.kissel@chilis.com,Rich,Kissel,Vice President of Operations,Chili's,chilis.com,Miami,Florida,valid,ok
+franco.gunnell@chilis.com,franco,gunnell,Managing Partner,chilis,chilis.com,Chattanooga,Tennessee,valid,ok
+jpasmen@fiveguys.com,jp,asmen,Vice President of Bakery Operations,five guys enterprises,fiveguys.com,Washington,District of Columbia,valid,ok
+natalie.holiday@chilis.com,natalie,holiday,Managing Partner,chilis,chilis.com,New York,New York,valid,ok
+zzhang@fiveguys.com,Zhuo,Zhang,Chief Executive Officer,Essential Accounting,fiveguys.com,Washington,District of Columbia,valid,ok
+ryang@deltaco.com,Rebecca,Yang,"Vice President, Corporate Controller",Del Taco LLC,deltaco.com,Orange County,California,valid,catch_all
+kevin.potenski@chilis.com,kevin,potenski,Managing Partner,chilis,chilis.com,New York,New York,valid,ok
+ben.eramya@jackinthebox.com,ben,eramya,Owner,jack in the box,jackinthebox.com,Los Angeles,California,valid,ok
+jeremy.dewitt@chilis.com,Jeremy,Dewitt,Owner and Operator,Model a Brewing,chilis.com,Fort Mill,South Carolina,valid,ok
+cgretzema@deltaco.com,chad,gretzema,Senior Vice President Strategic Planning,del taco restaurants inc,deltaco.com,,California,valid,catch_all
+darin.harris@jackinthebox.com,Darin,Harris,CEO,Jack in the Box,jackinthebox.com,San Diego,California,valid,ok
+glezon@linex.com,George,Lezon,Executive Vice President of Operation,Line-X Protective Coatings,linex.com,San Diego,California,not_checked_yet,ok
+bmarble@fiveguys.com,Bill,Marble,Owner,Five Guys Enterprises,fiveguys.com,Los Angeles,California,valid,ok
+rudy.robles@jackinthebox.com,Rudy,Robles,"Vice President, Company Operations",Jack in the Box,jackinthebox.com,San Diego,California,not_checked_yet,invalid
+brandon.dubinsky@chilis.com,Brandon,Dubinsky,President,Chili's,chilis.com,Columbus,Ohio,not_checked_yet,ok
+clifford.colmone@jackinthebox.com,Clifford,Colmone,Vice President Operations,Jack in the Box,jackinthebox.com,Surprise,Arizona,not_checked_yet,invalid
+cbetts@cousinsmainelobster.com,Craig,Betts,Owner,Cousins Maine Lobster LLC,cousinsmainelobster.com,Nashville,Tennessee,valid,ok
+christine.frisbee@jackinthebox.com,Christine,Frisbee,Executive Administrator to the Chief Executive Officer and Chief Financial Officer,Jack in the Box,jackinthebox.com,San Marcos,California,valid,ok
+jguith@mcalistersdeli.com,Joe,Guith,President,Mcalister's Deli,mcalistersdeli.com,Atlanta,Georgia,valid,unknown
+nabeel@kitchentuneup.com,Nabeel,Ishaque,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Mississauga,Ontario,valid,ok
+sosman@kitchentuneup.com,Saleh,Osman,Franchise Owner-kitchen Tune-up Calgary Nw,Kitchen Tune-Up Franchise System,kitchentuneup.com,Calgary,Alberta,valid,ok
+cfehr@kitchentuneup.com,Calvin,Fehr,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,Sexsmith,Alberta,valid,ok
+willie.davis@chilis.com,Willie,Davis,Co-Owner,The Nire Group,chilis.com,Mesa,Arizona,valid,ok
+peter.nuttall@chilis.com,peter,nuttall,Managing Partner,chilis,chilis.com,Farmington,Michigan,valid,ok
+jeffrey.kivlin@chilis.com,Jeffrey,Kivlin,Managing Partner,Chili's,chilis.com,Philadelphia,Pennsylvania,valid,ok
+mdewit@kitchentuneup.com,Marco,De Wit,Franchise Owner,Kitchen Tune-Up Franchise System,kitchentuneup.com,The Hague,South Holland,valid,ok
+brian.sucher@chilis.com,Brian,Sucher,Managing Partner at Chili's,Chili's,chilis.com,Dallas,Texas,valid,ok
+jacob.winstead@chilis.com,Jacob,Winstead,Managing Partner,Chili's,chilis.com,Sherman,Texas,valid,ok
+alice.frazer@chilis.com,Alice,Frazer,Co-Owner and Business Manager,Alidon IT,chilis.com,Reno,Nevada,not_checked_yet,invalid
+john.modde@chilis.com,John,Modde,Managing Partner,Chili's,chilis.com,Temple,Texas,valid,ok
+nic.bashaw@chilis.com,Nic,Bashaw,President,Micro Wire Forms,chilis.com,Jonesboro,Arkansas,valid,ok
+alex.borja@chilis.com,Alex,Borja,Managing Partner at Chili's,Chili's,chilis.com,Riverside,California,valid,ok
+josh.grenowich@chilis.com,Josh,Grenowich,Managing Partner,chilis,chilis.com,Stevenson Ranch,California,valid,ok
+rich.manney@chilis.com,rich,manney,Managing Partner,chilis,chilis.com,Boston,Massachusetts,valid,ok
+derek.woodward@chilis.com,derek,woodward,Managing Partner,chilis,chilis.com,Atlanta,Georgia,valid,ok
+greg.mcnamee@chilis.com,Greg,McNamee,Managing Partner,Chili's,chilis.com,Wilson,North Carolina,valid,ok
+pbarnedo@fiveguys.com,Paul,Barnedo,Vice President - Fgo Field Operations,Five Guys Enterprises,fiveguys.com,Cave Creek,Arizona,valid,ok
+bpeecher@fiveguys.com,Bill,Peecher,Senior Vice President Operations - International,Five Guys Enterprises,fiveguys.com,Amsterdam,North Holland,valid,ok
+kvalvur@bentosushi.com,Ken,Valvur,President,Ontario Spring Water Sake Company,bentosushi.com,Toronto,Ontario,valid,ok
+j.dougherty@jeffsbagelrun.com,J,Dougherty,Company Owner,Jeff's Bagel Run,jeffsbagelrun.com,Chicago,Illinois,valid,ok
+adam.ruddock@chilis.com,adam,ruddock,Managing Partner,chilis,chilis.com,Detroit,Michigan,valid,ok
+chad.balfour@chilis.com,Chad,Balfour,Managing Partner,Chili's,chilis.com,Greenville,Texas,valid,ok
+donald.hollman@chilis.com,Donald,Hollman,Business Owner,Muddy Paws the Dog Wellness Company,chilis.com,Dallas,Texas,valid,ok
+shane.romero@chilis.com,shane,romero,Senior Managing Partner,chilis,chilis.com,Amarillo,Texas,valid,ok
+dave.claude@chilis.com,dave,claude,Managing Partner,chilis,chilis.com,Fort Worth,Texas,valid,ok
+brooke.walsingham@chilis.com,Brooke,Walsingham,General Managing Partner,Chili's,chilis.com,Panama City,Florida,valid,ok
+jack.muratore@chilis.com,jack,muratore,managing partner,chilis,chilis.com,Tampa,Florida,valid,ok
+samuel.short@chilis.com,Samuel,Short,Managing General Partner,Chili's,chilis.com,Richmond,Virginia,valid,ok
+vince.verbel@chilis.com,Vince,Verbel,Owner,A Change in Greenery,chilis.com,Fort Collins,Colorado,valid,ok
+aric_long@captainds.com,Aric,Long,Owner,Maple Grove Restaurant,captainds.com,Knoxville,Tennessee,valid,ok
+stewart.sloan@chilis.com,stewart,sloan,Managing Partner,chilis,chilis.com,Macomb,Michigan,valid,ok
+eric.larson@chilis.com,eric,larson,Managing Partner,chilis,chilis.com,Las Vegas,Nevada,valid,ok
+spencer.buller@chilis.com,Spencer,Buller,Managing Partner,Chili's,chilis.com,Carlsbad,California,valid,ok
+tina.gaby@chilis.com,Tina,Gaby,Managing Partner,Chili's,chilis.com,Orlando,Florida,valid,ok
+fsweeney@barlouie.com,Frank,Sweeney,Partner,"Louie Enterprises, LLC",barlouie.com,Indianapolis,Indiana,valid,ok
+lgomes@coldstonecreamery.com,Leonardo,Gomes,Chief Executive Officer,Asekuro Seguros & Tecnologias,coldstonecreamery.com,Curitiba,Parana,not_checked_yet,invalid
+terry.premo@chilis.com,Terry,Premo,Managing Partner,Chili's,chilis.com,Atlanta,Georgia,valid,ok
+chilis.-slidell@chilis.com,Chilis,Slidell,Managing Partner,Chili's,chilis.com,Slidell,Louisiana,valid,ok
+nicole.kronen@chilis.com,Nicole,Kronen,Managing Partner,Chili's,chilis.com,Miami,Florida,valid,ok
+clint.james@chilis.com,clint,james,Managing Partner at Chilis,chilis,chilis.com,Winston-Salem,North Carolina,valid,ok
+adam.jefferson@chilis.com,Adam,Jefferson,Managing Partner,Chili's,chilis.com,Bangor,Maine,valid,ok
+karen.dalessio@chilis.com,Karen,D'Alessio,Managing Partner,Chili's,chilis.com,Spring Hill,Florida,valid,ok
+daniel.barcelon@chilis.com,Daniel,Barcelon,"Owner, Curator of Fine Gardens",chilis,chilis.com,Denver,Colorado,valid,ok
+jillian.butler@chilis.com,Jillian,Butler,Owner,Butter Me Up Organics,chilis.com,San Francisco,California,valid,ok
+mstolba@mcalistersdeli.com,Matt,Stolba,Franchise Partner,Mcalister's Deli,mcalistersdeli.com,Naples,Florida,valid,unknown
+mark.skrokov@chilis.com,Mark,Skrokov,Managing Partner,Chili's,chilis.com,New York,New York,valid,ok
+eric.frank@chilis.com,Eric,Frank,Managing Partner at Chili's Grill and Bar,Chili's,chilis.com,Nashville,Tennessee,valid,ok
+shannan.booher@chilis.com,Shannan,Booher,Managing Partner,Chili's,chilis.com,Edmond,Oklahoma,valid,ok
+henry.altuve@chilis.com,henry,altuve,Managing Partner,chilis,chilis.com,Fort Lauderdale,Florida,valid,ok
+brian.ackroyd@chilis.com,brian,ackroyd,managing partner,chilis,chilis.com,Providence,Rhode Island,valid,ok
+bill.hitchens@chilis.com,bill,hitchens,Managing Partner,chilis,chilis.com,Parker,Colorado,valid,ok
+jerremy.shilling@chilis.com,Jerremy,Shilling,Chief Executive Officer,Wedding DJ,chilis.com,Daytona Beach,Florida,valid,ok
+nikki.lecompte@chilis.com,Nikki,Lecompte,President,Golden Nuggets for Education Scholarship,chilis.com,Missouri City,Texas,valid,ok
+robert.wexler@chilis.com,robert,wexler,Managing Partner,chilis,chilis.com,Rome,Georgia,valid,ok
+edwin.rodriguez@chilis.com,Edwin,Rodriguez,Managing Partner,chilis,chilis.com,Charleston,West Virginia,valid,ok
+marcus.merritt@chilis.com,Marcus,Merritt,Owner,3m Marketing and Acquisitions,chilis.com,Decatur,Georgia,not_checked_yet,ok
+kent.taylor@chilis.com,kent,taylor,Managing Partner,chilis,chilis.com,Fort Worth,Texas,valid,ok
+anthony.dickerson@chilis.com,anthony,dickerson,Managing Partner,chilis,chilis.com,Fort Worth,Texas,valid,ok
+davidf@cellphonerepair.com,David,Ferguson,Business Owner,CPR - Cell Phone Repair,cellphonerepair.com,East Aurora,New York,not_checked_yet,invalid
+jenifer.cimino@chilis.com,Jenifer,Cimino,Managing General Partner,Chili's,chilis.com,Springfield,Missouri,valid,ok
+alan.tonks@jackinthebox.com,Alan,Tonks,Vice President Purchasing at Jack in the Box,Jack in the Box,jackinthebox.com,San Diego,California,not_checked_yet,invalid
+nate.servidio@chilis.com,Nate,Servidio,Managing Partner,Chili's,chilis.com,Oakdale,Connecticut,valid,ok
+mark_earnest@captainds.com,Mark,Earnest,Vice President of Quality Assurance,Captain D's,captainds.com,Nashville,Tennessee,valid,ok
+amy.guarino@chilis.com,Amy,Guarino,Managing Partner,Chili's,chilis.com,Corpus Christi,Texas,valid,ok
+marise.tuttle@chilis.com,Marise,Tuttle,"Founder, Organizer",In Site Outreach,chilis.com,Cordova,Tennessee,valid,ok
+trace.torrence@chilis.com,Trace,Torrence,Managing Partner at Chili's,Chili's,chilis.com,Montgomery,Texas,valid,ok
+matthew.shroyer@chilis.com,matthew,shroyer,Managing Partner,chilis,chilis.com,Tallahassee,Florida,valid,ok
+brent.miller@chilis.com,Brent,Miller,Owner,Keystone Gun Sales,chilis.com,Carlisle,Pennsylvania,valid,ok
+pleonard@kitchentuneup.com,Paul,Leonard,"Franchise Owner Portland, Me",Kitchen Tune-Up Franchise System,kitchentuneup.com,Kenduskeag,Maine,valid,ok
+mcelayeta@mcalistersdeli.com,Michael,Celayeta,Owner and Operator,Mcalister's Deli,mcalistersdeli.com,Phoenix,Arizona,valid,unknown
+alex.erales@chilis.com,Alex,Erales,Senior Managing Partner,Chili's,chilis.com,San Antonio,Texas,valid,ok
+john.mccaslin@chilis.com,john,mccaslin,Sr. Managing Partner,chilis,chilis.com,Fayetteville,Arkansas,valid,ok
+stacey.rutledge@chilis.com,stacey,rutledge,Managing Partner,chilis,chilis.com,San Diego,California,valid,ok
+steven.young@chilis.com,Steven,Young,Managing Partner,Chili's,chilis.com,Austin,Texas,valid,ok
+nathan.hamblin@chilis.com,Nathan,Hamblin,Vice President of Operations,Investidom,chilis.com,Lubbock,Texas,valid,ok
+james.jackson@chilis.com,James,Jackson,Company Owner,TJ Supreme Management Company,chilis.com,Saint Augustine,Florida,valid,ok
+robert.mosco@chilis.com,robert,mosco,Managing Partner,chilis,chilis.com,Hilton Head Island,South Carolina,valid,ok
+alexander.macfarlane@chilis.com,Alexander,Macfarlane,Managing Partner,Chili's,chilis.com,New York,New York,valid,ok
+sfogg@deltaco.com,Sharon,Fogg,Senior Vice President,Del Taco LLC,deltaco.com,Orange County,California,not_checked_yet,catch_all
+travis.chamberlain@chilis.com,Travis,Chamberlain,Owner,Iron Side Properties,chilis.com,Lewisville,Texas,valid,ok
+mel.miller@chilis.com,Mel,Miller,Managing Partner,Chili's,chilis.com,Sarasota,Florida,valid,ok
+lucy-mirela.stanciu@jackinthebox.com,Lucy-Mirela,Stanciu,Vice President Operations,Jack in the Box,jackinthebox.com,Los Angeles,California,not_checked_yet,invalid
+brian_studdard@captainds.com,Brian,Studdard,Founder and Chief Executive Officer,Heartland Management Group,captainds.com,Kansas City,Missouri,valid,ok
+jj.mews@chilis.com,jj,mews,Managing Partner,chilis,chilis.com,Colorado Springs,Colorado,valid,ok
+steve.zimmerman@chilis.com,Steve,Zimmerman,Managing Partner,Chili's,chilis.com,Denver,Colorado,valid,ok
+todd.speed@chilis.com,Todd,Speed,Managing Partner,Chili's,chilis.com,Roseville,California,valid,ok
+jaime.garcia@jackinthebox.com,Jaime,Garcia,Franchise Owner,Jack in the Box,jackinthebox.com,San Diego,California,valid,ok
+buyanik@coldstonecreamery.com,Bahadır,Uyanık,Founder,Grafik Dijital Reklam Ajansı,coldstonecreamery.com,Istanbul,Istanbul,not_checked_yet,invalid
+hneary@auntieannes.com,Heather,Neary,President,"Auntie Anne's, Inc.",auntieannes.com,Lancaster,Pennsylvania,valid,unknown
+san.moreland@chilis.com,san,moreland,Managing Partner,chilis,chilis.com,Kerrville,Texas,valid,ok
+steven.duerringer@chilis.com,Steven,Duerringer,Managing Partner,Chili's,chilis.com,Boca Raton,Florida,valid,ok
+armando.valdes@chilis.com,Armando,Valdes,Managing Partner,Chili's,chilis.com,York,Pennsylvania,not_checked_yet,ok
+tom_davis@captainds.com,Tom,Davis,Owner,Captain D's Spring Hill TN,captainds.com,Murfreesboro,Tennessee,valid,ok
+hrandy@coldstonecreamery.com,Randy,Hopp,Owner,Cold Stone Creamery,coldstonecreamery.com,San Diego,California,not_checked_yet,invalid
+jason.bolinger@chilis.com,Jason,Bolinger,Managing Partner,Chili's,chilis.com,Cumming,Georgia,valid,ok
+wyatt.dojutrek@jackinthebox.com,wyatt,dojutrek,Vice President,jack in the box,jackinthebox.com,Mount Prospect,Illinois,not_checked_yet,invalid
+tania.jain@amorino.com,tania,jain,Partner,amorino,amorino.com,,Delhi,not_checked_yet,invalid
+mtorres@deltaco.com,Marcella,Torres,Senior Team Member Relations Partner,Pechanga Resort & Casino,deltaco.com,Los Angeles,California,valid,catch_all
+paula.sharp@chilis.com,Paula,Sharp,Managing Partner,Chili's,chilis.com,Stone Mountain,Georgia,valid,ok
+alyssa.slicko@chilis.com,Alyssa,Slicko,College Panhellenic Council President,National Panhellenic Conference,chilis.com,Little Rock,Arkansas,not_checked_yet,invalid
+kevin.briscoe@jackinthebox.com,Kevin,Briscoe,Vice President of Franchise Operation,Jack in the Box,jackinthebox.com,Los Angeles,California,not_checked_yet,invalid
+ddickson@jambajuice.com,debra,dickson,"Vice President, Consumer Insights",jamba juice,jambajuice.com,Fort Worth,Texas,valid,unknown
+martha.valles@chilis.com,Martha,Valles,Managing Partner,Chili's,chilis.com,Los Angeles,California,valid,ok
+ed.kahl@chilis.com,Ed,Kahl,Managing Partner,Chili's,chilis.com,San Diego,California,valid,ok
+olivia.antonmarchi@chilis.com,Olivia,Antonmarchi,Vice President of Operations,Constantiam,chilis.com,Fort Worth,Texas,valid,ok
+chilis.temple@chilis.com,chilis,temple,managing partner,chilis,chilis.com,Temple,Texas,valid,ok
+robbie_copenhaver@captainds.com,Robbie,Copenhaver,Owner and Operator,Crimson Delta Enterprises C&H D's,captainds.com,Scottsboro,Alabama,valid,unknown
+ginny.hatch@chilis.com,Ginny,Hatch,Managing Partner,Chili's,chilis.com,Marietta,Georgia,valid,ok
+senisa.roper@chilis.com,Senisa,Roper,Managing Partner,Chili's,chilis.com,Dallas,Texas,valid,ok
+shane.sowards@chilis.com,shane,sowards,Managing Partner,chilis,chilis.com,Alamosa,Colorado,valid,ok
+shelly.mayo-mitchell@fruttabowls.com,Shelly,Mayo-Mitchell,Independent Business Owner,Frutta Bowls,fruttabowls.com,Dayton,Ohio,valid,ok
+fpilat@carvel.com,Frank,Pilat,Owner and operator of Carvel in reading,Carvel,carvel.com,Reading,Pennsylvania,valid,ok
+bill.grimalauskso@chilis.com,Bill,Grimalauskso,Managing Partner,Chili's,chilis.com,Peoria,Arizona,valid,ok
+carlos.garcia@cornerbakerycafe.com,Carlos,Garcia,Manager Partner,Corner Bakery Cafe,cornerbakerycafe.com,Compton,California,valid,catch_all
+caty.ib@cornerbakerycafe.com,Caty,Ib,Owner,Corner Bakery Cafe,cornerbakerycafe.com,,,not_checked_yet,catch_all
+dan.coombs@chilis.com,Dan,Coombs,Managing Partner,Chili's,chilis.com,Boyce,Louisiana,valid,ok
+deanna.orlando@chilis.com,Deanna,Orlando,Managing Partner,Chili's,chilis.com,Chico,California,valid,ok
+john.smith@chilis.com,John,Smith,Owner,Chili's,chilis.com,Chicago,Illinois,valid,ok
+joseph.bauer@chilis.com,Joseph,Bauer,General Manager and Managing Partner,Chili's,chilis.com,Livonia,Michigan,valid,ok
+otto.maxin@chilis.com,Otto,Maxin,Owner,Chili's,chilis.com,Chicago,Illinois,valid,ok
+reza.khajavi@jackinthebox.com,Reza,Khajavi,CEO and President,Jack in the Box,jackinthebox.com,Bellevue,Washington,valid,ok
+carolyn.williams@barmethod.com,Carolyn,Williams,Owner,The Bar Method,barmethod.com,Vancouver,British Columbia,valid,ok
+dpatel@cinnabon.com,Darshan,Patel,Owner,cinnabon,cinnabon.com,Lombard,Illinois,valid,unknown
+eporter@bodyrok.com,Erin,Porter,Franchise Owner,BODYROK,bodyrok.com,Napa,California,valid,ok
+james.reese@chilis.com,James,Reese,Managing Partner,Chili's,chilis.com,Mont Belvieu,Texas,valid,ok
+jeff.elliott@chilis.com,Jeff,Elliott,Managing Partner,Chili's,chilis.com,Dallas,Texas,valid,ok
+jshaefer@chanticlearpizza.com,Jeff,Shaefer,Owner One of,Chanticlear Pizza,chanticlearpizza.com,Minneapolis,Minnesota,valid,ok
+jjones@barberitos.com,Jessica,Jones,Owner,BARBERITOS,barberitos.com,Thomasville,Georgia,valid,ok
+jonathan.carson@chilis.com,Jonathan,Carson,Managing Partner,Chili's,chilis.com,Rock Hill,South Carolina,valid,ok
+jose.fonseca@chilis.com,Jose,Fonseca,Managing Partner,Chili's,chilis.com,Mansfield,Texas,valid,ok
+josh.boren@chilis.com,Josh,Boren,General Manager and Managing Partner,Chili's,chilis.com,Mcdonough,Georgia,valid,ok
+steve.meade@chilis.com,Steve,Meade,Managing Partner,Chili's,chilis.com,Biloxi,Mississippi,valid,ok
+steven.tang@chilis.com,Steven,Tang,Chief Executive Officer,Chili's,chilis.com,,,not_checked_yet,ok
+allen.pitts@chilis.com,Allen,Pitts,Managing Partner,Chili's,chilis.com,Atlanta,Georgia,valid,ok
+ap@fruttabowls.com,Amber,Pierce,Owner of Frutta Bowls Nashville,Frutta Bowls,fruttabowls.com,Brentwood,Tennessee,valid,ok
+bill.mullinnix@chilis.com,Bill,Mullinnix,Managing Partner,Chili's,chilis.com,Batavia,Ohio,valid,ok
+dean.corliss@chilis.com,Dean,Corliss,Managing Partner,Chili's,chilis.com,Sanford,Florida,valid,ok
+harsh.patel@cousinssubs.com,Harsh,Patel,Business Owner,"Cousins Submarines, Inc.",cousinssubs.com,Milwaukee,Wisconsin,valid,ok
+healther.walter@chilis.com,Healther,Walter,Owner,Chili's,chilis.com,Austin,Texas,valid,ok
+kelly.replogle@chilis.com,Kelly,Replogle,Managing Partner,Chili's,chilis.com,Clarksville,Tennessee,valid,ok
+kendall.ried@barmethod.com,Kendall,Ried,Studio Owner,The Bar Method,barmethod.com,Houston,Texas,valid,ok
+kristopher.klein@chilis.com,Kristopher,Klein,Senior Managing Partner,Chili's,chilis.com,,,valid,ok
+lara.meehan@barmethod.com,Lara,Meehan,Owner,The Bar Method,barmethod.com,New York,New York,valid,ok
+matthew.young@chilis.com,Matthew,Young,Managing Partner,Chili's,chilis.com,Dallas,Texas,valid,ok
+mnurchowdhury@bentosushi.com,Michelle,Nur-Chowdhury,Vice President Operations,Bento Sushi,bentosushi.com,Philadelphia,Pennsylvania,valid,ok
+negley.scott@chilis.com,Negley,Scott,Managing Partner,Chili's,chilis.com,Dallas,Texas,valid,ok
+richard.hunt@chilis.com,Richard,Hunt,Managing Partner,Chili's,chilis.com,Austin,Texas,valid,ok
+scott.burrows@chilis.com,Scott,Burrows,Managing Partner,Chili's,chilis.com,Boston,Massachusetts,valid,ok
+steve.schirner@chilis.com,Steve,Schirner,Managing Partner,Chili's,chilis.com,Denver,Colorado,valid,ok
+theresa.wiggins@chilis.com,Theresa,Wiggins,Managing Partner at Chili's,Chili's,chilis.com,Longview,Texas,valid,ok
+anthony.vincent@chilis.com,Anthony,Vincent,Managing Partner,Chili's,chilis.com,Fort Lauderdale,Florida,valid,ok
+christine.specht@cousinssubs.com,Christine,Specht,Chief Executive Officer,"Cousins Submarines, Inc.",cousinssubs.com,Milwaukee,Wisconsin,valid,ok
+dmyint@hisshosushi.com,Di,Myint,Franchise Owner,Hissho Sushi Inc.,hisshosushi.com,Reston,Virginia,valid,ok
+dbarwig@dippindots.com,Doug,Barwig,Vice President of Operations,"Dippin' Dots, LLC",dippindots.com,Los Angeles,California,valid,ok
+downing@barberitos.com,Downing,Barber,Founder and CEO,"Barberitos Franchising, Inc.",barberitos.com,Athens,Georgia,valid,ok
+heather.arceneaux@chilis.com,Heather,Arceneaux,Managing Partner,Chili's,chilis.com,Houston,Texas,valid,ok
+m.andrews@jeffsbagelrun.com,Matheson,Andrews,Franchisee Partner: General Manager SC,Jeff's Bagel Run,jeffsbagelrun.com,Charleston,South Carolina,valid,ok
+jenna.smith@barmethod.com,Jenna,Smith,Owner at The Bar Method Montclair,The Bar Method,barmethod.com,New York,New York,valid,ok
+kim@cookieadvantage.com,Kim,Carns,Owner,Cookie Advantage,cookieadvantage.com,Tulsa,Oklahoma,valid,ok
+lisa.wherry@chilis.com,Lisa,Wherry,Managing Partner,Chili's,chilis.com,Dallas,Texas,valid,ok
+pamela.morse@chilis.com,Pamela,Morse,Chief Executive Officer,Chili's,chilis.com,Oceanside,California,valid,ok
+raymond.fuentes@chilis.com,Raymond,Fuentes,Managing Partner,Chili's,chilis.com,San Antonio,Texas,valid,ok
+russell.adams@chilis.com,Russell,Adams,Managing Partner,Chili's,chilis.com,Keller,Texas,valid,ok
+ty.king@chilis.com,Ty,King,Managing Partner,Chili's,chilis.com,Winter Haven,Florida,valid,ok
+erika@bodyrok.com,Erika,Whalen,Business Owner,BODYROK,bodyrok.com,,,valid,ok
+rob@bodyrok.com,Rob,Seiler,Franchise Owner,BODYROK,bodyrok.com,Boise,Idaho,valid,ok
+dsidwell@kitchentuneup.com,Desiree,Sidwell,Franchise Owner- Kitchen Tune Up Aurora East,Kitchen Tune Up,kitchentuneup.com,Aurora,Colorado,valid,ok
+lmorgan@kitchentuneup.com,Lori,Morgan,Business Owner,Kitchen Tune-Up  of Colorado Springs,kitchentuneup.com,Colorado Springs,Colorado,valid,ok
+helen.liu@barmethod.com,Helen,Liu,Bar Method Berkeley Owner,The Bar Method,barmethod.com,,,valid,ok
+catherine.james@barmethod.com,Catherine,James,Studio Owner,The Bar Method,barmethod.com,,,valid,ok
+amber.moore@blackbeardiner.com,Amber,Moore,Franchise Owner,black bear diner,blackbeardiner.com,,,valid,ok
+derrante@carvel.com,Dan,Errante,Franchise Owner,carvel corporation,carvel.com,,,valid,ok
+smelilli@hooters.com,Sal,Melilli,Chief Executive Officer and President,Hooters of America,hooters.com,,,valid,ok
+bboggs@linex.com,Blair H.,Boggs,President,linex llc,linex.com,,,valid,ok
+lbrady@jamba.com,Lucy,Brady,President,Jamba Juice,jamba.com,,,valid,unknown
+cdonahue@jamba.com,Clint,Donahue,"Vice President, Operations",Jamba Juice,jamba.com,,,valid,unknown
+jake@bodyrok.com,Jake,Irion,Co-founder,BODYROK,bodyrok.com,,,valid,ok
+brett@chilis.com,Brett,Musgrove,President & Owner,Primeco Exteriors,chilis.com,,,valid,ok
+taylor.montgomery@jackinthebox.com,Taylor,Montgomery,President,Jack in the Box,jackinthebox.com,,,valid,ok
+jason.westhoff@cousinssubs.com,Jason,Westhoff,President,"Cousins Submarines, Inc.",cousinssubs.com,,,valid,ok
+miwa.kozuki@barmethod.com,Miwa,Kozuki,Owner/Instructor,The Bar Method,barmethod.com,,,valid,ok
+jerry@fiveguys.com,Jerry,Murrell,CEO / President,Five Guys Enterprises,fiveguys.com,,,valid,ok
+anet.magadamyan@barmethod.com,Anet,Magadamyan,"Owner, The Bar Method Burbank",The Bar Method,barmethod.com,,,valid,ok
+alex.smith@barmethod.com,Alex,Smith,Co-Owner,The Bar Method,barmethod.com,,,valid,ok
+al.hank@famousdaves.com,Al,Hank,Chief Operating Officer / Co-Chief Operations Officer,BBQ Holdings,famousdaves.com,,,valid,ok
+shannon.mckinney@jackinthebox.com,Shannon,McKinney,Chief Operating Officer,Jack in the Box,jackinthebox.com,,,valid,ok
+mark.king@jackinthebox.com,Mark,King,Executive Chairman and Interim Chief Executive Officer,Jack in the Box,jackinthebox.com,,,valid,ok
+jeff@chilis.com,Jeff,Dickerson,Spire Motorsports Co-Owner,chilis,chilis.com,,,valid,ok
+dana.abramovitz@barmethod.com,Dana,Abramovitz,Owner,the bar method,barmethod.com,,,valid,ok
+tom@chilis.com,Tom,Streek,Founder and CEO,Harmony Homes,chilis.com,,,valid,ok
+cedric.price@jackinthebox.com,Cedric,Price,"Owner, Tri-P's dba Jack In The Box",Jack in the Box,jackinthebox.com,,,valid,ok
+mskellan@kitchentuneup.com,Matthew,Skellan,Owner at Kitchen & Bath Tune-Up Columbus North,Kitchen Tune-Up Franchise System,kitchentuneup.com,,,valid,ok
+hai.zaidul@jackinthebox.com,Hai,Zaidul,Franchise owner & operator,Jack in the Box,jackinthebox.com,,,valid,ok
+cary.hudson@hooters.com,Cary,Hudson,Vice President & Corporate Controller,Hooters of America,hooters.com,,,valid,ok
+rosa.ortega@chilis.com,Rosa,Ortega,Managing Partner,Chili's,chilis.com,,,valid,ok
+neil.kiefer@hooters.com,Neil,Kiefer,CEO,Hooters of America,hooters.com,,,valid,ok
+german.rodriguez@amorino.com,German,Rodriguez,Owner,amorino,amorino.com,,,valid,ok
+anna.trepanier@barmethod.com,Anna,Trepanier,Co-Owner,The Bar Method,barmethod.com,,,valid,ok
+jedmiston@carvel.com,Jeff,Edmiston,Vice President Operations,Carvel,carvel.com,Atlanta,Georgia,valid,ok
+m.harris@jeffsbagelrun.com,Matthew,Harris,Franchise Owner,Jeff's Bagel Run,jeffsbagelrun.com,Chesterfield,Missouri,valid,ok
+kwakeman@fruttabowls.com,Kurt,Wakeman,Franchise Owner,Frutta Bowls,fruttabowls.com,Cincinnati,Ohio,valid,ok
+cklueter@barrybagels.com,Cody,Klueter,Restaurant Owner,DYT Bagels - DBA Barry Bagels,barrybagels.com,Dayton,Ohio,valid,ok
+joe.ferguson@cousinssubs.com,Joe,Ferguson,Executive Vice President,"Cousins Submarines, Inc.",cousinssubs.com,Milwaukee,Wisconsin,valid,ok
+msanchez@cousinsmainelobster.com,Matilde,S,Chief Operating Officer,COUSINS MAINE LOBSTER LLC,cousinsmainelobster.com,Hightstown,New Jersey,valid,ok
+kpalmiero@carvel.com,Kirsten,Palmiero,Owner,Carvel,carvel.com,Mountain Lakes,New Jersey,valid,unknown
+kelly.koklas@perspiresaunastudio.com,Kelly,Koklas,"Franchisee Owner, Managing Director",Perspire Sauna Studio,perspiresaunastudio.com,Santa Monica,California,valid,ok
+david.leach@speedyfreight.com,David,Leach,General Manager / Owner,Speedy Freight,speedyfreight.com,,,valid,ok
+amanda@tastebudskitchen.com,Amanda,Marijanovic,Owner,Taste Buds Kitchen,tastebudskitchen.com,Chicago,Illinois,valid,ok
+john.schobel@tastebudskitchen.com,John,Schobel,Franchise Owner,Taste Buds Kitchen,tastebudskitchen.com,Lexington,North Carolina,valid,ok
+valerielackey@playstreetmuseum.com,Valerie,Lackey,Co-owner And Operator,Play Street Museum,playstreetmuseum.com,Dallas,Texas,valid,ok
+adam.maleh@tastebudskitchen.com,Adam,Maleh,Kitchen Owner,Taste Buds Kitchen,tastebudskitchen.com,Wellesley,Massachusetts,valid,ok
+crystalallen@playstreetmuseum.com,Crystal,Allen,Franchise Owner,Play Street Museum,playstreetmuseum.com,Chicago,Illinois,valid,ok
+courtneybennett@playstreetmuseum.com,Courtney,Bennett,Small Business Owner,Play Street Museum,playstreetmuseum.com,Fort Worth,Texas,valid,ok
+taragh.mulvany@milkshakefactory.com,Taragh,Mulvany,Owner,MilkShake Factory,milkshakefactory.com,Boston,Massachusetts,valid,ok
+scott.ackerman@milkshakefactory.com,Scott,Ackerman,Owner,MilkShake Factory,milkshakefactory.com,Norwalk,Connecticut,valid,ok
+alex.chandler@milkshakefactory.com,Alex,Chandler,Franchise Owner,MilkShake Factory,milkshakefactory.com,,North Carolina,valid,ok
+digna.forbes@milkshakefactory.com,Digna,Forbes,Milkshake Factory Franchise Owner,MilkShake Factory,milkshakefactory.com,Chesapeake,Virginia,valid,ok
+jon.bahr@milkshakefactory.com,Jon,Bahr,Franchise Owner,MilkShake Factory,milkshakefactory.com,Colorado Springs,Colorado,valid,ok
+tracy.carter@milkshakefactory.com,Tracy,Carter,Franchise Owner,MilkShake Factory,milkshakefactory.com,Cincinnati,Ohio,valid,ok
+p.weyer@shipleydonuts.com,Philip,Weyer,"Vice President, Manufacturing Operations And Sourcing",Shipley Do-Nuts,shipleydonuts.com,Houston,Texas,valid,ok
+rose@shipleydonuts.com,Rose,Drolett,Vice President Of Distribution,Shipley Do-Nuts,shipleydonuts.com,Houston,Texas,valid,ok
+blake.mcdavid@scooterscoffee.com,Blake,Mcdavid,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Knoxville,Tennessee,valid,ok
+carissa.votroubek@scooterscoffee.com,Carissa,Votroubek,Business Owner/operator,Scooter's Coffee,scooterscoffee.com,Cedar Rapids,Iowa,valid,ok
+tracy.bouwens@scooterscoffee.com,Tracy,Bouwens,President and Co-Founder,Scooter's Coffee,scooterscoffee.com,Olathe,Kansas,valid,ok
+rusty.smith@scooterscoffee.com,Rusty,Smith,Scooter's Coffee Franchise Owner,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+travis.rhoades@scooterscoffee.com,Travis,Rhoades,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Sioux Falls,South Dakota,valid,invalid
+jeff.maupin@scooterscoffee.com,Jeff,Maupin,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Lee's Summit,Missouri,valid,ok
+tmad208@teriyakimadness.com,Tim,Mccurry,Multi Unit Franchise Owner,Teriyaki Madness,teriyakimadness.com,Longmont,Colorado,valid,ok
+nathan@teriyakimadness.com,Nathan,Krohn,Franchise Owner,Teriyaki Madness,teriyakimadness.com,,Wisconsin,valid,ok
+pgoldsmith@saladworks.com,Paul,Goldsmith,Franchise Owner,Saladworks,saladworks.com,Nashville,Tennessee,valid,ok
+tate.wheeler@scooterscoffee.com,Tate,Wheeler,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Lakeville,Minnesota,valid,ok
+tmad257@teriyakimadness.com,Max,Richey,Franchise Owner,Teriyaki Madness,teriyakimadness.com,Cypress,Texas,valid,ok
+michaela.young@scooterscoffee.com,Michaela,Young,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Port Orange,Florida,valid,ok
+tmad315@teriyakimadness.com,Eddie,Truong,Franchise Owner,Teriyaki Madness,teriyakimadness.com,San Francisco,California,valid,ok
+tmad267@teriyakimadness.com,Ken,Schanke,Franchise Owner,Teriyaki Madness,teriyakimadness.com,Somers,Connecticut,valid,ok
+brothweiler@nothingbundtcakes.com,Barbara,Rothweiler,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Albuquerque,New Mexico,valid,ok
+scott.vogel@nothingbundtcakes.com,Scott,Vogel,Vice President,Nothing Bundt Cakes,nothingbundtcakes.com,Grand Rapids,Michigan,valid,ok
+scott@modpizza.com,Scott,Svenson,Co-founder And Ceo,MOD Pizza,modpizza.com,Medina,Washington,valid,ok
+london.murray-schroer@nothingbundtcakes.com,London,Murray-schroer,General Manager & Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Portland,Oregon,valid,ok
+abby@playabowls.com,Abby,Taylor,Founder & Cbo,Playa Bowls,playabowls.com,New York,New York,valid,ok
+hanna.leiting@scooterscoffee.com,Hanna,Leiting,Ceo/co-founder,Scooter's Coffee,scooterscoffee.com,Harlan,Iowa,valid,ok
+bob.palmer@scooterscoffee.com,Bob,Palmer,President And Co-founder,Scooter's Coffee,scooterscoffee.com,Ozark,Missouri,valid,ok
+eric@teriyakimadness.com,Eric,Garma,Co-founder,Teriyaki Madness,teriyakimadness.com,Las Vegas,Nevada,valid,ok
+travay.roberts@nothingbundtcakes.com,Travay,Roberts,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,San Diego,California,valid,ok
+noel.goreham@speedyfreight.com,Noel,Goreham,Franchise Owner,Speedy Freight,speedyfreight.com,Worthing,England,valid,ok
+ss@speedyfreight.com,Shaz,Shah,Franchise Owner,Speedy Freight,speedyfreight.com,London,England,valid,ok
+john.munnelly@speedyfreight.com,John,Munnelly,Chief Operating Officer,Speedy Freight,speedyfreight.com,,England,valid,ok
+drawnsley@robeks.com,David,Rawnsley,President & CFO,Robeks,robeks.com,Simi Valley,California,valid,ok
+sean@meltwich.com,Sean,Norman,Franchise Owner,Meltwich Hospitality Group Inc,meltwich.com,Niagara Falls,Ontario,valid,ok
+zaki.kamandy@milkshakefactory.com,Zaki,Kamandy,Franchise Owner,MilkShake Factory,milkshakefactory.com,New York,New York,valid,ok
+mark.mcfarland@nothingbundtcakes.com,Mark,Mcfarland,"Owner Nothing Bundt Cakes Harrisonburg, Va",Nothing Bundt Cakes,nothingbundtcakes.com,Harrisonburg,Virginia,valid,ok
+samantha.miller@thedripbar.com,Samantha,Miller,Multi Unit Owner And Austin Area Developer,The DRIPBaR,thedripbar.com,Houston,Texas,valid,ok
+jamie@thedripbar.com,Jamie,Osborn,President,The DRIPBaR,thedripbar.com,Austin,Texas,valid,ok
+marilyn@thedripbar.com,Marilyn,Jackson,Vice President Franchise Support - Dripbar Canada,The DRIPBaR,thedripbar.com,Nashville,Tennessee,valid,ok
+erica.white@thedripbar.com,Erica,White,Partner & Wellness Coordinator,The DRIPBaR,thedripbar.com,Washington,District Of Columbia,valid,ok
+amanda.laferriere@thedripbar.com,Amanda,Laferriere,Owner,The DRIPBaR,thedripbar.com,Leawood,Kansas,valid,ok
+kristen.paladino@thedripbar.com,Kristen,Paladino,Owner And Lead Nurse At The Dripbar,The DRIPBaR,thedripbar.com,Scotch Plains,New Jersey,valid,ok
+chrissy.kaltenbronn@thedripbar.com,Chrissy,Kaltenbronn,Business Owner,The DRIPBaR,thedripbar.com,Denver,Colorado,valid,ok
+stacy.lemmer@thedripbar.com,Stacy,Lemmer,Franchise Owner,The DRIPBaR,thedripbar.com,Minneapolis,Minnesota,valid,ok
+ryan.wing@thedripbar.com,Ryan,Wing,Area Developer & Franchise Owner,The DRIPBaR,thedripbar.com,Prosper,Texas,valid,ok
+rami.kassis@thedripbar.com,Rami,Kassis,Owner,The DRIPBaR,thedripbar.com,Grand Rapids,Michigan,valid,ok
+emily@thedripbar.com,Emily,Wennberg,Vice President Operations,The DRIPBaR,thedripbar.com,,,valid,ok
+tasha.jackson@thedripbar.com,Tasha,Jackson,Franchise Owner / The Dripbar Keller,The DRIPBaR,thedripbar.com,Haslet,Texas,valid,ok
+bridget.gillies@thedripbar.com,Bridget,Gillies,Business Owner,The DRIPBaR,thedripbar.com,New Orleans,Louisiana,valid,ok
+david.saunders@thedripbar.com,David,Saunders,Owner,The DRIPBaR,thedripbar.com,Fort Lauderdale,Florida,valid,ok
+lisa.young@thedripbar.com,Lisa,Young,Franchise Owner,The DRIPBaR,thedripbar.com,Wentzville,Missouri,valid,ok
+allanna.ivy@thedripbar.com,Allanna,Ivy,Owner,The DRIPBaR,thedripbar.com,Greensboro,North Carolina,valid,ok
+nicole.crawford@thedripbar.com,Nicole,Crawford,Owner,The DRIPBaR,thedripbar.com,Reno,Nevada,valid,ok
+ben@thedripbar.com,Ben,Crosbie,Chief Executive Officer,The DRIPBaR,thedripbar.com,Wrentham,Massachusetts,valid,ok
+andrea.griffith@thedripbar.com,Andrea,Griffith,Business Owner,The DRIPBaR,thedripbar.com,Ringgold,Georgia,valid,ok
+kara.roach@thedripbar.com,Kara,Roach,Registered Nurse And Owner/operator,The DRIPBaR,thedripbar.com,Cumberland,Maine,valid,ok
+tom.watson@thedripbar.com,Tom,Watson,Dripbar Doylestown Franchise Owner,The DRIPBaR,thedripbar.com,Doylestown,Pennsylvania,valid,ok
+chris.arangio@thedripbar.com,Chris,Arangio,Area Developer + Multi-unit Franchise Owner,The DRIPBaR,thedripbar.com,Orlando,Florida,valid,ok
+geoff.scruggs@thedripbar.com,Geoff,Scruggs,Business Owner,The DRIPBaR,thedripbar.com,Nashville,Tennessee,valid,ok
+joshua.elmasri@thedripbar.com,Joshua,El-masri,Franchise Owner,The DRIPBaR,thedripbar.com,San Angelo,Texas,valid,ok
+tracy.beckman@thedripbar.com,Tracy,Beckman,Business Owner,The DRIPBaR,thedripbar.com,,,valid,ok
+jroberts@milkshakefactory.com,Julie,Roberts,Partner,MilkShake Factory,milkshakefactory.com,Ann Arbor,Michigan,valid,ok
+temecula@nothingbundtcakes.com,Tate,Parker,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Temecula,California,valid,ok
+matt.gleason@nothingbundtcakes.com,Matt,Gleason,Owner/operator,Nothing Bundt Cakes,nothingbundtcakes.com,Albany,New York,valid,ok
+steve.cullen@nothingbundtcakes.com,Steve,Cullen,Owner/operator,Nothing Bundt Cakes,nothingbundtcakes.com,Mesa,Arizona,valid,ok
+jason.king@nothingbundtcakes.com,Jason,King,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Gainesville,Virginia,valid,ok
+brett.walker@nothingbundtcakes.com,Brett,Walker,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Houston,Texas,valid,ok
+eddie.panozzo@nothingbundtcakes.com,Eduardo,Panozzo,Nothing Bundt Cake - Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Dallas,Texas,valid,ok
+france.saunders@nothingbundtcakes.com,France,Saunders,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Baltimore,Maryland,valid,ok
+carla.mayes@nothingbundtcakes.com,Carla,Mayes,Owner / Operator,Nothing Bundt Cakes,nothingbundtcakes.com,Beaverton,Oregon,valid,ok
+newtown-pa@nothingbundtcakes.com,Roxanne,Fitzgerald,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Newtown Grant,Pennsylvania,valid,ok
+julie.doty@nothingbundtcakes.com,Julie,Doty,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+gloria.mattei@nothingbundtcakes.com,Gloriaellis,Mattei,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Alpharetta,Georgia,valid,ok
+bill.allen@scooterscoffee.com,Bill,Allen,Owner - Scooter's Coffee,Scooter's Coffee,scooterscoffee.com,Tulsa,Oklahoma,valid,ok
+palmdesert@nothingbundtcakes.com,Jeffrey,Tropple,Multi Unit Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,La Quinta,California,valid,ok
+greenville@nothingbundtcakes.com,Diane,Hardy,"Nothing Bundt Cakes Bakery, Busines Owner",Nothing Bundt Cakes,nothingbundtcakes.com,Greenville,South Carolina,valid,ok
+hayden.lindsey@scooterscoffee.com,Hayden,Lindsey,Operating Partner,Scooter's Coffee,scooterscoffee.com,Daphne,Alabama,valid,ok
+brodemeyer@nothingbundtcakes.com,Brent,Rodemeyer,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Rockwall,Texas,valid,ok
+danielle.stoll@nothingbundtcakes.com,Danielle,Stoll,Owner - Operator,Nothing Bundt Cakes,nothingbundtcakes.com,Dubuque,Iowa,valid,ok
+lrodemeyer@nothingbundtcakes.com,Leah,Rodemeyer,Owner Operator,Nothing Bundt Cakes,nothingbundtcakes.com,Rockwall,Texas,valid,ok
+charlottesville-va@nothingbundtcakes.com,Kevin,Clarke,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Richmond,Virginia,valid,ok
+nicole.rey@nothingbundtcakes.com,Nicole,Rey,Owner/operator,Nothing Bundt Cakes,nothingbundtcakes.com,Cleveland,Ohio,valid,ok
+dale.patterson@scooterscoffee.com,Dale,Patterson,Owner: Brellaancake Coffee Llc -- A Franchisee Of Scooter's Coffee Llc,Scooter's Coffee,scooterscoffee.com,,,valid,ok
+brittney.pequeno@nothingbundtcakes.com,Brittney,Pequeno,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Dallas,Texas,valid,ok
+darcy.zandstra@nothingbundtcakes.com,Darcy,Zandstra,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Rapid City,South Dakota,valid,ok
+shannon.jones@scooterscoffee.com,Shannon,Jones,Franchise Owner,Scooter's Coffee,scooterscoffee.com,,,valid,ok
+angela.bastian@scooterscoffee.com,Angela,Bastian,Franchise Owner At Scooter’s Coffee,Scooter's Coffee,scooterscoffee.com,,Florida,valid,invalid
+ali.bouwens@scooterscoffee.com,Ali,Bouwens,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Overland Park,Kansas,valid,ok
+kristi.janman@nothingbundtcakes.com,Kristi,Janman,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Atlanta,Georgia,valid,ok
+renee.hall@nothingbundtcakes.com,Renee,Hall,Multi-Unit Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Mason,Ohio,valid,ok
+valerie.warnell@nothingbundtcakes.com,Valerie,Warnell,Co-owner,Nothing Bundt Cakes,nothingbundtcakes.com,Chicago Heights,Illinois,valid,ok
+vanessa.sheriff@nothingbundtcakes.com,Vanessa,Sheriff,Managing Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Mansfield,Texas,valid,ok
+greg.gering@scooterscoffee.com,Greg,Gering,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Knoxville,Tennessee,valid,ok
+mike.kelly@nothingbundtcakes.com,Mike,Kelly,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Fairfax,Virginia,valid,ok
+kitty.mcfarland@nothingbundtcakes.com,Kitty,Mcfarland,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Lynchburg,Virginia,valid,ok
+kelly.zwolinski@nothingbundtcakes.com,Kelly,Zwolinski,Vice President Of Operations,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+sandy@nothingbundtcakes.com,April,Wise,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Salt Lake City,Utah,valid,ok
+bryan.rogers@nothingbundtcakes.com,Bryan,Rogers,Co Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Richardson,Texas,valid,ok
+carrie.mcferran@nothingbundtcakes.com,Carrie,Mcferran,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Chelsea,Alabama,valid,ok
+david.swan@nothingbundtcakes.com,David,Swan,Multi-unit Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Chester Springs,Pennsylvania,valid,ok
+sarah.navarro@nothingbundtcakes.com,Sarah,Navarro,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Yukon,Oklahoma,valid,ok
+kimberly.moye@nothingbundtcakes.com,Kimberly,Moye,"Owner, Nothing Bundt Cakes",Nothing Bundt Cakes,nothingbundtcakes.com,Caldwell,New Jersey,valid,ok
+dylan.hamilton@nothingbundtcakes.com,Dylan,Hamilton,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Wichita,Kansas,valid,ok
+breane.martinez@nothingbundtcakes.com,Breane,Martinez,Small Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Kingston,Washington,valid,ok
+marisa.george@nothingbundtcakes.com,Marisa,George,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Green Bay,Wisconsin,valid,ok
+curt.roberts@nothingbundtcakes.com,Curt,Roberts,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Fishers,Indiana,valid,ok
+gregg.hart@nothingbundtcakes.com,Gregg,Hart,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Flower Mound,Texas,valid,ok
+craig.stevenson@scooterscoffee.com,Craig,Stevenson,Vice President Of Manufacturing,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+brian.stoufer@scooterscoffee.com,Brian,Stoufer,"Vice President, Distribution",Scooter's Coffee,scooterscoffee.com,Council Bluffs,Iowa,valid,ok
+hannah.loendorf@nothingbundtcakes.com,Hannah,Loendorf,Bakery Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Castle Rock,Colorado,valid,ok
+jacqueline.schuster@nothingbundtcakes.com,Jacqueline,Schuster,Small Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Stoughton,Wisconsin,valid,ok
+tara.cooper@nothingbundtcakes.com,Tara,Cooper,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Dallas,Texas,valid,ok
+kelsey.moe@nothingbundtcakes.com,Kelsey,Moe,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Bend,Oregon,valid,ok
+kay.lies@nothingbundtcakes.com,Kay,Lies,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Madison,Wisconsin,valid,ok
+shawn.strunk@nothingbundtcakes.com,Shawn,Strunk,Franchise Partner,Nothing Bundt Cakes,nothingbundtcakes.com,Gilbert,Arizona,valid,ok
+jessica.corder@scooterscoffee.com,Jessica,Corder,Business Owner,Scooter's Coffee,scooterscoffee.com,Janesville,Wisconsin,valid,ok
+fortcollins@nothingbundtcakes.com,Jill,Tregenza,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Loveland,Colorado,valid,ok
+jordan.artuso@nothingbundtcakes.com,Jordan,Artuso,Owner/operator,Nothing Bundt Cakes,nothingbundtcakes.com,Summerville,South Carolina,valid,ok
+sarah.kromer@scooterscoffee.com,Sarah,Kromer,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Wichita,Kansas,valid,ok
+laura.gonzalez@nothingbundtcakes.com,Laura,Gonzalez,Franchise Owner And Operator,Nothing Bundt Cakes,nothingbundtcakes.com,San Antonio,Texas,valid,ok
+michelle.johnson@scooterscoffee.com,Michelle,Johnson,"Vice President, Communications And Public Relations",Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+melissa.gleason@nothingbundtcakes.com,Melissa,Gleason,Owner/operator,Nothing Bundt Cakes,nothingbundtcakes.com,Albany,New York,valid,ok
+andrea.jones@nothingbundtcakes.com,Andrea,Jones,Bakery Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Sterling Heights,Michigan,valid,ok
+mary.rolf@scooterscoffee.com,Mary,Rolf,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Springfield,Missouri,valid,ok
+ana.rondon@nothingbundtcakes.com,Ana,Rondon,Nothing Bundt Cakes - Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Houston,Texas,valid,ok
+sadie.mcclarty@nothingbundtcakes.com,Sadie,Mcclarty,Operating Partner,Nothing Bundt Cakes,nothingbundtcakes.com,Irving,Texas,valid,ok
+lisset.sousa@nothingbundtcakes.com,Lisset,Sousa,Nothing Bundt Cakes Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Houston,Texas,valid,ok
+dorie.robinson@scooterscoffee.com,Dorie,Robinson,Scooter's Coffee Franchise Owner,Scooter's Coffee,scooterscoffee.com,Jacksonville,Florida,valid,ok
+rebecca.speck@scooterscoffee.com,Rebecca,Speck,"Vice President, Strategy & Insights",Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+samir.patel@scooterscoffee.com,Samir,Patel,Owner,Scooter's Coffee,scooterscoffee.com,New Braunfels,Texas,valid,ok
+marybeth.salmon@nothingbundtcakes.com,Mary,Salmon,Co-owner,Nothing Bundt Cakes,nothingbundtcakes.com,Medford,Oregon,valid,ok
+denise.brzezinski@nothingbundtcakes.com,Denise,Brzezinski,Multi-unit Franchise Owner At Nothing Bundt Cakes,Nothing Bundt Cakes,nothingbundtcakes.com,Pittsburgh,Pennsylvania,valid,ok
+toledo-sylvania@nothingbundtcakes.com,Christie,Bush,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Toledo,Ohio,valid,ok
+shawn.lamontia@scooterscoffee.com,Shawn,Lamontia,Owner,Scooter's Coffee,scooterscoffee.com,Little Rock,Arkansas,valid,ok
+chiral.desai@nothingbundtcakes.com,Chiral,Desai,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Pleasanton,California,valid,ok
+marcy.wallace@scooterscoffee.com,Marcy,Wallace,Franchisee Multi- Unit Owner,Scooter's Coffee,scooterscoffee.com,Centralia,Illinois,valid,ok
+lauren.robydek@nothingbundtcakes.com,Lauren,Robydek,Owner/operator,Nothing Bundt Cakes,nothingbundtcakes.com,Denver,Colorado,valid,ok
+curtis.hudson@nothingbundtcakes.com,Curtis,Hudson,Vice President Financial Planning & Analysis,Nothing Bundt Cakes,nothingbundtcakes.com,Dallas,Texas,valid,ok
+larry.weber@nothingbundtcakes.com,Larry,Weber,Franchisee President,Nothing Bundt Cakes,nothingbundtcakes.com,Fort Myers,Florida,valid,ok
+george.brzezinski@nothingbundtcakes.com,George,Brzezinski,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Pittsburgh,Pennsylvania,valid,ok
+jason.sullivan@scooterscoffee.com,Jason,Sullivan,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,invalid
+mackenzie.burnett@scooterscoffee.com,Mackenzie,Burnett,"Franchise Owner Loving Cup, Llc Dba Scooter’s Coffee",Scooter's Coffee,scooterscoffee.com,Kansas City,Missouri,valid,ok
+aaron.fricke@nothingbundtcakes.com,Aaron,Fricke,Owner Operator,Nothing Bundt Cakes,nothingbundtcakes.com,Chesterfield,Missouri,valid,ok
+colleen.glendinning@nothingbundtcakes.com,Colleen,Glendinning,Vice President of Paid Media,Nothing Bundt Cakes,nothingbundtcakes.com,Milwaukee,Wisconsin,valid,ok
+jayna.jansen@scooterscoffee.com,Jayna,Jansen,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Columbus,Ohio,valid,ok
+chad.keene@scooterscoffee.com,Chad,Keene,Co-owner / Manager,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+brock.horwath@scooterscoffee.com,Brock,Horwath,Owner/operator,Scooter's Coffee,scooterscoffee.com,Minneapolis,Minnesota,valid,ok
+teresa.blake@nothingbundtcakes.com,Teresa,Blake,Bakery Owner And Operator,Nothing Bundt Cakes,nothingbundtcakes.com,Rochester,New York,valid,ok
+craig.marshall@nothingbundtcakes.com,Craig,Marshall,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Greenville,North Carolina,valid,ok
+shaun.smith@nothingbundtcakes.com,Shaun,Smith,Bakery Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Irving,Texas,valid,ok
+gaithersburg@nothingbundtcakes.com,Verelyn,Watson,"Multi-unit Owner, Nothing Bundt Cakes (gaithersburg | Bethesda)",Nothing Bundt Cakes,nothingbundtcakes.com,Baltimore,Maryland,valid,ok
+jim.scarchilli@nothingbundtcakes.com,Jim,Scarchilli,Co-owner,Nothing Bundt Cakes,nothingbundtcakes.com,Roma,Texas,valid,ok
+camden.kelly@scooterscoffee.com,Camden,Kelly,Executive Vice President - Ep Cafe Llc / Scooters Coffee,Scooter's Coffee,scooterscoffee.com,Port Saint Lucie,Florida,unknown,ok
+teresa.shuffield@nothingbundtcakes.com,Teresa,Shuffield,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Winter Garden,Florida,valid,ok
+brenda.boese@nothingbundtcakes.com,Brenda,Boese,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Frisco,Texas,valid,ok
+ingrid.kuo@nothingbundtcakes.com,Ingrid,Kuo,Franchise Owner/operator,Nothing Bundt Cakes,nothingbundtcakes.com,Pasadena,California,valid,ok
+donell.martinez@nothingbundtcakes.com,Donell,Martinez,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Indianola,Washington,valid,ok
+lisa.roberts@nothingbundtcakes.com,Lisa,Roberts,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Fishers,Indiana,valid,ok
+nathan.gilliam@nothingbundtcakes.com,Nathan,Gilliam,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Cary,North Carolina,valid,ok
+tuyet.duong@nothingbundtcakes.com,Tuyet,Duong,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+thomas.browne@nothingbundtcakes.com,Tom,Browne,Franchise Owner At Nothing Bundt Cakes,Nothing Bundt Cakes,nothingbundtcakes.com,Louisville,Kentucky,valid,ok
+tien.pham@nothingbundtcakes.com,Tien,Pham,Co-owner,Nothing Bundt Cakes,nothingbundtcakes.com,Dallas,Texas,valid,ok
+clint.penfield@smallssliders.com,Clint,Penfield,Chief Operating Officer,Smalls Sliders,smallssliders.com,Dallas,Texas,valid,ok
+lauren@playstreetmuseum.com,Lauren,Lamb,Chief Operating Officer,Play Street Museum,playstreetmuseum.com,Dallas,Texas,valid,ok
+sergio.pacheco@nothingbundtcakes.com,Sergio,Pacheco,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Alpharetta,Georgia,valid,ok
+nick.palashoff@nothingbundtcakes.com,Nick,Palashoff,Owner At Nothing Bundt Cakes Pittsburgh,Nothing Bundt Cakes,nothingbundtcakes.com,Pittsburgh,Pennsylvania,valid,ok
+mcohen@saladworks.com,Maryann,Cohen,Co-owner,Saladworks,saladworks.com,Norfolk,Virginia,valid,ok
+michelle.wickham@scooterscoffee.com,Michelle,Wickham,Vice President Of National Operations,Scooter's Coffee,scooterscoffee.com,Johnston,Iowa,valid,ok
+tmad111@teriyakimadness.com,Dhruv,Patel,Co-owner,Teriyaki Madness,teriyakimadness.com,Hilliard,Ohio,valid,ok
+duy.nguyen@nothingbundtcakes.com,Duy,Nguyen,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Beaumont,Texas,valid,ok
+lisa@teriyakimadness.com,Lisa,Kaufman-marsh,Franchise Owner,Teriyaki Madness,teriyakimadness.com,San Francisco,California,valid,ok
+mpisani@robeks.com,Michael,Pisani,Vice President Of Operations,Robeks,robeks.com,San Dimas,California,valid,ok
+amit.kleinberger@menchies.com,Amit,Kleinberger,Chief Executive Officer,Menchie's Frozen Yogurt,menchies.com,,California,valid,catch_all
+loric@pancheros.com,Lori,Cominsky,Vice President - Company Operations And Training,Pancheros Mexican Grill,pancheros.com,Chicago,Illinois,valid,ok
+tmad327@teriyakimadness.com,Joey,Mullen,Franchise Owner/operator At Teriyaki Madness,Teriyaki Madness,teriyakimadness.com,Copperas Cove,Texas,valid,ok
+kroddy@saladworks.com,Kelly,Roddy,Chief Executive Officer,Saladworks,saladworks.com,Naples,Florida,valid,ok
+rodneya@pancheros.com,Rodney,Anderson,President,Pancheros Mexican Grill,pancheros.com,Coralville,Iowa,valid,ok
+joe.thornton@scooterscoffee.com,Joe,Thornton,Chief Executive Officer,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,invalid
+kristin.belg@menchies.com,Kristin,Belg,Vice President,Menchie's Frozen Yogurt,menchies.com,,California,valid,ok
+chigh@saladworks.com,Curt,High,President,Saladworks,saladworks.com,Lancaster,Pennsylvania,valid,ok
+tmad115@teriyakimadness.com,Becky,Richmond,Chief Executive Officer,Teriyaki Madness,teriyakimadness.com,Lakeland,Florida,valid,ok
+f.dekker@shipleydonuts.com,Flynn,Dekker,Chief Executive Officer,Shipley Do-Nuts,shipleydonuts.com,,,valid,ok
+ibrahim@qahwahhouse.com,Ibrahim,Alhasbani,Founder,Qahwah House,qahwahhouse.com,Dearborn Heights,Michigan,valid,ok
+tmad011@teriyakimadness.com,Mario,Essary,Owner,Teriyaki Madness,teriyakimadness.com,Los Angeles,California,valid,ok
+craig@shipleydonuts.com,Craig,Lindberg,President,Shipley Do-Nuts,shipleydonuts.com,Houston,Texas,valid,ok
+tmad269@teriyakimadness.com,Al,Desai,Teriyaki Madness Franchise Owner,Teriyaki Madness,teriyakimadness.com,Oviedo,Florida,valid,ok
+kevin@teriyakimadness.com,Kevin,Mccarthy,Executive Vice President Of Field Training & Operations,Teriyaki Madness,teriyakimadness.com,Aurora,Colorado,valid,ok
+tmad101@teriyakimadness.com,Jake,Moore,Owner / Operator,Teriyaki Madness,teriyakimadness.com,Chambersburg,Pennsylvania,valid,ok
+wendy.stuart@nothingbundtcakes.com,Wendy,Stuart,Operating Partner,Nothing Bundt Cakes,nothingbundtcakes.com,Modesto,California,valid,ok
+john.owen@scooterscoffee.com,John,Owen,Chief Operating Officer,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+tmad151@teriyakimadness.com,Ahmad,Fraitekh,Franchise Owner,Teriyaki Madness,teriyakimadness.com,Overland Park,Kansas,valid,ok
+saulm@pancheros.com,Saul,Muniz,Vice President Of Franchise Operations,Pancheros Mexican Grill,pancheros.com,Cedar Rapids,Iowa,valid,ok
+tmad167@teriyakimadness.com,Seth,Gaudin,Owner/ Operator,Teriyaki Madness,teriyakimadness.com,Baton Rouge,Louisiana,valid,ok
+tmad322@teriyakimadness.com,Leena,Joseph,Owner / Operator,Teriyaki Madness,teriyakimadness.com,Melbourne,Florida,valid,ok
+sam@qargocoffee.com,Sam,Shenouda,Chief Executive Officer,Qargo Coffee,qargocoffee.com,Miami,Florida,valid,ok
+erin@teriyakimadness.com,Erin,Hicks,Chief Operating Officer,Teriyaki Madness,teriyakimadness.com,Denver,Colorado,valid,ok
+dale.ogren@scooterscoffee.com,Dale,Ogren,Owner,Scooter's Coffee,scooterscoffee.com,Minneapolis,Minnesota,valid,ok
+bernadette@qargocoffee.com,Bernadette,Bastorous,President,Qargo Coffee,qargocoffee.com,Miami,Florida,valid,ok
+charles.watson@smallssliders.com,Charles,Watson,Chief Executive Officer,Smalls Sliders,smallssliders.com,Atlanta,Georgia,valid,ok
+jcadigan@saladworks.com,Jack,Cadigan,Franchise Owner,Saladworks,saladworks.com,East Longmeadow,Massachusetts,valid,ok
+brian.murrill@nothingbundtcakes.com,Brian,Murrill,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Charlotte,North Carolina,valid,ok
+andy@wildeggs.com,Andy,Abbajay,CEO,Wild Eggs,wildeggs.com,Louisville,Kentucky,valid,ok
+dolf.berle@nothingbundtcakes.com,Dolf,Berle,Chief Executive Officer and Board Member,Nothing Bundt Cakes,nothingbundtcakes.com,Dallas,Texas,valid,ok
+michael@teriyakimadness.com,Michael,Haith,Owner and CEO,Teriyaki Madness,teriyakimadness.com,Englewood,Colorado,valid,ok
+mbaker@robeks.com,Mitch,Baker,Vice President,Robeks,robeks.com,Los Angeles,California,valid,ok
+tim.tucker@nothingbundtcakes.com,Tim,Tucker,"Senior Vice President, Fund Manager",Nothing Bundt Cakes,nothingbundtcakes.com,San Antonio,Texas,valid,ok
+esanchez@saladworks.com,Eddie,Sanchez,Business Owner,Saladworks,saladworks.com,Chesterfield,Virginia,valid,ok
+csanchez@saladworks.com,Cherie,Sanchez,Owner,Saladworks,saladworks.com,Chesterfield,Virginia,valid,ok
+mn-rochester@saladworks.com,Stephanie,Sawyer,Business Owner,Saladworks,saladworks.com,Rochester,Minnesota,valid,ok
+jessica.lankford@scooterscoffee.com,Jessica,Lankford,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Toledo,Ohio,valid,ok
+michelle.woodside@scooterscoffee.com,Michelle,Woodside,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Spring,Texas,valid,ok
+john.gajewski@scooterscoffee.com,John,Gajewski,Multi-unit Franchise Owner,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+spencer.ashburn@scooterscoffee.com,Spencer,Ashburn,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Orlando,Florida,valid,ok
+edward.grimes@scooterscoffee.com,Edward,Grimes,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Saint Johns,Florida,valid,ok
+shaina.allen@scooterscoffee.com,Shaina,Allen,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Clarkston,Michigan,valid,ok
+wendy.wells@scooterscoffee.com,Wendy,Wells,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Flower Mound,Texas,valid,ok
+hunter.amoruso@scooterscoffee.com,Hunter,Amoruso,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Charleston,South Carolina,valid,ok
+zac.hamilton@scooterscoffee.com,Zac,Hamilton,Franchise Owner Scooters Coffee,Scooter's Coffee,scooterscoffee.com,Chesterfield,Missouri,valid,ok
+jsecor@tacojohns.com,Jackie,Secor,Chief Operating Officer,"Taco John's International, Inc.",tacojohns.com,Brick,New Jersey,valid,ok
+mary.maupin@scooterscoffee.com,Mary,Maupin,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Lee's Summit,Missouri,valid,ok
+tracy.haenke@scooterscoffee.com,Tracy,Bonney-haenke,Multi Unit Franchise Owner,Scooter's Coffee,scooterscoffee.com,Minneapolis,Minnesota,valid,invalid
+raymond.sbayti@scooterscoffee.com,Raymond,Sbayti,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Cypress,Texas,valid,ok
+nicole.brownell@scooterscoffee.com,Nicole,Brownell,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,invalid
+jason.carter@shoot360.com,Jason,Carter,Chief Operating Officer,Shoot 360,shoot360.com,Atlanta,Georgia,valid,ok
+holly.waud@nothingbundtcakes.com,Holly,Waud,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Portland,Oregon,valid,ok
+kim.cassens@nothingbundtcakes.com,Kim,Cassens,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Minneapolis,Minnesota,valid,ok
+rogers@nothingbundtcakes.com,Stacey,Rogers,Managing Partner,Nothing Bundt Cakes,nothingbundtcakes.com,Fort Worth,Texas,valid,ok
+mona.gabriel@nothingbundtcakes.com,Mona,Gabriel,Co-Owner/Operator,Nothing Bundt Cakes,nothingbundtcakes.com,Tyler,Texas,valid,ok
+lauren.tjaden@nothingbundtcakes.com,Lauren,Tjaden,Operating Partner,Nothing Bundt Cakes,nothingbundtcakes.com,Fort Worth,Texas,valid,ok
+t-jay.shwetz@nothingbundtcakes.com,T-jay,Shwetz,Store Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Toronto,Ontario,valid,ok
+andrew@rushbowls.com,Andrew,Pudalov,"Founder And CEO (franchising, Retail, Wholesale)",Rush Bowls,rushbowls.com,Denver,Colorado,valid,ok
+edward@scooterscoffee.com,Edward,Straub,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Dallas,Texas,unknown,invalid
+shellie.taylor@nothingbundtcakes.com,Shellie,Taylor,Operating Partner,Nothing Bundt Cakes,nothingbundtcakes.com,Jacksonville,Florida,valid,invalid
+robert.kelly@nothingbundtcakes.com,Robert,Kelly,Owner/Operator,Nothing Bundt Cakes,nothingbundtcakes.com,Phoenix,Arizona,valid,ok
+jrideout@saladworks.com,Jordan,Rideout,Owner,"Saladworks, LLC",saladworks.com,Lancaster,Pennsylvania,valid,ok
+rbarton@nothingbundtcakes.com,Ralph,Barton,President/Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Santa Monica,California,valid,ok
+jburton@saladworks.com,Joshua,Burton,Franchise Owner,"Saladworks, LLC",saladworks.com,Philadelphia,Pennsylvania,valid,ok
+joey.devine@nothingbundtcakes.com,Joey,Devine,Owner/Operator,Nothing Bundt Cakes,nothingbundtcakes.com,Olathe,Kansas,valid,ok
+deric.sheriff@nothingbundtcakes.com,Deric,Sheriff,Co Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Fort Worth,Texas,valid,ok
+scottsdale@nothingbundtcakes.com,Suzanne,Singer,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Phoenix,Arizona,valid,ok
+brian.herbstreit@nothingbundtcakes.com,Brian,Herbstreit,Franchise Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Austin,Texas,valid,ok
+jeff.joseph@nothingbundtcakes.com,Jeff,Joseph,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Los Gatos,California,valid,ok
+david.caulk@nothingbundtcakes.com,David,Caulk,Co-Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Rockford,Illinois,valid,ok
+mhegarty@nothingbundtcakes.com,Melissa,Hegarty,Co-Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Omaha,Nebraska,valid,ok
+chudneygrant@playstreetmuseum.com,Chudney,Grant,Owner,Play Street Museum,playstreetmuseum.com,Houston,Texas,valid,ok
+cristybradfield@playstreetmuseum.com,Cristy,Bradfield,Business Owner,Play Street Museum,playstreetmuseum.com,,,valid,ok
+amandarobinson@playstreetmuseum.com,Amanda,Robinson,Business Owner,Play Street Museum,playstreetmuseum.com,Melissa,Texas,valid,ok
+leannabarton@playstreetmuseum.com,Leanna,Barton,Owner At Play Street Museum Cypress,Play Street Museum,playstreetmuseum.com,Cypress,Texas,valid,ok
+barney.hill@perspiresaunastudio.com,Barney,Hill,"Owner, Perspire Sauna Studio - Lenexa | Franchise",Perspire Sauna Studio,perspiresaunastudio.com,Platte City,Missouri,valid,ok
+louise.hughes@perspiresaunastudio.com,Louise,Hughes,Multi-unit Franchise Owner | Indianapolis,Perspire Sauna Studio,perspiresaunastudio.com,Indianapolis,Indiana,valid,ok
+stacy.hill@perspiresaunastudio.com,Stacy,Hill,Owner - Perspire Sauna Studio Franchise,Perspire Sauna Studio,perspiresaunastudio.com,Kansas City,Missouri,valid,ok
+amanda.ridley@perspiresaunastudio.com,Amanda,Ridley,Multi-unit Franchise Owner,Perspire Sauna Studio,perspiresaunastudio.com,Atlanta,Georgia,valid,ok
+ann.schiller@tastebudskitchen.com,Ann,Schiller,Franchise Owner At Taste Buds Kitchen,Taste Buds Kitchen,tastebudskitchen.com,Aurora,Colorado,valid,ok
+ann.wiard@tastebudskitchen.com,Ann,Wiard,Business Owner,Taste Buds Kitchen,tastebudskitchen.com,,Rhode Island,valid,ok
+belinda.yamashiro@tastebudskitchen.com,Belinda,Yamashiro,Owner,Taste Buds Kitchen,tastebudskitchen.com,San Jose,California,valid,ok
+sharonb@naturalawakenings.com,Sharon,Bruckman,CEO,Natural Awakenings Publishing Corp.,naturalawakenings.com,Naples,Florida,valid,ok
+ping.fu@tastebudskitchen.com,Ping,Fu,Franchise Owner,Taste Buds Kitchen,tastebudskitchen.com,New York,New York,valid,ok
+steven.schiller@tastebudskitchen.com,Steven,Schiller,Owner,Taste Buds Kitchen,tastebudskitchen.com,Denver,Colorado,valid,ok
+robert.tablack@tastebudskitchen.com,Robert,Tablack,Co-owner,Taste Buds Kitchen,tastebudskitchen.com,Cleveland,Ohio,valid,ok
+rbitner@thebrasstap.com,russ,bitner,Owner,the brass tap franchise,thebrasstap.com,Columbus,Ohio,not_checked_yet,unknown
+herardi@sbarro.com,Harry,Erardi,Vice President – Training and Operational Support,Sbarro,sbarro.com,Hampton,Pennsylvania,valid,ok
+jdikos@modpizza.com,john,dikos,VP Strategic Partnerships,mod pizza,modpizza.com,Seattle,Washington,not_checked_yet,ok
+tmeyer@tacojohns.com,Tom,Meyer,"Senior Vice President, Client Success - Imm",taco johns international inc,tacojohns.com,Bloomsdale,Missouri,not_checked_yet,invalid
+aneaimi-pour@schlotzskys.com,Ali,Neaimi-Pour,Owner,Q.S. Deli,schlotzskys.com,Lake Forest,California,valid,unknown
+gschaefer@schlotzskys.com,George,Schaefer,Chief Operating Officer,Patriot Services Network & Nubis Now,schlotzskys.com,Austin,Texas,valid,ok
+lmizell@schlotzskys.com,Lynn,Mizell,Franchise Partner,Schlotzsky's,schlotzskys.com,Huntsville,Texas,valid,ok
+laurel@tastebudskitchen.com,Laurel,Holmes,Owner,Taste Buds Kitchen,tastebudskitchen.com,Boston,Massachusetts,valid,ok
+craig.moody@shoot360.com,craig,moody,Chief Executive Officer / Founder,shoot 360,shoot360.com,,,valid,ok
+bkarisny@tacojohns.com,Bob,Karisny,Vice President for Menu Strategy and Innovation at Taco John's Interantional,"Taco John's International, Inc.",tacojohns.com,Cheyenne,Wyoming,not_checked_yet,invalid
+jackmoran@parisbaguette.com,Jack,Moran,Global Chief Executive Officer North America and Europe,Paris Baguette,parisbaguette.com,New York,New York,valid,ok
+andrew.davis@scooterscoffee.com,Andrew,Davis,Franchise Owner,Scooter's Coffee,scooterscoffee.com,San Antonio,Texas,valid,ok
+sqamar@quiznos.com,Sohail,Qamar,Owner,Quiznos,quiznos.com,Chicago,Illinois,not_checked_yet,invalid
+genese.galvan@nothingbundtcakes.com,Genese,Galvan,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Miami,Florida,valid,ok
+mdumelle@sbarro.com,Mike,Dumelle,Senior Vice President of Operations,Sbarro,sbarro.com,,,not_checked_yet,unknown
+mgargani@quiznos.com,matt,gargani,owner,quiznos,quiznos.com,Sacramento,California,not_checked_yet,invalid
+john.peterson@shoot360.com,John,Peterson,Founder and Chief Executive Officer,shoot 360,shoot360.com,El Segundo,California,valid,ok
+annamarie.megrdichian@nothingbundtcakes.com,Annamarie,Megrdichian,Chief Financial Officer-Owner,Nothing Bundt Cakes Riverside & Redlands Ca,nothingbundtcakes.com,Los Angeles,California,valid,ok
+fattalah@quiznos.com,Fred,Attalah,Owner,Quiznos,quiznos.com,San Bernardino,California,not_checked_yet,invalid
+ggarrucho@quiznos.com,gigi,garrucho,Owner,quiznos,quiznos.com,Sacramento,California,not_checked_yet,invalid
+saqab.husain@menchies.com,Saqab,Husain,President,Shyrissa Ventures,menchies.com,,,not_checked_yet,invalid
+mlarson@tacojohns.com,marty,larson,Owner,taco johns international inc,tacojohns.com,Winona,Minnesota,not_checked_yet,invalid
+pete.mittelholzer@perspiresaunastudio.com,Peter,Mittelholzer,Owner,Perspire Sauna Studio,perspiresaunastudio.com,Austin,Texas,valid,ok
+leah.hodgson@scooterscoffee.com,Leah,Hodgson,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Denver,Colorado,valid,unknown
+aorphanides@sbarro.com,Aurelien,Orphanides,Vice President of Operations Europe,Sbarro,sbarro.com,Strasbourg,Grand Est,not_checked_yet,unknown
+matthew.robinson@scooterscoffee.com,Matt,Robinson,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Dallas,Texas,valid,ok
+jcook@quiznos.com,julian,cook,Owner,quiznos,quiznos.com,San Diego,California,not_checked_yet,invalid
+jtyler@quiznos.com,john,tyler,Owner,quiznos,quiznos.com,Louisville,Kentucky,not_checked_yet,invalid
+cstanulet@quiznos.com,cristina,stanulet,Owner & Manager,quiznos,quiznos.com,Akron,Ohio,not_checked_yet,invalid
+tnevels@schlotzskys.com,Ted,Nevels,Co Founder and Vice President,Navcommsta Londonderry Northern Ireland,schlotzskys.com,Lafayette,Louisiana,valid,unknown
+abarbosa@quiznos.com,Ana,Barbosa,Owner,Quiznos,quiznos.com,São Bernardo do Campo,Sao Paulo,not_checked_yet,invalid
+acharlson@tacojohns.com,Angie,Charlson,Owner at Taco John's International,Taco John's International,tacojohns.com,Rochester,Minnesota,not_checked_yet,invalid
+lroose@quiznos.com,Lynn,Roose,President,Rooseco,quiznos.com,Dublin,Ohio,not_checked_yet,invalid
+frugari@quiznos.com,fran,rugari,Co - Owner,quiznos,quiznos.com,San Diego,California,not_checked_yet,invalid
+spatel@quiznos.com,sarla,patel,Owner,quiznos,quiznos.com,Sacramento,California,not_checked_yet,invalid
+chandler.herdt@perspiresaunastudio.com,Chandler,Herdt,Multi Unit Owner,Perspire Sauna Studio,perspiresaunastudio.com,Gilbert,Arizona,valid,ok
+qcuracao@quiznos.com,quiznos,curacao,Owner,quiznos,quiznos.com,,,not_checked_yet,invalid
+chaminda.hewage@tgifridays.com,Chaminda,Hewage,Business Owner,Best Sri Lankan Food,tgifridays.com,Stockholm,Stockholms Lan,not_checked_yet,invalid
+tfarrell@quiznos.com,tari,farrell,Franchise owner,quiznos,quiznos.com,Milwaukee,Wisconsin,not_checked_yet,invalid
+caryn.simons@nothingbundtcakes.com,Caryn,Simons,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Chicago,Illinois,valid,ok
+dhutchinson@robeks.com,Dave,Hutchinson,Owner / Operator,Robeks,robeks.com,Herndon,Virginia,valid,ok
+teri.reynolds@scooterscoffee.com,Teri,Reynolds,owner,Scooter's Coffeehouse,scooterscoffee.com,Lenexa,Kansas,valid,ok
+sdua@quiznos.com,sameer,dua,owner,quiznos,quiznos.com,Baltimore,Maryland,not_checked_yet,invalid
+matthew.bozarth@scooterscoffee.com,Matthew,Bozarth,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Denton,Texas,valid,ok
+jhornacek@tgifridays.com,Jay,Hornacek,Vice President of Operations,Tgi Fridays,tgifridays.com,La Grange,Illinois,not_checked_yet,invalid
+amy.wagner@nothingbundtcakes.com,Amy,Wagner,Independent Business Owner,Mad Clean,nothingbundtcakes.com,Moorhead,Minnesota,not_checked_yet,invalid
+justin.gillette@scooterscoffee.com,Justin,Gillette,Owner,Scooter's Coffee,scooterscoffee.com,Hutchinson,Kansas,valid,ok
+jessica.kurz@perspiresaunastudio.com,Jessica,Kurz,"Studio Owner, Perspire Sauna Studio Brookfield",Perspire Sauna Studio,perspiresaunastudio.com,Milwaukee,Wisconsin,valid,ok
+skim@quiznos.com,Soodong,Kim,Vice President,Quiznos,quiznos.com,Frankfurt,Hessen,not_checked_yet,invalid
+zhashim@quiznos.com,Zak,Hashim,Vice President Operations,Quiznos,quiznos.com,,,not_checked_yet,invalid
+kimw@pizzaranch.com,Kim,Watson,Owner and Barista,Simple Coffee & Espresso,pizzaranch.com,Carrington,North Dakota,not_checked_yet,invalid
+cnunes@tgifridays.com,Claudio,Nunes,Chief Executive Officer Brasil,Tgi Fridays,tgifridays.com,Sao Paulo,Sao Paulo,not_checked_yet,invalid
+jon@teriyakimadness.com,Jon,Marsh,Owner,Teriyaki Madness,teriyakimadness.com,Carmel Valley Village,California,not_checked_yet,invalid
+paul.keene@perspiresaunastudio.com,Paul,Keene,Multi-Unit Owner/Franchisee-- Pavon Wellness Group,Perspire Sauna Studio,perspiresaunastudio.com,Houston,Texas,valid,ok
+rich.baumgratz@speedyfreight.com,Rich,Baumgratz,Owner/Operator,Speedy Freight USA,speedyfreight.com,Charlotte,North Carolina,not_checked_yet,ok
+jack.burdick@scooterscoffee.com,Jack,Burdick,Small Business Owner,Scooter's Coffee,scooterscoffee.com,Raymore,Missouri,valid,invalid
+nick.mangini@speedyfreight.com,Nick,Mangini,Owner,Speedy Freight USA,speedyfreight.com,Boise,Idaho,not_checked_yet,ok
+duff@pizzaranch.com,Jeff,Van Schepen,Vice President of Business,Pizza Ranch Inc.,pizzaranch.com,Orange City,Iowa,valid,ok
+rchahwan@timhortons.com,Rami,Chahwan,Chief Operating Officer and General Manager PLK Philippines,Popeyes Louisiana Kitchen,timhortons.com,Manila,National Capital Region,not_checked_yet,catch_all
+chris.mortonson@speedyfreight.com,Chris,Mortonson,Speedy Freight- Owner,Speedy Freight,speedyfreight.com,Two Rivers,Wisconsin,not_checked_yet,ok
+hdhami@quiznos.com,harjot,dhami,Manager/Owner,quiznos,quiznos.com,Modesto,California,not_checked_yet,invalid
+mlock@quiznos.com,Michelle,Lock,Owner,Quiznos,quiznos.com,Fort Wayne,Indiana,not_checked_yet,invalid
+rmiszti@tgifridays.com,Rob,Miszti,Chief Operating Officer,Sportsman's Financial Advisor,tgifridays.com,Rocklin,California,not_checked_yet,invalid
+brandon.hannah@scooterscoffee.com,Brandon,Hannah,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Flowood,Mississippi,valid,ok
+jim.anderson@speedyfreight.com,Jim,Anderson,Business Owner,Speedy Freight USA,speedyfreight.com,Greenville,South Carolina,not_checked_yet,ok
+jcaldwell@quiznos.com,jason,caldwell,Owner,quiznos,quiznos.com,Poulsbo,Washington,not_checked_yet,invalid
+djones@schlotzskys.com,David,Jones,Franchise Owner,Schlotzsky's,schlotzskys.com,Abilene,Texas,valid,unknown
+yfournaris@tgifridays.com,Yiannis,Fournaris,Co-Owner at the Grill House Projekt,The Grill House Projekt,tgifridays.com,,,not_checked_yet,invalid
+nguttulu@quiznos.com,nirmala,guttulu,Owner,quiznos,quiznos.com,Los Angeles,California,not_checked_yet,invalid
+hsteiner@quiznos.com,Henrik,Steiner,Owner,Quiznos,quiznos.com,,,not_checked_yet,invalid
+mdang@quiznos.com,Martin,Dang,Owner,Quiznos,quiznos.com,Denver,Colorado,not_checked_yet,invalid
+lschofield@quiznos.com,lawrence,schofield,Owner,quiznos,quiznos.com,New Orleans,Louisiana,not_checked_yet,invalid
+isola@tgifridays.com,Ibrahim,Sola,Owner,Noname Bar,tgifridays.com,Stockholm,Stockholms Lan,not_checked_yet,invalid
+dylan.ehle@scooterscoffee.com,Dylan,Ehle,Managing Partner - Scootin' Spartans LLC DBA Scooter's Coffee,Scooter's Coffee,scooterscoffee.com,Hudson,Ohio,valid,ok
+michael.higdon@scooterscoffee.com,Michael,Higdon,Co-Owner,Scooter's Coffee,scooterscoffee.com,Guntersville,Alabama,valid,ok
+kim.wright@nothingbundtcakes.com,Kim,Wright,"Joy Bringer, Entrepreneur, Small Business Owner",Nothing Bundt Cakes,nothingbundtcakes.com,Philadelphia,Pennsylvania,valid,ok
+caroline.sbarra@scooterscoffee.com,Caroline,Sbarra,Franchise Owner & Operator,Scooter's Coffee,scooterscoffee.com,North Charleston,South Carolina,valid,ok
+scott.morris@scooterscoffee.com,Scott,Morris,Scooter's Coffee Franchise Owner,Scooter's Coffee,scooterscoffee.com,Birmingham,Alabama,valid,invalid
+chris.ray@scooterscoffee.com,Chris,Ray,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Brandon,South Dakota,valid,ok
+daniel.morgan@speedyfreight.com,Daniel,Morgan,Owner,Speedy Freight,speedyfreight.com,Birmingham,Alabama,not_checked_yet,ok
+kim@sushiavenue.com,H.J,Kim,Senior Vice President,Sushi Avenue,sushiavenue.com,Minneapolis,Minnesota,valid,catch_all
+alex.stavros@scooterscoffee.com,Alex,Stavros,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Chandler,Arizona,valid,ok
+danielle@playabowls.com,Danielle,Cifuni,Franchise Owner,Playa Bowls,playabowls.com,New City,New York,valid,ok
+ftrinidad@quiznos.com,Felix,Trinidad,Owner,Quiznos,quiznos.com,Washington,District of Columbia,not_checked_yet,invalid
+jason.courtney@scooterscoffee.com,Jason,Courtney,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Milton,Florida,valid,ok
+keithreagan@schlotzskys.com,Keith,Reagan,owner,Schlotzsky's,schlotzskys.com,San Marcos,Texas,valid,ok
+kelly.schwinger@scooterscoffee.com,Kelly,Schwinger,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Stuart,Iowa,valid,ok
+mmaximovich@quiznos.com,Mark,Maximovich,Vice President Operations,Quiznos,quiznos.com,Pittsburgh,Pennsylvania,not_checked_yet,invalid
+tdionne@quiznos.com,Terra,Dionne,Owner,Quiznos,quiznos.com,,,not_checked_yet,invalid
+danielle.debski@nothingbundtcakes.com,Danielle,Debski,Owner and Operating Partner,Nothing Bundt Cakes,nothingbundtcakes.com,Jacksonville,Florida,valid,ok
+dkaram@sbarro.com,David,Karam,Chairman and CEO,Sbarro,sbarro.com,Columbus,Ohio,valid,ok
+jalokasheh@pokeworks.com,Jamal,Alokasheh,Franchise Owner,Pokeworks,pokeworks.com,New York,New York,valid,invalid
+kim.satterlee@scooterscoffee.com,Kim,Satterlee,"Vice President, Franchise Administration and Compliance",Scooter's Coffee,scooterscoffee.com,Atlanta,Georgia,valid,ok
+maria-paz.stavros@scooterscoffee.com,Maria-Paz,Stavros,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Chandler,Arizona,valid,ok
+reynolds.mclean@scooterscoffee.com,Reynolds,McLean,Owner,Scooter's Coffee,scooterscoffee.com,Athens,Georgia,valid,ok
+taylor.fichtner@scooterscoffee.com,Taylor,Fichtner,Business Owner,Scooter's Coffee,scooterscoffee.com,Burleson,Texas,valid,ok
+abed.khatib@nothingbundtcakes.com,Abed,Khatib,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,Milwaukee,Wisconsin,valid,ok
+hendersonville@pizzaranch.com,Chris,Egeland,Owner,Pizza Ranch,pizzaranch.com,Hendersonville,Tennessee,valid,ok
+daniel.nebus@speedyfreight.com,Daniel,Nebus,Owner,Speedy Freight,speedyfreight.com,Jacksonville,Florida,not_checked_yet,ok
+cindy.reynoldson@scooterscoffee.com,Cindy,Reynoldson,Business Owner,Scooter's Coffee,scooterscoffee.com,Norfolk,Nebraska,valid,ok
+crystal.stall@scooterscoffee.com,Crystal,Stall,Managing Partner,Scooter's Coffee,scooterscoffee.com,Rogers,Arkansas,valid,invalid
+drew.burnett@speedyfreight.com,Drew,Burnett,Business Owner - Going live September 29th!,Speedy Freight USA,speedyfreight.com,Canton,Georgia,valid,ok
+jake.ayer@perspiresaunastudio.com,Jake,Ayer,Multi- Unit Franchise Owner,Perspire Sauna Studio,perspiresaunastudio.com,Denver,Colorado,valid,ok
+jay.tyrrell@pizzaranch.com,Jay,Tyrrell,Owner/Operator,Pizza Ranch,pizzaranch.com,Billings,Montana,valid,ok
+mryan@quiznos.com,Mars,Ryan,Owner,Quiznos,quiznos.com,New York,New York,not_checked_yet,invalid
+mpatel@quiznos.com,Mihir,Patel,Owner,Quiznos,quiznos.com,Washington,District of Columbia,not_checked_yet,invalid
+tmad062@teriyakimadness.com,Phat,Vu,Franchise Owner,Teriyaki Madness,teriyakimadness.com,Houston,Texas,valid,ok
+randy.reynolds@scooterscoffee.com,Randy,Reynolds,Owner,Scooter's Coffee,scooterscoffee.com,Olathe,Kansas,valid,ok
+trevor.brandenburgh@scooterscoffee.com,Trevor,Brandenburgh,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+adam.caldwell@menchies.com,Adam,Caldwell,Co-Founder and Chief Operations Officer,Menchie's Frozen Yogurt,menchies.com,,,valid,ok
+kyle.dumont@nothingbundtcakes.com,Kyle,Dumont,Owner/Operator,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+rinda.norberg@nothingbundtcakes.com,Rinda,Norberg,Business Owner,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+dtipton@parisbaguette.com,Darren,Tipton,Chief Executive Officer,paris baguette america,parisbaguette.com,,,valid,ok
+erynn.ayer@perspiresaunastudio.com,Erynn,Ayer,Owner,Perspire Sauna Studio,perspiresaunastudio.com,Denver,Colorado,valid,ok
+pete@perspiresaunastudio.com,Pete,Bangs,Owner Operator,Perspire Sauna Studio,perspiresaunastudio.com,Westwood,New Jersey,valid,ok
+michael@perspiresaunastudio.com,Michael,Caleb,Owner,Perspire Sauna Studio,perspiresaunastudio.com,Des Moines,Iowa,valid,ok
+tomas.t@perspiresaunastudio.com,Tomas,Torres-tarver,Co-Owner,Perspire Sauna Studio,perspiresaunastudio.com,Berkeley,California,valid,ok
+pete.m@perspiresaunastudio.com,Pete,Mittelholzer,Owner,Perspire Sauna Studio,perspiresaunastudio.com,Austin,Texas,valid,ok
+gerald.chen@perspiresaunastudio.com,Gerald,Chen,Business Owner,Perspire Sauna Studio,perspiresaunastudio.com,Fort Collins,Colorado,valid,ok
+matthew.keiser@nothingbundtcakes.com,Matthew,Keiser,Franchise Owner at Nothing Bundt Cakes,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+jocelyn.king@nothingbundtcakes.com,Jocelyn,King,Co-Owner,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+jamie.lilleskau@nothingbundtcakes.com,Jamie,Lilleskau,Multi-unit Nothing Bundt Cakes Operations Manager/Co-owner,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+tcasey@quiznos.com,Tim,Casey,CEO,quiznos,quiznos.com,,,valid,ok
+don.eckles@scooterscoffee.com,Don,Eckles,Owner,Scooter's Coffee,scooterscoffee.com,,,valid,ok
+hneary@tacojohns.com,Heather,Neary,President & CEO,"Taco John's International, Inc.",tacojohns.com,,,valid,ok
+shannon.cline@nothingbundtcakes.com,Shannon,Cline,Owner,Nothing Bundt Cakes,nothingbundtcakes.com,,,valid,ok
+sharris@schlotzskys.com,Shelley,Harris,President of the company's restaurants category,schlotzskys,schlotzskys.com,,,valid,ok
+mjaroszewskiwebb@schlotzskys.com,Michele,Jaroszewski-Webb,Franchise Owner,Schlotzsky's,schlotzskys.com,,,valid,unknown
+m.kafka@shipleydonuts.com,Matt,Kafka,Chief Operating Officer,Shipley Donuts,shipleydonuts.com,,,valid,ok
+brandon.landry@smallssliders.com,Brandon,Landry,Founder & Chairman,Smalls Sliders,smallssliders.com,Baton Rouge,Louisiana,valid,ok
+gunner.bretz@scooterscoffee.com,Gunner,Bretz,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Dallas,Texas,valid,ok
+j.massey@shipleydonuts.com,Jonathan,Massey,"Vice President, Franchising",Shipley Do-Nuts,shipleydonuts.com,Frisco,Texas,valid,ok
+ted.straub@scooterscoffee.com,Ted,Straub,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Dallas,Texas,valid,ok
+laura.mccaskill@scooterscoffee.com,Laura,McCaskill,Franchisee Owner,Scooter's Coffee,scooterscoffee.com,Houston,Texas,valid,invalid
+lisa.boe@scooterscoffee.com,Lisa,Boe,Owner & Chief Caffeine Officer,Y'all Need Coffee (dba Scooter's Coffee),scooterscoffee.com,Austin,Texas,valid,ok
+randy@teriyakimadness.com,Randy,Lightsey,Owner / Operator,Teriyaki Madness,teriyakimadness.com,San Antonio,Texas,valid,ok
+max@teriyakimadness.com,Max,Richey,Franchise Owner,Teriyaki Madness,teriyakimadness.com,Cypress,Texas,valid,ok
+dana@scooterscoffee.com,Dana,DeVito,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Prescott,Arizona,valid,ok
+dana.devito@scooterscoffee.com,Dana,DeVito,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Prescott,Arizona,valid,ok
+randi.johnson@scooterscoffee.com,Randi,Johnson,Business Owner,Scooter's Coffee,scooterscoffee.com,Rainsville,Alabama,valid,ok
+katecarroll@playabowls.com,Kathleen,Carroll,"Senior Vice President, Franchise Operations",Playa Bowls,playabowls.com,Norwell,Massachusetts,valid,ok
+teresa.duling@scooterscoffee.com,Teresa,Duling,Multi Unit Franchise Owner of Scooter's Coffee,Scooter's Coffee,scooterscoffee.com,North Liberty,Iowa,valid,ok
+christina@teriyakimadness.com,Christina,Durham,Co-Owner and Franchisee,Teriyaki Madness,teriyakimadness.com,Cumberland,Maryland,valid,ok
+mary.schroeder@scooterscoffee.com,Mary,Schroeder,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Charlotte,North Carolina,valid,ok
+heather.lamontia@scooterscoffee.com,Heather,LaMontia,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Omaha,Nebraska,valid,ok
+jkaram@sbarro.com,Jonathan,Karam,Vice President Operations,Sbarro,sbarro.com,Columbus,Ohio,valid,ok
+jmann@planetsmoothie.com,Jason,Mann,Owner/Operator Area Representative,Planet Smoothie,planetsmoothie.com,Altamonte Springs,Florida,valid,ok
+julieklinger@playabowls.com,Julie,Klinger,Chief Operating Officer,Playa Bowls,playabowls.com,Clermont,Florida,valid,ok
+matt.fey@scooterscoffee.com,Matt,Fey,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Nashville,Tennessee,valid,ok
+brittany.ray@scooterscoffee.com,Brittany,Ray,Franchise Owner,Scooter's Coffee,scooterscoffee.com,Brandon,South Dakota,valid,invalid
+tmad330@teriyakimadness.com,Sujal,Patel,Franchise Owner,Teriyaki Madness,teriyakimadness.com,Madison,Wisconsin,valid,ok
+stacy.colton@scooterscoffee.com,Colton,Stacy,Small Business Owner,Scooter's Coffee,scooterscoffee.com,Salt Lake City,Utah,valid,ok
+jrodriguez@sbarro.com,Jose,Rodriguez,Vice President Operations - Central,Sbarro,sbarro.com,Temecula,California,valid,ok
+kbonvardo@saladworks.com,Karen,BonVardo,Co-Owner,Saladworks,saladworks.com,Clarksboro,New Jersey,valid,ok
+paul.robertson@speedyfreight.com,Paul,Robertson,Owner/Operator San Antonio East,Speedy Freight USA,speedyfreight.com,San Antonio,Texas,valid,ok
+ketan.parmar@speedyfreight.com,Ketan,Parmar,Franchise Owner,Speedy Freight USA,speedyfreight.com,Clermont,Florida,valid,ok
+kasey.robertson@speedyfreight.com,Kasey,Robertson,Owner/Operator San Antonio East,Speedy Freight USA,speedyfreight.com,San Antonio,Texas,valid,ok
+clark.wolfe@speedyfreight.com,Clark,Wolfe,Franchise Owner,Speedy Freight,speedyfreight.com,Dallas,Texas,valid,ok
+angela.wolfe@speedyfreight.com,Angela,Wolfe,Company Owner,Speedy Freight,speedyfreight.com,,,valid,ok
+chad.brenneman@ziggiscoffee.com,Chad,Brenneman,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Wentzville,Missouri,valid,ok
+valleystream@wingsover.com,George,Schreiner,Owner- Wings Over Valley Stream,Wings Over,wingsover.com,New York,New York,valid,ok
+chris.bryant@ziggiscoffee.com,Chris,Bryant,Ziggi's Coffee Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,,,valid,ok
+rafiq.lightwala@ziggiscoffee.com,Rafiq,Lightwala,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Atlanta,Georgia,valid,ok
+brandon.knudsen@ziggiscoffee.com,Brandon,Knudsen,Co-founder And CEO,Ziggi's Coffee,ziggiscoffee.com,Mead,Colorado,valid,ok
+dani.wanner@ziggiscoffee.com,Dani,Wanner,Vice President Operations,Ziggi's Coffee,ziggiscoffee.com,Mead,Colorado,valid,ok
+westgatewindsor@ziggiscoffee.com,Sarah,Stoecker,Ziggi's Coffee Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Windsor,Colorado,valid,ok
+camrin.knudsen@ziggiscoffee.com,Camrin,Knudsen,Co-founder,Ziggi's Coffee,ziggiscoffee.com,Mead,Colorado,valid,ok
+larry.adams@ziggiscoffee.com,Larry,Adams,Co-owner,Ziggi's Coffee,ziggiscoffee.com,Phoenix,Arizona,valid,ok
+michelle.wiley@ziggiscoffee.com,Michelle,Wiley,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Denver,Colorado,valid,ok
+sandra.perdue@ziggiscoffee.com,Sandra,Perdue,Ziggi's Coffee Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Grafton,Ohio,valid,ok
+david.king@ziggiscoffee.com,David,King,"Owner, Ziggi's Coffee",Ziggi's Coffee,ziggiscoffee.com,Houston,Texas,valid,ok
+heather.willard@ziggiscoffee.com,Heather,Willard,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Hudson,Colorado,valid,ok
+garnette.roberts@ziggiscoffee.com,Garnette,Roberts,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Detroit,Michigan,valid,ok
+jill.bland@ziggiscoffee.com,Jill,Bland,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Loveland,Colorado,valid,ok
+leigh-anne.crites@ziggiscoffee.com,Leigh-anne,Crites,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Tulsa,Oklahoma,valid,ok
+gregory.brown@ziggiscoffee.com,Gregory,Brown,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Guyton,Georgia,valid,ok
+jorge.pongo@ziggiscoffee.com,Jorge,Pongo,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Denver,Colorado,valid,ok
+tonya.townley@ziggiscoffee.com,Tonya,Townley,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Gainesville,Texas,valid,ok
+john.kemp@ziggiscoffee.com,John,Kemp,Owner,Ziggi's Coffee,ziggiscoffee.com,Fort Collins,North Carolina,valid,ok
+nicole.byrne@ziggiscoffee.com,Nicole,Byrne,Business Owner,Ziggi's Coffee,ziggiscoffee.com,Denver,Colorado,valid,ok
+james.barrett@ziggiscoffee.com,James,Barrett,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Kingston,New Hampshire,valid,ok
+rachel.seligson@ziggiscoffee.com,Rachel,Seligson,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Colorado Springs,Colorado,valid,ok
+dan@wingsover.com,Dan,Leyva,CEO,Wings Over,wingsover.com,,,valid,ok
+shelby.winship@ziggiscoffee.com,Shelby,Winship,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Johnstown,Colorado,valid,ok
+gokul.vipin@ziggiscoffee.com,Gokul,Vipin,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,Philadelphia,Pennsylvania,valid,ok
+melissa.malone-montgomery@ziggiscoffee.com,Melissa,Malone-Montgomery,Franchise Owner,Ziggi's Coffee,ziggiscoffee.com,San Diego,California,valid,ok

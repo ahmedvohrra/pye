@@ -38,3 +38,6 @@ build/*_test*.json
 data/inspections/
 build/_fdd*.pdf
 build/_fdd*.tmp
+
+# Raw Maps scrape dumps (2026-12-01 sync): carry API keys scraped off other sites.
+build/*_raw_*.json

@@ -146,7 +146,10 @@ def collect(hours, apply):
     now = dt.datetime.now(dt.timezone.utc)
     since = (now - dt.timedelta(hours=hours)).strftime('%Y-%m-%dT%H:%M')
     today = dt.date.today().isoformat()
-    camps = {c['id']: c['name'].replace('Pye ', '') for c in paged('/api/v2/campaigns')}
+    all_camps = paged('/api/v2/campaigns')
+    camps = {c['id']: c['name'].replace('Pye ', '') for c in all_camps}
+    live = [c for c in all_camps if c.get('status') in (1, 2) and not c['name'].startswith('ZZ')]
+    paused = bool(live) and all(c.get('status') == 2 for c in live)
     items, after = [], None
     while True:
         p = {'limit': 100, 'email_type': 'received', 'sort_order': 'desc'}
@@ -234,7 +237,7 @@ def collect(hours, apply):
         tomorrow = {'error': str(ex)[:120]}
     data = {'date': today, 'since_utc': since, 'replies': replies, 'hidden': hidden,
             'interested': interested, 'campaigns': per_camp, 'waiting': waiting,
-            'tomorrow': tomorrow,
+            'tomorrow': tomorrow, 'paused': paused,
             'sending': daily if isinstance(daily, list) else [],
             'mailboxes': [{'email': a['email'], 'status': a.get('status')} for a in accounts]}
     os.makedirs(OUT, exist_ok=True)
@@ -294,67 +297,65 @@ def render(path):
     for i in d['interested']:
         stale = i['last_ours'] and (now - dt.datetime.fromisoformat(
             i['last_ours'].replace('Z', '+00:00'))).days >= 5
-        irows += ('<tr><td><b>%s</b><br><span style="color:#666;font-size:12px">%s</span></td>'
-                  '<td>%s</td><td%s>%s</td><td>%s</td></tr>'
-                  % (e(i['business']), e(i['contact'] or i['email']), e(i['asked'] or '-'),
-                     ' style="color:#c00"' if stale else '', ago(i['last_ours'], now),
-                     e(i['next_step'])))
+        irows += ('<tr><td><b>%s</b></td><td%s>%s</td><td>%s</td></tr>'
+                  % (e(i['business']), ' style="color:#c00"' if stale else '',
+                     ago(i['last_ours'], now), e(i['next_step'])))
 
-    auto_lines = ''.join('<li>%s: <b>%s</b>, %s</li>' % (e(r['kind']), e(r['from']), e('; '.join(r['actions'])))
-                         for r in auto)
+    # same address can reply twice in a day: show each action once
+    seen, auto_lines = set(), ''
+    for r in auto:
+        k = (r['kind'], r['from'])
+        if k not in seen:
+            seen.add(k)
+            auto_lines += '<li>%s: %s</li>' % (e(r['kind']), e(r['from']))
     rest_lines = ''.join('<li>%s: %s, "%s"</li>' % (e(r['kind']), e(r['from']), e(r['text'][:120]))
                          for r in rest)
-    sent = sum(x.get('sent', 0) for x in d['sending'])
-    new = sum(x.get('new_leads_contacted', 0) for x in d['sending'])
+    days = [x for x in d['sending'] if x.get('date')]
+    last = days[0] if days else {}            # the window is yesterday and today; [0] is yesterday
     bad = [m['email'] for m in d['mailboxes'] if m['status'] != 1]
-    hid = d.get('hidden', {})
+    camps = d.get('campaigns', [])
+    c_sent = sum(c['sent'] for c in camps)
+    c_bnc = sum(c['bounced'] for c in camps)
+    worst = [c for c in camps if c['sent'] >= 20 and c['bounced'] / c['sent'] >= 0.02]
+    tm = d.get('tomorrow') or {}
+
+    alerts = []
+    if d.get('paused'):
+        alerts.append('All campaigns are paused. Nothing is sending.')
+    if bad:
+        alerts.append('Mailbox down: ' + ', '.join(bad))
+    if worst:
+        alerts.append('High bounces: ' + ', '.join('%s %.1f%%' % (c['name'].replace('Pye ', ''),
+                      100.0 * c['bounced'] / c['sent']) for c in worst))
+    if last.get('sent') and not last.get('new_leads_contacted'):
+        alerts.append('No new leads were started yesterday.')
+
+    send_line = ('Yesterday: <b>%d</b> sent, %d new leads, %d follow-ups%s.' % (
+        last.get('sent', 0), last.get('new_leads_contacted', 0),
+        max(0, last.get('sent', 0) - last.get('new_leads_contacted', 0)),
+        (', bounces %.1f%%' % (100.0 * c_bnc / c_sent)) if c_sent else '')) if last else 'No sends recorded.'
+    if tm.get('date'):
+        send_line += ' Next sending day (%s): %d new leads, %d follow-ups.' % (
+            dt.date.fromisoformat(tm['date']).strftime('%a %d %b'), tm['new'], tm['followups'])
+    waiting = [w for w in d.get('waiting', []) if w['key'] != 'error']
 
     page = f"""<html><body style="font-family:Arial,sans-serif;max-width:620px;color:#222;line-height:1.4">
-<h2 style="margin-bottom:2px">Pye replies, {dt.date.fromisoformat(d['date']).strftime('%a %d %b')}</h2>
+<h2 style="margin-bottom:2px">Pye daily, {dt.date.fromisoformat(d['date']).strftime('%a %d %b')}</h2>
 <p style="color:#666;margin-top:0">{len(pos)} positive, {len(todo)} waiting for us, {len(auto)} handled automatically.</p>
-
-<h3 style="color:#1a7f37">1. Positive replies</h3>
-{pos_html or '<p>No positive replies today.</p>'}
-
-<h3>2. Interested leads, and when we last wrote</h3>
-<p style="color:#666;font-size:12px;margin-top:0">Red means 5 or more days since our last email.</p>
+{''.join('<p style="background:#fde8e8;padding:8px;border-radius:6px;margin:6px 0"><b>%s</b></p>' % e(a) for a in alerts)}
+{'<h3 style="color:#1a7f37">Positive replies</h3>' + pos_html if pos_html else ''}
+{'<h3>Waiting for us</h3>' + todo_html if todo_html else ''}
+<h3>Interested leads</h3>
 <table cellpadding="6" border="1" style="border-collapse:collapse;width:100%;font-size:13px">
-<tr style="background:#f0f0f0"><th align=left>Lead</th><th align=left>Asked</th><th align=left>Our last email</th><th align=left>Next step</th></tr>
+<tr style="background:#f0f0f0"><th align=left>Lead</th><th align=left>Our last email</th><th align=left>Next step</th></tr>
 {irows}</table>
-
-<h3>3. Other replies waiting for us</h3>
-{todo_html or '<p>None.</p>'}
-
-<h3>4. Done automatically</h3>
-<ul>{auto_lines or '<li>Nothing to do.</li>'}
-<li>Hidden: {hid.get('auto reply', 0)} auto replies, {hid.get('bounce', 0)} bounces.</li></ul>
-{'<p><b>Other</b></p><ul>' + rest_lines + '</ul>' if rest_lines else ''}
-
-<h3>5. Sending</h3>
-<table cellpadding="6" border="1" style="border-collapse:collapse;font-size:13px">
-<tr style="background:#f0f0f0"><th align=left>Day (US)</th><th>Emails sent</th><th>Touch 1 (new leads)</th><th>Follow-ups</th></tr>
-{''.join('<tr><td>%s</td><td align=right>%d</td><td align=right>%d</td><td align=right>%d</td></tr>' % (
-    dt.date.fromisoformat(x['date'][:10]).strftime('%a %d %b'), x.get('sent', 0),
-    x.get('new_leads_contacted', 0), max(0, x.get('sent', 0) - x.get('new_leads_contacted', 0)))
-    for x in d['sending'] if x.get('date')) or '<tr><td colspan=4>No sends recorded.</td></tr>'}
-</table>
-<p><b>Next sending day{(' (' + dt.date.fromisoformat(d['tomorrow']['date']).strftime('%a %d %b') + ')') if (d.get('tomorrow') or {}).get('date') else ''}:</b>
-{('%d emails: <b>%d touch 1</b> (new leads) and %d follow-ups, of %d capacity. Forecast, replies stop some sequences early.'
-  % (d['tomorrow']['total'], d['tomorrow']['new'], d['tomorrow']['followups'], d['tomorrow']['capacity']))
- if (d.get('tomorrow') or {}).get('date') else 'forecast unavailable' + (' (' + e(d['tomorrow']['error']) + ')' if (d.get('tomorrow') or {}).get('error') else '')}</p>
-<p><b>Bounces by campaign, yesterday and today</b> (red at 2% or more):</p>
-<ul>{''.join('<li>%s%s: %d of %d sent bounced (%.1f%%)%s</li>' % (
-    '<b style="color:#c00">' if c['sent'] and c['bounced'] / c['sent'] >= 0.02 else '',
-    e(c['name'].replace('Pye ', '')), c['bounced'], c['sent'],
-    100.0 * c['bounced'] / c['sent'] if c['sent'] else 0,
-    '</b>' if c['sent'] and c['bounced'] / c['sent'] >= 0.02 else '')
-    for c in sorted(d.get('campaigns', []), key=lambda c: -(c['bounced'] / c['sent'] if c['sent'] else 0)))
-    or '<li>No campaign data.</li>'}</ul>
-<p><b>Drafts waiting for your approval</b> (in send_followups.py, not sent):
-{'<br>'.join('%s: %s' % (e(w['key']), e(w['who'])) for w in d.get('waiting', [])) or 'none.'}</p>
-<p>{'<b style="color:#c00">No new leads were started.</b>' if sent and not new else ''}
-{'<br><b style="color:#c00">Mailbox down: ' + e(', '.join(bad)) + '</b>' if bad else ''}</p>
-<p style="color:#888;font-size:12px">Nothing in this email has been sent to a lead. Made by pipeline/replies_digest.py.</p>
+<p style="color:#666;font-size:12px">Red: 5 or more days since we last wrote.</p>
+<h3>Sending</h3>
+<p>{send_line}</p>
+{('<p><b>Drafts waiting for your OK:</b> ' + '; '.join('%s (%s)' % (e(w['key']), e(w['who'])) for w in waiting) + '</p>') if waiting else ''}
+{('<p><b>Done automatically:</b></p><ul>' + auto_lines + '</ul>') if auto_lines else ''}
+{('<p><b>Other</b></p><ul>' + rest_lines + '</ul>') if rest_lines else ''}
+<p style="color:#888;font-size:12px">Nothing here was sent to a lead. Made by pipeline/replies_digest.py.</p>
 </body></html>"""
     out = path[:-5] + '.html'
     with open(out, 'w', encoding='utf-8') as f:

@@ -1,0 +1,158 @@
+{
+ "Pye UK-multi-site": {
+  "id": "c71269b4-eb72-49ca-a3cf-1e68eb8d2746",
+  "status": 2,
+  "vars": [
+   "MarketLine",
+   "Restaurant",
+   "Sites",
+   "TillLine",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye G-own-ordering no-name": {
+  "id": "bbbb5066-f04d-49bb-8373-23b50c0be9dc",
+  "status": 2,
+  "vars": [
+   "POS",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye CA-B-pos": {
+  "id": "a3e81a4f-eadb-469e-85b4-1835235d221a",
+  "status": 2,
+  "vars": [
+   "Greet",
+   "POS",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye G-own-ordering named": {
+  "id": "a0c7e240-7299-4920-bdc3-d17fc18a7b30",
+  "status": 3,
+  "vars": [
+   "Greet",
+   "POS",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye SO-spoton-skytab named": {
+  "id": "9a695620-dd81-4cfe-a62f-8c4bc1b80a76",
+  "status": 3,
+  "vars": [
+   "Greet",
+   "POS",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye CA-A-multi-store": {
+  "id": "8feb4bda-d0da-40a8-b773-c5f366c7ef27",
+  "status": 2,
+  "vars": [
+   "Greet",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye CA-C-shift4": {
+  "id": "748705e6-39cc-4ed2-b043-59470775de8f",
+  "status": 2,
+  "vars": [
+   "Greet",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye E-pos no-name": {
+  "id": "72c01b1b-3fa3-4748-8812-2cf7cd3a2b9f",
+  "status": 2,
+  "vars": [
+   "POS",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye D-opening named": {
+  "id": "5b238ab4-423b-45ec-8f17-71055a332e86",
+  "status": 3,
+  "vars": [
+   "Article",
+   "Greet",
+   "NewLocation",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye SO-spoton-skytab no-name": {
+  "id": "43cad7f0-4b23-4094-b13e-18d407022b1f",
+  "status": 2,
+  "vars": [
+   "POS",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye D-opening no-name": {
+  "id": "3a94427d-10ff-46f7-bf4d-847f5b1df025",
+  "status": 2,
+  "vars": [
+   "Article",
+   "NewLocation",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye E-pos named": {
+  "id": "2f742407-c604-4774-81fe-f4a89c7b9a22",
+  "status": 3,
+  "vars": [
+   "Greet",
+   "POS",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye H-multi-location named": {
+  "id": "1b6a6775-daf4-42f4-81ae-93c155d71f22",
+  "status": 2,
+  "vars": [
+   "Greet",
+   "Proof",
+   "Restaurant",
+   "Where",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye H-multi-location no-name": {
+  "id": "1838b8ec-cc25-4062-934e-84400e15db40",
+  "status": 2,
+  "vars": [
+   "Proof",
+   "Restaurant",
+   "Where",
+   "sendingAccountFirstName"
+  ]
+ },
+ "Pye CS-cold-stone no-name": {
+  "id": "13107d5f-4198-478e-8656-caf5e1057426",
+  "status": 3,
+  "vars": [
+   "Article",
+   "NewLocation",
+   "Proof",
+   "Restaurant",
+   "sendingAccountFirstName"
+  ]
+ }
+}

@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Pye Draft B</title>
+<meta name="description" content="Turn the kiosk around. Pye cash kiosks in 3D: Èclair and Crème Lite Deluxe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;700&display=swap">
+<!--
+DRAFT B: 3D showroom. Lead skill: impeccable (overdrive).
+THESIS: show the machine, do not describe it. The owner turns the real cash kiosk in their hands and
+  sees where cash goes in and change comes out. Refuses the flat "product photo in a card" hero.
+OWN-WORLD: a dark showroom at night, one pool of light on the floor, the kiosk's own magenta LED and
+  cyan screen glow as the only color. Bricolage Grotesque display, Manrope body.
+STORY: see it, turn it, tap a hotspot, understand cash + POS + $0 upfront, start a trial.
+FIRST VIEWPORT: headline + CTA left; kiosk in WebGL right, auto-turning, drag to rotate, two model
+  tabs (Èclair / Crème Lite Deluxe), hotspot labels pinned to real parts.
+Models are built in code from Pye's product photos (no third-party 3D files). Screen UI is a sample.
+-->
+<style>
+:root{
+  /* layout: full-bleed showroom hero, then a narrow dark column with spec-sheet sections */
+  --bg:#06090F; --bg-2:#0C1220; --ink:#EEF1F7; --ink-2:#9AA6BD; --line:#1E2840;
+  --led:#FF3DA5; --screen:#3ED0F0; --panel:#111A2C;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}
+h2{font-size:clamp(2rem,3.8vw,3.2rem)}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--screen);outline-offset:3px;border-radius:6px}
+.draft-flag{background:#000;color:var(--ink-2);font-size:13px;text-align:center;padding:6px 16px;position:relative;z-index:3}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;border:0;cursor:pointer;
+  background:var(--led);color:#1A0610;font:700 17px/1 var(--body);text-decoration:none;
+  box-shadow:0 8px 18px -8px rgba(0,0,0,.6);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 22px -10px rgba(0,0,0,.7)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px #34405C}
+
+/* SHOWROOM */
+.showroom{position:relative;min-height:min(900px,100svh);overflow:hidden;
+  background:radial-gradient(70% 60% at 68% 72%,#16223A 0%,#0A101C 55%,var(--bg) 100%)}
+.showroom::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+#stage{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+#stage:active{cursor:grabbing}
+.show-top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding-block:20px}
+.wordmark{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:-.04em;text-decoration:none}
+.wordmark span{color:var(--led)}
+.hero-copy{position:relative;z-index:2;max-width:520px;display:grid;gap:22px;padding-block:7vh 40px;pointer-events:none}
+.hero-copy a,.hero-copy button{pointer-events:auto}
+.lede{font-size:1.18rem;color:var(--ink-2);max-width:36ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.risk{font-size:15px;color:var(--ink-2)}
+.risk b{color:var(--ink)}
+
+.picker{position:absolute;z-index:2;right:max(20px,env(safe-area-inset-right,0px));bottom:48px;display:grid;gap:12px;justify-items:end}
+.tabs{display:flex;gap:6px;padding:6px;border-radius:999px;background:rgba(17,26,44,.75);backdrop-filter:blur(10px);border:1px solid var(--line)}
+.tabs button{font:700 15px var(--body);color:var(--ink-2);background:transparent;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;min-height:44px}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.model-note{font-size:14px;color:var(--ink-2);text-align:right;max-width:300px}
+.model-note b{color:var(--ink);display:block;font-family:var(--display);font-size:1.4rem;letter-spacing:-.02em}
+.hint{position:absolute;z-index:2;left:50%;bottom:22px;transform:translateX(-50%);font-size:13px;color:var(--ink-2);letter-spacing:.04em;white-space:nowrap}
+
+/* hotspots */
+#hotspots{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hs{position:absolute;left:0;top:0;transform:translate(-50%,-50%);pointer-events:auto;transition:opacity .3s}
+.hs[data-hidden="1"]{opacity:0;pointer-events:none}
+.hs button{width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:rgba(255,61,165,.9);cursor:pointer;padding:0;
+  box-shadow:0 0 0 0 rgba(255,61,165,.6);animation:ping 2.4s infinite}
+.hs .tip{position:absolute;left:34px;top:50%;transform:translateY(-50%);white-space:nowrap;background:rgba(10,15,26,.88);border:1px solid var(--line);
+  padding:8px 12px;border-radius:10px;font-size:14px;line-height:1.3;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
+.hs .tip b{display:block;font-size:14px}
+.hs .tip span{color:var(--ink-2);font-size:13px}
+.hs.left .tip{left:auto;right:34px}
+.hs:hover .tip,.hs.open .tip,.hs button:focus-visible + .tip{opacity:1}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,61,165,.55)}70%{box-shadow:0 0 0 14px rgba(255,61,165,0)}100%{box-shadow:0 0 0 0 rgba(255,61,165,0)}}
+.fallback{position:absolute;right:6%;bottom:8%;width:min(38vw,380px);display:none;z-index:1}
+.no-webgl .fallback{display:block}
+.no-webgl .hint,.no-webgl .picker{display:none}
+
+/* SECTIONS */
+section{padding-block:96px;position:relative}
+.proof{padding-block:56px;border-block:1px solid var(--line);background:var(--bg-2)}
+.proof .wrap{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
+.big{font-family:var(--display);font-weight:800;font-size:clamp(3rem,6vw,5rem);line-height:.9;letter-spacing:-.05em;color:var(--screen)}
+.proof p{font-size:1.2rem;max-width:52ch}
+.head{display:grid;gap:14px;max-width:620px;margin-bottom:44px}
+.head p{color:var(--ink-2);font-size:1.12rem}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.three > div{background:var(--bg);padding:32px;display:grid;gap:10px;align-content:start}
+.three h3{font-size:1.5rem;letter-spacing:-.02em}
+.three p{color:var(--ink-2);font-size:15.5px}
+.three .glow{width:38px;height:6px;border-radius:6px;background:var(--led);box-shadow:0 0 18px var(--led)}
+.three > div:nth-child(2) .glow{background:var(--screen);box-shadow:0 0 18px var(--screen)}
+.three > div:nth-child(3) .glow{background:var(--ink);box-shadow:0 0 18px rgba(255,255,255,.6)}
+
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.spec dl{margin:0;display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--line)}
+.spec dt,.spec dd{margin:0;padding:16px 0;border-bottom:1px solid var(--line)}
+.spec dt{color:var(--ink-2);padding-right:24px;font-size:15px}
+.spec dd{font-weight:500;text-align:right}
+.spec dd.zero{font-family:var(--display);font-size:1.6rem;font-weight:800;color:var(--led)}
+.extras{margin-top:20px;color:var(--ink-2);font-size:15px}
+.extras b{color:var(--ink)}
+
+.quote p{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,2.8vw,2.3rem);line-height:1.2;letter-spacing:-.02em;max-width:30ch;text-wrap:balance}
+.quote cite{display:block;margin-top:18px;font-style:normal;color:var(--ink-2)}
+
+.trial{background:radial-gradient(60% 80% at 80% 20%,#1B1230 0%,var(--bg) 70%)}
+.trial .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:18px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:40px 1fr;gap:14px;counter-increment:s;color:var(--ink-2)}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #34405C;color:var(--ink);font-weight:700}
+.steps b{color:var(--ink);display:block}
+.tbd{display:inline-block;margin-top:18px;padding:6px 12px;border-radius:8px;border:1px dashed #4A5674;color:var(--ink-2);font-size:13px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px;display:grid;gap:16px}
+form h3{font-size:1.7rem;letter-spacing:-.02em}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700}
+input,select{font:400 16px var(--body);min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid #283350;background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus{outline:none;border-color:var(--screen)}
+.fine{font-size:13px;color:var(--ink-2);text-align:center}
+.done{display:none;text-align:center;padding:24px 0}
+form.sent .fields{display:none}
+form.sent .done{display:grid;gap:8px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--led);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink-2);margin-top:8px;max-width:62ch}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+footer{border-top:1px solid var(--line);padding-block:32px;color:var(--ink-2);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+
+@media (max-width:900px){
+  .showroom{min-height:0;display:flex;flex-direction:column}
+  #stage{position:relative;inset:auto;height:62vh;min-height:420px;order:3}
+  #hotspots{top:auto;bottom:0;height:62vh;min-height:420px}
+  .hero-copy{padding-block:8px 8px}
+  .picker{position:relative;right:auto;bottom:auto;order:4;justify-items:center;padding:0 20px 40px}
+  .model-note{text-align:center}
+  .hint{bottom:auto;top:auto;position:relative;left:auto;transform:none;text-align:center;order:5;padding-bottom:28px}
+  .three,.spec,.trial .wrap,.faq .wrap{grid-template-columns:1fr}
+  .spec,.trial .wrap,.faq .wrap{gap:36px}
+  .proof .wrap{grid-template-columns:1fr;gap:12px}
+  section{padding-block:64px}
+  .fallback{position:relative;right:auto;bottom:auto;width:60%;margin:0 auto 30px;order:3}
+}
+@media (max-width:560px){.row{grid-template-columns:1fr}.hs .tip{display:none}.hs.open .tip{display:block}}
+@media (prefers-reduced-motion:reduce){.hs button{animation:none}*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="draft-flag">Draft B for review. Not live. 3D model built from product photos; screen shows a sample menu.</div>
+
+<div class="showroom" id="showroom">
+  <canvas id="stage" aria-label="3D model of the selected Pye kiosk. Drag to turn it."></canvas>
+  <div id="hotspots" aria-hidden="false"></div>
+  <img class="fallback" src="../assets/eclair.webp" alt="Èclair countertop cash kiosk" width="676" height="997">
+  <div class="wrap show-top">
+    <a class="wordmark" href="#top" aria-label="Pye home">pye<span>.</span></a>
+    <a class="btn ghost" href="#trial" style="min-height:44px;padding:0 18px;font-size:15px">Start my free trial</a>
+  </div>
+  <div class="wrap" id="top">
+    <div class="hero-copy">
+      <h1>The kiosk that takes cash and gives change.</h1>
+      <p class="lede">It runs on top of the POS you already have. Card, tap or cash, with change back in bills. No upfront hardware cost.</p>
+      <div class="cta-row"><a class="btn" href="#trial">Start my free trial</a></div>
+      <p class="risk"><b>Install, menu setup and support included.</b></p>
+    </div>
+  </div>
+  <div class="picker">
+    <div class="tabs" role="group" aria-label="Choose a kiosk">
+      <button type="button" data-model="eclair" aria-pressed="true">Èclair</button>
+      <button type="button" data-model="deluxe" aria-pressed="false">Crème Lite Deluxe</button>
+    </div>
+    <p class="model-note" id="model-note"><b>Èclair</b>Countertop. Smart cash recycler. Saves floor space.</p>
+  </div>
+  <div class="hint">Drag to turn · Tap a dot</div>
+</div>
+
+<main>
+<div class="proof"><div class="wrap">
+  <div class="big">90<br>days</div>
+  <p>A Pye kiosk runs in the Dunkin' at Meadowlands Racetrack. We designed it, connected it to their POS and installed it in 90 days.</p>
+</div></div>
+
+<section><div class="wrap">
+  <div class="head"><h2>Three things other kiosks miss.</h2></div>
+  <div class="three">
+    <div><span class="glow"></span><h3>Cash, with change</h3><p>Most kiosks are card only. So cash guests still wait at the counter. Pye takes bills and pays change back in bills.</p></div>
+    <div><span class="glow"></span><h3>Your POS stays</h3><p>Pye sits on top of your current POS. Orders land where they do today. No new system, no retraining.</p></div>
+    <div><span class="glow"></span><h3>$0 upfront</h3><p>One monthly fee, subject to approval. Install, menu, upgrades and support are in it.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap spec">
+  <div class="head" style="margin:0">
+    <h2>What your monthly fee covers.</h2>
+    <p>The kiosk, and all the work around it.</p>
+    <p class="extras">Also on every kiosk: <b>upsell prompts</b> on each order, <b>multi-language</b> and <b>allergen</b> menus, and screens and LEDs in <b>your brand colors</b>. Short on space? <b>Beignet</b> mounts on the wall.</p>
+  </div>
+  <dl>
+    <dt>Upfront hardware cost</dt><dd class="zero">$0</dd>
+    <dt>Installation</dt><dd>Included</dd>
+    <dt>Menu setup</dt><dd>Included</dd>
+    <dt>Software and upgrades</dt><dd>Included</dd>
+    <dt>Hardware upgrades</dt><dd>Included</dd>
+    <dt>Tech support</dt><dd>Included</dd>
+    <dt>Warranty</dt><dd>Lifetime</dd>
+  </dl>
+</div></section>
+
+<section class="quote" style="padding-top:0"><div class="wrap">
+  <p>"Pye provides an easy and affordable solution for customers at the bar next door to order food from our restaurant's self-ordering kiosk, increasing our daily sales and customer retention."</p>
+  <cite>Naked Pizza, Las Vegas</cite>
+</div></section>
+
+<section class="trial" id="trial"><div class="wrap">
+  <div>
+    <div class="head"><h2>Try it in your store.</h2><p>Judge Pye on your own numbers before you commit.</p></div>
+    <ol class="steps">
+      <li><div><b>Tell us your POS and store count</b>Two minutes. We confirm the fit.</div></li>
+      <li><div><b>We build your menu and install</b>Your items, colors and prices.</div></li>
+      <li><div><b>Run it with real guests</b>Cash and card orders, live.</div></li>
+    </ol>
+    <span class="tbd">Placeholder: trial length and terms to confirm with Jègil</span>
+  </div>
+  <form id="trial-form" novalidate>
+    <div class="fields" style="display:grid;gap:16px">
+      <h3>Start my free trial</h3>
+      <div class="row">
+        <label for="b-name">Your name<input id="b-name" autocomplete="name" required></label>
+        <label for="b-email">Work email<input id="b-email" type="email" autocomplete="email" required></label>
+      </div>
+      <label for="b-rest">Restaurant name<input id="b-rest" autocomplete="organization" required></label>
+      <div class="row">
+        <label for="b-stores">Stores<select id="b-stores"><option>1</option><option>2</option><option selected>3 to 5</option><option>6 to 20</option><option>More than 20</option></select></label>
+        <label for="b-pos">Your POS<select id="b-pos"><option value="">Pick one</option><option>Toast</option><option>Square</option><option>Clover</option><option>Shift4 / SkyTab</option><option>SpotOn</option><option>Other</option></select></label>
+      </div>
+      <label for="b-kiosk">Kiosk you like<select id="b-kiosk"><option>Èclair</option><option>Crème Lite Deluxe</option><option>Not sure yet</option></select></label>
+      <button class="btn" type="submit">Start my free trial</button>
+      <p class="fine">No upfront hardware cost. We reply by email.</p>
+    </div>
+    <div class="done" role="status"><h3>Thanks. We got it.</h3><p style="color:var(--ink-2)">We will email you within one business day. (Draft: nothing was sent.)</p></div>
+  </form>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <div class="head"><h2>Questions owners ask.</h2></div>
+  <div>
+    <details><summary>Will it work with my POS?</summary><p>Pye runs on top of your current POS. Tell us which one you run and we confirm the fit before anything is installed.</p></details>
+    <details><summary>What does it cost?</summary><p>No upfront hardware cost. One monthly subscription, subject to approval. We quote after a short look at your store.</p></details>
+    <details><summary>How does cash work?</summary><p>Guests feed in bills. The smart cash recycler checks each bill, pays change back in bills and locks the rest in a cashbox. No coins.</p></details>
+    <details><summary>How long does install take?</summary><p>It depends on your menu and POS. The Dunkin' at Meadowlands Racetrack went from design to install in 90 days.</p></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Pye Self-Service Solutions · 3552 Lorna Ridge Dr, Hoover, AL 35216</span><a href="#trial">Start my free trial</a></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/environments/RoomEnvironment.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/geometries/RoundedBoxGeometry.js"></script>
+<script>
+document.getElementById('trial-form').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target,bad=[].filter.call(f.querySelectorAll('[required]'),function(i){return !i.value.trim()||(i.type==='email'&&!/^\S+@\S+\.\S+$/.test(i.value))});
+  f.querySelectorAll('input').forEach(function(i){i.style.borderColor=''});
+  if(bad.length){bad.forEach(function(i){i.style.borderColor='var(--led)'});bad[0].focus();return}f.classList.add('sent');
+});
+
+(function(){
+const showroom=document.getElementById('showroom');
+let ok=false;try{ok=!!window.THREE&&!!document.createElement('canvas').getContext('webgl2')}catch(e){}
+if(!ok){showroom.classList.add('no-webgl');return}
+const T=THREE, canvas=document.getElementById('stage');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.outputEncoding=T.sRGBEncoding;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=.82;
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
+const scene=new T.Scene();
+const pmrem=new T.PMREMGenerator(renderer);
+scene.environment=pmrem.fromScene(new T.RoomEnvironment(),0.04).texture;
+const camera=new T.PerspectiveCamera(30,1,0.05,50);
+const controls=new T.OrbitControls(camera,canvas);
+controls.enableZoom=false;controls.enablePan=false;controls.enableDamping=true;controls.dampingFactor=.08;
+controls.minPolarAngle=Math.PI*.28;controls.maxPolarAngle=Math.PI*.52;
+controls.autoRotate=!reduce;controls.autoRotateSpeed=1.1;
+
+// lights
+scene.add(new T.HemisphereLight(0xbfd4ff,0x0b0f18,.35));
+const key=new T.DirectionalLight(0xffffff,1.25);key.position.set(1.6,3,2.2);key.castShadow=true;
+key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-1;key.shadow.camera.right=1;key.shadow.camera.top=2;key.shadow.camera.bottom=-1;key.shadow.radius=6;key.shadow.bias=-.0005;
+scene.add(key);
+const rim=new T.DirectionalLight(0xff6fbf,.9);rim.position.set(-2,1.5,-2);scene.add(rim);
+const fill=new T.DirectionalLight(0x6fd8ff,.5);fill.position.set(-2,1,2);scene.add(fill);
+
+// floor: soft shadow catcher + light pool
+const floor=new T.Mesh(new T.CircleGeometry(3,64),new T.ShadowMaterial({opacity:.45}));
+floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+const poolTex=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');
+  const r=g.createRadialGradient(128,128,0,128,128,128);r.addColorStop(0,'rgba(120,150,210,.35)');r.addColorStop(1,'rgba(120,150,210,0)');g.fillStyle=r;g.fillRect(0,0,256,256);
+  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;return t})();
+const pool=new T.Mesh(new T.PlaneGeometry(2.6,2.6),new T.MeshBasicMaterial({map:poolTex,transparent:true,depthWrite:false}));
+pool.rotation.x=-Math.PI/2;pool.position.y=.001;scene.add(pool);
+
+// materials
+const white=new T.MeshPhysicalMaterial({color:0xDDE1E7,roughness:.38,metalness:0,clearcoat:.7,clearcoatRoughness:.25});
+const silver=new T.MeshPhysicalMaterial({color:0xD5DAE2,roughness:.28,metalness:.55,clearcoat:.5});
+const black=new T.MeshStandardMaterial({color:0x0b0d12,roughness:.35,metalness:.2});
+const slot=new T.MeshStandardMaterial({color:0x05060a,roughness:.6});
+const tan=new T.MeshStandardMaterial({color:0xC9B497,roughness:.5,metalness:.3});
+const led=new T.MeshBasicMaterial({color:0xFF3DA5});
+const ledCyan=new T.MeshBasicMaterial({color:0x3ED0F0});
+
+function glowSprite(color,size){const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d');
+  const r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,color);r.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=r;g.fillRect(0,0,128,128);
+  const s=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(c),blending:T.AdditiveBlending,depthWrite:false,transparent:true}));s.scale.set(size,size,1);return s}
+
+// sample kiosk screen (synthetic menu, no real brand)
+function screenTexture(mode){
+  const c=document.createElement('canvas');c.width=540;c.height=900;const g=c.getContext('2d');
+  g.fillStyle='#ffffff';g.fillRect(0,0,540,900);
+  g.fillStyle='#19B5D8';g.fillRect(0,0,540,96);
+  g.fillStyle='#fff';g.font='800 34px system-ui,sans-serif';g.fillText('YOUR BRAND',34,62);
+  g.font='600 22px system-ui';g.textAlign='right';g.fillText('EN | ES',506,60);g.textAlign='left';
+  g.fillStyle='#0E2236';g.font='800 46px system-ui';g.fillText('Double Burger',34,170);
+  g.fillStyle='#E0218A';g.font='800 40px system-ui';g.fillText('$7.49',34,222);
+  // burger illustration
+  const bx=380,by=200;g.fillStyle='#E8A64B';g.beginPath();g.ellipse(bx,by-22,100,52,0,Math.PI,0);g.fill();
+  g.fillStyle='#5DB04F';g.fillRect(bx-104,by-14,208,14);g.fillStyle='#6B3A22';g.fillRect(bx-98,by,196,26);
+  g.fillStyle='#F2C230';g.fillRect(bx-100,by+26,200,10);g.fillStyle='#6B3A22';g.fillRect(bx-98,by+36,196,22);
+  g.fillStyle='#E8A64B';g.beginPath();g.roundRect?g.roundRect(bx-100,by+58,200,30,14):g.rect(bx-100,by+58,200,30);g.fill();
+  g.fillStyle='#E0218A';g.font='700 26px system-ui';g.fillText('Make it a meal?',34,330);
+  const opts=[['Fries','+$2.49'],['Shake','+$3.29'],['Drink','+$1.99']];
+  opts.forEach((o,i)=>{const x=34+i*162;g.fillStyle='#F2F5F9';g.fillRect(x,352,148,170);g.fillStyle=['#F2C230','#F7A8CF','#9DDCF0'][i];
+    g.beginPath();g.arc(x+74,420,40,0,7);g.fill();g.fillStyle='#0E2236';g.font='700 22px system-ui';g.fillText(o[0],x+16,488);g.fillStyle='#5A6B80';g.font='500 20px system-ui';g.fillText(o[1],x+16,512)});
+  g.fillStyle='#0E2236';g.font='600 22px system-ui';g.fillText('Allergens: wheat, milk, egg',34,572);
+  if(mode==='cash'){
+    g.fillStyle='#0E2236';g.fillRect(34,610,472,150);g.fillStyle='#9DDCF0';g.font='600 24px system-ui';g.fillText('Paid in cash  $10.00',60,660);
+    g.fillStyle='#fff';g.font='800 44px system-ui';g.fillText('Change  $2.51',60,724);
+  }else{
+    g.fillStyle='#F2F5F9';g.fillRect(34,610,472,150);g.fillStyle='#0E2236';g.font='700 26px system-ui';g.fillText('Pay with',60,660);
+    g.font='800 34px system-ui';g.fillText('Card · Tap · Cash',60,712);
+  }
+  g.fillStyle='#E0218A';g.fillRect(0,800,540,100);g.fillStyle='#fff';g.font='800 34px system-ui';g.textAlign='center';g.fillText('ADD TO ORDER  $7.49',270,862);
+  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;return t;
+}
+function keypadTexture(){const c=document.createElement('canvas');c.width=128;c.height=256;const g=c.getContext('2d');
+  g.fillStyle='#15181f';g.fillRect(0,0,128,256);g.fillStyle='#3a6a7a';g.fillRect(18,22,92,62);
+  g.fillStyle='#2a2f3a';for(let r=0;r<4;r++)for(let k=0;k<3;k++)g.fillRect(16+k*34,104+r*30,28,22);
+  ['#c33','#cc3','#3a3'].forEach((col,i)=>{g.fillStyle=col;g.fillRect(16+i*34,226,28,18)});
+  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;return t}
+
+// curved screen: bends back toward the top, like Pye's curved displays
+function curvedPanel(w,h,bend,mat){const geo=new T.PlaneGeometry(w,h,1,32);const p=geo.attributes.position;
+  for(let i=0;i<p.count;i++){const y=p.getY(i);const t=(y/h)+.5;p.setZ(i,-bend*t*t)}geo.computeVertexNormals();
+  const m=new T.Mesh(geo,mat);return m}
+function screenUnit(w,h,bend,tex){const grp=new T.Group();
+  const bezel=curvedPanel(w+.03,h+.03,bend,new T.MeshPhysicalMaterial({color:0x0a0b0f,roughness:.2,clearcoat:1,side:T.DoubleSide}));
+  bezel.position.z=-.004;bezel.castShadow=true;grp.add(bezel);
+  const disp=curvedPanel(w,h,bend,new T.MeshBasicMaterial({map:tex,toneMapped:false}));grp.add(disp);
+  const back=curvedPanel(w+.03,h+.03,bend,new T.MeshPhysicalMaterial({color:0x1a1d24,roughness:.5,side:T.DoubleSide}));back.position.z=-.03;grp.add(back);
+  // slab between bezel and back so the screen has thickness
+  return grp}
+function box(w,h,d,mat,r){const g=r?new T.RoundedBoxGeometry(w,h,d,4,r):new T.BoxGeometry(w,h,d);const m=new T.Mesh(g,mat);m.castShadow=true;m.receiveShadow=true;return m}
+function cardReader(){const g=new T.Group();
+  const mats=[black,black,new T.MeshStandardMaterial({map:keypadTexture(),roughness:.4}),black,black,black];
+  const body=new T.Mesh(new T.BoxGeometry(.085,.028,.19),mats);body.castShadow=true;g.add(body);return g}
+
+// ÈCLAIR (countertop, cash recycler)
+const screenTexCash=screenTexture('cash'), screenTexCard=screenTexture('card');
+function buildEclair(){
+  const k=new T.Group();
+  const plate=box(.66,.02,.44,white,.008);plate.position.set(.02,.01,0);k.add(plate);
+  const left=box(.38,.26,.34,white,.02);left.position.set(-.11,.15,0);k.add(left);
+  const bill=box(.16,.012,.01,slot);bill.position.set(-.16,.2,.171);k.add(bill);
+  const coin=box(.06,.035,.01,slot);coin.position.set(-.01,.2,.171);k.add(coin);
+  const strip=box(.24,.012,.004,led);strip.position.set(-.11,.07,.172);k.add(strip);
+  const g1=glowSprite('rgba(255,61,165,.9)',.5);g1.position.set(-.11,.07,.2);k.add(g1);
+  // right tower with slanted top
+  const s=new T.Shape();s.moveTo(-.17,0);s.lineTo(.17,0);s.lineTo(.17,.33);s.lineTo(-.17,.45);s.lineTo(-.17,0);
+  const tg=new T.ExtrudeGeometry(s,{depth:.19,bevelEnabled:true,bevelSize:.01,bevelThickness:.01,bevelSegments:4});
+  tg.rotateY(-Math.PI/2);tg.translate(.095,0,0);
+  const tower=new T.Mesh(tg,white);tower.castShadow=true;tower.receiveShadow=true;tower.position.set(.2,.02,0);k.add(tower);
+  const reader=cardReader();reader.position.set(.2,.02+.39+.02,-.0);reader.rotation.x=Math.atan2(.12,.34);k.add(reader);
+  const vstrip=box(.01,.14,.004,led);vstrip.position.set(.2,.14,.182);k.add(vstrip);
+  const cup=box(.08,.03,.01,slot);cup.position.set(.2,.27,.182);k.add(cup);
+  // chevron LED on side
+  const ch=new T.Shape();ch.moveTo(0,0);ch.lineTo(.06,.13);ch.lineTo(.0,.26);ch.lineTo(.02,.26);ch.lineTo(.08,.13);ch.lineTo(.02,0);ch.lineTo(0,0);
+  const chev=new T.Mesh(new T.ShapeGeometry(ch),led);chev.rotation.y=Math.PI/2;chev.position.set(.307,.08,.09);k.add(chev);
+  const g2=glowSprite('rgba(255,61,165,.8)',.45);g2.position.set(.33,.2,.05);k.add(g2);
+  // screen + rear support
+  const sup=box(.12,.42,.1,white,.02);sup.position.set(-.1,.42,-.12);sup.rotation.x=-.18;k.add(sup);
+  const scr=screenUnit(.34,.54,.07,screenTexCash);scr.position.set(-.12,.28+.27+.01,.04);scr.rotation.x=-.16;k.add(scr);
+  k.userData.screen=scr.children[1];
+  k.userData.hotspots=[
+    {p:[-.12,.62,.06],n:[0,0,1],t:'Large curved touchscreen',s:'Your menu, your colors'},
+    {p:[-.16,.2,.18],n:[0,0,1],t:'Takes bills',s:'Smart cash recycler',left:true},
+    {p:[.2,.27,.19],n:[0,0,1],t:'Gives change',s:'Change back in bills'},
+    {p:[.2,.43,.0],n:[0,1,.3],t:'Card and tap to pay',s:'EMV and contactless'},
+    {p:[.31,.2,.09],n:[1,0,0],t:'LED in your brand color',s:'Changes in one click'}
+  ];
+  k.userData.view={target:[.02,.3,0],dist:3.1,note:'<b>Èclair</b>Countertop. Smart cash recycler. Saves floor space.'};
+  return k;
+}
+// CRÈME LITE DELUXE (floor, 3-in-1 cash + card)
+function buildDeluxe(){
+  const k=new T.Group();
+  const f1=box(.56,.025,.09,tan,.01);f1.rotation.y=Math.PI/4;f1.position.y=.012;k.add(f1);
+  const f2=f1.clone();f2.rotation.y=-Math.PI/4;k.add(f2);
+  const ring=box(.33,.012,.29,ledCyan);ring.position.y=.03;k.add(ring);
+  const g0=glowSprite('rgba(62,208,240,.8)',.8);g0.position.set(0,.04,.1);k.add(g0);
+  const col=box(.3,.86,.26,silver,.02);col.position.y=.035+.43;k.add(col);
+  const seam=box(.302,.004,.262,new T.MeshStandardMaterial({color:0x9aa3b0}));seam.position.y=.8;k.add(seam);
+  const bill=box(.08,.03,.01,slot);bill.position.set(0,.6,.131);k.add(bill);
+  const billLip=box(.1,.05,.008,black);billLip.position.set(0,.6,.128);k.add(billLip);
+  const head=box(.32,.17,.27,white,.02);head.position.y=.9+.085+.0;k.add(head);
+  const recess=box(.22,.09,.02,black,.01);recess.position.set(0,.99,.13);k.add(recess);
+  const neck=box(.3,.03,.24,black);neck.position.y=1.08;k.add(neck);
+  const scr=screenUnit(.36,.6,.035,screenTexCard);scr.position.set(0,1.1+.3,.03);scr.rotation.x=-.05;k.add(scr);
+  const arm=box(.06,.02,.04,black);arm.position.set(.205,1.15,.02);k.add(arm);
+  const reader=cardReader();reader.rotation.set(-Math.PI/2+.25,0,0);reader.position.set(.25,1.18,.05);k.add(reader);
+  k.userData.screen=scr.children[1];
+  k.userData.hotspots=[
+    {p:[0,1.5,.06],n:[0,0,1],t:'23.6" curved touchscreen',s:'Bilingual and allergen menus'},
+    {p:[.25,1.2,.08],n:[0,0,1],t:'Card and tap to pay',s:'Cash, card and tap in one unit'},
+    {p:[0,.6,.14],n:[0,0,1],t:'Bill acceptor',s:'Built-in cash handler',left:true},
+    {p:[0,.04,.16],n:[0,0,1],t:'Floor model',s:'Wi-Fi or ethernet'}
+  ];
+  k.userData.view={target:[0,.66,0],dist:5.3,note:'<b>Crème Lite Deluxe</b>Floor model. Cash, card and tap in one.'};
+  return k;
+}
+const models={eclair:buildEclair(),deluxe:buildDeluxe()};
+let current='eclair';scene.add(models.eclair);models.deluxe.visible=false;scene.add(models.deluxe);
+
+// hotspots DOM
+const hsLayer=document.getElementById('hotspots');let hsEls=[];
+function mountHotspots(){hsLayer.innerHTML='';hsEls=models[current].userData.hotspots.map(h=>{
+  const d=document.createElement('div');d.className='hs'+(h.left?' left':'');
+  d.innerHTML='<button type="button" aria-label="'+h.t+'"></button><div class="tip"><b>'+h.t+'</b><span>'+h.s+'</span></div>';
+  d.querySelector('button').addEventListener('click',()=>{const o=d.classList.contains('open');hsEls.forEach(x=>x.el.classList.remove('open'));if(!o)d.classList.add('open')});
+  hsLayer.appendChild(d);return{el:d,h}})}
+mountHotspots();
+
+// framing
+const view={target:new T.Vector3(),dist:2};
+function frame(name,instant){const v=models[name].userData.view;const mobile=innerWidth<900;
+  const shift=mobile?0:-.32*v.dist*.5; // push model right of the copy on desktop
+  view.target.set(v.target[0]+shift*0,v.target[1],v.target[2]);view.dist=v.dist*(mobile?.86:1);view.offsetX=mobile?0:.22;
+  if(instant){controls.target.copy(view.target);camera.position.set(view.target.x+view.dist*Math.sin(.5),view.target.y+.25*view.dist*.4,view.target.z+view.dist*Math.cos(.5))}}
+frame('eclair',true);
+document.getElementById('model-note').innerHTML=models.eclair.userData.view.note;
+
+let swap=null;
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  const name=b.dataset.model;if(name===current||swap)return;
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  swap={from:current,to:name,t0:performance.now()};
+}));
+
+function resize(){const r=canvas.getBoundingClientRect();renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;
+  // shift the projection so the kiosk sits right of the copy on desktop
+  const off=innerWidth>=900?-.24:0;camera.setViewOffset(r.width,r.height,r.width*off,0,r.width,r.height);camera.updateProjectionMatrix()}
+addEventListener('resize',()=>{resize();frame(current,false)});resize();
+
+// cash/card screen alternation for Èclair
+let flip=0;setInterval(()=>{if(document.hidden)return;flip^=1;const s=models.eclair.userData.screen;s.material.map=flip?screenTexCard:screenTexCash;s.material.needsUpdate=true},3200);
+
+const v3=new T.Vector3(),n3=new T.Vector3(),cp=new T.Vector3();
+let visible=true;new IntersectionObserver(e=>{visible=e[0].isIntersecting},{threshold:0}).observe(canvas);
+function ease(t){return 1-Math.pow(1-t,3)}
+function loop(now){requestAnimationFrame(loop);if(!visible)return;
+  if(swap){const t=Math.min(1,(now-swap.t0)/700);const a=models[swap.from],b=models[swap.to];
+    if(t<.5){const k=1-ease(t*2);a.scale.setScalar(Math.max(.001,k));a.position.y=(1-k)*-.2}
+    else{if(a.visible){a.visible=false;b.visible=true;current=swap.to;mountHotspots();document.getElementById('model-note').innerHTML=b.userData.view.note;frame(current,false)}
+      const k=ease((t-.5)*2);b.scale.setScalar(Math.max(.001,k));b.position.y=(1-k)*-.2}
+    if(t>=1){a.scale.setScalar(1);a.position.y=0;b.scale.setScalar(1);b.position.y=0;swap=null}}
+  // ease camera target and distance toward current view
+  controls.target.lerp(view.target,.06);
+  const off=camera.position.clone().sub(controls.target);const len=off.length();off.setLength(len+(view.dist-len)*.06);camera.position.copy(controls.target).add(off);
+  controls.update();renderer.render(scene,camera);
+  // project hotspots
+  const r=canvas.getBoundingClientRect(),hr=hsLayer.getBoundingClientRect();camera.getWorldPosition(cp);
+  const m=models[current];
+  hsEls.forEach(({el,h})=>{v3.set(...h.p).applyMatrix4(m.matrixWorld);n3.set(...h.n).normalize();
+    const facing=n3.dot(cp.clone().sub(v3).normalize());const p=v3.clone().project(camera);
+    el.dataset.hidden=(facing<.15||swap)?'1':'0';
+    el.style.transform='translate('+((p.x+1)/2*r.width+(r.left-hr.left))+'px,'+((1-p.y)/2*r.height+(r.top-hr.top))+'px) translate(-50%,-50%)'});
+}
+requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

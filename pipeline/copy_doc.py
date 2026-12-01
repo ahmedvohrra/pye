@@ -54,6 +54,7 @@ SOURCE_NAME = {
     'fdd': 'Franchise filings, Item 20',
     'pos_storefront': 'SkyTab and SpotOn online storefronts (Wayback) plus an OSM POS sweep',
     'sd_permits': 'San Diego County food permits, owner email on the permit',
+    'prospeo': 'Prospeo people search (free trial), units checked by hand',
 }
 
 NOT_LIVE = ['A - hiring counter staff',

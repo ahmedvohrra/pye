@@ -1,0 +1,216 @@
+[
+ {
+  "id": "1b6a6775-daf4-42f4-81ae-93c155d71f22",
+  "name": "Pye H-multi-location named",
+  "status": 2,
+  "campaign_schedule": {
+   "schedules": [
+    {
+     "name": "Mon-Fri mid-morning",
+     "timing": {
+      "from": "10:00",
+      "to": "11:30"
+     },
+     "days": {
+      "0": false,
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": false
+     },
+     "timezone": "America/Detroit"
+    }
+   ]
+  },
+  "timestamp_created": "2026-10-08T18:45:17.326Z",
+  "timestamp_updated": "2026-11-25T17:32:22.569Z",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "the counter at {{Restaurant}}",
+        "body": "<div>Hi {{Greet}},</div><div><br /></div><div>You run {{Restaurant}} {{Where}}.</div><div><br /></div><div>Pye's kiosk takes walk-in orders at the counter, cash or card, and gives change. It works with the POS you already have. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Worth ten minutes?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>Adding anything across stores is usually the expensive part. New hardware in each one, and a manager in every store learning it.</div><div><br /></div><div>There's no upfront cost, and it runs on the POS your stores already have, so there's nothing to migrate.</div><div><br /></div><div>Want me to show you what it looks like?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't replace your POS. Pye runs on top of it, so your menu, reporting and back office stay where they are, in every location.</div><div><br /></div><div>It fits on a wall, a countertop or free standing. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ],
+  "text_only": true,
+  "email_list": [
+   "rodrigo@trypye.com",
+   "littrell@trypye.com",
+   "jegil@trypye.com",
+   "rodrigo@getpye.com",
+   "littrell@getpye.com",
+   "jegil@getpye.com"
+  ],
+  "daily_limit": 180,
+  "stop_on_reply": true,
+  "open_tracking": false,
+  "stop_for_company": true,
+  "core_variables": {
+   "phone": true,
+   "website": true,
+   "lastName": true,
+   "firstName": true,
+   "companyName": true,
+   "personalization": true
+  },
+  "custom_variables": {
+   "Greet": true,
+   "Proof": true,
+   "State": true,
+   "Where": true,
+   "email": true,
+   "summary": true,
+   "headline": true,
+   "industry": true,
+   "jobLevel": true,
+   "jobTitle": true,
+   "linkedIn": true,
+   "location": true,
+   "Restaurant": true,
+   "department": true,
+   "pause_until": true,
+   "subIndustry": true,
+   "companyDomain": true,
+   "companyWebsite": true,
+   "connectionCount": true,
+   "companyHeadCount": true,
+   "companyDescription": true,
+   "sourceCompanyDomain": true
+  },
+  "organization": "56a94c74-d513-4248-a981-48d5476a24ba"
+ },
+ {
+  "id": "1838b8ec-cc25-4062-934e-84400e15db40",
+  "name": "Pye H-multi-location no-name",
+  "status": 2,
+  "campaign_schedule": {
+   "schedules": [
+    {
+     "name": "Mon-Fri mid-morning",
+     "timing": {
+      "from": "10:00",
+      "to": "11:30"
+     },
+     "days": {
+      "0": false,
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": false
+     },
+     "timezone": "America/Detroit"
+    }
+   ]
+  },
+  "timestamp_created": "2026-10-08T18:45:18.300Z",
+  "timestamp_updated": "2026-11-25T17:32:23.923Z",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "the counter at {{Restaurant}}",
+        "body": "<div>Hi there,</div><div><br /></div><div>You run {{Restaurant}} {{Where}}.</div><div><br /></div><div>Pye's kiosk takes walk-in orders at the counter, cash or card, and gives change. It works with the POS you already have. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Worth ten minutes?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>Adding anything across stores is usually the expensive part. New hardware in each one, and a manager in every store learning it.</div><div><br /></div><div>There's no upfront cost, and it runs on the POS your stores already have, so there's nothing to migrate.</div><div><br /></div><div>Want me to show you what it looks like?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't replace your POS. Pye runs on top of it, so your menu, reporting and back office stay where they are, in every location.</div><div><br /></div><div>It fits on a wall, a countertop or free standing. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ],
+  "text_only": true,
+  "email_list": [
+   "rodrigo@trypye.com",
+   "littrell@trypye.com",
+   "jegil@trypye.com",
+   "rodrigo@getpye.com",
+   "littrell@getpye.com",
+   "jegil@getpye.com"
+  ],
+  "daily_limit": 180,
+  "stop_on_reply": true,
+  "open_tracking": false,
+  "stop_for_company": true,
+  "core_variables": {
+   "phone": true,
+   "website": true,
+   "lastName": true,
+   "firstName": true,
+   "companyName": true,
+   "personalization": true
+  },
+  "custom_variables": {
+   "Proof": true,
+   "Where": true,
+   "Restaurant": true,
+   "pause_until": true
+  },
+  "organization": "56a94c74-d513-4248-a981-48d5476a24ba"
+ }
+]

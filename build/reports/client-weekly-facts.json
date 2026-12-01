@@ -1,0 +1,101 @@
+C:\Users\muhammad.ahmed6\projects\gtm\pye\pipeline\client_weekly.py:30: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  since = dt.datetime.utcnow() - dt.timedelta(days=days)
+{
+ "date": "2026-11-25",
+ "weeks": [
+  {
+   "reached": 472,
+   "sent": 939,
+   "replies": 9,
+   "auto": 8,
+   "interested": 4,
+   "label": "19 Nov to 25 Nov"
+  },
+  {
+   "reached": 344,
+   "sent": 1317,
+   "replies": 5,
+   "auto": 4,
+   "interested": 0,
+   "label": "12 Nov to 18 Nov"
+  }
+ ],
+ "pipeline": [
+  {
+   "business": "Mr. Gyro's",
+   "contact": "Owner",
+   "next_step": "Call to walk through pricing",
+   "we_sent_this_week": "trial_gyros on 2026-11-24"
+  },
+  {
+   "business": "Arty's Steakhouse + reBar (Las Vegas)",
+   "contact": "Derek Stonebarger",
+   "next_step": "Set up the trial at Arty's",
+   "we_sent_this_week": "trial_rebar on 2026-11-24"
+  },
+  {
+   "business": "Malelani Cafe",
+   "contact": "Dexter",
+   "next_step": "Said not now (12 Nov), maybe later",
+   "we_sent_this_week": "trial_malelani on 2026-11-24"
+  },
+  {
+   "business": "Manny & Olga's Pizza",
+   "contact": "Bobby",
+   "next_step": "Lead with the price",
+   "we_sent_this_week": "trial_manny on 2026-11-24"
+  },
+  {
+   "business": "Luxe Daqs",
+   "contact": "Kay Williams",
+   "next_step": "Short call to book a time",
+   "we_sent_this_week": "trial_luxe on 2026-11-24"
+  },
+  {
+   "business": "Falafel City",
+   "contact": "Owner",
+   "next_step": "Open with contract terms",
+   "we_sent_this_week": "trial_falafel on 2026-11-24"
+  },
+  {
+   "business": "CA Tiger Foods (Dunkin')",
+   "contact": "Jasraj Deol",
+   "next_step": "Meeting via HubSpot",
+   "we_sent_this_week": ""
+  },
+  {
+   "business": "Runizee Investment (new Dunkin')",
+   "contact": "Unnamed",
+   "next_step": "Ask where the store is (non-traditional only)",
+   "we_sent_this_week": "trial_runizee on 2026-11-24"
+  },
+  {
+   "business": "New Baskin-Robbins",
+   "contact": "Dana",
+   "next_step": "Needs Jegil on vendor approval",
+   "we_sent_this_week": ""
+  }
+ ],
+ "other_followups_this_week": [
+  {
+   "to": "bannthaiinc@gmail.com",
+   "what": "trial_bannthai",
+   "when": "2026-11-24"
+  },
+  {
+   "to": "ciaran.kettle@gmail.com",
+   "what": "kettle3",
+   "when": "2026-11-19"
+  },
+  {
+   "to": "starvinmarvinshouse@gmail.com",
+   "what": "trial_starvin",
+   "when": "2026-11-24"
+  }
+ ],
+ "blacklist": {
+  "trypye.com": "clean",
+  "getpye.com": "clean",
+  "pyekiosks.com": "LISTED (127.0.0.64)"
+ }
+}

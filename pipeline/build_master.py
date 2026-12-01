@@ -310,6 +310,19 @@ def main():
             units_evidence=(r.get('units_evidence') or '')[:300],
             legal_entity=(r.get('licence_owners') or '').split(' | ')[0])
 
+    # 3f. Prospeo free-trial owners (2026-11-25). Person database, so the
+    # unit count is NOT Prospeo's headcount: each row's units and evidence
+    # were checked by hand against the operator's own site or press, and
+    # only rows with 3+ proven locations and a MillionVerifier ok are here.
+    for r in load('data/locations/prospeo_leads.csv'):
+        add(m, r['email'], 'prospeo',
+            first_name=r.get('first_name'), last_name=r.get('last_name'),
+            title='Owner', restaurant=r.get('restaurant'),
+            website=r.get('website'), city=r.get('city'), state=r.get('state'),
+            segment='multi-location', unit_count=r.get('units'),
+            units_seen=r.get('units'),
+            units_evidence=(r.get('units_evidence') or '')[:300])
+
     # 4. POS detection is per domain, so it applies to every row on that domain
     pos = {}
     for r in load('data/littrell/littrell_pos.csv'):

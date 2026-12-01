@@ -41,7 +41,8 @@ JUNK = re.compile(r'(sentry|wixpress|example|yourdomain|godaddy|squarespace|'
 from mail_domains import is_consumer, clean_address   # shared, see that module
 import provenance
 CONTACT_PATHS = ['', '/contact', '/contact-us', '/contactus', '/about',
-                 '/about-us', '/catering', '/connect', '/info', '/franchise']
+                 '/about-us', '/catering', '/connect', '/info', '/franchise',
+                 '/private-events', '/events', '/careers', '/reservations']
 
 
 def fetch(url, timeout=10, deadline=20, cap=500000):
@@ -93,6 +94,15 @@ class Found(dict):
         self.prov = {}
 
 
+def _cf_decode(hx):
+    """Decode a Cloudflare-protected address: first byte is the XOR key."""
+    try:
+        k = int(hx[:2], 16)
+        return ''.join(chr(int(hx[i:i + 2], 16) ^ k) for i in range(2, len(hx), 2))
+    except ValueError:
+        return ''
+
+
 def _harvest(html, host, found, url=''):
     """mailto: links first, then the visible text, but never the stylesheets.
 
@@ -110,6 +120,14 @@ def _harvest(html, host, found, url=''):
     for m in re.findall(r'mailto:([^"\'?>\s]+)', html, re.I):   # most reliable
         linked.add(m.strip().strip('.').lower())
         _add(found, m, host, linked=True)
+    # Cloudflare "email protection" hides addresses as a hex blob (data-cfemail
+    # or /cdn-cgi/l/email-protection#<hex>); the page shows "[email protected]".
+    # Added 2026-11-25: many restaurant sites sit behind Cloudflare.
+    for hx in re.findall(r'(?:data-cfemail="|email-protection#)([0-9a-fA-F]{6,})', html):
+        m = _cf_decode(hx)
+        if m and '@' in m:
+            linked.add(m.lower())
+            _add(found, m, host, linked=True)
     for m in EMAIL.findall(STYLE.sub(' ', html)):
         _add(found, m, host, linked=m.strip().strip('.').lower() in linked)
     if hasattr(found, 'prov'):

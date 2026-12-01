@@ -57,3 +57,24 @@
 2026-11-19T18:51:42	kettle2	VERIFIED	to=ciaran.kettle@gmail.com
 2026-11-19T19:12:47	kettle3	SENT	ciaran.kettle@gmail.com	
 2026-11-19T19:12:47	kettle3	VERIFIED	to=ciaran.kettle@gmail.com
+2026-11-24T18:50:19	trial_manny	FAILED	info@mannyandolgas.com	{"_status": 400, "_error": {"statusCode": 400, "error": "Bad Request", "message": "ACC_UNKNOWN_ERROR"}}
+2026-11-24T18:50:27	trial_malelani	SENT	malelanicafe.com@gmail.com	
+2026-11-24T18:50:27	trial_malelani	VERIFIED	to=malelanicafe.com@gmail.com
+2026-11-24T18:51:19	trial_luxe	FAILED	lawonda@luxedaqs.com	{"_status": 400, "_error": {"statusCode": 400, "error": "Bad Request", "message": "ACC_UNKNOWN_ERROR"}}
+2026-11-24T18:51:24	trial_bannthai	SENT	bannthaiinc@gmail.com	
+2026-11-24T18:51:24	trial_bannthai	VERIFIED	to=bannthaiinc@gmail.com
+2026-11-24T18:52:02	trial_runizee	SENT	runizeelinvestment@gmail.com	
+2026-11-24T18:51:53	trial_runizee	VERIFIED	to=runizeelinvestment@gmail.com
+2026-11-24T18:52:25	trial_starvin	SENT	starvinmarvinshouse@gmail.com	
+2026-11-24T18:52:25	trial_starvin	VERIFIED	to=starvinmarvinshouse@gmail.com
+2026-11-24T18:53:06	trial_rebar	FAILED	rebarderek@gmail.com	{"_status": 400, "_error": {"statusCode": 400, "error": "Bad Request", "message": "ACC_UNKNOWN_ERROR"}}
+2026-11-24T18:53:09	trial_falafel	SENT	falafelcitysf@gmail.com	
+2026-11-24T18:53:09	trial_falafel	VERIFIED	to=falafelcitysf@gmail.com
+2026-11-24T18:53:59	trial_gyros	SENT	mrgyrosofindianapolis@gmail.com	
+2026-11-24T18:53:58	trial_gyros	VERIFIED	to=mrgyrosofindianapolis@gmail.com
+2026-11-24T18:54:11	trial_manny	SENT	info@mannyandolgas.com	
+2026-11-24T18:54:11	trial_manny	VERIFIED	to=info@mannyandolgas.com
+2026-11-24T18:54:23	trial_luxe	SENT	lawonda@luxedaqs.com	
+2026-11-24T18:55:05	trial_rebar	SENT	rebarderek@gmail.com	
+2026-11-24T18:55:05	trial_rebar	VERIFIED	to=rebarderek@gmail.com
+2026-11-24T18:54:23	trial_luxe	VERIFIED	to=lawonda@luxedaqs.com

@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Pye Draft C</title>
+<meta name="description" content="Pay a Pye kiosk in cash and watch it give change. Self-order kiosks on your current POS, no upfront hardware cost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,500..900&family=Onest:wght@400;500;700&family=Courier+Prime:wght@400;700&display=swap">
+<!--
+DRAFT C: "Pay it in cash". Lead skill: marketing-psychology.
+THESIS: the owner pays the kiosk in cash, gets change, and a receipt prints. Doing beats reading
+  (endowment, show over tell). Loss aversion opens: cash guests are still stuck in line.
+  The offer arrives as a printed receipt where upfront hardware totals $0.00 (zero-price effect,
+  risk reversal). Refuses a feature grid entirely.
+OWN-WORLD: a teal counter (the wall color in Pye's Margate install), white thermal receipt paper,
+  Pye LED magenta for every action, real bill-green for cash. Anybody (wide, menu board) display,
+  Onest body, Courier Prime only on printed paper.
+STORY: feel the pain, try the kiosk, read the receipt, see proof, start a trial.
+FIRST VIEWPORT: headline + CTA left; a live kiosk right with bills under it.
+-->
+<style>
+:root{
+  /* layout: teal counter bands with paper objects set on them; one column below 900px */
+  --counter:#0A5366; --counter-2:#0D6379; --counter-ink:#EAF7FA; --counter-ink-2:#A8D3DD;
+  --paper:#FBFCFC; --paper-ink:#18232B; --paper-ink-2:#5B6870; --led:#FF3DA5; --led-ink:#22040F;
+  --bill:#7FB58A; --bill-ink:#123A1E; --coin:#D9B45A; --bg:#07323E;
+  --display:"Anybody","Arial Black",system-ui,sans-serif; --body:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"Courier Prime","Courier New",monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:var(--counter);scroll-behavior:smooth}
+body{margin:0;background:var(--counter);color:var(--counter-ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:900;font-stretch:118%;line-height:.98;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.4vw,4.6rem);font-stretch:112%}
+h2{font-size:clamp(2rem,3.8vw,3.1rem)}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--led);outline-offset:3px;border-radius:6px}
+.draft-flag{background:var(--bg);color:var(--counter-ink-2);font-size:13px;text-align:center;padding:6px 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:14px;border:0;cursor:pointer;
+  background:var(--led);color:var(--led-ink);font:700 17px/1 var(--body);text-decoration:none;box-shadow:0 5px 0 #B0166C;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 0 #B0166C}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #B0166C}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:18px}
+.wordmark{font-family:var(--display);font-weight:900;font-stretch:130%;font-size:30px;text-decoration:none;letter-spacing:-.02em}
+.wordmark span{color:var(--led)}
+.small{min-height:44px;padding:0 16px;font-size:15px;box-shadow:0 4px 0 #B0166C}
+
+/* HERO */
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-block:24px 80px}
+.hero-copy{display:grid;gap:22px;min-width:0}
+.lede{font-size:1.2rem;color:var(--counter-ink-2);max-width:36ch}
+.lede b{color:var(--counter-ink)}
+.risk{font-size:15px;color:var(--counter-ink-2)}
+.try{display:inline-flex;gap:10px;align-items:center;font-weight:700;color:var(--counter-ink)}
+.try::before{content:"";width:28px;height:2px;background:var(--led)}
+
+/* KIOSK (CSS model of Èclair) */
+.demo{display:grid;justify-items:center;gap:18px;min-width:0}
+.kiosk{position:relative;width:min(100%,420px);display:grid;grid-template-columns:1fr 92px;grid-template-rows:auto 150px;column-gap:10px}
+.screen-wrap{grid-column:1/2;grid-row:1;perspective:900px;padding:0 6px}
+.screen{background:#0B0D12;border-radius:26px;padding:12px;transform:rotateX(6deg);transform-origin:bottom;box-shadow:0 30px 40px -24px rgba(0,0,0,.6)}
+.ui{background:var(--paper);color:var(--paper-ink);border-radius:16px;height:420px;overflow:hidden;display:flex;flex-direction:column;font-size:15px}
+.ui-top{background:#19B5D8;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-weight:700;font-size:13px;letter-spacing:.04em}
+.ui-body{flex:1;padding:16px;display:flex;flex-direction:column;gap:12px;position:relative}
+.ui-body h4{margin:0;max-width:62%;font-family:var(--display);font-stretch:110%;font-weight:900;font-size:1.5rem;line-height:1}
+.price{color:#D3187E;font-weight:700;font-size:1.2rem}
+.burger{width:30%;max-width:96px;height:auto;position:absolute;right:16px;top:14px}
+.ui button.opt,.ui button.go{font:700 15px var(--body);border-radius:12px;border:0;cursor:pointer;min-height:48px;padding:0 14px}
+.ui button.go{background:#D3187E;color:#fff;margin-top:auto;width:100%}
+.ui button.opt{background:#EEF2F5;color:var(--paper-ink);text-align:left;display:flex;justify-content:space-between;align-items:center}
+.ui button.opt:hover{background:#E2E8ED}
+.ui .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ui .muted{color:var(--paper-ink-2);font-size:13.5px}
+.ui .total{display:flex;justify-content:space-between;font-weight:700;font-size:1.15rem;border-top:1px dashed #C9D2D8;padding-top:10px}
+.ui .big{font-family:var(--display);font-weight:900;font-stretch:115%;font-size:2.2rem;line-height:1}
+.ui .paidbar{height:10px;border-radius:10px;background:#E2E8ED;overflow:hidden}
+.ui .paidbar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--bill);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.step{display:none;flex-direction:column;gap:12px;height:100%}
+.step.on{display:flex;animation:in .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:none}}
+.lang{display:flex;gap:6px}.lang span{padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.25)}.lang span.on{background:#fff;color:#19B5D8}
+
+.base{grid-column:1/2;grid-row:2;background:linear-gradient(180deg,#F4F6F8,#DCE1E6);border-radius:14px 14px 6px 6px;position:relative;box-shadow:0 18px 30px -18px rgba(0,0,0,.6)}
+.slot{position:absolute;left:24px;top:30px;width:120px;height:10px;border-radius:5px;background:#101318;box-shadow:inset 0 2px 3px rgba(0,0,0,.6)}
+.slot-label{position:absolute;left:24px;top:46px;font-size:11px;color:#5B6870;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.base .led{position:absolute;left:20%;right:20%;bottom:20px;height:7px;border-radius:7px;background:var(--led);box-shadow:0 0 18px var(--led),0 0 40px rgba(255,61,165,.5)}
+.tower{grid-column:2;grid-row:1/3;align-self:end;height:250px;background:linear-gradient(180deg,#F4F6F8,#DCE1E6);border-radius:14px 14px 6px 6px;position:relative;
+  clip-path:polygon(0 18%,100% 0,100% 100%,0 100%);box-shadow:0 18px 30px -18px rgba(0,0,0,.6)}
+.reader{position:absolute;left:18px;right:18px;top:16%;height:78px;background:#15181F;border-radius:8px;transform:skewY(-11deg)}
+.reader::after{content:"";position:absolute;left:10px;right:10px;top:8px;height:24px;background:#3A6A7A;border-radius:3px}
+.cup{position:absolute;left:14px;right:14px;top:58%;height:44px;background:#101318;border-radius:8px;box-shadow:inset 0 3px 6px rgba(0,0,0,.7);overflow:visible}
+.cup-label{position:absolute;left:14px;top:calc(58% + 50px);font-size:11px;color:#5B6870;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.tower .vled{position:absolute;left:50%;bottom:16px;width:6px;height:40px;margin-left:-3px;border-radius:6px;background:var(--led);box-shadow:0 0 16px var(--led)}
+.counter-top{width:min(100%,460px);height:14px;border-radius:4px;background:linear-gradient(180deg,#E9EEF1,#B9C4CA);margin-top:-18px;box-shadow:0 20px 30px -14px rgba(0,0,0,.5)}
+
+/* bills + change */
+.wallet{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;min-height:64px;align-items:center}
+.wallet p{color:var(--counter-ink-2);font-size:14px;width:100%;text-align:center}
+.note{font:700 15px var(--body);color:var(--bill-ink);background:var(--bill);border:2px solid #5E9A6B;border-radius:8px;width:110px;height:52px;cursor:pointer;
+  display:grid;place-items:center;position:relative;background-image:radial-gradient(circle at 50% 50%,rgba(255,255,255,.35) 0 14px,transparent 15px);transition:transform .2s}
+.note:hover{transform:translateY(-3px) rotate(-2deg)}
+.note[disabled]{opacity:.35;cursor:not-allowed;transform:none}
+.flying{position:fixed;z-index:50;pointer-events:none;transition:transform .55s cubic-bezier(.5,0,.75,0),opacity .55s}
+.coin{position:absolute;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F6E3A6,var(--coin) 60%,#A9822E);box-shadow:0 2px 3px rgba(0,0,0,.4);top:6px;left:30%}
+.chg-note{position:absolute;width:56px;height:26px;border-radius:4px;background:var(--bill);border:1.5px solid #5E9A6B;top:-14px;left:8px;transform:rotate(-8deg)}
+.drop{animation:drop .6s cubic-bezier(.16,1,.3,1) both}
+@keyframes drop{from{transform:translateY(-90px);opacity:0}to{transform:none;opacity:1}}
+
+/* RECEIPT */
+.paper{background:var(--paper);color:var(--paper-ink);font-family:var(--mono);position:relative;box-shadow:0 30px 50px -30px rgba(0,0,0,.7)}
+.paper::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;
+  background:linear-gradient(-45deg,transparent 7px,var(--paper) 0) 0 0/14px 14px repeat-x,linear-gradient(45deg,transparent 7px,var(--paper) 0) 0 0/14px 14px repeat-x}
+.mini-receipt{width:min(100%,300px);padding:18px 20px 14px;font-size:13px;line-height:1.5;transform-origin:top;display:none}
+.mini-receipt.on{display:block;animation:print 1.4s steps(14) both}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.mini-receipt .r{display:flex;justify-content:space-between;gap:12px}
+.mini-receipt hr,.receipt hr{border:0;border-top:1px dashed #9AA6AD;margin:8px 0}
+.demo-done{display:none;text-align:center;font-weight:700;color:var(--counter-ink)}
+.demo-done.on{display:block}
+.reset{background:none;border:0;color:var(--counter-ink-2);text-decoration:underline;cursor:pointer;font:500 14px var(--body);min-height:44px}
+
+section{padding-block:96px}
+.pain{background:var(--bg)}
+.pain .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.queue{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.queue span{display:grid;place-items:center;width:58px;height:96px;border-radius:30px 30px 10px 10px;background:var(--counter-2);color:var(--counter-ink-2);font-size:12px;font-weight:700}
+.queue span.cash{background:var(--bill);color:var(--bill-ink)}
+.pain p{color:var(--counter-ink-2);font-size:1.12rem;max-width:44ch;margin-top:16px}
+.pain p b{color:var(--counter-ink)}
+
+.offer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.offer .copy{display:grid;gap:16px;position:sticky;top:24px}
+.offer .copy p{color:var(--counter-ink-2);font-size:1.12rem;max-width:40ch}
+.receipt{padding:34px 34px 26px;font-size:16px;line-height:1.55;transform:rotate(1.2deg)}
+.receipt .c{text-align:center}
+.receipt .logo{font-family:var(--display);font-weight:900;font-stretch:130%;font-size:2rem;text-align:center}
+.receipt .r{display:flex;justify-content:space-between;gap:16px}
+.receipt .r span:last-child{white-space:nowrap}
+.receipt .tot{font-weight:700;font-size:1.25rem}
+.receipt .stamp{display:inline-block;margin-top:6px;padding:4px 10px;border:2px solid var(--led);color:#C0136F;font-weight:700;transform:rotate(-4deg)}
+.barcode{height:54px;margin-top:14px;background:repeating-linear-gradient(90deg,var(--paper-ink) 0 2px,transparent 2px 4px,var(--paper-ink) 4px 7px,transparent 7px 9px,var(--paper-ink) 9px 10px,transparent 10px 13px)}
+
+.proof .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+.ticket{background:var(--paper);color:var(--paper-ink);border-radius:6px;padding:32px;display:grid;gap:14px;align-content:start}
+.ticket .k{font-family:var(--display);font-weight:900;font-stretch:130%;font-size:clamp(3rem,6vw,5rem);line-height:.9;color:#C0136F}
+.ticket p{font-size:1.1rem}
+.ticket blockquote{margin:0;font-family:var(--display);font-stretch:100%;font-weight:600;font-size:1.3rem;line-height:1.3}
+.ticket cite{font-style:normal;color:var(--paper-ink-2);font-size:15px}
+
+.models .head{display:grid;gap:12px;max-width:620px;margin-bottom:40px}
+.models .head p{color:var(--counter-ink-2)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.model{background:var(--counter-2);border-radius:20px;padding:28px;display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center}
+.model img{height:250px;width:100%;object-fit:contain;filter:drop-shadow(0 20px 18px rgba(0,0,0,.4))}
+.model h3{font-size:1.8rem}
+.model .kind{font-size:13px;color:var(--counter-ink-2);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.model ul{margin:12px 0 0;padding-left:18px;color:var(--counter-ink-2);font-size:15.5px}
+.others{margin-top:22px;color:var(--counter-ink-2);font-size:15px}
+.others b{color:var(--counter-ink)}
+
+.trial{background:var(--bg)}
+.trial .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.trial .copy{display:grid;gap:16px}
+.trial .copy p{color:var(--counter-ink-2);font-size:1.12rem}
+.tbd{display:inline-block;padding:6px 12px;border-radius:8px;border:1px dashed var(--counter-ink-2);color:var(--counter-ink-2);font-size:13px;justify-self:start}
+.order{padding:28px 28px 22px;font-family:var(--body);display:grid;gap:14px}
+.order h3{font-size:1.6rem;color:var(--paper-ink)}
+.order .meta{font-family:var(--mono);font-size:13px;color:var(--paper-ink-2);display:flex;justify-content:space-between}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:5px;font-size:14px;font-weight:700;color:var(--paper-ink)}
+input,select{font:400 16px var(--body);min-height:48px;padding:0 12px;border-radius:10px;border:1.5px solid #C9D2D8;background:#fff;color:var(--paper-ink);width:100%}
+input:focus,select:focus{outline:none;border-color:var(--led)}
+.order .btn{width:100%}
+.fine{font-size:13px;color:var(--paper-ink-2);text-align:center}
+.done{display:none;text-align:center;padding:20px 0;color:var(--paper-ink)}
+.order.sent .fields{display:none}
+.order.sent .done{display:grid;gap:8px}
+details{border-top:1px solid rgba(234,247,250,.18);padding:18px 0}
+details:last-child{border-bottom:1px solid rgba(234,247,250,.18)}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--led);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--counter-ink-2);margin-top:8px;max-width:62ch}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+footer{background:var(--bg);padding-block:32px;color:var(--counter-ink-2);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+
+@media (max-width:900px){
+  .hero .wrap,.pain .wrap,.offer .wrap,.proof .wrap,.trial .wrap,.faq .wrap{grid-template-columns:1fr;gap:40px}
+  .offer .copy{position:static}
+  .pair{grid-template-columns:1fr}
+  section{padding-block:64px}
+}
+@media (max-width:560px){
+  .kiosk{grid-template-columns:1fr 70px;grid-template-rows:auto 130px}
+  .ui{height:400px}
+  .tower{height:220px}
+  .model{grid-template-columns:1fr}
+  .model img{height:210px}
+  .row{grid-template-columns:1fr}
+  .receipt{padding:26px 20px 20px;font-size:14.5px;transform:none}
+  header .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="draft-flag">Draft C for review. Not live. Demo menu and prices are samples. Form does not send.</div>
+<header><div class="wrap">
+  <a class="wordmark" href="#top" aria-label="Pye home">pye<span>.</span></a>
+  <a class="btn small" href="#trial">Start my free trial</a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap">
+  <div class="hero-copy">
+    <h1>Your cash guests are still waiting in line.</h1>
+    <p class="lede">Pye kiosks take <b>bills and coins</b> and give change. They run on top of the POS you already have.</p>
+    <span class="try">Try it: pay the kiosk in cash</span>
+    <div><a class="btn" href="#trial">Start my free trial</a></div>
+    <p class="risk">No upfront hardware cost. Install and menu setup included.</p>
+  </div>
+
+  <div class="demo" aria-label="Interactive demo of a Pye cash kiosk">
+    <div class="kiosk">
+      <div class="screen-wrap"><div class="screen"><div class="ui">
+        <div class="ui-top"><span>YOUR BRAND</span><span class="lang"><span class="on">EN</span><span>ES</span></span></div>
+        <div class="ui-body" id="ui">
+          <!-- 1 item -->
+          <div class="step on" data-step="item">
+            <svg class="burger" viewBox="0 0 96 72" aria-hidden="true"><path d="M8 30a40 26 0 0 1 80 0z" fill="#E8A64B"/><rect x="6" y="30" width="84" height="6" fill="#5DB04F"/><rect x="8" y="36" width="80" height="11" fill="#6B3A22"/><rect x="7" y="47" width="82" height="4" fill="#F2C230"/><rect x="8" y="51" width="80" height="9" fill="#6B3A22"/><rect x="8" y="60" width="80" height="11" rx="5" fill="#E8A64B"/></svg>
+            <h4>Double<br>Burger</h4>
+            <div class="price">$6.49</div>
+            <p class="muted">Allergens: wheat, milk, egg</p>
+            <button class="go" data-go="upsell">Add to order</button>
+          </div>
+          <!-- 2 upsell -->
+          <div class="step" data-step="upsell">
+            <h4>Make it a meal?</h4>
+            <p class="muted">Pye asks on every order.</p>
+            <button class="opt" data-add="225">Fries + drink <b>+$2.25</b></button>
+            <button class="opt" data-add="329">Add a shake <b>+$3.29</b></button>
+            <button class="opt" data-add="0">No thanks</button>
+          </div>
+          <!-- 3 pay -->
+          <div class="step" data-step="pay">
+            <h4>How will you pay?</h4>
+            <div class="total"><span>Total</span><span id="t-total">$6.49</span></div>
+            <div class="row2"><button class="opt" data-pay="card">Card or tap</button><button class="opt" data-pay="cash">Cash</button></div>
+            <p class="muted">Cash takes bills and coins. Change comes back below.</p>
+          </div>
+          <!-- 4 insert cash -->
+          <div class="step" data-step="cash">
+            <h4>Insert cash</h4>
+            <div class="total"><span>Total</span><span id="t-total2">$6.49</span></div>
+            <div class="total" style="border:0;padding:0"><span>Paid</span><span id="t-paid">$0.00</span></div>
+            <div class="paidbar"><i id="bar"></i></div>
+            <p class="muted">Tap a bill below to feed it in.</p>
+          </div>
+          <!-- 5 card -->
+          <div class="step" data-step="card">
+            <h4>Tap your card</h4>
+            <p class="muted">Use the reader on the right.</p>
+            <button class="go" data-go="paidcard">Tap card</button>
+          </div>
+          <!-- 6 done -->
+          <div class="step" data-step="done">
+            <p class="muted">Order 214 sent to the kitchen</p>
+            <div class="big" id="d-title">Change<br>$2.51</div>
+            <p class="muted" id="d-sub">Take your change below.</p>
+            <button class="go" data-go="reset" style="background:#19B5D8">Start new order</button>
+          </div>
+        </div>
+      </div></div></div>
+      <div class="base"><div class="slot" id="slot"></div><span class="slot-label">Bills</span><span class="led"></span></div>
+      <div class="tower"><div class="reader"></div><div class="cup" id="cup"></div><span class="cup-label">Change</span><span class="vled"></span></div>
+    </div>
+    <div class="counter-top"></div>
+    <div class="wallet" id="wallet">
+      <p>Your wallet</p>
+      <button class="note" data-bill="500" disabled>$5</button>
+      <button class="note" data-bill="1000" disabled>$10</button>
+      <button class="note" data-bill="2000" disabled>$20</button>
+    </div>
+    <div class="paper mini-receipt" id="mini" aria-live="polite"></div>
+    <p class="demo-done" id="demo-done">No cashier needed. Now picture that on every cash order.</p>
+  </div>
+</div></section>
+
+<section class="pain"><div class="wrap">
+  <div>
+    <h2>Card-only kiosks leave cash guests behind.</h2>
+    <p>They skip the kiosk and join the counter line. <b>Your staff still rings them up.</b> The line you bought a kiosk to fix is still there.</p>
+  </div>
+  <div class="queue" aria-label="Illustration: a counter line where the cash guests remain">
+    <span>card</span><span class="cash">cash</span><span>card</span><span class="cash">cash</span><span class="cash">cash</span><span>card</span>
+  </div>
+</div></section>
+
+<section class="offer"><div class="wrap">
+  <div class="copy">
+    <h2>Here is what you pay upfront.</h2>
+    <p>Nothing for the hardware. One monthly fee covers the kiosk, the install, your menu and the support. Subject to approval.</p>
+    <div><a class="btn" href="#trial">Start my free trial</a></div>
+  </div>
+  <div class="paper receipt" role="table" aria-label="What the Pye subscription includes">
+    <div class="logo">pye.</div>
+    <div class="c">SELF-ORDER KIOSK<br>ON YOUR CURRENT POS</div>
+    <hr>
+    <div class="r"><span>Kiosk hardware, upfront</span><span>$0.00</span></div>
+    <div class="r"><span>Installation</span><span>INCLUDED</span></div>
+    <div class="r"><span>Menu setup</span><span>INCLUDED</span></div>
+    <div class="r"><span>Software + upgrades</span><span>INCLUDED</span></div>
+    <div class="r"><span>Hardware upgrades</span><span>INCLUDED</span></div>
+    <div class="r"><span>Tech support</span><span>INCLUDED</span></div>
+    <div class="r"><span>Warranty</span><span>LIFETIME</span></div>
+    <div class="r"><span>Multi-language menu</span><span>INCLUDED</span></div>
+    <div class="r"><span>Allergen + nutrition menu</span><span>INCLUDED</span></div>
+    <div class="r"><span>Upsell prompts</span><span>INCLUDED</span></div>
+    <div class="r"><span>Your colors on screen + LED</span><span>INCLUDED</span></div>
+    <hr>
+    <div class="r tot"><span>DUE TODAY</span><span>$0.00</span></div>
+    <div class="r"><span>Then</span><span>ONE MONTHLY FEE</span></div>
+    <hr>
+    <div class="c">No hidden fees. Subject to approval.<br><span class="stamp">FREE TRIAL</span></div>
+    <div class="barcode" aria-hidden="true"></div>
+    <div class="c" style="font-size:13px;margin-top:6px">THANK YOU. COME AGAIN.</div>
+  </div>
+</div></section>
+
+<section class="proof" style="padding-top:0"><div class="wrap">
+  <div class="ticket">
+    <div class="k">90 days</div>
+    <p>A Pye kiosk runs in the Dunkin' at Meadowlands Racetrack. We designed it, connected it to their POS and installed it in 90 days.</p>
+  </div>
+  <div class="ticket">
+    <blockquote>"Pye provides an easy and affordable solution for customers at the bar next door to order food from our restaurant's self-ordering kiosk, increasing our daily sales and customer retention."</blockquote>
+    <cite>Naked Pizza, Las Vegas</cite>
+  </div>
+</div></section>
+
+<section class="models" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Two kiosks that take cash.</h2><p>Both take bills, coins, card and tap. Pick the one that fits your counter.</p></div>
+  <div class="pair">
+    <article class="model">
+      <img src="../assets/eclair.webp" alt="Èclair countertop cash kiosk" width="676" height="997" loading="lazy">
+      <div><div class="kind">Countertop</div><h3>Èclair</h3>
+      <ul><li>Smart cash recycler, gives change</li><li>Large curved touchscreen</li><li>Sits on the counter, saves floor space</li></ul></div>
+    </article>
+    <article class="model">
+      <img src="../assets/creme-lite-deluxe.webp" alt="Crème Lite Deluxe floor cash kiosk" width="540" height="927" loading="lazy">
+      <div><div class="kind">Floor model, 3-in-1</div><h3>Crème Lite Deluxe</h3>
+      <ul><li>Cash, card and tap in one unit</li><li>23.6" curved touchscreen</li><li>Bill acceptor and cash handler</li></ul></div>
+    </article>
+  </div>
+  <p class="others">Need it on the wall? <b>Beignet</b> mounts flat and frees up floor space.</p>
+</div></section>
+
+<section class="trial" id="trial"><div class="wrap">
+  <div class="copy">
+    <h2>Try it on your own counter.</h2>
+    <p>We set it up with your menu and your POS. You watch real cash and card orders come in, then decide.</p>
+    <span class="tbd">Placeholder: trial length and terms to confirm with Jègil</span>
+  </div>
+  <form class="paper order" id="trial-form" novalidate>
+    <div class="fields" style="display:grid;gap:14px">
+      <div class="meta"><span>ORDER: FREE TRIAL</span><span>$0.00</span></div>
+      <h3>Start my free trial</h3>
+      <div class="row">
+        <label for="c-name">Your name<input id="c-name" autocomplete="name" required></label>
+        <label for="c-email">Work email<input id="c-email" type="email" autocomplete="email" required></label>
+      </div>
+      <label for="c-rest">Restaurant name<input id="c-rest" autocomplete="organization" required></label>
+      <div class="row">
+        <label for="c-stores">Stores<select id="c-stores"><option>1</option><option>2</option><option selected>3 to 5</option><option>6 to 20</option><option>More than 20</option></select></label>
+        <label for="c-pos">Your POS<select id="c-pos"><option value="">Pick one</option><option>Toast</option><option>Square</option><option>Clover</option><option>Shift4 / SkyTab</option><option>SpotOn</option><option>Other</option></select></label>
+      </div>
+      <button class="btn" type="submit">Start my free trial</button>
+      <p class="fine">No upfront hardware cost. We reply by email.</p>
+    </div>
+    <div class="done" role="status"><h3>Order received.</h3><p>We will email you within one business day. (Draft: nothing was sent.)</p></div>
+  </form>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <h2>Questions owners ask.</h2>
+  <div>
+    <details><summary>Will it work with my POS?</summary><p>Pye runs on top of your current POS, so orders land where they do today. Tell us your POS and we confirm the fit before install.</p></details>
+    <details><summary>What does it cost?</summary><p>No upfront hardware cost. One monthly subscription, subject to approval. We quote after a short look at your store.</p></details>
+    <details><summary>Is the cash safe?</summary><p>The kiosk counts every bill and coin and gives exact change, so less goes missing between shifts.</p></details>
+    <details><summary>How long does install take?</summary><p>It depends on your menu and POS. The Dunkin' at Meadowlands Racetrack went from design to install in 90 days.</p></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Pye Self-Service Solutions · 3552 Lorna Ridge Dr, Hoover, AL 35216</span><a href="#trial">Start my free trial</a></div></footer>
+
+<script>
+(function(){
+const ui=document.getElementById('ui'), notes=[...document.querySelectorAll('.note')], cup=document.getElementById('cup'), slot=document.getElementById('slot'),
+  mini=document.getElementById('mini'), doneMsg=document.getElementById('demo-done');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let total=649, paid=0, addon=0, addonName='';
+const $=s=>ui.querySelector(s), money=c=>'$'+(c/100).toFixed(2);
+function go(step){ui.querySelectorAll('.step').forEach(s=>s.classList.toggle('on',s.dataset.step===step));
+  notes.forEach(n=>n.disabled=step!=='cash')}
+function reset(){total=649;paid=0;addon=0;addonName='';cup.innerHTML='';mini.classList.remove('on');mini.innerHTML='';doneMsg.classList.remove('on');document.getElementById('bar').style.transform='scaleX(0)';go('item')}
+ui.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.go==='upsell')go('upsell');
+  else if('add' in b.dataset){addon=+b.dataset.add;addonName=addon===225?'Fries + drink':addon===329?'Shake':'';total=649+addon;
+    document.getElementById('t-total').textContent=money(total);document.getElementById('t-total2').textContent=money(total);go('pay')}
+  else if(b.dataset.pay==='cash')go('cash');
+  else if(b.dataset.pay==='card')go('card');
+  else if(b.dataset.go==='paidcard'){finish(false)}
+  else if(b.dataset.go==='reset')reset();
+});
+notes.forEach(n=>n.addEventListener('click',()=>{if(n.disabled)return;const v=+n.dataset.bill;
+  // fly a bill into the slot
+  if(!reduce){const a=n.getBoundingClientRect(),s=slot.getBoundingClientRect();const f=n.cloneNode(true);f.className='note flying';
+    Object.assign(f.style,{left:a.left+'px',top:a.top+'px',width:a.width+'px',height:a.height+'px'});document.body.appendChild(f);
+    requestAnimationFrame(()=>{f.style.transform='translate('+(s.left+s.width/2-a.left-a.width/2)+'px,'+(s.top-a.top-a.height/2)+'px) scale(.6,.15)';f.style.opacity='.2'});
+    setTimeout(()=>f.remove(),600)}
+  setTimeout(()=>{paid+=v;document.getElementById('t-paid').textContent=money(paid);document.getElementById('bar').style.transform='scaleX('+Math.min(1,paid/total)+')';
+    if(paid>=total)finish(true)},reduce?0:520);
+}));
+function finish(cash){notes.forEach(n=>n.disabled=true);const change=cash?paid-total:0;
+  setTimeout(()=>{
+    document.getElementById('d-title').innerHTML=cash?'Change<br>'+money(change):'Paid<br>'+money(total);
+    document.getElementById('d-sub').textContent=cash?(change?'Take your change below.':'Exact cash. Thank you.'):'Card approved. Thank you.';
+    go('done');
+    if(cash&&change){const bills=Math.floor(change/100),coins=Math.min(6,Math.ceil((change%100)/25));
+      for(let i=0;i<Math.min(bills,3);i++){const d=document.createElement('i');d.className='chg-note drop';d.style.left=(6+i*6)+'px';d.style.animationDelay=(i*.12)+'s';cup.appendChild(d)}
+      for(let i=0;i<coins;i++){const d=document.createElement('i');d.className='coin drop';d.style.left=(8+i*9)+'px';d.style.top=(10+(i%2)*6)+'px';d.style.animationDelay=(.3+i*.1)+'s';cup.appendChild(d)}}
+    const lines=['<div style="text-align:center;font-weight:700">YOUR BRAND</div><div style="text-align:center">ORDER 214 · KIOSK 1</div><hr>',
+      '<div class="r"><span>Double Burger</span><span>$6.49</span></div>',
+      addon?'<div class="r"><span>'+addonName+'</span><span>'+money(addon)+'</span></div>':'',
+      '<hr><div class="r" style="font-weight:700"><span>TOTAL</span><span>'+money(total)+'</span></div>',
+      cash?'<div class="r"><span>CASH</span><span>'+money(paid)+'</span></div><div class="r" style="font-weight:700"><span>CHANGE</span><span>'+money(change)+'</span></div>':'<div class="r"><span>CARD</span><span>'+money(total)+'</span></div>',
+      '<hr><div style="text-align:center">SENT TO YOUR POS</div>'];
+    mini.innerHTML=lines.join('');mini.classList.add('on');doneMsg.classList.add('on');
+  },reduce?0:250);
+}
+reset();
+document.getElementById('trial-form').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+  const bad=[...f.querySelectorAll('[required]')].filter(i=>!i.value.trim()||(i.type==='email'&&!/^\S+@\S+\.\S+$/.test(i.value)));
+  f.querySelectorAll('input').forEach(i=>i.style.borderColor='');
+  if(bad.length){bad.forEach(i=>i.style.borderColor='var(--led)');bad[0].focus();return}f.classList.add('sent')});
+})();
+</script>
+</body>
+</html>

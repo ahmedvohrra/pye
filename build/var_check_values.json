@@ -1,0 +1,836 @@
+{
+ "Pye UK-multi-site": {
+  "leads": 204,
+  "due": 105,
+  "vars": [
+   "MarketLine",
+   "Restaurant",
+   "Sites",
+   "TillLine"
+  ],
+  "top_values": {
+   "MarketLine": [
+    [
+     "",
+     98
+    ],
+    [
+     " Orders are taken in store, with no mark",
+     7
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Querky",
+     1
+    ],
+    [
+     "Sangam",
+     1
+    ],
+    [
+     "Sahara Grill",
+     1
+    ],
+    [
+     "Slam Burger",
+     1
+    ],
+    [
+     "Arro Coffee",
+     1
+    ],
+    [
+     "Banh Mi Bay",
+     1
+    ],
+    [
+     "Beleza Rodizio",
+     1
+    ],
+    [
+     "Bridge Baker",
+     1
+    ],
+    [
+     "Cacciari's",
+     1
+    ],
+    [
+     "Chai and Chapati",
+     1
+    ],
+    [
+     "Chaiiology",
+     1
+    ],
+    [
+     "Ernies",
+     1
+    ]
+   ],
+   "Sites": [
+    [
+     "3",
+     38
+    ],
+    [
+     "4",
+     24
+    ],
+    [
+     "5",
+     14
+    ],
+    [
+     "more than 5",
+     9
+    ],
+    [
+     "more than 10",
+     6
+    ],
+    [
+     "6",
+     5
+    ],
+    [
+     "11",
+     2
+    ],
+    [
+     "16",
+     1
+    ],
+    [
+     "12",
+     1
+    ],
+    [
+     "9",
+     1
+    ],
+    [
+     "21",
+     1
+    ],
+    [
+     "8",
+     1
+    ]
+   ],
+   "TillLine": [
+    [
+     "works with your existing till system",
+     101
+    ],
+    [
+     "works with your Square till",
+     3
+    ],
+    [
+     "works with your Toast till",
+     1
+    ]
+   ]
+  }
+ },
+ "Pye G-own-ordering no-name": {
+  "leads": 233,
+  "due": 11,
+  "vars": [
+   "POS",
+   "Proof",
+   "Restaurant"
+  ],
+  "top_values": {
+   "POS": [
+    [
+     "BentoBox",
+     4
+    ],
+    [
+     "Olo",
+     4
+    ],
+    [
+     "Incentivio",
+     2
+    ],
+    [
+     "OrderExperience",
+     1
+    ]
+   ],
+   "Proof": [
+    [
+     "30 Burgers runs Pye in all seventeen of ",
+     11
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Tutta Bella Neapolitan Pizzeria",
+     3
+    ],
+    [
+     "Delucca Gaucho Pizza & Wine",
+     1
+    ],
+    [
+     "Elephant + Vine",
+     1
+    ],
+    [
+     "Hazie's",
+     1
+    ],
+    [
+     "HH Brazilian Steakhouse",
+     1
+    ],
+    [
+     "Lore",
+     1
+    ],
+    [
+     "Press Coffee",
+     1
+    ],
+    [
+     "Dish Society",
+     1
+    ],
+    [
+     "Hot Table",
+     1
+    ]
+   ]
+  }
+ },
+ "Pye CA-B-pos": {
+  "leads": 43,
+  "due": 43,
+  "vars": [
+   "Greet",
+   "POS"
+  ],
+  "top_values": {
+   "Greet": [
+    [
+     "there",
+     43
+    ]
+   ],
+   "POS": [
+    [
+     "Square",
+     22
+    ],
+    [
+     "Toast",
+     17
+    ],
+    [
+     "Clover",
+     4
+    ]
+   ]
+  }
+ },
+ "Pye CA-A-multi-store": {
+  "leads": 243,
+  "due": 243,
+  "vars": [
+   "Greet",
+   "Restaurant"
+  ],
+  "top_values": {
+   "Greet": [
+    [
+     "there",
+     243
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Big Way Hot Pot",
+     1
+    ],
+    [
+     "Breka Bakery & Cafe",
+     1
+    ],
+    [
+     "Guu",
+     1
+    ],
+    [
+     "Steamworks",
+     1
+    ],
+    [
+     "Cardero's",
+     1
+    ],
+    [
+     "Coast Restaurant",
+     1
+    ],
+    [
+     "Wings Restaurant & Pub",
+     1
+    ],
+    [
+     "NoodleBox",
+     1
+    ],
+    [
+     "Altitudes Bistro",
+     1
+    ],
+    [
+     "Tap & Barrel",
+     1
+    ],
+    [
+     "Lee's Donuts",
+     1
+    ],
+    [
+     "Earnest Ice Cream",
+     1
+    ]
+   ]
+  }
+ },
+ "Pye CA-C-shift4": {
+  "leads": 4,
+  "due": 4,
+  "vars": [
+   "Greet",
+   "Restaurant"
+  ],
+  "top_values": {
+   "Greet": [
+    [
+     "there",
+     4
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Thai Green Elephant",
+     1
+    ],
+    [
+     "Adelaide Oyster House",
+     1
+    ],
+    [
+     "Cellar Pub & Grill",
+     1
+    ],
+    [
+     "Jacob's Lounge",
+     1
+    ]
+   ]
+  }
+ },
+ "Pye E-pos no-name": {
+  "leads": 460,
+  "due": 181,
+  "vars": [
+   "POS",
+   "Proof",
+   "Restaurant"
+  ],
+  "top_values": {
+   "POS": [
+    [
+     "SpotOn",
+     76
+    ],
+    [
+     "SkyTab",
+     41
+    ],
+    [
+     "Toast",
+     40
+    ],
+    [
+     "Square",
+     22
+    ],
+    [
+     "HungerRush",
+     2
+    ]
+   ],
+   "Proof": [
+    [
+     "30 Burgers runs Pye in all seventeen of ",
+     181
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Green River Cafe",
+     1
+    ],
+    [
+     "House of Breakfast",
+     1
+    ],
+    [
+     "El Metate #6",
+     1
+    ],
+    [
+     "Poppy's Tavern",
+     1
+    ],
+    [
+     "Shinto Sushi",
+     1
+    ],
+    [
+     "Frothy Monkey",
+     1
+    ],
+    [
+     "King's Custom Smoked Meats",
+     1
+    ],
+    [
+     "The Catch",
+     1
+    ],
+    [
+     "Franks Diner Pine Water",
+     1
+    ],
+    [
+     "Rosa Mexicano",
+     1
+    ],
+    [
+     "Matjoa Korean BBQ",
+     1
+    ],
+    [
+     "Shawn O'Donnell's American Grill and Iri",
+     1
+    ]
+   ]
+  }
+ },
+ "Pye SO-spoton-skytab no-name": {
+  "leads": 552,
+  "due": 401,
+  "vars": [
+   "POS",
+   "Proof",
+   "Restaurant"
+  ],
+  "top_values": {
+   "POS": [
+    [
+     "SkyTab",
+     223
+    ],
+    [
+     "SpotOn",
+     171
+    ],
+    [
+     "Shift4",
+     4
+    ],
+    [
+     "Restaurant Manager",
+     3
+    ]
+   ],
+   "Proof": [
+    [
+     "30 Burgers runs Pye in all seventeen of ",
+     401
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Chappys Social House",
+     1
+    ],
+    [
+     "Chimcking",
+     1
+    ],
+    [
+     "Christopher's Eats",
+     1
+    ],
+    [
+     "Gilroy Garlic Festival",
+     1
+    ],
+    [
+     "Clubhouse Sports Lounge",
+     1
+    ],
+    [
+     "Hamburguesas El Gordo",
+     1
+    ],
+    [
+     "Mangrove Mikes",
+     1
+    ],
+    [
+     "Bedford House Pgh",
+     1
+    ],
+    [
+     "Bread N Wine",
+     1
+    ],
+    [
+     "Pizza Roma",
+     1
+    ],
+    [
+     "Pollos A La Brasa El Chalan",
+     1
+    ],
+    [
+     "The Corner House",
+     1
+    ]
+   ]
+  }
+ },
+ "Pye D-opening no-name": {
+  "leads": 231,
+  "due": 1,
+  "vars": [
+   "Article",
+   "NewLocation",
+   "Proof",
+   "Restaurant"
+  ],
+  "top_values": {
+   "Article": [
+    [
+     "an",
+     1
+    ]
+   ],
+   "NewLocation": [
+    [
+     " in Arizona",
+     1
+    ]
+   ],
+   "Proof": [
+    [
+     "30 Burgers runs Pye in all seventeen of ",
+     1
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Angry Crab Shack",
+     1
+    ]
+   ]
+  }
+ },
+ "Pye H-multi-location named": {
+  "leads": 244,
+  "due": 45,
+  "vars": [
+   "Greet",
+   "Proof",
+   "Restaurant",
+   "Where"
+  ],
+  "top_values": {
+   "Greet": [
+    [
+     "Tim",
+     2
+    ],
+    [
+     "Dana",
+     2
+    ],
+    [
+     "Michael",
+     2
+    ],
+    [
+     "Richard",
+     2
+    ],
+    [
+     "Raymond",
+     1
+    ],
+    [
+     "Ryan",
+     1
+    ],
+    [
+     "Sara",
+     1
+    ],
+    [
+     "Walt",
+     1
+    ],
+    [
+     "Matthew",
+     1
+    ],
+    [
+     "Deborah",
+     1
+    ],
+    [
+     "Gaurav",
+     1
+    ],
+    [
+     "Chad",
+     1
+    ]
+   ],
+   "Proof": [
+    [
+     "30 Burgers runs Pye in all seventeen of ",
+     45
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Rocco's Tacos & Tequila Bar",
+     1
+    ],
+    [
+     "The Friendly Toast",
+     1
+    ],
+    [
+     "Thirsty Moose Taphouse",
+     1
+    ],
+    [
+     "Big Shoulders Coffee",
+     1
+    ],
+    [
+     "Dick's Drive-In",
+     1
+    ],
+    [
+     "Martin City Brewing",
+     1
+    ],
+    [
+     "Roy's",
+     1
+    ],
+    [
+     "Brewtopia",
+     1
+    ],
+    [
+     "The Big Biscuit",
+     1
+    ],
+    [
+     "Peace, Love and Little Donuts",
+     1
+    ],
+    [
+     "Buck & Rider",
+     1
+    ],
+    [
+     "The Granola Bar",
+     1
+    ]
+   ],
+   "Where": [
+    [
+     "across several locations, including San ",
+     3
+    ],
+    [
+     "across several locations, including Napl",
+     2
+    ],
+    [
+     "across several locations, including Chic",
+     2
+    ],
+    [
+     "across several locations, including Cinc",
+     2
+    ],
+    [
+     "across several locations, including Wash",
+     2
+    ],
+    [
+     "across several locations, including Aust",
+     2
+    ],
+    [
+     "across several locations, including Los ",
+     2
+    ],
+    [
+     "across several locations, including Bost",
+     1
+    ],
+    [
+     "across several locations, including Exet",
+     1
+    ],
+    [
+     "across several locations, including Seat",
+     1
+    ],
+    [
+     "across several locations, including Lee'",
+     1
+    ],
+    [
+     "across several locations, including New ",
+     1
+    ]
+   ]
+  }
+ },
+ "Pye H-multi-location no-name": {
+  "leads": 621,
+  "due": 298,
+  "vars": [
+   "Proof",
+   "Restaurant",
+   "Where"
+  ],
+  "top_values": {
+   "Proof": [
+    [
+     "30 Burgers runs Pye in all seventeen of ",
+     298
+    ]
+   ],
+   "Restaurant": [
+    [
+     "Jersey Mikes Subs",
+     5
+    ],
+    [
+     "Wet Willie's",
+     3
+    ],
+    [
+     "Nick The Greek",
+     2
+    ],
+    [
+     "Cotijas Mexican Food",
+     2
+    ],
+    [
+     "The Cottage",
+     2
+    ],
+    [
+     "Bellagios Pizza",
+     2
+    ],
+    [
+     "Becks Prime",
+     2
+    ],
+    [
+     "Frankie and Johnie's Steakhouse",
+     1
+    ],
+    [
+     "Oda House",
+     1
+    ],
+    [
+     "Pizza Plus",
+     1
+    ],
+    [
+     "Tipsy Scoop",
+     1
+    ],
+    [
+     "Oakberry Acai",
+     1
+    ]
+   ],
+   "Where": [
+    [
+     "across several locations, including San ",
+     46
+    ],
+    [
+     "across several locations, including Chul",
+     22
+    ],
+    [
+     "across several locations, including New ",
+     17
+    ],
+    [
+     "across several locations, including Carl",
+     17
+    ],
+    [
+     "across several locations, including Esco",
+     17
+    ],
+    [
+     "across several locations, including El C",
+     9
+    ],
+    [
+     "across several locations, including Aust",
+     8
+    ],
+    [
+     "across several locations, including Enci",
+     7
+    ],
+    [
+     "across several locations, including La J",
+     7
+    ],
+    [
+     "across several locations, including Hous",
+     5
+    ],
+    [
+     "across several locations, including Broo",
+     5
+    ],
+    [
+     "across several locations, including Ocea",
+     5
+    ]
+   ]
+  }
+ }
+}

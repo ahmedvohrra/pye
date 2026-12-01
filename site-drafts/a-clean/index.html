@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Pye Draft A</title>
+<meta name="description" content="Self-order kiosks that take cash and run on the POS you already have. No upfront hardware cost. Start a free trial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,800;125,800&family=Figtree:wght@400;500;600&display=swap">
+<!--
+DRAFT A: clean 2D. Lead skills: landing-page-generator (structure) + copywriting (words).
+THESIS: one argument, top to bottom. Your POS stays, cash works, nothing upfront. Refuses the stock
+  "icon grid of 12 features" the current page uses.
+OWN-WORLD: cool white ground, ink navy type, Pye LED magenta as the one action color, screen cyan only
+  as a quiet second. Real install photo, real product shots. Wide Archivo display, Figtree body.
+STORY: owner from a cold email sees the offer, the proof (Meadowlands), the two cash kiosks, what is
+  included, and starts a trial.
+FIRST VIEWPORT: headline + sub + CTA left, real Margate install photo right, proof line under CTA.
+-->
+<style>
+:root{
+  /* layout: one 1180px column, split hero, alternating full-bleed bands */
+  --bg:#F6F8FB; --surface:#FFFFFF; --ink:#111A2E; --ink-2:#47526B; --line:#DDE3EC;
+  --accent:#D3187E; --accent-ink:#FFFFFF; --cyan:#0E8FB3; --band:#111A2E; --band-ink:#EEF2F8; --band-ink-2:#A9B4C8;
+  --display:"Archivo","Arial Narrow",system-ui,sans-serif; --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0C1220; --surface:#141C2E; --ink:#EEF2F8; --ink-2:#A9B4C8; --line:#26314A;
+  --accent:#F0409C; --accent-ink:#14060E; --cyan:#4CC3E3; --band:#070B14; --band-ink:#EEF2F8; --band-ink-2:#A9B4C8; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0C1220; --surface:#141C2E; --ink:#EEF2F8; --ink-2:#A9B4C8; --line:#26314A;
+  --accent:#F0409C; --accent-ink:#14060E; --cyan:#4CC3E3; --band:#070B14; --band-ink:#EEF2F8; --band-ink-2:#A9B4C8; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-stretch:112%;font-weight:800;line-height:1.04;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.3rem,4.3vw,3.75rem);font-stretch:112%}
+h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}
+h3{font-size:1.3rem;font-weight:600}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:4px}
+
+.draft-flag{background:var(--band);color:var(--band-ink-2);font-size:13px;text-align:center;padding:6px 16px}
+
+/* header: logo + one CTA only (landing page, no exit nav) */
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:18px}
+.wordmark{font-family:var(--display);font-weight:800;font-stretch:125%;font-size:28px;letter-spacing:-.03em;text-decoration:none}
+.wordmark span{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;
+  background:var(--accent);color:var(--accent-ink);font:600 17px/1 var(--body);text-decoration:none;border:0;cursor:pointer;
+  box-shadow:0 8px 22px -10px color-mix(in srgb,var(--accent) 70%,transparent);transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -12px color-mix(in srgb,var(--accent) 80%,transparent)}
+.btn.small{min-height:44px;padding:0 18px;font-size:15px}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink-2)}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center;padding-block:40px 72px}
+.hero-copy{display:grid;gap:24px;min-width:0}
+.lede{font-size:1.2rem;color:var(--ink-2);max-width:34ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.risk{font-size:15px;color:var(--ink-2)}
+.risk b{color:var(--ink);font-weight:600}
+.hero-photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3.4;max-width:100%;box-shadow:0 30px 60px -30px rgba(17,26,46,.45)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(10,14,24,.72);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+
+/* proof */
+.proof{border-block:1px solid var(--line);background:var(--surface)}
+.proof .wrap{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding-block:28px}
+.proof .big{font-family:var(--display);font-weight:800;font-stretch:125%;font-size:3.4rem;line-height:1;color:var(--accent);letter-spacing:-.03em}
+.proof .big small{display:block;font-size:14px;font-family:var(--body);font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-top:6px}
+.proof p{font-size:1.15rem;max-width:56ch}
+
+section{padding-block:96px}
+.section-head{display:grid;gap:14px;max-width:640px;margin-bottom:48px}
+.section-head p{color:var(--ink-2);font-size:1.12rem}
+
+/* problem */
+.problem .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.problem ol{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.problem li{display:grid;grid-template-columns:1fr auto;gap:18px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.problem li b{font-weight:600}
+.problem li span{color:var(--ink-2);font-size:15px;text-align:right}
+
+/* cash kiosks band */
+.cash{background:var(--band);color:var(--band-ink)}
+.cash .section-head p{color:var(--band-ink-2)}
+.kiosks{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.kiosk{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center;padding:32px;border-radius:22px;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--band-ink) 9%,transparent),color-mix(in srgb,var(--band-ink) 3%,transparent));
+  border:1px solid color-mix(in srgb,var(--band-ink) 12%,transparent)}
+.kiosk img{height:300px;width:100%;object-fit:contain;filter:drop-shadow(0 24px 24px rgba(0,0,0,.45))}
+.kiosk .kind{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--band-ink-2)}
+.kiosk h3{font-family:var(--display);font-stretch:125%;font-weight:800;font-size:1.9rem;margin:6px 0 12px}
+.kiosk ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--band-ink-2);font-size:15.5px}
+.kiosk li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:2px}
+.also{margin-top:28px;color:var(--band-ink-2);font-size:15px}
+.also b{color:var(--band-ink);font-weight:600}
+
+/* included */
+.included .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.price-tag{display:grid;gap:6px;margin-top:28px;padding:24px 26px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.price-tag .zero{font-family:var(--display);font-weight:800;font-stretch:125%;font-size:3rem;line-height:1}
+.price-tag small{color:var(--ink-2);font-size:14px}
+.inc-list{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin:0;padding:0;list-style:none}
+.inc-list li{padding:20px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.inc-list b{font-weight:600;font-size:1.08rem}
+.inc-list span{color:var(--ink-2);font-size:15px}
+
+/* features */
+.features{background:var(--surface);border-block:1px solid var(--line)}
+.feat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.feat{display:grid;gap:10px;align-content:start}
+.feat .k{font-family:var(--display);font-stretch:125%;font-weight:800;font-size:2.2rem;line-height:1;color:var(--cyan)}
+.feat p{color:var(--ink-2);font-size:15.5px}
+.feat h3{font-size:1.15rem}
+
+/* quote */
+.quote blockquote{margin:0;max-width:900px}
+.quote blockquote p{font-family:var(--display);font-stretch:112%;font-weight:600;font-size:clamp(1.5rem,2.8vw,2.2rem);line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+.quote cite{display:block;margin-top:20px;font-style:normal;color:var(--ink-2)}
+
+/* steps + form */
+.trial{background:var(--band);color:var(--band-ink)}
+.trial .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.trial .section-head p{color:var(--band-ink-2)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:22px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:16px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;
+  border:1.5px solid color-mix(in srgb,var(--band-ink) 30%,transparent);font-weight:600}
+.steps b{display:block;font-weight:600}
+.steps span{color:var(--band-ink-2);font-size:15.5px}
+.tbd{display:inline-block;margin-top:18px;padding:6px 12px;border-radius:8px;border:1px dashed var(--band-ink-2);color:var(--band-ink-2);font-size:13px}
+form{background:var(--surface);color:var(--ink);border-radius:22px;padding:32px;display:grid;gap:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+form h3{font-family:var(--display);font-stretch:125%;font-weight:800;font-size:1.6rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select{font:400 16px var(--body);min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus{outline:none;border-color:var(--cyan)}
+form .btn{width:100%}
+form .fine{font-size:13px;color:var(--ink-2);text-align:center}
+.done{display:none;text-align:center;padding:30px 0}
+form.sent .fields{display:none}
+form.sent .done{display:grid;gap:10px}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--accent)}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink-2);margin-top:10px;max-width:60ch}
+
+footer{border-top:1px solid var(--line);padding-block:36px;color:var(--ink-2);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+
+@media (max-width:900px){
+  .hero .wrap,.problem .wrap,.included .wrap,.trial .wrap,.faq .wrap{grid-template-columns:1fr;gap:36px}
+  .hero .wrap{padding-block:16px 56px}
+  .hero-photo{order:-1;aspect-ratio:16/11}
+  .kiosks{grid-template-columns:1fr}
+  .feat-grid{grid-template-columns:1fr 1fr}
+  section{padding-block:64px}
+  .proof .wrap{grid-template-columns:1fr;gap:10px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .kiosk{grid-template-columns:1fr;text-align:left}
+  .kiosk img{height:240px}
+  .inc-list,.feat-grid,.row{grid-template-columns:1fr}
+  .problem li{grid-template-columns:1fr}
+  .problem li span{text-align:left}
+  header .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="draft-flag">Draft A for review. Not live. Form does not send.</div>
+
+<header><div class="wrap">
+  <a class="wordmark" href="#top" aria-label="Pye home">pye<span>.</span></a>
+  <a class="btn small" href="#trial">Start my free trial</a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap">
+  <div class="hero-copy">
+    <h1>Kiosks that take cash. On the POS you already run.</h1>
+    <p class="lede">Pye adds self-order kiosks on top of your current POS. Guests pay by card, tap or cash, and get their change back in bills.</p>
+    <div class="cta-row">
+      <a class="btn" href="#trial">Start my free trial</a>
+      <a class="btn btn-ghost" href="#kiosks">See the cash kiosks</a>
+    </div>
+    <p class="risk"><b>No upfront hardware cost.</b> Install, menu setup and support included.</p>
+  </div>
+  <figure class="hero-photo" style="margin:0">
+    <img src="../assets/install-margate.webp" alt="Pye countertop and floor kiosks installed at Margate Dairy Bar and Burger, with Order and Pay Here signs" width="2000" height="1334" fetchpriority="high">
+    <figcaption>Pye kiosks at Margate Dairy Bar &amp; Burger</figcaption>
+  </figure>
+</div></section>
+
+<div class="proof"><div class="wrap">
+  <div class="big">90 days<small>design to install</small></div>
+  <p>A Pye kiosk runs in the Dunkin' at Meadowlands Racetrack. We designed it, connected it to their POS and installed it in 90 days.</p>
+</div></div>
+
+<section class="problem"><div class="wrap">
+  <div class="section-head" style="margin:0">
+    <h2>Most kiosks stop at cards.</h2>
+    <p>So cash guests still wait at the counter, and your staff still rings them up. Pye closes that gap.</p>
+  </div>
+  <ol>
+    <li><b>Keep your POS</b><span>No new system. No retraining.</span></li>
+    <li><b>Take cash</b><span>Change back in bills. No coins.</span></li>
+    <li><b>Pay nothing upfront</b><span>One monthly fee, subject to approval.</span></li>
+    <li><b>Sell more per order</b><span>Upsell on every screen.</span></li>
+  </ol>
+</div></section>
+
+<section class="cash" id="kiosks"><div class="wrap">
+  <div class="section-head">
+    <h2>Two kiosks built for cash.</h2>
+    <p>Both take bills, cards and tap. Èclair gives change back in bills.</p>
+  </div>
+  <div class="kiosks">
+    <article class="kiosk">
+      <img src="../assets/eclair.webp" alt="Èclair countertop kiosk with curved screen, card reader and cash unit" width="676" height="997" loading="lazy">
+      <div>
+        <div class="kind">Countertop</div>
+        <h3>Èclair</h3>
+        <ul>
+          <li>Smart cash recycler, gives change</li>
+          <li>Large curved touchscreen</li>
+          <li>LED lights in your colors</li>
+          <li>Barcode scanner, sits on the counter</li>
+        </ul>
+      </div>
+    </article>
+    <article class="kiosk">
+      <img src="../assets/creme-lite-deluxe.webp" alt="Crème Lite Deluxe floor kiosk with curved screen, card reader and bill acceptor" width="540" height="927" loading="lazy">
+      <div>
+        <div class="kind">Floor model, 3-in-1</div>
+        <h3>Crème Lite Deluxe</h3>
+        <ul>
+          <li>Cash, card and tap in one unit</li>
+          <li>23.6" curved touchscreen</li>
+          <li>Bill acceptor and cash handler</li>
+          <li>Wi-Fi or ethernet</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+  <p class="also">Short on floor space? <b>Beignet</b> mounts on the wall. Card only? <b>Crème Mini</b> fits any counter.</p>
+</div></section>
+
+<section class="included"><div class="wrap">
+  <div>
+    <div class="section-head" style="margin:0">
+      <h2>One monthly fee. Everything included.</h2>
+      <p>You get the kiosk and the work around it. We do the install and the menu so your team does not have to.</p>
+    </div>
+    <div class="price-tag">
+      <small>Upfront hardware cost</small>
+      <div class="zero">$0</div>
+      <small>Subscription subject to approval. No hidden fees.</small>
+    </div>
+  </div>
+  <ul class="inc-list">
+    <li><b>Installation</b><span>We set it up in your store.</span></li>
+    <li><b>Menu setup</b><span>We build your menu on the kiosk.</span></li>
+    <li><b>Software and upgrades</b><span>New features as they ship.</span></li>
+    <li><b>Hardware upgrades</b><span>Under your subscription.</span></li>
+    <li><b>Tech support</b><span>A real team when you need help.</span></li>
+    <li><b>Lifetime warranty</b><span>On the hardware, for as long as you subscribe.</span></li>
+  </ul>
+</div></section>
+
+<section class="features"><div class="wrap">
+  <div class="section-head">
+    <h2>Built to sell more, in any language.</h2>
+  </div>
+  <div class="feat-grid">
+    <div class="feat"><div class="k">+20%</div><h3>Bigger orders</h3><p>Upsell and add-on prompts on every order. Order size grows 20% or more.</p></div>
+    <div class="feat"><div class="k">EN ES</div><h3>Multi-language</h3><p>Guests pick their language. Bilingual menus included.</p></div>
+    <div class="feat"><div class="k">Allergens</div><h3>Allergen menus</h3><p>Show allergen and nutrition info right on the item.</p></div>
+    <div class="feat"><div class="k">Your colors</div><h3>Your brand</h3><p>Screens and LED lights match your brand. Change the menu from your desktop.</p></div>
+  </div>
+</div></section>
+
+<section class="quote"><div class="wrap">
+  <blockquote>
+    <p>"Pye provides an easy and affordable solution for customers at the bar next door to order food from our restaurant's self-ordering kiosk, increasing our daily sales and customer retention."</p>
+    <cite>Naked Pizza, Las Vegas</cite>
+  </blockquote>
+</div></section>
+
+<section class="trial" id="trial"><div class="wrap">
+  <div>
+    <div class="section-head">
+      <h2>Try Pye in your store.</h2>
+      <p>Judge it on your own numbers before you commit.</p>
+    </div>
+    <ol class="steps">
+      <li><div><b>Tell us your POS and store count</b><span>Two minutes. We confirm the fit.</span></div></li>
+      <li><div><b>We build your menu and install</b><span>Your items, your colors, your prices.</span></div></li>
+      <li><div><b>Run it with real guests</b><span>Watch cash and card orders come in.</span></div></li>
+    </ol>
+    <span class="tbd">Placeholder: trial length and terms to confirm with Jègil</span>
+  </div>
+  <form id="trial-form" novalidate>
+    <div class="fields" style="display:grid;gap:16px">
+      <h3>Start my free trial</h3>
+      <div class="row">
+        <label for="a-name">Your name<input id="a-name" name="name" autocomplete="name" required></label>
+        <label for="a-email">Work email<input id="a-email" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label for="a-rest">Restaurant name<input id="a-rest" name="restaurant" autocomplete="organization" required></label>
+      <div class="row">
+        <label for="a-stores">Stores<select id="a-stores" name="stores"><option>1</option><option>2</option><option selected>3 to 5</option><option>6 to 20</option><option>More than 20</option></select></label>
+        <label for="a-pos">Your POS<select id="a-pos" name="pos"><option value="">Pick one</option><option>Toast</option><option>Square</option><option>Clover</option><option>Shift4 / SkyTab</option><option>SpotOn</option><option>Other</option></select></label>
+      </div>
+      <button class="btn" type="submit">Start my free trial</button>
+      <p class="fine">No upfront hardware cost. We reply by email.</p>
+    </div>
+    <div class="done" role="status">
+      <h3>Thanks. We got it.</h3>
+      <p style="color:var(--ink-2)">We will email you within one business day. (Draft: nothing was sent.)</p>
+    </div>
+  </form>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <div class="section-head"><h2>Questions owners ask.</h2></div>
+  <div>
+    <details><summary>Will it work with my POS?</summary><p>Pye runs on top of your current POS, so orders land where they do today. Tell us which POS you run and we confirm the fit before anything is installed.</p></details>
+    <details><summary>What does it cost?</summary><p>There is no upfront hardware cost. You pay one monthly subscription, subject to approval. We quote after a short look at your store and menu.</p></details>
+    <details><summary>How does cash work?</summary><p>Guests feed in bills. The smart cash recycler checks each bill, pays change back in bills and locks the rest in a cashbox. No coins.</p></details>
+    <details><summary>How long does install take?</summary><p>It depends on your menu and POS. For the Dunkin' at Meadowlands Racetrack we went from design to install in 90 days.</p></details>
+    <details><summary>What if something breaks?</summary><p>Hardware has a lifetime warranty while you subscribe, and tech support is included.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Pye Self-Service Solutions · 3552 Lorna Ridge Dr, Hoover, AL 35216</span>
+  <a href="#trial">Start my free trial</a>
+</div></footer>
+
+<script>
+document.getElementById('trial-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target, bad=[].filter.call(f.querySelectorAll('[required]'),function(i){return !i.value.trim()||(i.type==='email'&&!/^\S+@\S+\.\S+$/.test(i.value))});
+  f.querySelectorAll('input').forEach(function(i){i.style.borderColor=''});
+  if(bad.length){bad.forEach(function(i){i.style.borderColor='var(--accent)'});bad[0].focus();return}
+  f.classList.add('sent');
+});
+</script>
+</body>
+</html>

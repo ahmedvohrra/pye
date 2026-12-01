@@ -1,0 +1,501 @@
+rank,chain,segment,menu
+1,McDonald's,,
+2,Starbucks,,
+3,Chick-fil-A,,
+4,Taco Bell,,
+5,Dunkin',,
+6,Wendy's,,
+7,Chipotle Mexican Grill,,
+8,Burger King,,
+9,Domino's,,
+10,Subway,,
+11,Panda Express,,
+12,Panera Bread,,
+13,Texas Roadhouse,,
+14,Popeyes,,
+15,Chili's Grill & Bar,,
+16,Raising Cane's,,
+17,Olive Garden,,
+18,SONIC,,
+19,Pizza Hut,,
+20,Dairy Queen,,
+21,Wingstop,,
+22,KFC,,
+23,Little Caesars,,
+24,Culver's,,
+25,Whataburger,,
+26,Arby's,,
+27,Jack in the Box,,
+28,Jersey Mike's Subs,,
+29,Buffalo Wild Wings,,
+30,Applebee's,,
+31,Papa Johns,,
+32,IHOP,,
+33,LongHorn Steakhouse,,
+34,Zaxbys,,
+35,Jimmy John's,,
+36,Outback Steakhouse,,
+37,The Cheesecake Factory,,
+38,Cracker Barrel,,
+39,Denny's,,
+40,In-N-Out Burger,,
+41,Five Guys,,
+42,Dutch Bros Coffee,,
+43,Hardee's,,
+44,Bojangles,,
+45,Golden Corral,,
+46,Red Lobster,,
+47,Tropical Smoothie Cafe,,
+48,Shake Shack,,
+49,Waffle House,,
+50,Red Robin,,
+51,Carl's Jr.,,
+52,BJ's Restaurant & Brewhouse,,
+53,First Watch,,
+54,Qdoba Mexican Eats,,
+55,Crumbl,,
+56,Firehouse Subs,,
+57,7 Brew Drive Thru Coffee,,
+58,Cava,,
+59,El Pollo Loco,,
+60,Freddy's,,
+61,McAlister's Deli,,
+62,Marco's Pizza,,
+63,Nothing Bundt Cakes,,
+64,Dave's Hot Chicken,,
+65,Del Taco,,
+66,Yard House,,
+67,P.F. Chang's,,
+68,Church's Texas Chicken,,
+69,Scooter's Coffee,,
+70,Auntie Anne's,,
+71,Tim Hortons,,
+72,Smoothie King,,
+73,Cheddar's Scratch Kitchen,,
+74,Krispy Kreme,,
+75,Steak 'n Shake,,
+76,Carrabba's Italian Grill,,
+77,Fogo de Chao,,
+78,Portillo's,,
+79,Bob Evans,,
+80,Ruth's Chris Steak House,,
+81,Charleys Cheesesteaks,,
+82,Habit Burger & Grill,,
+83,Baskin-Robbins,,
+84,Papa Murphy's Pizza,,
+85,Sweetgreen,,
+86,Einstein Bros. Bagels,,
+87,Jason's Deli,,
+88,Moe's Southwest Grill,,
+89,Cooper's Hawk Winery & Restaurants,,
+90,Paris Baguette,,
+91,Dave & Buster's,,
+92,Jack's Family Restaurants,,
+93,Cold Stone Creamery,,
+94,Jet's Pizza,,
+95,The Capital Grille,,
+96,White Castle,,
+97,Cook Out,,
+98,Potbelly Sandwich Shop,,
+99,Noodles & Company,,
+100,Miller's Ale House,,
+101,Twin Peaks,,
+102,KPOT Korean BBQ & Hot Pot,,
+103,Honey Baked Ham Co.,,
+104,Captain D's Seafood Kitchen,,
+105,Hooters,,
+106,MOD Pizza,,
+107,Benihana,,
+108,Chuy's,,
+109,Bonefish Grill,,
+110,Checkers,,
+111,Maggiano's Little Italy,,
+112,Perkins American Food Co.,,
+113,Torchy's Tacos,,
+114,Saltgrass Steak House,,
+115,Din Tai Fung,,
+116,Slim Chickens,,
+117,Jamba,,
+118,Chicken Salad Chick,,
+119,Black Bear Diner,,
+120,Topgolf,,
+121,Texas de Brazil,,
+122,Mellow Mushroom,,
+123,Long John Silver's,,
+124,Chuck E. Cheese,,
+125,Lazy Dog Restaurant & Bar,,
+126,Hungry Howie's Pizza,,
+127,Fleming's Prime Steakhouse & Wine Bar,,
+128,Taco John's,,
+129,Jollibee,,
+130,Caribou Coffee,,
+131,Round Table Pizza,,
+132,Pollo Campero,,
+133,Mountain Mike's Pizza,,
+134,Pizza Ranch,,
+135,Biggby Coffee,,
+136,Wienerschnitzel,,
+137,Firebirds Wood Fired Grill,,
+138,California Pizza Kitchen,,
+139,Mastro's Restaurants,,
+140,Logan's Roadhouse,,
+141,North Italia,,
+142,Shipley Do-Nuts,,
+143,Cafe Rio Mexican Grill,,
+144,Schlotzsky's,,
+145,Walk-On's Sports Bistreaux,,
+146,Cicis,,
+147,Bubba's 33,,
+148,Playa Bowls,,
+149,Pollo Tropical,,
+150,Blaze Pizza,,
+151,Golden Chick,,
+152,True Food Kitchen,,
+153,Sarku Japan,,
+154,Tous Les Jours,,
+155,Pappadeaux Seafood Kitchen,,
+156,Peet's Coffee,,
+157,Seasons 52,,
+158,Wetzel's Pretzels,,
+159,Mendocino Farms,,
+160,Rally's,,
+161,Mission BBQ,,
+162,Braum's Ice Cream & Dairy Stores,,
+163,Cinnabon,,
+164,Ninety Nine Restaurant & Pub,,
+165,Sonny's BBQ,,
+166,Insomnia Cookies,,
+167,Krystal Company,,
+168,85C Bakery Cafe,,
+169,Kura Sushi,,
+170,Ruby Tuesday,,
+171,Famous Dave's,,
+172,TGI Fridays,,
+173,J. Alexander's,,
+174,Ocean Prime,,
+175,Penn Station East Coast Subs,,
+176,Skyline Chili,,
+177,Ono Hawaiian BBQ,,
+178,Sbarro,,
+179,Perry's Steakhouse & Grille,,
+180,bb.q Chicken,,
+181,Godfather's Pizza,,
+182,Eddie V's Prime Seafood,,
+183,City Barbeque,,
+184,A&W All American Food,,
+185,Nobu Restaurants,,
+186,Morton's The Steakhouse,,
+187,Hook & Reel,,
+188,Rosati's Pizza,,
+189,L&L Hawaiian Barbecue,,
+190,Andy's Frozen Custard,,
+191,Fazoli's,,
+192,STK,,
+193,Lee's Famous Recipe Chicken,,
+194,Farmer Boys,,
+195,Coffee Bean & Tea Leaf,,
+196,Just Salad,,
+197,Donatos Pizza,,
+198,Newk's Eatery,,
+199,Village Inn,,
+200,Gen Korean BBQ,,
+201,Dickey's Barbecue Pit,,
+202,Bonchon,,
+203,Beef 'O' Brady's,,
+204,Pei Wei,,
+205,Panini Kabob Grill,,
+206,Lupe Tortilla,,
+207,Huddle House,,
+208,Smashburger,,
+209,Rita's Ice,,
+210,Jinya Ramen Bar,,
+211,Original Pancake House,,
+212,Costa Vida Fresh Mexican Grill,,
+213,Del Frisco's Double Eagle Steakhouse,,
+214,Black Rock Coffee Bar,,
+215,54th Street Restaurant & Drafthouse,,
+216,Taziki's Mediterranean Cafe,,
+217,Wayback Burgers,,
+218,Taco Cabana,,
+219,Sizzler,,
+220,Snooze Eatery,,
+221,Teriyaki Madness,,
+222,Melting Pot,,
+223,Yogurtland,,
+224,Corner Bakery,,
+225,Ford's Garage,,
+226,Metro Diner,,
+227,Chopt,,
+228,Flower Child,,
+229,Menchie's Frozen Yogurt,,
+230,Legal Sea Foods,,
+231,Cheba Hut,,
+232,Condado Tacos,,
+233,WaBa Grill,,
+234,Handel's Homemade Ice Cream,,
+235,La Madeleine,,
+236,Boiling Crab,,
+237,Bruegger's Bagels,,
+238,Bartaco,,
+239,Kung Fu Tea,,
+240,Carvel Ice Cream,,
+241,Another Broken Egg Cafe,,
+242,Golden Krust,,
+243,Fuzzy's Taco Shop,,
+244,Roosters Wings,,
+245,Nekter Juice Bar,,
+246,Velvet Taco,,
+247,Great American Cookies,,
+248,Huey Magoo's,,
+249,LaRosa's Pizzeria,,
+250,Flanigan's,,
+251,"Human Bean, The",Quick Service,Coffee Cafe
+252,Runza,Quick Service,Sandwich
+253,Pret A Manger,Fast Casual,Sandwich
+254,Jim 'N Nick's Bar-B-Q,Casual Dining,BBQ
+255,Eat'n Park,Midscale,Family Style
+256,Honeygrow,Fast Casual,Asian
+257,Bill Miller Bar-B-Q,Fast Casual,BBQ
+258,Bruster's Real Ice Cream,Quick Service,Frozen Desserts
+259,On The Border,Casual Dining,Mexican
+260,Main Event,Casual Dining,Sports Bar
+261,Kilwins,Quick Service,Frozen Desserts
+262,Hawaiian Bros Island Grill,Fast Casual,Asian
+263,Salad and Go,Quick Service,Healthy/Salad
+264,HTeaO,Quick Service,Beverage/Snack
+265,California Fish Grill,Fast Casual,Seafood
+266,Rubio's,Fast Casual,Mexican
+267,Gyu-Kaku,Casual Dining,Asian
+268,Chickie's & Pete's,Casual Dining,Sports Bar
+269,"Old Spaghetti Factory, The",Casual Dining,Italian/Pizza
+270,Swig,Quick Service,Beverage/Snack
+271,P.J. Whelihan's Pub & Restaurant,Casual Dining,Sports Bar
+272,Postino WineCafe,Casual Dining,Varied Menu
+273,Burtons Grill & Bar,Casual Dining,Varied Menu
+274,Mr. Gatti's Pizza,Quick Service,Pizza
+275,Giordano's,Casual Dining,Italian/Pizza
+276,Blue Bottle Coffee,Quick Service,Coffee Cafe
+277,Uncle Julio's,Casual Dining,Mexican
+278,Hopdoddy Burger Bar,Fast Casual,Burger
+279,Old Chicago Pizza + Taproom,Casual Dining,Italian/Pizza
+280,110 Grill,Casual Dining,Varied Menu
+281,Ledo Pizza,Quick Service,Pizza
+282,Great Harvest Bakery Cafe,Fast Casual,Sandwich
+283,Keke's Breakfast Cafe,Midscale,Family Style
+284,Piada Italian Street Food,Fast Casual,Italian/Pizza
+285,Bibibop Asian Grill,Fast Casual,Asian
+286,Bubba Gump Shrimp Co.,Casual Dining,Seafood
+287,Grimaldi's Pizzeria,Casual Dining,Italian/Pizza
+288,Haagen-Dazs,Quick Service,Frozen Desserts
+289,Eggs Up Grill,Midscale,Family Style
+290,Friendly's,Midscale,Family Style
+291,Burgerville,Fast Casual,Burger
+292,Hangry Joe's Hot Chicken,Fast Casual,Chicken
+293,McCormick & Schmick's,Fine Dining,Seafood
+294,Mo'Bettahs,Fast Casual,Asian
+295,Taco Bueno,Quick Service,Mexican
+296,Wings Etc. Grill & Pub,Casual Dining,Sports Bar
+297,Barcelona Wine Bar,Casual Dining,Varied Menu
+298,Plaza Azteca,Casual Dining,Mexican
+299,American Deli,Quick Service,Chicken
+300,Bubbakoo's Burritos,Fast Casual,Mexican
+301,Wings and Rings,Casual Dining,Sports Bar
+302,Nick the Greek,Fast Casual,Mediterranean
+303,Bar Louie,Casual Dining,Varied Menu
+304,O'Charley's,Casual Dining,Varied Menu
+305,Capriotti's Sandwich Shop,Quick Service,Sandwich
+306,Glory Days Grill,Casual Dining,Sports Bar
+307,Johnny Rockets,Casual Dining,Varied Menu
+308,Tommy Bahama Restaurants,Casual Dining,Varied Menu
+309,Imo's Pizza,Quick Service,Pizza
+310,Pappasito's Cantina,Casual Dining,Mexican
+311,Aroma Joe's,Quick Service,Coffee Cafe
+312,Primanti Bros.,Casual Dining,Sports Bar
+313,Pancheros Mexican Grill,Fast Casual,Mexican
+314,Salata,Fast Casual,Healthy/Salad
+315,Pal's Sudden Service,Quick Service,Burger
+316,Ike's Love & Sandwiches,Quick Service,Sandwich
+317,Dion's Pizza,Casual Dining,Italian/Pizza
+318,Rudy's Texas Bar-B-Q,Fast Casual,BBQ
+319,Serafina,Casual Dining,Italian/Pizza
+320,Wood Ranch BBQ & Grill,Casual Dining,BBQ
+321,Hard Rock Cafe,Casual Dining,Varied Menu
+322,Tupelo Honey Southern Kitchen & Bar,Casual Dining,Varied Menu
+323,Eureka! Restaurants,Casual Dining,Varied Menu
+324,Duffy's Sports Grill,Casual Dining,Sports Bar
+325,Bad Daddy's Burger Bar,Casual Dining,Varied Menu
+326,Sixty Vines,Casual Dining,Varied Menu
+327,Ted's Montana Grill,Casual Dining,Varied Menu
+328,Pizza Inn,Quick Service,Pizza
+329,Broken Yolk Cafe,Midscale,Family Style
+330,Black Angus Steakhouse,Casual Dining,Steak
+331,Halal Guys,Fast Casual,Mediterranean
+332,Rosa's Cafe Tortilla Factory,Fast Casual,Mexican
+333,Clean Eatz,Quick Service,Healthy/Salad
+334,Islands Fine Burgers & Drinks,Casual Dining,Varied Menu
+335,Shah's Halal Food,Quick Service,Mediterranean
+336,Togo's Sandwiches,Quick Service,Sandwich
+337,Kona Grill,Casual Dining,Asian
+338,Kyuramen,Casual Dining,Asian
+339,Chicken Express,Quick Service,Chicken
+340,Tijuana Flats,Fast Casual,Mexican
+341,Better Buzz Coffee,Quick Service,Coffee Cafe
+342,Philz Coffee,Quick Service,Coffee Cafe
+343,Cotton Patch Cafe,Casual Dining,Varied Menu
+344,SweetFrog,Quick Service,Frozen Desserts
+345,Nando's,Fast Casual,Chicken
+346,Gloria's Latin Cuisine,Casual Dining,Mexican
+347,Anthony's Coal Fired Pizza,Casual Dining,Italian/Pizza
+348,Great Greek Mediterranean Grill,Fast Casual,Mediterranean
+349,P. Terry's Burger Stand,Quick Service,Burger
+350,Buca di Beppo,Casual Dining,Italian/Pizza
+351,Culinary Dropout,Casual Dining,Varied Menu
+352,Toasted Yolk Cafe,Midscale,Family Style
+353,Barrio Tacos,Casual Dining,Mexican
+354,Anthony's Restaurants,Casual Dining,Seafood
+355,Crafty Crab,Casual Dining,Seafood
+356,PrimoHoagies,Quick Service,Sandwich
+357,Ben & Jerry's Scoop Shops,Quick Service,Frozen Desserts
+358,Blue Sushi Sake Grill,Casual Dining,Asian
+359,Smith & Wollensky,Fine Dining,Steak
+360,Mazzio's,Quick Service,Pizza
+361,Buona,Fast Casual,Sandwich
+362,Biscuitville Fresh Southern,Quick Service,Sandwich
+363,Yoshinoya,Quick Service,Asian
+364,Foxtail Coffee Co.,Quick Service,Coffee Cafe
+365,Mimi's Cafe,Casual Dining,Varied Menu
+366,Urban Plates,Fast Casual,Sandwich
+367,Gong Cha,Quick Service,Beverage/Snack
+368,Rainforest Cafe,Casual Dining,Varied Menu
+369,Lou Malnati's,Casual Dining,Italian/Pizza
+370,Ziggi's Coffee,Quick Service,Coffee Cafe
+371,Blake's Lotaburger,Quick Service,Burger
+372,PDQ Chicken,Fast Casual,Chicken
+373,Lucille's Smokehouse Bar-B-Que,Casual Dining,BBQ
+374,Pizza Guys,Quick Service,Pizza
+375,Pizza Factory,Quick Service,Pizza
+376,BurgerFi,Fast Casual,Burger
+377,Naya,Fast Casual,Mediterranean
+378,Jeni's Splendid Ice Creams,Quick Service,Frozen Desserts
+379,Noah's Bagels,Fast Casual,Sandwich
+380,Maman,Fast Casual,Coffee Cafe
+381,Fatburger,Fast Casual,Burger
+382,Cafe Zupas,Fast Casual,Sandwich
+383,Tom's Watch Bar,Casual Dining,Sports Bar
+384,Van Leeuwen Ice Cream,Quick Service,Frozen Desserts
+385,Chart House,Fine Dining,Seafood
+386,Brio Italian Grille,Casual Dining,Italian/Pizza
+387,Bob's Steak & Chop House,Fine Dining,Steak
+388,Freebirds World Burrito,Fast Casual,Mexican
+389,Big Boy Restaurants,Midscale,Family Style
+390,Fox's Pizza Den,Quick Service,Pizza
+391,Truluck's,Fine Dining,Seafood
+392,Emmy Squared Pizza,Casual Dining,Italian/Pizza
+393,Philly Pretzel Factory,Quick Service,Beverage/Snack
+394,Snarf's Sandwiches,Quick Service,Sandwich
+395,Cousins Subs,Quick Service,Sandwich
+396,Silver Diner,Midscale,Family Style
+397,Uno Pizzeria & Grill,Casual Dining,Italian/Pizza
+398,Ojos Locos Sports Cantina,Casual Dining,Sports Bar
+399,WNB Factory,Quick Service,Chicken
+400,Peter Piper Pizza,Quick Service,Pizza
+401,Luby's,Midscale,Family Style
+402,Angry Chickz,Quick Service,Chicken
+403,Dog Haus,Fast Casual,Sandwich
+404,Il Fornaio,Fine Dining,Italian/Pizza
+405,Rodizio Grill,Casual Dining,Steak
+406,Board & Brew,Fast Casual,Sandwich
+407,"Juicy Crab, The",Casual Dining,Seafood
+408,Hillstone,Fine Dining,Varied Menu
+409,Ellianos Coffee Company,Quick Service,Coffee Cafe
+410,Simple Simon's Pizza,Quick Service,Pizza
+411,PJ's Coffee of New Orleans,Quick Service,Coffee Cafe
+412,Urbane Cafe,Fast Casual,Sandwich
+413,Super Chix,Fast Casual,Chicken
+414,Houston's,Fine Dining,Varied Menu
+415,Monical's Pizza,Quick Service,Pizza
+416,Bricktown Brewery,Casual Dining,Varied Menu
+417,Carolina Ale House,Casual Dining,Sports Bar
+418,Nathan's Famous,Quick Service,Sandwich
+419,Mi Cocina,Casual Dining,Mexican
+420,Rock N Roll Sushi,Casual Dining,Asian
+421,Pluckers Wing Bar,Casual Dining,Sports Bar
+422,Tatte Bakery & Cafe,Fast Casual,Sandwich
+423,Colton's Steak House & Grill,Casual Dining,Steak
+424,Whiskey Cake Kitchen & Bar,Casual Dining,Varied Menu
+425,TacoTime,Quick Service,Mexican
+426,Flying Biscuit Cafe,Midscale,Family Style
+427,"Hampton Social, The",Casual Dining,Seafood
+428,Mooyah,Fast Casual,Burger
+429,Luna Grill,Fast Casual,Mediterranean
+430,Rock & Brews,Casual Dining,Varied Menu
+431,Jeremiah's Italian Ice,Quick Service,Frozen Desserts
+432,Maple Street Biscuit Company,Fast Casual,Sandwich
+433,Naz's Halal Food,Quick Service,Mediterranean
+434,Duck Donuts,Quick Service,Beverage/Snack
+435,RibCrib BBQ,Fast Casual,BBQ
+436,HuHot Mongolian Grill,Casual Dining,Asian
+437,Which Wich,Quick Service,Sandwich
+438,Mezeh Mediterranean Grill,Fast Casual,Mediterranean
+439,Grand Lux Cafe,Casual Dining,Varied Menu
+440,Gus's Fried Chicken,Fast Casual,Chicken
+441,Kneaders Bakery & Cafe,Fast Casual,Sandwich
+442,Daylight Donuts,Quick Service,Beverage/Snack
+443,Ruby Slipper Cafe,Midscale,Family Style
+444,Elmer's Restaurants,Midscale,Family Style
+445,Stoney River,Fine Dining,Steak
+446,Hawkers Asian Street Food,Casual Dining,Asian
+447,Hot Head Burritos,Fast Casual,Mexican
+448,Marble Slab Creamery,Quick Service,Frozen Desserts
+449,Parlor Doughnuts,Quick Service,Beverage/Snack
+450,Brass Tap,Casual Dining,Sports Bar
+451,Port of Subs,Quick Service,Sandwich
+452,Thirsty Lion Gastropub,Casual Dining,Sports Bar
+453,Jefferson's Restaurant,Casual Dining,Sports Bar
+454,Five Iron Golf,Casual Dining,Sports Bar
+455,Taco Casa,Quick Service,Mexican
+456,Johnny Brusco's Pizza,Casual Dining,Italian/Pizza
+457,Le Pain Quotidien,Fast Casual,Sandwich
+458,Bluestone Lane,Fast Casual,Coffee Cafe
+459,Summer Moon Coffee,Quick Service,Coffee Cafe
+460,Saladworks,Fast Casual,Healthy/Salad
+461,Margaritaville Restaurants,Casual Dining,Varied Menu
+462,Big Bad Breakfast,Midscale,Family Style
+463,Shakey's Pizza Parlor,Quick Service,Pizza
+464,Pieology Pizzeria,Fast Casual,Pizza
+465,Shoney's,Midscale,Family Style
+466,Del Frisco's Grille,Casual Dining,Varied Menu
+467,Mr. Pickle's Sandwich Shop,Quick Service,Sandwich
+468,Parry's Pizzeria & Taphouse,Casual Dining,Italian/Pizza
+469,Roy Rogers Restaurants,Quick Service,Sandwich
+470,Moe's Original BBQ,Fast Casual,BBQ
+471,Crust Pizza Co.,Fast Casual,Pizza
+472,Epic Wings,Quick Service,Chicken
+473,Angry Crab Shack,Casual Dining,Seafood
+474,Toppers Pizza,Quick Service,Pizza
+475,Salt & Straw,Quick Service,Frozen Desserts
+476,Nation's Giant Hamburgers,Quick Service,Burger
+477,Pokeworks,Fast Casual,Asian
+478,Flame Broiler,Quick Service,Asian
+479,Salsarita's Fresh Mexican Grill,Fast Casual,Mexican
+480,Hat Creek Burger Co.,Fast Casual,Burger
+481,Rusty Bucket Restaurant and Tavern,Casual Dining,Varied Menu
+482,Lost Pizza Co.,Fast Casual,Pizza
+483,Bareburger,Casual Dining,Varied Menu
+484,"Palm Restaurant, The",Fine Dining,Steak
+485,Bahama Buck's,Quick Service,Frozen Desserts
+486,Sullivan's Steakhouse,Fine Dining,Steak
+487,Hattie B's Hot Chicken,Fast Casual,Chicken
+488,Boomarang Diner,Midscale,Family Style
+489,Pinstripes,Casual Dining,Sports Bar
+490,Drake's Come Play,Casual Dining,Sports Bar
+491,Little Woodrow's,Casual Dining,Sports Bar
+492,Boiling Point,Casual Dining,Asian
+493,Greene Turtle Sports Bar & Grille,Casual Dining,Sports Bar
+494,Huckleberry's,Midscale,Family Style
+495,Smalls Sliders,Quick Service,Burger
+496,"Henry, The",Casual Dining,Varied Menu
+497,Quiznos,Quick Service,Sandwich
+498,Pizza Twist,Quick Service,Pizza
+499,Taco Palenque,Quick Service,Mexican
+500,Taco Mama,Fast Casual,Mexican

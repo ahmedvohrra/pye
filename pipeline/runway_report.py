@@ -94,7 +94,8 @@ def sending_days(start, n):
 
 
 def gather():
-    camps = [c for c in paged('/api/v2/campaigns') if c.get('status') == 1]
+    # active and paused campaigns: a pause (holiday) must not empty the report
+    camps = [c for c in paged('/api/v2/campaigns') if c.get('status') in (1, 2)]
     accounts = paged('/api/v2/accounts')
     # only mailboxes that campaigns send from; one warming up on its own
     # (ahmed.vohra@mypyepos.com, for the later revisit campaign) adds nothing
@@ -245,125 +246,69 @@ def master_pools(in_instantly):
     return ready_not_up, held
 
 
-def render(today, capacity, per, days, ready, held, cr, fun=None):
+def render(today, capacity, per, days, ready, held, cr, fun=None, deliv_html='', paused=False):
+    e = html.escape
     tot_left = sum(p['touches_left'] for p in per)
     tot_never = sum(p['never_mailed'] for p in per)
-    last_new = next((x['date'] for x in days if x['new_left'] == 0 and x['new']), None)
-    if tot_never == 0:
-        last_new = 'already'
-    end = days[-1]['date'] if days else today.isoformat()
-    week = days[:5]
-    # sending days from today until the last touch 1 goes out
+    end = days[-1]['date'] if days else '-'
     idx = [i for i, x in enumerate(days) if x['new'] > 0]
     new_days_left = idx[-1] + 1 if idx else 0
-    warn = new_days_left < WARN_DAYS
-    if new_days_left <= WARN_DAYS:
-        verdict = ('<b style="color:#c00">Yes, find more now.</b> Touch 1s run out in %d '
-                   'sending days, and finding, verifying and uploading takes about %d.'
-                   % (new_days_left, LEAD_TIME_DAYS))
+    if paused:
+        verdict = '<b style="color:#c00">Campaigns are paused.</b> Nothing sends until they are resumed.'
+    elif new_days_left <= WARN_DAYS:
+        verdict = ('<b style="color:#c00">Find more leads now.</b> New leads run out in %d sending days; '
+                   'finding and uploading takes about %d.' % (new_days_left, LEAD_TIME_DAYS))
     else:
-        verdict = ('<b style="color:#1a7f37">Not yet.</b> %d sending days of touch 1s are '
-                   'already queued. New leads now would only wait in line. Start again when '
-                   'this drops to %d.' % (new_days_left, WARN_DAYS))
-    apify_rows = ''.join(
-        '<li>%s: $%.2f left of $%d, resets %s</li>' % (a['account'], a['left'], a['cap'], a['resets'])
-        if 'left' in a else '<li>%s: could not read (%s)</li>' % (a['account'], e(a['error']))
-        for a in cr['apify'])
-    e = html.escape
-    rows = ''.join(
-        '<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d</td></tr>'
-        % (e(p['name'].replace('Pye ', '')), p['active'], p['never_mailed'],
-           p['touches_left'], p['finished'])
-        for p in sorted(per, key=lambda p: -p['touches_left']))
-    wk = ''.join(
-        '<tr><td>%s</td><td>%d</td><td>%d</td><td>%d</td></tr>'
-        % (dt.date.fromisoformat(x['date']).strftime('%a %d %b'), x['new'],
-           x['followups'], x['total'])
-        for x in week)
-    heldtxt = ', '.join('%s %d' % (k, v) for k, v in held.most_common()) or 'none'
+        verdict = ('<b style="color:#1a7f37">No new leads needed yet.</b> %d sending days of new leads '
+                   'are queued.' % new_days_left)
+    week = days[:5]
+    nxt = 'Next 5 sending days: %d new leads, %d follow-ups.' % (
+        sum(x['new'] for x in week), sum(x['followups'] for x in week)) if week else ''
     fun_html = ''
     if fun:
         def pct(a, b):
-            return '%.1f%%' % (100.0 * a / b) if b else '-'
-        frows = ''.join(
-            '<tr><td>%s</td><td>%d</td><td>%d</td><td>%d (%s)</td><td>%d</td><td>%d (%s)</td></tr>'
-            % (('This week, ' if i == 0 else 'Week before, ') + w['label'], w['sent'], w['reached'],
-               w['replies'], pct(w['replies'], w['reached']), w['auto'],
-               w['interested'], pct(w['interested'], w['reached']))
-            for i, w in enumerate(fun))
-        fun_html = ('<h3>This week vs last week</h3>'
+            # a reply rate on a handful of new leads (holiday week) means nothing
+            return '%.1f%%' % (100.0 * a / b) if b >= 50 else '-'
+        fun_html = ('<h3>This week vs last</h3>'
                     '<table cellpadding="5" border="1" style="border-collapse:collapse;width:100%;font-size:13px">'
-                    '<tr style="background:#eee"><th align=left>Week</th><th>Emails sent</th>'
-                    '<th>New leads reached</th><th>Replies</th><th>Auto replies</th>'
-                    '<th>Interested</th></tr>' + frows + '</table>'
-                    '<p style="color:#888;font-size:12px">Replies and interested as a share of new leads '
-                    'reached that week. Interested counts leads marked interested in Instantly that week.</p>')
-    added = [p for p in per if p.get('added_week')]
-    add_html = ('<h3>New leads added this week</h3><p>'
-                + ('<b>%d</b> uploaded in the last 7 days: ' % sum(p['added_week'] for p in added)
-                   + ', '.join('%s %d' % (e(p['name'].replace('Pye ', '')), p['added_week'])
-                               for p in sorted(added, key=lambda p: -p['added_week']))
-                   if added else '<b style="color:#c00">None.</b> Nothing new went into Instantly this week.')
-                + '</p>')
-    bl = cr.get('blacklist') or {}
-    bl_html = ('<h3>Domain blacklist (SURBL)</h3><p>' + '<br>'.join(
-        '%s: %s' % (d, ('<b style="color:#c00">%s</b>' % e(s)) if s.startswith('LISTED')
-                    else ('<b style="color:#1a7f37">clean</b>' if s == 'clean' else e(s)))
-        for d, s in bl.items())
-        + '<br><span style="color:#888;font-size:12px">pyekiosks.com stays out of campaigns '
-          '(warmup only) until it shows clean.</span></p>') if bl else ''
-    return f"""<html><body style="font-family:Arial,sans-serif;max-width:640px;color:#222">
-<h2 style="margin-bottom:4px">Pye runway, week of {today.strftime('%d %b %Y')}</h2>
-<p style="color:#666;margin-top:0">Capacity {capacity} emails a sending day (Mon-Fri). Follow-ups go first.</p>
-{'<p style="background:#fde8e8;padding:10px;border-radius:6px"><b>Warning:</b> only %d sending days of new leads left. Upload or release more.</p>' % new_days_left if warn else ''}
-<table cellpadding="6" style="border-collapse:collapse;background:#f6f6f6;border-radius:6px;width:100%">
-<tr><td><b>{tot_left:,}</b><br>touches left</td><td><b>{tot_never:,}</b><br>leads not mailed yet</td>
-<td><b>{new_days_left}</b><br>sending days of new leads</td></tr>
-<tr><td colspan="3">Last touch 1 goes out: <b>{e(str(last_new))}</b>. Every touch finished by: <b>{e(end)}</b>.</td></tr></table>
+                    '<tr style="background:#eee"><th align=left>Week</th><th>Sent</th><th>New leads</th>'
+                    '<th>Replies</th><th>Interested</th></tr>' + ''.join(
+                        '<tr><td>%s</td><td>%d</td><td>%d</td><td>%d (%s)</td><td>%d</td></tr>'
+                        % (w['label'], w['sent'], w['reached'], w['replies'], pct(w['replies'], w['reached']),
+                           w['interested']) for w in fun) + '</table>')
+    added = sum(p.get('added_week', 0) for p in per)
+    releasable = sum(held.values())
+    rows = ''.join('<tr><td>%s</td><td>%d</td><td>%d</td></tr>'
+                   % (e(p['name'].replace('Pye ', '')), p['never_mailed'], p['touches_left'])
+                   for p in sorted(per, key=lambda p: -p['touches_left']) if p['touches_left'])
+    mv = cr['mv_credits'] if cr['mv_credits'] is not None else '?'
+    return f"""<html><body style="font-family:Arial,sans-serif;max-width:640px;color:#222;line-height:1.4">
+<h2 style="margin-bottom:4px">Pye weekly, {today.strftime('%d %b %Y')}</h2>
+<p style="margin-top:0">{verdict}</p>
+<table cellpadding="6" style="border-collapse:collapse;background:#f6f6f6;width:100%">
+<tr><td><b>{tot_never:,}</b><br>leads not mailed yet</td><td><b>{tot_left:,}</b><br>emails left to send</td>
+<td><b>{capacity}</b><br>emails a day</td></tr></table>
+<p style="color:#666;font-size:13px">{nxt} Last email goes out {e(end)}.</p>
 {fun_html}
-{add_html}
-{bl_html}
-<h3>Next 5 sending days</h3>
-<table cellpadding="5" border="1" style="border-collapse:collapse;width:100%"><tr style="background:#eee">
-<th align=left>Day</th><th>Touch 1</th><th>Follow-ups</th><th>Total</th></tr>{wk}</table>
+{deliv_html}
+<h3>Leads</h3>
+<p>Added to Instantly this week: <b>{added}</b>{'' if added else ' <b style="color:#c00">(none)</b>'}.<br>
+Ready in the master, not uploaded: <b>{ready}</b>. Could be released: <b>{releasable}</b>.<br>
+Apify left: <b>${cr['apify_left']:.2f}</b>. MillionVerifier credits: <b>{mv}</b>.</p>
 <h3>Per campaign</h3>
 <table cellpadding="5" border="1" style="border-collapse:collapse;width:100%;font-size:13px"><tr style="background:#eee">
-<th align=left>Campaign</th><th>Active</th><th>Not mailed</th><th>Touches left</th><th>Finished</th></tr>{rows}</table>
-<h3>Should we find more leads now?</h3>
-<p>{verdict}</p>
-<ul>{apify_rows}
-<li>Apify left in total: <b>${cr['apify_left']:.2f}</b>, about <b>{cr['est_leads']}</b> leads with an email
-at ${COST_PER_LEAD:.2f} each (Leads Finder, multi-unit groups; fewer survive verification and the ICP check)</li>
-<li>MillionVerifier credits: <b>{cr['mv_credits'] if cr['mv_credits'] is not None else 'unknown'}</b></li></ul>
-<h3>Not in Instantly yet</h3>
-<p>Send-ready in the master, not uploaded: <b>{ready}</b><br>
-Held pools that could be released: {e(heldtxt)}</p>
-<p style="color:#888;font-size:12px">Forecast assumes today's capacity and that every active lead gets all 3 touches
-(replies stop a sequence early, so real numbers run a little lower). Made by pipeline/runway_report.py.</p>
+<th align=left>Campaign</th><th>Not mailed</th><th>Emails left</th></tr>{rows}</table>
+<p style="color:#888;font-size:12px">Made by pipeline/runway_report.py.</p>
 </body></html>"""
 
 
-SENDING_DOMAINS = ('trypye.com', 'getpye.com', 'pyekiosks.com')
-
-
 def blacklist():
-    """SURBL check of the sending domains (pyekiosks.com listed ABUSE since Nov 2026).
-    SURBL answers 127.0.0.x when listed, NXDOMAIN when clean. Public resolver
-    9.9.9.9 is used because SURBL refuses some big resolvers."""
-    try:
-        import dns.resolver
-    except ImportError:
-        return {d: 'not checked (dnspython missing)' for d in SENDING_DOMAINS}
-    r = dns.resolver.Resolver(configure=False)
-    r.nameservers, r.lifetime = ['9.9.9.9'], 10
+    """Kept for client_weekly.py: {domain: 'clean' | 'LISTED (SURBL, ...)' | 'not checked'}.
+    The full check lives in deliverability.py."""
+    import deliverability
     out = {}
-    for d in SENDING_DOMAINS:
-        try:
-            out[d] = 'LISTED (%s)' % r.resolve(d + '.multi.surbl.org', 'A')[0].to_text()
-        except dns.resolver.NXDOMAIN:
-            out[d] = 'clean'
-        except Exception as ex:
-            out[d] = 'not checked (%s)' % type(ex).__name__
+    for d, v in deliverability.blacklists().items():
+        out[d] = ('LISTED (%s)' % ', '.join(v['listed'])) if v['listed'] else 'clean'
     return out
 
 
@@ -373,8 +318,13 @@ def build(today=None):
     days = simulate(queue, capacity, today)
     ready, held = master_pools(in_inst)
     cr = credits()
-    cr['blacklist'] = blacklist()
-    page = render(today, capacity, per, days, ready, held, cr, funnel(today))
+    try:
+        import deliverability
+        deliv_html = deliverability.render(deliverability.status(today))
+    except Exception as ex:                       # never break the weekly email
+        deliv_html = '<h3>Deliverability</h3><p>Could not check (%s).</p>' % html.escape(str(ex)[:100])
+    paused = bool(camps) and all(c.get('status') == 2 for c in camps)
+    page = render(today, capacity, per, days, ready, held, cr, funnel(today), deliv_html, paused)
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, 'runway-%s.html' % today.isoformat())
     with open(path, 'w', encoding='utf-8') as f:

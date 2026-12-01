@@ -1,0 +1,35 @@
+[
+ {
+  "id": "01a1d0fb-13cd-7b99-8a34-a3e603008c71",
+  "timestamp_created": "2026-11-12T18:17:57.966Z",
+  "timestamp_updated": "2026-11-12T18:20:41.098Z",
+  "organization": "56a94c74-d513-4248-a981-48d5476a24ba",
+  "status": 1,
+  "email_open_count": 0,
+  "email_reply_count": 0,
+  "email_click_count": 0,
+  "company_domain": "bigshoulderscoffee.com",
+  "status_summary": {},
+  "campaign": "1838b8ec-cc25-4062-934e-84400e15db40",
+  "email": "information@bigshoulderscoffee.com",
+  "personalization": "",
+  "website": "",
+  "last_name": "",
+  "first_name": "",
+  "company_name": "Big Shoulders Coffee",
+  "payload": {
+   "firstName": "",
+   "lastName": "",
+   "companyName": "Big Shoulders Coffee",
+   "website": "",
+   "personalization": "",
+   "Proof": "30 Burgers runs Pye in all seventeen of their restaurants.",
+   "Where": "across several locations, including Chicago",
+   "email": "information@bigshoulderscoffee.com",
+   "campaign": "1838b8ec-cc25-4062-934e-84400e15db40",
+   "Restaurant": "Big Shoulders Coffee"
+  },
+  "upload_method": "api",
+  "esp_code": 2
+ }
+]
