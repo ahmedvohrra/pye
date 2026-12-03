@@ -955,3 +955,10 @@ from Instantly (it was in no campaign): internal mail only.
 warmup on, daily limit 30, in no campaign: jegil@ (since 1 Dec), rodrigo@
 and littrell@ (since 3 Dec). Add to campaigns after ~2 weeks of warmup:
 around 17 Dec. That takes sending from 180 to 270 a day.
+
+2026-12-03 (Ahmed): dedicate the 3 pyeorders.com mailboxes to special
+low-volume campaigns (Exa openings, big chains, franchise, hotels) so they
+don't wait behind the main queue. Possible in Instantly: each campaign has
+its own mailbox list (same as the pyekiosks follow-ups). Start ~17 Dec after
+warmup, 90/day. Until then, optionally let a special campaign in at a small
+daily cap on the current 6 mailboxes.
