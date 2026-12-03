@@ -221,8 +221,11 @@ def collect(hours, apply):
             sent_keys = {l.split('\t')[1] for l in open(log, encoding='utf-8') if '\tSENT\t' in l}
         waiting = [{'key': k, 'who': m.get('who', ''), 'to': m.get('to', '')}
                    for k, m in SF.MESSAGES.items() if k not in sent_keys]
+        overdue = [{'key': k, 'who': SF.MESSAGES[k].get('who', ''),
+                    'send_after': SF.MESSAGES[k]['send_after']} for k in SF.due_keys()]
     except Exception as ex:                                   # never break the digest
         waiting = [{'key': 'error', 'who': 'could not read send_followups.py: %s' % ex, 'to': ''}]
+        overdue = []
     # tomorrow's sends, from the same day-by-day model as the weekly runway
     try:
         import runway_report as RR
@@ -236,7 +239,7 @@ def collect(hours, apply):
     except Exception as ex:                                   # never break the digest
         tomorrow = {'error': str(ex)[:120]}
     data = {'date': today, 'since_utc': since, 'replies': replies, 'hidden': hidden,
-            'interested': interested, 'campaigns': per_camp, 'waiting': waiting,
+            'interested': interested, 'campaigns': per_camp, 'waiting': waiting, 'overdue': overdue,
             'tomorrow': tomorrow, 'paused': paused,
             'sending': daily if isinstance(daily, list) else [],
             'mailboxes': [{'email': a['email'], 'status': a.get('status')} for a in accounts]}
@@ -327,6 +330,16 @@ def render(path):
     if worst:
         alerts.append('High bounces: ' + ', '.join('%s %.1f%%' % (c['name'].replace('Pye ', ''),
                       100.0 * c['bounced'] / c['sent']) for c in worst))
+    # An interested lead whose last message is newer than ours is waiting on
+    # us. On 24 Nov Mr Gyro's said yes to the trial, the approved reply was
+    # lost when the app closed, and nothing flagged it for 7 days.
+    for i in d['interested']:
+        if i.get('last_theirs') and (not i.get('last_ours') or i['last_theirs'] > i['last_ours']):
+            alerts.append('%s replied %s and we have not answered.'
+                          % (i['business'], ago(i['last_theirs'], now)))
+    for w in d.get('overdue', []):
+        alerts.append('Approved reply not sent yet: %s (%s), due since %s UTC.'
+                      % (w['key'], w['who'], w['send_after']))
     if last.get('sent') and not last.get('new_leads_contacted'):
         alerts.append('No new leads were started yesterday.')
 

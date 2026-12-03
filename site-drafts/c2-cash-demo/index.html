@@ -9,7 +9,7 @@
 <meta name="description" content="Self-order kiosks with no upfront hardware cost. They take cash, give change, and run on the POS you already have. Start a free trial.">
 <meta property="og:title" content="Pye kiosks: $0 upfront, takes cash, free trial">
 <meta property="og:description" content="Self-order kiosks on the POS you already have. Guests pay with card, tap or cash and get change back in bills.">
-<meta property="og:image" content="https://pye-site-drafts.vercel.app/assets/install-margate.webp">
+<meta property="og:image" content="https://pye-site-drafts.vercel.app/assets/eclair.webp">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +17,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,500..900&family=Onest:wght@400;500;700&family=Courier+Prime:wght@400;700&display=swap">
 <!--
 DRAFT C v2 (2026-12-01). Jègil picked C for ads. Changes from v1 (kept as v1-2026-11-29.html):
-- Kiosk redrawn as the Èclair: base plate, low left module (receipt slit, scanner window, LED bar),
+- Kiosk is Pye's real Èclair photo. Tower slot under the card reader = cash (bills in, change out);
+  long slit on the low left unit = receipt printer (Jègil, 2026-12-01).
+- Old note: kiosk was drawn as the Èclair: base plate, low left module (scanner window, LED bar),
   curved screen with rear panel, taller right tower with slanted top, card reader on the slope,
   bill slot, vertical LED, chevron LED on the side.
 - Cash is bills only. No coins in or out (Jègil). Smart cash recycler: bills in, change back in
@@ -54,7 +56,8 @@ a{color:inherit}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 #B0166C}
 header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:18px}
 .wordmark{font-family:var(--display);font-weight:900;font-stretch:130%;font-size:30px;text-decoration:none;letter-spacing:-.02em}
-.wordmark span{color:var(--led)}
+.logo-link{display:block;background:#fff;border-radius:12px;padding:6px 12px}
+.logo-link img{height:40px;width:auto}
 .small{min-height:44px;padding:0 16px;font-size:15px;box-shadow:0 4px 0 #B0166C}
 
 /* HERO: the offer is the headline, set like a menu board */
@@ -74,45 +77,60 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;paddi
 .try{font-weight:700;color:var(--counter-ink);font-size:15px}
 .try::after{content:" \2192"}
 
-/* KIOSK: SVG drawing of the Èclair, with the live screen and moving parts as HTML on top */
+/* KIOSK: the real Èclair photo. The live screen is mapped onto its curved display (homography + exact outline). */
 .demo{display:grid;justify-items:center;gap:14px;min-width:0}
-.kiosk{position:relative;width:min(100%,600px);aspect-ratio:520/650}
-.kiosk svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.ui{position:absolute;left:14.4%;top:12%;width:33.4%;height:50.2%;transform:skewX(-5deg);transform-origin:50% 100%;
-  container-type:inline-size;background:var(--paper);color:var(--paper-ink);border-radius:4.5cqw;overflow:hidden;display:flex;flex-direction:column}
-.ui::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
-  background:linear-gradient(90deg,rgba(0,0,0,.10),transparent 14%,transparent 80%,rgba(0,0,0,.12)),linear-gradient(160deg,rgba(255,255,255,.35),transparent 30%)}
-.ui-top{background:#19B5D8;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:4cqw 5cqw;font-weight:700;font-size:5.2cqw;letter-spacing:.02em}
-.lang{display:flex;gap:2cqw}.lang span{padding:.6cqw 2.6cqw;border-radius:2cqw;background:rgba(255,255,255,.25)}.lang span.on{background:#fff;color:#19B5D8}
-.ui-body{flex:1;padding:6cqw;display:flex;flex-direction:column;min-height:0}
-.step{display:none;flex-direction:column;gap:4.5cqw;height:100%}
+.kiosk{position:relative;width:min(100%,520px);aspect-ratio:611/775}
+.stage{position:absolute;left:0;top:0;width:611px;height:775px;transform-origin:0 0}
+.stage::before{content:"";position:absolute;left:10px;right:0;bottom:-14px;height:56px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.5),transparent)}
+.stage img{position:absolute;left:0;top:0;width:611px;height:775px;max-width:none}
+.screen-clip{position:absolute;inset:0}
+.ui{position:absolute;left:0;top:0;width:300px;height:540px;transform-origin:0 0;background:var(--paper);color:var(--paper-ink);display:flex;flex-direction:column}
+.ui::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,rgba(255,255,255,.28),transparent 35%),linear-gradient(90deg,rgba(0,0,0,.10),transparent 12%,transparent 85%,rgba(0,0,0,.08))}
+.ui-top{background:#19B5D8;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:18px 18px 16px 30px;font-weight:700;font-size:17px;letter-spacing:.02em}
+.lang{display:flex;gap:6px}.lang span{padding:2px 9px;border-radius:7px;background:rgba(255,255,255,.25)}.lang span.on{background:#fff;color:#19B5D8}
+.ui-body{flex:1;padding:22px 20px 28px 32px;display:flex;flex-direction:column;min-height:0}
+.step{display:none;flex-direction:column;gap:16px;height:100%}
 .step.on{display:flex;animation:in .35s cubic-bezier(.2,.8,.2,1)}
-@keyframes in{from{opacity:.3;transform:translateY(3cqw)}to{opacity:1;transform:none}}
-.ui h4{margin:0;font-family:var(--display);font-stretch:108%;font-weight:900;font-size:11.5cqw;line-height:1}
-.ui .price{color:#D3187E;font-weight:700;font-size:9cqw;line-height:1}
-.ui .muted{color:var(--paper-ink-2);font-size:6.6cqw;line-height:1.3}
-.ui .burger{width:44cqw;align-self:flex-end;margin-top:-4cqw}
-.ui button{font:700 6.4cqw/1.1 var(--body);border-radius:4cqw;border:0;cursor:pointer;min-height:16cqw;padding:0 5cqw}
+@keyframes in{from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:none}}
+.ui h4{margin:0;font-family:var(--display);font-stretch:108%;font-weight:900;font-size:42px;line-height:.98}
+.ui .price{color:#D3187E;font-weight:700;font-size:32px;line-height:1}
+.ui .muted{color:var(--paper-ink-2);font-size:20px;line-height:1.25}
+.ui .burger{width:150px;align-self:flex-end;margin-top:-8px}
+.ui button{font:700 23px/1.1 var(--body);border-radius:14px;border:0;cursor:pointer;min-height:60px;padding:0 18px}
 .ui button.go{background:#D3187E;color:#fff;margin-top:auto;width:100%}
-.ui button.opt{background:#EEF2F5;color:var(--paper-ink);text-align:left;display:flex;justify-content:space-between;align-items:center;gap:3cqw}
+.ui button.opt{background:#EEF2F5;color:var(--paper-ink);text-align:left;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .ui button.opt:hover{background:#E2E8ED}
-.ui .total{display:flex;justify-content:space-between;font-weight:700;font-size:7cqw;border-top:1px dashed #C9D2D8;padding-top:3cqw}
-.ui .big{font-family:var(--display);font-weight:900;font-stretch:112%;font-size:17cqw;line-height:.95}
-.ui .paidbar{height:3.5cqw;border-radius:4cqw;background:#E2E8ED;overflow:hidden}
+.ui .total{display:flex;justify-content:space-between;font-weight:700;font-size:24px;border-top:1.5px dashed #C9D2D8;padding-top:12px}
+.ui .big{font-family:var(--display);font-weight:900;font-stretch:100%;font-size:54px;line-height:.95}
+.ui .paidbar{height:14px;border-radius:14px;background:#E2E8ED;overflow:hidden}
 .ui .paidbar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--bill);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 
-/* moving parts, positioned in the drawing's coordinates (520 x 650) */
-.tag{position:absolute;font:700 clamp(8px,1.15vw,10.5px)/1.15 var(--body);letter-spacing:.05em;text-transform:uppercase;color:#5B6870;white-space:nowrap;pointer-events:none;text-align:center}
-.tag.slot-tag{left:12.5%;width:20%;top:66.6%}
-.tag.rcpt-tag{left:56.9%;width:23%;top:59.6%}
-.payout{position:absolute;left:15.4%;top:72.3%;width:14.2%;height:0;overflow:visible;pointer-events:none}
+/* moving parts, in the photo's pixel coordinates (611 x 775) */
+.tag{position:absolute;font:700 12.5px/1.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#7A8592;text-align:center;pointer-events:none}
+.tag.slot-tag{left:330px;top:532px;width:112px}
+.tag.rcpt-tag{left:82px;top:556px;width:100px}
+.payout{position:absolute;left:352px;top:516px;width:68px;height:0;overflow:visible;pointer-events:none}
 .payout .note{position:absolute;left:0;top:0;width:100%;aspect-ratio:2.35/1;border-radius:3px;background:var(--bill);border:1.5px solid var(--bill-edge);
-  display:grid;place-items:center;font:700 clamp(9px,1.4vw,12px)/1 var(--body);color:var(--bill-ink);box-shadow:0 4px 8px rgba(0,0,0,.25);
+  display:grid;place-items:center;font:700 13px/1 var(--body);color:var(--bill-ink);box-shadow:0 4px 8px rgba(0,0,0,.25);
   animation:payout .7s cubic-bezier(.16,1,.3,1) both}
-@keyframes payout{from{transform:translateY(-40%) scaleY(.15);opacity:0}to{transform:translate(var(--dx,0),var(--dy,40%)) rotate(var(--r,0deg));opacity:1}}
-.tongue{position:absolute;left:58.1%;top:56.6%;width:15%;height:17%;transform:scaleY(0);transform-origin:top;background:var(--paper);box-shadow:0 3px 6px rgba(0,0,0,.2);transition:transform 1.2s steps(10);
-  background-image:repeating-linear-gradient(180deg,transparent 0 5px,rgba(24,35,43,.35) 5px 6px);background-size:70% 100%;background-position:center;background-repeat:no-repeat}
+@keyframes payout{from{transform:translateY(-30%) scaleY(.15);opacity:0}to{transform:translate(var(--dx,0),var(--dy,40%)) rotate(var(--r,0deg));opacity:1}}
+.tongue{position:absolute;left:100px;top:590px;width:62px;height:96px;transform:scaleY(0);transform-origin:top;background:var(--paper);box-shadow:0 3px 6px rgba(0,0,0,.2);transition:transform 1.2s steps(10);
+  background-image:repeating-linear-gradient(180deg,transparent 0 6px,rgba(24,35,43,.35) 6px 7px);background-size:70% 100%;background-position:center;background-repeat:no-repeat}
 .tongue.on{transform:scaleY(1)}
+
+/* guide: what to tap and why */
+.guide{list-style:none;margin:0;padding:0;width:min(100%,520px);display:grid;gap:4px;counter-reset:g}
+.guide li{counter-increment:g;display:grid;grid-template-columns:30px 1fr;column-gap:12px;padding:8px 12px;border-radius:12px;color:var(--counter-ink-2);font-size:14.5px;line-height:1.35}
+.guide li::before{content:counter(g);grid-row:span 2;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(234,247,250,.35);font-weight:700;font-size:14px}
+.guide li b{color:var(--counter-ink);font-size:15.5px;align-self:center}
+.guide li span{display:none}
+.guide li em{font-style:normal;font-weight:700;color:var(--counter-ink)}
+.guide li.now{background:var(--counter-2);color:var(--counter-ink)}
+.guide li.now span{display:block}
+.guide li.now::before{background:var(--led);border-color:var(--led);color:var(--led-ink)}
+.guide li.past::before{content:"\2713";background:var(--bill);border-color:var(--bill);color:var(--bill-ink)}
+.ui button.hint{animation:hint 1.6s ease-in-out infinite}
+@keyframes hint{0%,100%{outline:4px solid rgba(255,61,165,0);outline-offset:2px}50%{outline:4px solid rgba(255,61,165,.85);outline-offset:4px}}
 
 /* wallet */
 .wallet{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center;min-height:60px}
@@ -159,7 +177,7 @@ section{padding-block:96px}
 .offer .copy p{color:var(--counter-ink-2);font-size:1.12rem;max-width:40ch}
 .receipt{padding:34px 34px 26px;font-size:16px;line-height:1.55;transform:rotate(1.2deg)}
 .receipt .c{text-align:center}
-.receipt .logo{font-family:var(--display);font-weight:900;font-stretch:130%;font-size:2rem;text-align:center}
+.receipt .logo{height:48px;width:auto;margin:0 auto 6px}
 .receipt .r span:last-child{white-space:nowrap}
 .receipt .tot{font-weight:700;font-size:1.25rem}
 .receipt .stamp{display:inline-block;margin-top:6px;padding:4px 10px;border:2px solid var(--led);color:#C0136F;font-weight:700;transform:rotate(-4deg)}
@@ -224,6 +242,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   .pair{grid-template-columns:1fr}
   section{padding-block:64px}
   .kiosk{width:min(100%,460px)}
+  .hero-copy{padding-top:8px}
 }
 @media (max-width:700px){
   .sticky-cta{display:flex;position:fixed;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;transform:translateY(160%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
@@ -242,12 +261,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   .bill{width:72px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-err{margin:0;color:#FF6B6B;font-weight:600}
+.form-err:empty{display:none}
 </style>
 </head>
 <body>
-<div class="draft-flag">Draft C2 for review. Not live. Demo menu and prices are samples. Form does not send.</div>
+<div class="draft-flag">Draft C2 for review. Not live. Demo menu and prices are samples. </div>
 <header><div class="wrap">
-  <a class="wordmark" href="#top" aria-label="Pye home">pye<span>.</span></a>
+  <a class="logo-link" href="#top"><img src="../assets/pye-logo.png" alt="Pye" width="183" height="68"></a>
   <a class="btn small" href="#trial">Start my free trial</a>
 </div></header>
 
@@ -262,77 +284,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
     <p class="lede">Self-order kiosks that run on top of the <b>POS you already have</b>. Guests pay with card, tap or cash.</p>
     <div class="cta-row">
       <a class="btn" href="#trial">Start my free trial</a>
-      <span class="try">Try it: pay the kiosk in cash</span>
+      <span class="try">Try it: order and pay in cash</span>
     </div>
   </div>
 
   <div class="demo" aria-label="Interactive demo of the Èclair cash kiosk">
-    <div class="kiosk" id="kiosk">
-      <svg viewBox="0 0 520 650" aria-hidden="true">
-        <defs>
-          <linearGradient id="gFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFD"/><stop offset="1" stop-color="#E2E6EB"/></linearGradient>
-          <linearGradient id="gSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D9DEE4"/><stop offset="1" stop-color="#C4CBD3"/></linearGradient>
-          <linearGradient id="gTop" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F4F6F8"/><stop offset="1" stop-color="#E6EAEE"/></linearGradient>
-          <linearGradient id="gBezel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A2E36"/><stop offset=".12" stop-color="#0C0E12"/><stop offset=".9" stop-color="#0C0E12"/><stop offset="1" stop-color="#262A31"/></linearGradient>
-          <radialGradient id="gShadow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
-          <filter id="glow" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
-        </defs>
-        <!-- floor shadow -->
-        <ellipse cx="262" cy="622" rx="260" ry="26" fill="url(#gShadow)"/>
-        <!-- base plate -->
-        <polygon points="20,606 474,606 504,588 50,588" fill="url(#gTop)"/>
-        <rect x="20" y="606" width="454" height="13" rx="2" fill="#E3E7EC"/>
-        <polygon points="474,606 504,588 504,601 474,619" fill="#C9D0D8"/>
-        <!-- rear panel behind the screen, with its side LED -->
-        <polygon points="250,118 296,96 296,420 250,436" fill="url(#gSide)"/>
-        <rect x="273" y="226" width="5" height="116" rx="2.5" fill="#FF3DA5" filter="url(#glow)" opacity=".9"/>
-        <rect x="274" y="228" width="3.5" height="112" rx="1.75" fill="#FF6FBE"/>
-        <!-- left module -->
-        <polygon points="40,428 274,428 300,412 66,412" fill="url(#gTop)"/>
-        <rect x="40" y="428" width="234" height="178" fill="url(#gFront)"/>
-        <polygon points="274,428 300,412 300,590 274,606" fill="url(#gSide)"/>
-        <rect x="74" y="464" width="86" height="18" rx="4" fill="#1B1F26"/><rect x="80" y="471" width="74" height="5" rx="2.5" fill="#05070A"/>
-        <rect x="196" y="460" width="30" height="22" rx="3" fill="#15181E"/>
-        <rect x="200" y="464" width="22" height="14" rx="2" fill="#26303B"/>
-        <rect x="86" y="560" width="150" height="9" rx="4.5" fill="#FF3DA5" filter="url(#glow)"/>
-        <rect x="86" y="560" width="150" height="9" rx="4.5" fill="#FF6FBE"/>
-        <!-- curved screen (bezel), leaning back -->
-        <g transform="translate(157 426) skewX(-5) translate(-157 -426)">
-          <path d="M84,52 H240 Q268,52 270,80 Q277,240 270,398 Q268,426 240,426 H84 Q56,426 54,398 Q47,240 54,80 Q56,52 84,52 Z" fill="url(#gBezel)"/>
-          <path d="M84,52 H240 Q268,52 270,80" fill="none" stroke="#3B414B" stroke-width="2"/>
-        </g>
-        <!-- right tower -->
-        <polygon points="276,332 406,332 438,274 308,274" fill="url(#gTop)"/>
-        <rect x="276" y="332" width="130" height="274" fill="url(#gFront)"/>
-        <polygon points="406,332 438,274 438,588 406,606" fill="url(#gSide)"/>
-        <!-- chevron LED on the tower side -->
-        <polygon points="410,372 432,446 410,524 415,524 437,446 415,372" fill="#FF3DA5" filter="url(#glow)"/>
-        <polygon points="410,372 432,446 410,524 415,524 437,446 415,372" fill="#FF6FBE"/>
-        <polyline points="416,566 424,556 432,548 432,560 424,568 416,576" fill="none" stroke="#9AA3AE" stroke-width="1.6"/>
-        <!-- receipt printer slot -->
-        <rect x="296" y="352" width="90" height="26" rx="4" fill="#1B1F26"/>
-        <rect x="302" y="362" width="78" height="5" rx="2.5" fill="#05070A"/>
-        <!-- vertical LED on tower front -->
-        <rect x="338" y="496" width="6" height="78" rx="3" fill="#FF3DA5" filter="url(#glow)"/>
-        <rect x="338" y="496" width="6" height="78" rx="3" fill="#FF6FBE"/>
-        <!-- card reader lying on the slanted top -->
-        <g transform="matrix(1 0 0.32 -1 292 338)">
-          <rect x="0" y="-4" width="84" height="6" rx="2" fill="#0B0D11"/>
-          <rect x="0" y="0" width="84" height="108" rx="9" fill="#16191F"/>
-          <rect x="12" y="66" width="60" height="28" rx="3" fill="#3A6A7A"/>
-          <rect x="34" y="98" width="16" height="5" rx="2" fill="#2B3039"/>
-          <g fill="#2E333D">
-            <rect x="12" y="44" width="16" height="9" rx="2"/><rect x="34" y="44" width="16" height="9" rx="2"/><rect x="56" y="44" width="16" height="9" rx="2"/>
-            <rect x="12" y="31" width="16" height="9" rx="2"/><rect x="34" y="31" width="16" height="9" rx="2"/><rect x="56" y="31" width="16" height="9" rx="2"/>
-            <rect x="12" y="18" width="16" height="9" rx="2"/><rect x="34" y="18" width="16" height="9" rx="2"/><rect x="56" y="18" width="16" height="9" rx="2"/>
-          </g>
-          <rect x="12" y="6" width="16" height="8" rx="2" fill="#B83A3A"/><rect x="34" y="6" width="16" height="8" rx="2" fill="#C9B23A"/><rect x="56" y="6" width="16" height="8" rx="2" fill="#3A9A4A"/>
-        </g>
-      </svg>
-
+    <div class="kiosk" id="kiosk"><div class="stage" id="stage">
+      <img src="../assets/eclair-real.webp" alt="Pye Èclair countertop kiosk with curved touchscreen, card reader and cash slot" width="611" height="775">
+      <div class="screen-clip" style="clip-path:polygon(356px 30px,309px 36px,262px 42px,214px 48px,172px 54px,171px 60px,171px 66px,170px 72px,170px 78px,170px 84px,169px 90px,168px 96px,168px 102px,167px 108px,167px 114px,166px 120px,166px 126px,165px 132px,164px 138px,164px 144px,163px 150px,162px 156px,161px 162px,161px 168px,160px 174px,159px 180px,158px 186px,158px 192px,157px 198px,156px 204px,155px 210px,154px 216px,153px 222px,152px 228px,152px 234px,151px 240px,150px 246px,149px 252px,148px 258px,146px 264px,145px 270px,144px 276px,143px 282px,142px 288px,141px 294px,140px 300px,139px 306px,137px 312px,136px 318px,135px 324px,134px 330px,132px 336px,131px 342px,130px 348px,128px 354px,127px 360px,125px 366px,124px 372px,122px 378px,121px 384px,119px 390px,118px 396px,116px 402px,115px 408px,113px 414px,112px 420px,110px 426px,108px 432px,107px 438px,105px 444px,104px 450px,102px 456px,100px 462px,99px 468px,198px 474px,296px 477px,298px 471px,299px 465px,301px 459px,302px 453px,303px 447px,305px 441px,306px 435px,307px 429px,309px 423px,310px 417px,311px 411px,313px 405px,314px 399px,315px 393px,317px 387px,318px 381px,319px 375px,320px 369px,321px 363px,323px 357px,324px 351px,325px 345px,326px 339px,327px 333px,328px 327px,330px 321px,331px 315px,332px 309px,333px 303px,334px 297px,335px 291px,336px 285px,337px 279px,338px 273px,338px 267px,339px 261px,340px 255px,341px 249px,342px 243px,343px 237px,344px 231px,344px 225px,345px 219px,346px 213px,347px 207px,348px 201px,348px 195px,349px 189px,350px 183px,350px 177px,351px 171px,352px 165px,352px 159px,353px 153px,354px 147px,354px 141px,355px 135px,355px 129px,356px 123px,357px 117px,357px 111px,358px 105px,358px 99px,359px 93px,359px 87px,360px 81px,360px 75px,361px 69px,361px 63px,361px 57px,362px 51px,362px 45px,362px 39px,363px 33px)">
       <div class="ui"><div class="ui-top"><span>YOUR BRAND</span><span class="lang"><span class="on">EN</span><span>ES</span></span></div>
         <div class="ui-body" id="ui">
-          <div class="step on" data-step="item">
+          <div class="step on" data-step="start">
+            <p class="muted">Welcome</p>
+            <h4>Hungry?<br>Order here.</h4>
+            <p class="muted">Pay with card, tap or cash.</p>
+            <button class="go" data-go="item">Start order</button>
+          </div>
+          <div class="step" data-step="item">
             <h4>Double Burger</h4>
             <div class="price">$9.00</div>
             <svg class="burger" viewBox="0 0 96 72" aria-hidden="true"><path d="M8 30a40 26 0 0 1 80 0z" fill="#E8A64B"/><rect x="6" y="30" width="84" height="6" fill="#5DB04F"/><rect x="8" y="36" width="80" height="11" fill="#6B3A22"/><rect x="7" y="47" width="82" height="4" fill="#F2C230"/><rect x="8" y="51" width="80" height="9" fill="#6B3A22"/><rect x="8" y="60" width="80" height="11" rx="5" fill="#E8A64B"/></svg>
@@ -356,7 +324,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
             <div class="total"><span>Total</span><span class="js-total">$9.00</span></div>
             <div class="total" style="border:0;padding:0"><span>Paid</span><span id="t-paid">$0.00</span></div>
             <div class="paidbar"><i id="bar"></i></div>
-            <p class="muted">Tap a bill below the kiosk.</p>
+            <p class="muted">Feed bills into the slot on the tower.</p>
           </div>
           <div class="step" data-step="card">
             <h4>Tap your card</h4>
@@ -366,27 +334,34 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
           <div class="step" data-step="done">
             <p class="muted">Order 214 sent to the kitchen</p>
             <div class="big" id="d-title">Change<br>$7</div>
-            <p class="muted" id="d-sub">Take your bills from the cash slot.</p>
+            <p class="muted" id="d-sub">Take your change from the bill slot.</p>
             <button class="go" data-go="reset" style="background:#19B5D8">New order</button>
           </div>
         </div>
       </div>
-
-      <span class="tag slot-tag">Bills in<br>Change out</span>
+      </div>
+      <span class="tag slot-tag">Cash in<br>Change out</span>
       <span class="tag rcpt-tag">Receipt</span>
       <div class="payout" id="payout"></div>
       <div class="tongue" id="tongue"></div>
-    </div>
+    </div></div>
 
+    <ol class="guide" id="guide" aria-live="polite">
+      <li data-g="1"><b>Start order</b><span>Tap <em>Start order</em> on the screen, like a guest walking up.</span></li>
+      <li data-g="2"><b>Build the order</b><span>Tap <em>Add to order</em>, then pick a meal or <em>No thanks</em>. This is the upsell screen.</span></li>
+      <li data-g="3"><b>Choose Cash</b><span>Tap <em>Cash</em>. This is the guest who has no card.</span></li>
+      <li data-g="4"><b>Pay with bills</b><span>Tap a bill from the wallet below. It goes into the cash slot on the tower. Pay more than the total to see change.</span></li>
+      <li data-g="5"><b>Change and receipt</b><span>Change comes back in bills from the same slot. The receipt prints on the left. No cashier needed.</span></li>
+    </ol>
     <div class="wallet" id="wallet">
-      <p>Your wallet</p>
+      <p id="wallet-note">Your wallet. Use it at step 4.</p>
       <button class="bill" data-bill="1" >$1</button>
       <button class="bill" data-bill="5" >$5</button>
       <button class="bill" data-bill="10" >$10</button>
       <button class="bill" data-bill="20" >$20</button>
     </div>
     <div class="paper mini-receipt" id="mini" aria-live="polite"></div>
-    <p class="demo-done" id="demo-done">No cashier needed. That is every cash order at your store.</p>
+    <p class="demo-done" id="demo-done">That is a cash order with no cashier.</p>
     <p class="sample">Sample menu and prices.</p>
   </div>
 </div></section>
@@ -402,10 +377,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 </div></section>
 
 <section class="proof"><div class="wrap">
-  <figure class="install"><img src="../assets/install-margate.webp" alt="Pye countertop and floor kiosks installed at Margate Dairy Bar and Burger" width="2000" height="1334" loading="lazy"><figcaption>Pye kiosks at Margate Dairy Bar &amp; Burger</figcaption></figure>
   <div class="ticket">
     <div class="k">90 days</div>
-    <p>A Pye kiosk runs in the Dunkin' at Meadowlands Racetrack. We designed it, connected it to their POS and installed it in 90 days.</p>
+    <p>Four Pye kiosks run in the Dunkin' at Meadowlands Racetrack. Pye had 90 days to design them, connect them to the POS and get them in before opening day.</p>
   </div>
   <div class="ticket">
     <blockquote>"Pye provides an easy and affordable solution for customers at the bar next door to order food from our restaurant's self-ordering kiosk, increasing our daily sales and customer retention."</blockquote>
@@ -420,7 +394,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   </div>
   <ol>
     <li><span class="n">1</span><div><b>The guest feeds in a bill</b><span>The kiosk checks it before it takes it.</span></div></li>
-    <li><span class="n">2</span><div><b>Change comes back in bills</b><span>From the same slot, so the guest never needs a cashier.</span></div></li>
+    <li><span class="n">2</span><div><b>Change comes back in bills</b><span>From the same slot, so the guest does not need a cashier.</span></div></li>
     <li><span class="n">3</span><div><b>The rest goes to a locked cashbox</b><span>The recycler keeps some bills on hand to pay out change.</span></div></li>
   </ol>
 </div></section>
@@ -432,23 +406,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
     <div><a class="btn" href="#trial">Start my free trial</a></div>
   </div>
   <div class="paper receipt" aria-label="What the Pye subscription includes">
-    <div class="logo">pye.</div>
+    <img class="logo" src="../assets/pye-logo.png" alt="Pye" width="183" height="68">
     <div class="c">SELF-ORDER KIOSK<br>ON YOUR CURRENT POS</div>
     <hr>
     <div class="r"><span>Kiosk hardware, upfront</span><span>$0.00</span></div>
     <div class="r"><span>Installation</span><span>INCLUDED</span></div>
     <div class="r"><span>Menu setup</span><span>INCLUDED</span></div>
     <div class="r"><span>Software + upgrades</span><span>INCLUDED</span></div>
-    <div class="r"><span>Hardware upgrades</span><span>INCLUDED</span></div>
     <div class="r"><span>Tech support</span><span>INCLUDED</span></div>
     <div class="r"><span>Warranty</span><span>LIFETIME</span></div>
-    <div class="r"><span>Multi-language menu</span><span>INCLUDED</span></div>
-    <div class="r"><span>Allergen + nutrition menu</span><span>INCLUDED</span></div>
     <hr>
     <div class="r tot"><span>DUE TODAY</span><span>$0.00</span></div>
     <div class="r"><span>Then</span><span>ONE MONTHLY FEE</span></div>
     <hr>
-    <div class="c">No hidden fees. Subject to approval.<br><span class="stamp">FREE TRIAL</span></div>
+    <div class="c">Subject to approval.<br><span class="stamp">FREE TRIAL</span></div>
     <div class="barcode" aria-hidden="true"></div>
     <div class="c" style="font-size:13px;margin-top:6px">THANK YOU. COME AGAIN.</div>
   </div>
@@ -484,18 +455,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
       <div class="meta"><span>ORDER: FREE TRIAL</span><span>$0.00</span></div>
       <h3>Start my free trial</h3>
       <div class="row">
-        <label for="c-name">Your name<input id="c-name" autocomplete="name" required></label>
-        <label for="c-email">Work email<input id="c-email" type="email" autocomplete="email" required></label>
+        <label for="c-name">Your name<input id="c-name" name="name" autocomplete="name" required></label>
+        <label for="c-email">Work email<input id="c-email" name="email" type="email" autocomplete="email" required></label>
       </div>
-      <label for="c-rest">Restaurant name<input id="c-rest" autocomplete="organization" required></label>
+      <label for="c-rest">Restaurant name<input id="c-rest" name="restaurant" autocomplete="organization" required></label>
       <div class="row">
-        <label for="c-stores">Stores<select id="c-stores"><option>1</option><option>2</option><option selected>3 to 5</option><option>6 to 20</option><option>More than 20</option></select></label>
-        <label for="c-pos">Your POS<select id="c-pos"><option value="">Pick one</option><option>Toast</option><option>Square</option><option>Clover</option><option>Shift4 / SkyTab</option><option>SpotOn</option><option>Other</option></select></label>
+        <label for="c-stores">Stores<select id="c-stores" name="stores"><option>1</option><option>2</option><option selected>3 to 5</option><option>6 to 20</option><option>More than 20</option></select></label>
+        <label for="c-pos">Your POS<select id="c-pos" name="pos"><option value="">Pick one</option><option>Toast</option><option>Square</option><option>Clover</option><option>Shift4 / SkyTab</option><option>SpotOn</option><option>Other</option></select></label>
       </div>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
       <button class="btn" type="submit">Start my free trial</button>
+      <p class="form-err" role="alert"></p>
       <p class="fine">No upfront hardware cost. We reply by email.</p>
     </div>
-    <div class="done" role="status"><h3>Order received.</h3><p>We will reply by email. (Draft: nothing was sent.)</p></div>
+    <div class="done" role="status"><h3>Order received.</h3><p>We will reply by email.</p></div>
   </form>
 </div></section>
 
@@ -503,9 +476,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <h2>Questions owners ask.</h2>
   <div>
     <details><summary>Will it work with my POS?</summary><p>Pye runs on top of your current POS, so orders land where they do today. Tell us your POS and we confirm the fit before install.</p></details>
-    <details><summary>What does it cost?</summary><p>No upfront hardware cost. One monthly subscription, subject to approval. We quote after a short look at your store.</p></details>
+    <details><summary>What does it cost?</summary><p>No upfront hardware cost. One monthly subscription, subject to approval. We quote once we know your store and POS.</p></details>
     <details><summary>Does it take coins?</summary><p>No. The kiosk takes bills, card and tap. Change comes back in bills.</p></details>
-    <details><summary>How long does install take?</summary><p>It depends on your menu and POS. The Dunkin' at Meadowlands Racetrack went from design to install in 90 days.</p></details>
+    <details><summary>How long does install take?</summary><p>It depends on your menu and POS. For the Dunkin' at Meadowlands Racetrack, Pye had 90 days to design, connect and install before opening day.</p></details>
   </div>
 </div></section>
 </main>
@@ -513,28 +486,55 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 <footer><div class="wrap"><span>Pye Self-Service Solutions · 3552 Lorna Ridge Dr, Hoover, AL 35216</span><a href="#trial">Start my free trial</a></div></footer>
 
 <script>
+function pyeSend(f){
+  var btn=f.querySelector('button[type=submit]'),err=f.querySelector('.form-err'),label=btn.textContent,d={};
+  new FormData(f).forEach(function(v,k){d[k]=v});d.page=location.href;
+  btn.disabled=true;btn.textContent='Sending...';err.textContent='';
+  fetch('https://vohru-n8n.duckdns.org/webhook/pye-trial',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+    .then(function(r){if(!r.ok)throw new Error(r.status);f.classList.add('sent')})
+    .catch(function(){btn.disabled=false;btn.textContent=label;err.textContent='That did not go through. Please try again.'});
+}
+</script>
+<script>
 (function(){
 const ui=document.getElementById('ui'), bills=[...document.querySelectorAll('.bill')], payout=document.getElementById('payout'),
   tongue=document.getElementById('tongue'), mini=document.getElementById('mini'), doneMsg=document.getElementById('demo-done'), kiosk=document.getElementById('kiosk');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const BASE=9; let total=BASE, paid=0, addon=0, addonName='';
 const usd=d=>'$'+d.toFixed(2);
-let cur='item';function go(step){cur=step;ui.querySelectorAll('.step').forEach(s=>s.classList.toggle('on',s.dataset.step===step));bills.forEach(b=>b.disabled=step==='done')}
+const G={start:1,item:2,upsell:2,pay:3,cash:4,card:4,done:5},HINT={start:'[data-go="item"]',item:'[data-go="upsell"]',pay:'[data-pay="cash"]',card:'[data-go="paidcard"]',done:'[data-go="reset"]'};
+const guide=[...document.querySelectorAll('#guide li')],wnote=document.getElementById('wallet-note');
+let cur='start';function go(step){cur=step;ui.querySelectorAll('.step').forEach(s=>s.classList.toggle('on',s.dataset.step===step));
+  bills.forEach(b=>b.disabled=step!=='cash');
+  const g=G[step];guide.forEach(li=>{const n=+li.dataset.g;li.classList.toggle('now',n===g);li.classList.toggle('past',n<g)});
+  ui.querySelectorAll('.hint').forEach(b=>b.classList.remove('hint'));const h=HINT[step]&&ui.querySelector('[data-step="'+step+'"] '+HINT[step]);if(h)h.classList.add('hint');
+  wnote.textContent=step==='cash'?'Your wallet. Tap a bill to feed it in.':step==='done'?'Your wallet':'Your wallet. Use it at step 4.'}
 function setTotal(){document.querySelectorAll('.js-total').forEach(e=>e.textContent=usd(total))}
 function reset(){total=BASE;paid=0;addon=0;addonName='';payout.innerHTML='';tongue.classList.remove('on');mini.classList.remove('on');mini.innerHTML='';
-  doneMsg.classList.remove('on');document.getElementById('bar').style.transform='scaleX(0)';document.getElementById('t-paid').textContent=usd(0);setTotal();go('item')}
+  doneMsg.classList.remove('on');document.getElementById('bar').style.transform='scaleX(0)';document.getElementById('t-paid').textContent=usd(0);setTotal();go('start')}
 ui.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.go==='upsell')go('upsell');
+  if(b.dataset.go==='item')go('item');
+  else if(b.dataset.go==='upsell')go('upsell');
   else if('add' in b.dataset){addon=+b.dataset.add;addonName=addon===4?'Fries + drink':addon===5?'Shake':'';total=BASE+addon;setTotal();go('pay')}
   else if(b.dataset.pay==='cash')go('cash');
   else if(b.dataset.pay==='card')go('card');
   else if(b.dataset.go==='paidcard')finish(false);
   else if(b.dataset.go==='reset')reset();
 });
-// bills fly into the tower slot
-const SLOT={x:117/520,y:473/650};
-bills.forEach(n=>n.addEventListener('click',()=>{if(n.disabled)return;const v=+n.dataset.bill;if(cur!=='cash')go('cash');
-  if(!reduce){const a=n.getBoundingClientRect(),k=kiosk.getBoundingClientRect();const sx=k.left+k.width*SLOT.x,sy=k.top+k.height*SLOT.y;
+// fit the photo stage to the box, and map the live screen onto the curved display
+const stage=document.getElementById('stage'),uiBox=document.querySelector('.ui');let S=1;
+function fit(){S=kiosk.clientWidth/611;stage.style.transform='scale('+S+')'}
+function homography(w,h,q){const src=[[0,0],[w,0],[w,h],[0,h]],A=[],B=[];
+  for(let i=0;i<4;i++){const[x,y]=src[i],[X,Y]=q[i];A.push([x,y,1,0,0,0,-x*X,-y*X]);B.push(X);A.push([0,0,0,x,y,1,-x*Y,-y*Y]);B.push(Y)}
+  for(let c=0;c<8;c++){let p=c;for(let r=c+1;r<8;r++)if(Math.abs(A[r][c])>Math.abs(A[p][c]))p=r;[A[c],A[p]]=[A[p],A[c]];[B[c],B[p]]=[B[p],B[c]];
+    for(let r=0;r<8;r++){if(r===c)continue;const f=A[r][c]/A[c][c];for(let k=c;k<8;k++)A[r][k]-=f*A[c][k];B[r]-=f*B[c]}}
+  const[a,b,c,d,e,f,g,hh]=B.map((v,i)=>v/A[i][i]);return 'matrix3d('+[a,d,0,g,b,e,0,hh,0,0,1,0,c,f,0,1].join(',')+')'}
+uiBox.style.transform=homography(300,540,[[167,50],[369,25],[301,483],[94,473]]);
+fit();addEventListener('resize',fit);
+// bills fly into the bill slot on the tower (Jegil: tower = cash, left slit = receipt printer)
+const SLOT={x:386,y:508};
+bills.forEach(n=>n.addEventListener('click',()=>{if(n.disabled||cur!=='cash')return;const v=+n.dataset.bill;
+  if(!reduce){const a=n.getBoundingClientRect(),k=kiosk.getBoundingClientRect();const sx=k.left+SLOT.x*S,sy=k.top+SLOT.y*S;
     const f=n.cloneNode(true);f.className='bill flying';Object.assign(f.style,{left:a.left+'px',top:a.top+'px',width:a.width+'px',height:a.height+'px'});
     document.body.appendChild(f);requestAnimationFrame(()=>{f.style.transform='translate('+(sx-a.left-a.width/2)+'px,'+(sy-a.top-a.height/2)+'px) scale(.7,.12)';f.style.opacity='.25'});
     setTimeout(()=>f.remove(),600)}
@@ -546,7 +546,7 @@ function breakdown(c){const out=[];[10,5,1].forEach(d=>{while(c>=d){out.push(d);
 function finish(cash){bills.forEach(b=>b.disabled=true);const change=cash?paid-total:0;
   setTimeout(()=>{
     document.getElementById('d-title').innerHTML=cash?(change?'Change<br>$'+change:'Paid'):'Paid<br>$'+total;
-    document.getElementById('d-sub').textContent=cash?(change?'Take your bills from the cash slot.':'Exact cash. Thank you.'):'Card approved. Thank you.';
+    document.getElementById('d-sub').textContent=cash?(change?'Take your change from the bill slot.':'Exact cash. Thank you.'):'Card approved. Thank you.';
     go('done');
     if(cash&&change){breakdown(change).forEach((d,i)=>{const el=document.createElement('div');el.className='note';el.textContent='$'+d;
       el.style.setProperty('--dy',(40+i*30)+'%');el.style.setProperty('--dx',(i%2?6:-4)+'%');el.style.setProperty('--r',(i%2?3:-4)+'deg');
@@ -568,7 +568,7 @@ new IntersectionObserver(e=>{heroVis=e[0].isIntersecting;upd()}).observe(heroBtn
 document.getElementById('trial-form').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
   const bad=[...f.querySelectorAll('[required]')].filter(i=>!i.value.trim()||(i.type==='email'&&!/^\S+@\S+\.\S+$/.test(i.value)));
   f.querySelectorAll('input').forEach(i=>i.style.borderColor='');
-  if(bad.length){bad.forEach(i=>i.style.borderColor='var(--led)');bad[0].focus();return}f.classList.add('sent')});
+  if(bad.length){bad.forEach(i=>i.style.borderColor='var(--led)');bad[0].focus();return}pyeSend(f)});
 })();
 </script>
 </body>

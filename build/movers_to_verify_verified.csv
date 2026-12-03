@@ -1,0 +1,16 @@
+email,first_name,last_name,title,company_name,company_domain,previous,mv_result
+jcaplan@churchs.com,Jeff,Caplan,"SVP, Chief Technology Officer",Church's Texas Chicken,churchs.com,Hooters,catch_all
+jdouglas@loumalnatis.com,Jeff,Douglas,Chief Technology Officer,Lou Malnati's Pizzeria,loumalnatis.com,Potbelly,catch_all
+toddp@freddysusa.com,Todd,Paladini,Chief Information Officer,Freddy's Frozen Custard & Steakburgers,freddysusa.com,Cafe Rio,ok
+todd@freddysusa.com,Todd,Paladini,Chief Information Officer,Freddy's Frozen Custard & Steakburgers,freddysusa.com,Cafe Rio,unknown
+mburns@caferio.com,Mike,Burns,Chief Executive Officer,Cafe Rio,caferio.com,&pizza,invalid
+john.owen@blazepizza.com,John,Owen,Chief Executive Officer,Blaze Pizza,blazepizza.com,Scooter's Coffee,ok
+erosenzweig@lunagrill.com,Eric,Rosenzweig,Vice President Information Technology,Luna Grill,lunagrill.com,Rubio's,unknown
+ame.hull@hattieb.com,Ame,Hull,Chief Operations Officer,Hattie B's Hot Chicken,hattieb.com,Tatte,catch_all
+ssvenson@evergreens.com,Scott,Svenson,Executive Chairman,Evergreens,evergreens.com,MOD Pizza,ok
+jdikos@greatharvest.com,John,Dikos,Chief Executive Officer,Great Harvest Bread Co.,greatharvest.com,MOD Pizza,invalid
+johnd@greatharvest.com,John,Dikos,Chief Executive Officer,Great Harvest Bread Co.,greatharvest.com,MOD Pizza,invalid
+swilliams@tastyrg.com,Steven,Williams,Regional Director of Operations,Tasty Restaurant Group,tastyrg.com,Andy's Frozen Custard,ok
+eknott@tikitaco.com,Eric,Knott,Chief Executive Officer,TikiTaco,tikitaco.com,PDQ,invalid
+eric@tikitaco.com,Eric,Knott,Chief Executive Officer,TikiTaco,tikitaco.com,PDQ,ok
+brian@saigonhustle.com,Brian,Thompson,Chief Operating Officer,Saigon Hustle,saigonhustle.com,Tijuana Flats,ok

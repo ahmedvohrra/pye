@@ -24,7 +24,7 @@ Hi {{Greet}},
 
 Most kiosks only take cards, so cash guests still line up at the counter.
 
-Ours take cash and coins and give change. Every guest can use them, and your
+Ours take cash and give change in bills. Every guest can use them, and your
 crew can stay on the food.
 
 ## T3 (day 7). Subject: no big upfront cost
@@ -34,7 +34,7 @@ Hi {{Greet}},
 No upfront hardware cost. You pay small monthly installments, and that
 covers install, menu setup, support, upgrades and a lifetime warranty.
 
-So adding kiosks across {{Brand}} does not need a big check up front.
+So adding kiosks across {{Brand}} does not need a big hardware budget.
 
 Worth a 15-minute call?
 
@@ -52,5 +52,5 @@ If now is not the time, just say so and I will stop.
 
 - "If it does not pay for itself, we take it back" needs Jègil's OK (free
   trial terms). Remove it if he says no.
-- "No upfront hardware cost" is on Pye's site with "subject to approval".
+- "No upfront cost" kept by Ahmed 2026-12-02. Jègil said shipping or first month is collected upfront, so never say "$0 today" or "free shipping".
 - No prices, no em-dashes.

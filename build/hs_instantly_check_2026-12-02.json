@@ -1,0 +1,1277 @@
+{
+ "contacts": {
+  "christina@slimchickens.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "downing@barberitos.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "anditrindlemersch@philzcoffee.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-06-21"
+  },
+  "davidbeauregard@mamannyc.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "aali@churchs.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-04-11"
+  },
+  "asmith@nationsrestaurants.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "eric@tikitaco.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "charles.watson@smallssliders.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "danielle@jeffsbagelrun.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "alex@donutnv.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "ibrahim@qahwahhouse.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "heath@hteao.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-11"
+  },
+  "jay.tortorice@jasonsdeli.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-04-15"
+  },
+  "mbaker@robeks.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "kclark@farmerboys.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "jlorence@bobbysburgers.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "lawton@ellianos.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "kim@saltandstraw.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "joe@onohawaiianbbq.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-05-31"
+  },
+  "john.owen@scooterscoffee.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "jenna@vanleeuwenicecream.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "steller@fiveguys.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "ppfeiffer@hungryhowies.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "sholliday@lunagrill.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2025-09-16"
+  },
+  "rodneya@pancheros.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  },
+  "paul@unclecharleys.com": {
+   "stage": "lead",
+   "deals": "0",
+   "last": "2026-11-30"
+  }
+ },
+ "companies": {
+  "anotherbrokenegg.com": [
+   {
+    "createdate": "2025-09-04T17:51:24.155Z",
+    "domain": "www.anotherbrokenegg.com",
+    "hs_lastmodifieddate": "2026-10-19T18:28:14.675Z",
+    "hs_object_id": "39149654285",
+    "lifecyclestage": "lead",
+    "name": "Another Broken Egg Cafe",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "barberitos.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.682Z",
+    "domain": "barberitos.com",
+    "hs_lastmodifieddate": "2026-11-30T14:12:41.073Z",
+    "hs_object_id": "61770963716",
+    "lifecyclestage": "lead",
+    "name": "Barberitos",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "bentosushi.com": [
+   {
+    "createdate": "2026-11-30T13:56:20.075Z",
+    "domain": "bentosushi.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:31.985Z",
+    "hs_object_id": "61794911667",
+    "lifecyclestage": "lead",
+    "name": "Bento Sushi",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "blazepizza.com": [
+   {
+    "createdate": "2025-09-04T18:07:45.970Z",
+    "domain": "blazepizza.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:31.963Z",
+    "hs_object_id": "39131457708",
+    "lifecyclestage": "lead",
+    "name": "Blaze Pizza",
+    "notes_last_updated": null,
+    "num_associated_contacts": "16",
+    "num_associated_deals": null
+   }
+  ],
+  "bobbysburgers.com": [
+   {
+    "createdate": "2025-09-04T18:12:22.127Z",
+    "domain": "bobbysburgers.com",
+    "hs_lastmodifieddate": "2026-11-20T00:20:12.543Z",
+    "hs_object_id": "39142594480",
+    "lifecyclestage": "lead",
+    "name": "Bobby's Burgers",
+    "notes_last_updated": null,
+    "num_associated_contacts": "10",
+    "num_associated_deals": null
+   }
+  ],
+  "bojangles.com": [
+   {
+    "createdate": "2025-09-04T18:18:15.810Z",
+    "domain": "bojangles.com",
+    "hs_lastmodifieddate": "2026-07-09T08:50:56.458Z",
+    "hs_object_id": "39145307676",
+    "lifecyclestage": "lead",
+    "name": "Bojangles",
+    "notes_last_updated": null,
+    "num_associated_contacts": "33",
+    "num_associated_deals": null
+   }
+  ],
+  "bonchon.com": [
+   {
+    "createdate": "2025-09-04T18:21:55.246Z",
+    "domain": "bonchon.com",
+    "hs_lastmodifieddate": "2026-11-01T02:07:00.964Z",
+    "hs_object_id": "39110265741",
+    "lifecyclestage": "lead",
+    "name": "Bonchon",
+    "notes_last_updated": null,
+    "num_associated_contacts": "7",
+    "num_associated_deals": null
+   }
+  ],
+  "bubbakoos.com": [
+   {
+    "createdate": "2026-11-30T13:56:23.103Z",
+    "domain": "bubbakoos.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:35.113Z",
+    "hs_object_id": "61794911668",
+    "lifecyclestage": "lead",
+    "name": "Bubbakoo's",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "buona.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.799Z",
+    "domain": "buona.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:31.240Z",
+    "hs_object_id": "61775699811",
+    "lifecyclestage": "lead",
+    "name": "Buona",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "caferio.com": [
+   {
+    "createdate": "2025-05-07T21:26:51.444Z",
+    "domain": "caferio.com",
+    "hs_lastmodifieddate": "2026-09-10T19:50:06.863Z",
+    "hs_object_id": "33144680726",
+    "lifecyclestage": "customer",
+    "name": "Cafe Rio",
+    "notes_last_updated": "2026-08-17T14:43:23.905Z",
+    "num_associated_contacts": "3",
+    "num_associated_deals": "1"
+   }
+  ],
+  "captainds.com": [
+   {
+    "createdate": "2025-09-21T22:44:53.591Z",
+    "domain": "captainds.com",
+    "hs_lastmodifieddate": "2026-11-01T00:53:59.258Z",
+    "hs_object_id": "39723478644",
+    "lifecyclestage": "lead",
+    "name": "Captain D's",
+    "notes_last_updated": "2025-09-22T14:17:54.761Z",
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "cariboucoffee.com": [
+   {
+    "createdate": "2026-01-22T23:53:37.071Z",
+    "domain": "cariboucoffee.com",
+    "hs_lastmodifieddate": "2026-10-07T06:49:35.774Z",
+    "hs_object_id": "49455633200",
+    "lifecyclestage": "lead",
+    "name": "Caribou Coffee",
+    "notes_last_updated": null,
+    "num_associated_contacts": "17",
+    "num_associated_deals": null
+   }
+  ],
+  "charleys.com": [
+   {
+    "createdate": "2023-12-01T14:37:49.381Z",
+    "domain": "www.charleys.com",
+    "hs_lastmodifieddate": "2026-07-07T01:53:27.054Z",
+    "hs_object_id": "18291175596",
+    "lifecyclestage": "opportunity",
+    "name": "Charleys Cheesesteak",
+    "notes_last_updated": "2024-10-28T16:12:48.964Z",
+    "num_associated_contacts": "2",
+    "num_associated_deals": "2"
+   }
+  ],
+  "chickensaladchick.com": [
+   {
+    "createdate": "2025-03-06T20:09:47.589Z",
+    "domain": "chickensaladchick.com",
+    "hs_lastmodifieddate": "2026-07-17T13:29:05.371Z",
+    "hs_object_id": "30751397634",
+    "lifecyclestage": "lead",
+    "name": "Chicken Salad Chick",
+    "notes_last_updated": "2025-03-06T22:33:40.395Z",
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "choptsalad.com": [
+   {
+    "createdate": "2025-05-07T21:20:20.959Z",
+    "domain": "choptsalad.com",
+    "hs_lastmodifieddate": "2025-05-07T21:27:06.103Z",
+    "hs_object_id": "33138989827",
+    "lifecyclestage": "lead",
+    "name": "Chopt Creative Salad",
+    "notes_last_updated": null,
+    "num_associated_contacts": "4",
+    "num_associated_deals": null
+   }
+  ],
+  "churchs.com": [
+   {
+    "createdate": "2025-03-14T19:25:17.375Z",
+    "domain": "churchs.com",
+    "hs_lastmodifieddate": "2026-07-11T05:24:07.876Z",
+    "hs_object_id": "31060485523",
+    "lifecyclestage": "lead",
+    "name": "Church's Texas Chicken",
+    "notes_last_updated": "2025-04-11T14:24:54.486Z",
+    "num_associated_contacts": "6",
+    "num_associated_deals": null
+   }
+  ],
+  "coffeebean.com": [
+   {
+    "createdate": "2026-01-17T17:40:58.463Z",
+    "domain": "coffeebean.com",
+    "hs_lastmodifieddate": "2026-11-14T23:35:09.631Z",
+    "hs_object_id": "49069888535",
+    "lifecyclestage": "lead",
+    "name": "The Coffee Bean & Tea Leaf",
+    "notes_last_updated": null,
+    "num_associated_contacts": "8",
+    "num_associated_deals": null
+   }
+  ],
+  "crustpizzaco.com": [
+   {
+    "createdate": "2025-05-07T21:20:25.431Z",
+    "domain": "crustpizzaco.com",
+    "hs_lastmodifieddate": "2025-05-07T21:23:47.151Z",
+    "hs_object_id": "33143905948",
+    "lifecyclestage": "lead",
+    "name": "Crust Pizza Co.",
+    "notes_last_updated": null,
+    "num_associated_contacts": "3",
+    "num_associated_deals": null
+   }
+  ],
+  "dippindots.com": [
+   {
+    "createdate": "2026-11-30T13:56:23.051Z",
+    "domain": "dippindots.com",
+    "hs_lastmodifieddate": "2026-11-30T14:12:41.731Z",
+    "hs_object_id": "61805763207",
+    "lifecyclestage": "lead",
+    "name": "Dippin' Dots",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "doghaus.com": [
+   {
+    "createdate": "2026-06-17T01:33:05.465Z",
+    "domain": "doghaus.com",
+    "hs_lastmodifieddate": "2026-06-17T01:34:14.086Z",
+    "hs_object_id": "55646313624",
+    "lifecyclestage": "lead",
+    "name": "Dog Haus",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "donatos.com": [
+   {
+    "createdate": "2025-09-03T20:40:53.550Z",
+    "domain": "donatos.com",
+    "hs_lastmodifieddate": "2026-11-14T03:08:53.829Z",
+    "hs_object_id": "39128771952",
+    "lifecyclestage": "lead",
+    "name": "Donatos",
+    "notes_last_updated": null,
+    "num_associated_contacts": "24",
+    "num_associated_deals": null
+   }
+  ],
+  "donutnv.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.799Z",
+    "domain": "donutnv.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:31.259Z",
+    "hs_object_id": "61792447090",
+    "lifecyclestage": "lead",
+    "name": "DonutNV",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "eatandys.com": [
+   {
+    "createdate": "2025-05-07T21:23:33.818Z",
+    "domain": "eatandys.com",
+    "hs_lastmodifieddate": "2025-05-07T21:23:45.670Z",
+    "hs_object_id": "33155488269",
+    "lifecyclestage": "lead",
+    "name": "Andy's Frozen Custard",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "eatpdq.com": [
+   {
+    "createdate": "2023-08-28T15:22:17.280Z",
+    "domain": "eatpdq.com",
+    "hs_lastmodifieddate": "2026-07-09T09:58:48.044Z",
+    "hs_object_id": "17136067127",
+    "lifecyclestage": "lead",
+    "name": "PDQ",
+    "notes_last_updated": "2023-11-10T14:06:29Z",
+    "num_associated_contacts": "25",
+    "num_associated_deals": null
+   }
+  ],
+  "ellianos.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.746Z",
+    "domain": "ellianos.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:31.850Z",
+    "hs_object_id": "61820832169",
+    "lifecyclestage": "lead",
+    "name": "Ellianos Coffee",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "elpolloloco.com": [
+   {
+    "createdate": "2025-05-07T21:20:19.275Z",
+    "domain": "elpolloloco.com",
+    "hs_lastmodifieddate": "2025-05-07T21:20:31.640Z",
+    "hs_object_id": "33149441444",
+    "lifecyclestage": "lead",
+    "name": "El Pollo Loco",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "farmerboys.com": [
+   {
+    "createdate": "2025-09-03T20:44:46.511Z",
+    "domain": "farmerboys.com",
+    "hs_lastmodifieddate": "2026-10-31T21:10:44.096Z",
+    "hs_object_id": "39097073530",
+    "lifecyclestage": "lead",
+    "name": "Farmer Boys",
+    "notes_last_updated": null,
+    "num_associated_contacts": "6",
+    "num_associated_deals": null
+   }
+  ],
+  "fatburger.com": [
+   {
+    "createdate": "2025-05-07T21:20:19.470Z",
+    "domain": "fatburger.com",
+    "hs_lastmodifieddate": "2025-05-07T21:20:30.069Z",
+    "hs_object_id": "33141931859",
+    "lifecyclestage": "lead",
+    "name": "Fatburger",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "fiveguys.com": [
+   {
+    "createdate": "2023-08-31T18:33:41.703Z",
+    "domain": "fiveguys.com",
+    "hs_lastmodifieddate": "2026-07-16T13:54:00.884Z",
+    "hs_object_id": "17175164733",
+    "lifecyclestage": "lead",
+    "name": "Five Guys",
+    "notes_last_updated": "2026-03-12T20:10:32.770Z",
+    "num_associated_contacts": "41",
+    "num_associated_deals": null
+   }
+  ],
+  "flamebroilerusa.com": [
+   {
+    "createdate": "2025-05-07T21:20:25.986Z",
+    "domain": "flamebroilerusa.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:31.113Z",
+    "hs_object_id": "33136814209",
+    "lifecyclestage": "lead",
+    "name": "The Flame Broiler",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "freddys.com": [
+   {
+    "createdate": "2023-08-31T18:36:02.750Z",
+    "domain": "freddys.com",
+    "hs_lastmodifieddate": "2026-07-17T08:55:09.778Z",
+    "hs_object_id": "17175245100",
+    "lifecyclestage": "lead",
+    "name": "Freddys",
+    "notes_last_updated": "2023-08-31T18:36:16.415Z",
+    "num_associated_contacts": "7",
+    "num_associated_deals": null
+   }
+  ],
+  "freddysusa.com": [
+   {
+    "createdate": "2025-05-13T13:50:18.739Z",
+    "domain": "freddysusa.com",
+    "hs_lastmodifieddate": "2026-07-17T12:24:58.077Z",
+    "hs_object_id": "33396252169",
+    "lifecyclestage": "lead",
+    "name": "Freddy's Frozen Custard & Steakburgers",
+    "notes_last_updated": "2025-05-13T14:12:43.982Z",
+    "num_associated_contacts": "6",
+    "num_associated_deals": null
+   }
+  ],
+  "gusfriedchicken.com": [
+   {
+    "createdate": "2025-05-07T21:20:23.644Z",
+    "domain": "gusfriedchicken.com",
+    "hs_lastmodifieddate": "2025-05-07T21:23:45.016Z",
+    "hs_object_id": "33146073756",
+    "lifecyclestage": "lead",
+    "name": "Gus's Fried Chicken",
+    "notes_last_updated": null,
+    "num_associated_contacts": "3",
+    "num_associated_deals": null
+   }
+  ],
+  "habitburger.com": [
+   {
+    "createdate": "2025-09-03T21:01:58.236Z",
+    "domain": "habitburger.com",
+    "hs_lastmodifieddate": "2026-07-18T00:49:17.753Z",
+    "hs_object_id": "39093416990",
+    "lifecyclestage": "lead",
+    "name": "The Habit Burger Grill",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "hatcreekburgers.com": [
+   {
+    "createdate": "2025-05-07T21:20:29.929Z",
+    "domain": "hatcreekburgers.com",
+    "hs_lastmodifieddate": "2025-05-07T21:20:44.094Z",
+    "hs_object_id": "33139918753",
+    "lifecyclestage": "lead",
+    "name": "Hat Creek Burger",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "hattieb.com": [
+   {
+    "createdate": "2026-11-30T13:56:23.076Z",
+    "domain": "hattieb.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:35.996Z",
+    "hs_object_id": "61771417093",
+    "lifecyclestage": "lead",
+    "name": "Hattie B's Hot Chicken",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "hawaiianbros.com": [
+   {
+    "createdate": "2023-10-05T19:53:05.974Z",
+    "domain": "hawaiianbros.com",
+    "hs_lastmodifieddate": "2026-07-18T01:03:49.227Z",
+    "hs_object_id": "17588071483",
+    "lifecyclestage": "opportunity",
+    "name": "Hawaiianbros",
+    "notes_last_updated": "2025-05-07T17:32:01.465Z",
+    "num_associated_contacts": "12",
+    "num_associated_deals": "1"
+   }
+  ],
+  "hooters.com": [
+   {
+    "createdate": "2025-09-03T21:53:25.489Z",
+    "domain": "hooters.com",
+    "hs_lastmodifieddate": "2026-11-14T22:50:54.254Z",
+    "hs_object_id": "39106489472",
+    "lifecyclestage": "lead",
+    "name": "Hooters",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "hopdoddy.com": [
+   {
+    "createdate": "2025-05-07T21:20:19.911Z",
+    "domain": "hopdoddy.com",
+    "hs_lastmodifieddate": "2026-07-16T15:03:23.755Z",
+    "hs_object_id": "33148667224",
+    "lifecyclestage": "lead",
+    "name": "Hopdoddy Burger Bar",
+    "notes_last_updated": null,
+    "num_associated_contacts": "5",
+    "num_associated_deals": null
+   }
+  ],
+  "hteao.com": [
+   {
+    "createdate": "2025-09-03T21:56:16.450Z",
+    "domain": "hteao.com",
+    "hs_lastmodifieddate": "2026-12-01T17:01:26.951Z",
+    "hs_object_id": "39122747208",
+    "lifecyclestage": "lead",
+    "name": "HTeaO",
+    "notes_last_updated": null,
+    "num_associated_contacts": "7",
+    "num_associated_deals": null
+   }
+  ],
+  "hueymagoos.com": [
+   {
+    "createdate": "2025-09-03T21:56:50.040Z",
+    "domain": "hueymagoos.com",
+    "hs_lastmodifieddate": "2026-07-17T12:58:18.404Z",
+    "hs_object_id": "39140161540",
+    "lifecyclestage": "lead",
+    "name": "Huey Magoo's",
+    "notes_last_updated": "2025-09-24T15:31:19.224Z",
+    "num_associated_contacts": "6",
+    "num_associated_deals": null
+   }
+  ],
+  "hungryhowies.com": [
+   {
+    "createdate": "2026-11-30T13:56:23.066Z",
+    "domain": "hungryhowies.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:34.955Z",
+    "hs_object_id": "61802270880",
+    "lifecyclestage": "lead",
+    "name": "Hungry Howie's Pizza",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "insomniacookies.com": [
+   {
+    "createdate": "2025-09-03T22:03:39.656Z",
+    "domain": "insomniacookies.com",
+    "hs_lastmodifieddate": "2026-11-18T19:31:58.375Z",
+    "hs_object_id": "39134970478",
+    "lifecyclestage": "lead",
+    "name": "Insomnia Cookies",
+    "notes_last_updated": null,
+    "num_associated_contacts": "100",
+    "num_associated_deals": null
+   }
+  ],
+  "jasonsdeli.com": [
+   {
+    "createdate": "2025-03-11T17:57:08.674Z",
+    "domain": "jasonsdeli.com",
+    "hs_lastmodifieddate": "2026-07-16T15:00:31.718Z",
+    "hs_object_id": "30941572193",
+    "lifecyclestage": "lead",
+    "name": "Jason's Deli",
+    "notes_last_updated": "2025-04-15T13:10:13.957Z",
+    "num_associated_contacts": "7",
+    "num_associated_deals": null
+   }
+  ],
+  "jeffsbagelrun.com": [
+   {
+    "createdate": "2025-09-04T13:55:55.420Z",
+    "domain": "jeffsbagelrun.com",
+    "hs_lastmodifieddate": "2026-12-01T14:08:37.015Z",
+    "hs_object_id": "39141808289",
+    "lifecyclestage": "lead",
+    "name": "Jeff's Bagel Run",
+    "notes_last_updated": "2026-11-24T14:00:00Z",
+    "num_associated_contacts": "8",
+    "num_associated_deals": null
+   }
+  ],
+  "jenis.com": [
+   {
+    "createdate": "2025-05-07T21:20:20.962Z",
+    "domain": "jenis.com",
+    "hs_lastmodifieddate": "2025-05-07T21:20:28.197Z",
+    "hs_object_id": "33140228385",
+    "lifecyclestage": "lead",
+    "name": "Jeni's Splendid Ice Creams",
+    "notes_last_updated": null,
+    "num_associated_contacts": "3",
+    "num_associated_deals": null
+   }
+  ],
+  "jeremiahsice.com": [
+   {
+    "createdate": "2025-09-04T13:57:17.931Z",
+    "domain": "jeremiahsice.com",
+    "hs_lastmodifieddate": "2026-07-07T03:41:21.883Z",
+    "hs_object_id": "39155473170",
+    "lifecyclestage": "lead",
+    "name": "Jeremiah's Italian Ice",
+    "notes_last_updated": null,
+    "num_associated_contacts": "6",
+    "num_associated_deals": null
+   }
+  ],
+  "jetspizza.com": [
+   {
+    "createdate": "2025-03-11T18:16:44.967Z",
+    "domain": "jetspizza.com",
+    "hs_lastmodifieddate": "2026-07-18T03:45:04.913Z",
+    "hs_object_id": "30939099170",
+    "lifecyclestage": "lead",
+    "name": "Jet's Pizza",
+    "notes_last_updated": null,
+    "num_associated_contacts": "7",
+    "num_associated_deals": null
+   },
+   {
+    "createdate": "2025-03-11T18:16:53.622Z",
+    "domain": "www.jetspizza.com",
+    "hs_lastmodifieddate": "2026-07-16T17:03:31.328Z",
+    "hs_object_id": "30945303110",
+    "lifecyclestage": "lead",
+    "name": "Jet's Pizza",
+    "notes_last_updated": "2025-03-13T18:14:49.302Z",
+    "num_associated_contacts": "3",
+    "num_associated_deals": null
+   }
+  ],
+  "ljsilvers.com": [
+   {
+    "createdate": "2025-09-04T14:21:46.116Z",
+    "domain": "www.ljsilvers.com",
+    "hs_lastmodifieddate": "2026-11-14T22:41:28.528Z",
+    "hs_object_id": "39132224423",
+    "lifecyclestage": "lead",
+    "name": "Long John Silver's",
+    "notes_last_updated": null,
+    "num_associated_contacts": "0",
+    "num_associated_deals": null
+   }
+  ],
+  "lunagrill.com": [
+   {
+    "createdate": "2025-05-07T21:20:19.535Z",
+    "domain": "lunagrill.com",
+    "hs_lastmodifieddate": "2026-07-07T01:28:47.816Z",
+    "hs_object_id": "33145454417",
+    "lifecyclestage": "lead",
+    "name": "Luna Grill",
+    "notes_last_updated": null,
+    "num_associated_contacts": "22",
+    "num_associated_deals": null
+   }
+  ],
+  "mamannyc.com": [
+   {
+    "createdate": "2025-05-07T21:20:38.167Z",
+    "domain": "mamannyc.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:33.318Z",
+    "hs_object_id": "33152855654",
+    "lifecyclestage": "lead",
+    "name": "Maman",
+    "notes_last_updated": null,
+    "num_associated_contacts": "3",
+    "num_associated_deals": null
+   }
+  ],
+  "mendocinofarms.com": [
+   {
+    "createdate": "2025-05-07T21:20:19.534Z",
+    "domain": "mendocinofarms.com",
+    "hs_lastmodifieddate": "2025-05-07T21:23:46.033Z",
+    "hs_object_id": "33157345456",
+    "lifecyclestage": "lead",
+    "name": "Mendocino Farms",
+    "notes_last_updated": null,
+    "num_associated_contacts": "3",
+    "num_associated_deals": null
+   }
+  ],
+  "mrpickles.com": [
+   {
+    "createdate": "2025-09-04T14:41:47.032Z",
+    "domain": "mrpickles.com",
+    "hs_lastmodifieddate": "2026-11-10T04:05:29.720Z",
+    "hs_object_id": "39106837624",
+    "lifecyclestage": "lead",
+    "name": "Mr. Pickle's Sandwich Shop",
+    "notes_last_updated": null,
+    "num_associated_contacts": "9",
+    "num_associated_deals": null
+   }
+  ],
+  "nationsrestaurants.com": [
+   {
+    "createdate": "2026-11-30T13:56:20.017Z",
+    "domain": "nationsrestaurants.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:32.261Z",
+    "hs_object_id": "61836525395",
+    "lifecyclestage": "lead",
+    "name": "Nation's Giant Hamburgers",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "noodles.com": [
+   {
+    "createdate": "2025-04-04T17:18:54.445Z",
+    "domain": "noodles.com",
+    "hs_lastmodifieddate": "2026-07-16T22:38:12.744Z",
+    "hs_object_id": "31715007135",
+    "lifecyclestage": "lead",
+    "name": "Noodles & Company",
+    "notes_last_updated": "2025-04-04T21:24:16.696Z",
+    "num_associated_contacts": "5",
+    "num_associated_deals": null
+   }
+  ],
+  "nothingbundtcakes.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.583Z",
+    "domain": "nothingbundtcakes.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:32.261Z",
+    "hs_object_id": "61836397239",
+    "lifecyclestage": "lead",
+    "name": "Nothing Bundt Cakes",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "onohawaiianbbq.com": [
+   {
+    "createdate": "2025-05-07T21:20:20.791Z",
+    "domain": "onohawaiianbbq.com",
+    "hs_lastmodifieddate": "2025-05-07T21:20:38.682Z",
+    "hs_object_id": "33140847792",
+    "lifecyclestage": "lead",
+    "name": "Ono Hawaiian BBQ",
+    "notes_last_updated": null,
+    "num_associated_contacts": "4",
+    "num_associated_deals": null
+   }
+  ],
+  "pancheros.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.753Z",
+    "domain": "pancheros.com",
+    "hs_lastmodifieddate": "2026-11-30T14:12:41.750Z",
+    "hs_object_id": "61820840454",
+    "lifecyclestage": "lead",
+    "name": "Pancheros Mexican Grill",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "parisbaguette.com": [
+   {
+    "createdate": "2025-09-04T15:03:33.346Z",
+    "domain": "parisbaguette.com",
+    "hs_lastmodifieddate": "2026-11-07T06:12:22.184Z",
+    "hs_object_id": "39106222216",
+    "lifecyclestage": "lead",
+    "name": "Paris Baguette",
+    "notes_last_updated": null,
+    "num_associated_contacts": "61",
+    "num_associated_deals": null
+   }
+  ],
+  "peiwei.com": [
+   {
+    "createdate": "2023-12-06T16:44:20.979Z",
+    "domain": "peiwei.com",
+    "hs_lastmodifieddate": "2025-05-07T21:20:37.896Z",
+    "hs_object_id": "18334501961",
+    "lifecyclestage": "lead",
+    "name": "Pei Wei",
+    "notes_last_updated": "2023-12-07T18:43:29.870Z",
+    "num_associated_contacts": "7",
+    "num_associated_deals": null
+   }
+  ],
+  "philzcoffee.com": [
+   {
+    "createdate": "2025-03-12T23:37:47.298Z",
+    "domain": "philzcoffee.com",
+    "hs_lastmodifieddate": "2026-07-16T14:07:41.964Z",
+    "hs_object_id": "31026370410",
+    "lifecyclestage": "lead",
+    "name": "Philz Coffee",
+    "notes_last_updated": "2025-03-25T22:33:01.127Z",
+    "num_associated_contacts": "22",
+    "num_associated_deals": null
+   }
+  ],
+  "portillos.com": [
+   {
+    "createdate": "2025-05-07T21:20:19.638Z",
+    "domain": "portillos.com",
+    "hs_lastmodifieddate": "2026-07-09T08:04:48.307Z",
+    "hs_object_id": "33152227175",
+    "lifecyclestage": "lead",
+    "name": "Portillo's",
+    "notes_last_updated": null,
+    "num_associated_contacts": "31",
+    "num_associated_deals": null
+   }
+  ],
+  "pterrys.com": [
+   {
+    "createdate": "2025-09-04T14:59:43.060Z",
+    "domain": "pterrys.com",
+    "hs_lastmodifieddate": "2026-09-27T17:25:06.418Z",
+    "hs_object_id": "39129288471",
+    "lifecyclestage": "lead",
+    "name": "P. Terry's Burger Stand",
+    "notes_last_updated": null,
+    "num_associated_contacts": "5",
+    "num_associated_deals": null
+   }
+  ],
+  "qahwahhouse.com": [
+   {
+    "createdate": "2026-11-18T18:16:00.685Z",
+    "domain": "qahwahhouse.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:34.735Z",
+    "hs_object_id": "61252006292",
+    "lifecyclestage": "lead",
+    "name": "Qahwah House",
+    "notes_last_updated": "2026-11-24T21:18:33Z",
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "qargocoffee.com": [
+   {
+    "createdate": "2024-02-03T19:24:39.504Z",
+    "domain": "qargocoffee.com",
+    "hs_lastmodifieddate": "2026-07-17T15:23:54.328Z",
+    "hs_object_id": "18966367911",
+    "lifecyclestage": "opportunity",
+    "name": "Qargo Coffee, Inc. Designed & Developed With \u2764\ufe0f By:",
+    "notes_last_updated": "2024-12-17T18:15:52.978Z",
+    "num_associated_contacts": "1",
+    "num_associated_deals": "1"
+   }
+  ],
+  "robeks.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.701Z",
+    "domain": "robeks.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:31.837Z",
+    "hs_object_id": "61811470094",
+    "lifecyclestage": "lead",
+    "name": "Robeks Fresh Juices & Smoothies",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "saladandgo.com": [
+   {
+    "createdate": "2025-05-07T21:20:24.403Z",
+    "domain": "saladandgo.com",
+    "hs_lastmodifieddate": "2025-09-29T05:16:27.902Z",
+    "hs_object_id": "33148667230",
+    "lifecyclestage": "lead",
+    "name": "Salad and Go",
+    "notes_last_updated": null,
+    "num_associated_contacts": "8",
+    "num_associated_deals": null
+   }
+  ],
+  "saltandstraw.com": [
+   {
+    "createdate": "2025-05-07T21:20:20.131Z",
+    "domain": "saltandstraw.com",
+    "hs_lastmodifieddate": "2026-11-30T14:12:42.083Z",
+    "hs_object_id": "33155023447",
+    "lifecyclestage": "lead",
+    "name": "Salt & Straw",
+    "notes_last_updated": null,
+    "num_associated_contacts": "11",
+    "num_associated_deals": null
+   }
+  ],
+  "schlotzskys.com": [
+   {
+    "createdate": "2025-04-04T20:02:44.359Z",
+    "domain": "schlotzskys.com",
+    "hs_lastmodifieddate": "2026-07-17T09:30:47.630Z",
+    "hs_object_id": "31749703969",
+    "lifecyclestage": "lead",
+    "name": "Schlotzsky's",
+    "notes_last_updated": "2025-04-04T20:07:05.261Z",
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "scooterscoffee.com": [
+   {
+    "createdate": "2025-09-04T16:27:02.952Z",
+    "domain": "scooterscoffee.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:35.099Z",
+    "hs_object_id": "39165021994",
+    "lifecyclestage": "lead",
+    "name": "Scooter's Coffee",
+    "notes_last_updated": null,
+    "num_associated_contacts": "14",
+    "num_associated_deals": null
+   }
+  ],
+  "shakeys.com": [
+   {
+    "createdate": "2026-06-17T01:31:30.139Z",
+    "domain": "shakeys.com",
+    "hs_lastmodifieddate": "2026-11-07T08:18:08.728Z",
+    "hs_object_id": "55661712801",
+    "lifecyclestage": "lead",
+    "name": "Shakey's",
+    "notes_last_updated": null,
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "shipleydonuts.com": [
+   {
+    "createdate": "2025-09-04T16:29:06.307Z",
+    "domain": "shipleydonuts.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:35.545Z",
+    "hs_object_id": "39118319686",
+    "lifecyclestage": "lead",
+    "name": "Shipley Do-Nuts",
+    "notes_last_updated": null,
+    "num_associated_contacts": "11",
+    "num_associated_deals": null
+   }
+  ],
+  "slimchickens.com": [
+   {
+    "createdate": "2025-09-04T16:32:35.627Z",
+    "domain": "slimchickens.com",
+    "hs_lastmodifieddate": "2026-09-27T21:46:05.900Z",
+    "hs_object_id": "39126823233",
+    "lifecyclestage": "lead",
+    "name": "Slim Chickens",
+    "notes_last_updated": null,
+    "num_associated_contacts": "5",
+    "num_associated_deals": null
+   }
+  ],
+  "smallssliders.com": [
+   {
+    "createdate": "2025-09-04T16:33:17.294Z",
+    "domain": "smallssliders.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:35.113Z",
+    "hs_object_id": "39160227459",
+    "lifecyclestage": "lead",
+    "name": "Smalls Sliders",
+    "notes_last_updated": null,
+    "num_associated_contacts": "6",
+    "num_associated_deals": null
+   }
+  ],
+  "smoothieking.com": [
+   {
+    "createdate": "2025-09-04T16:36:30.404Z",
+    "domain": "www.smoothieking.com",
+    "hs_lastmodifieddate": "2026-09-27T21:57:47.808Z",
+    "hs_object_id": "39086431286",
+    "lifecyclestage": "lead",
+    "name": "Smoothie King",
+    "notes_last_updated": null,
+    "num_associated_contacts": "7",
+    "num_associated_deals": null
+   }
+  ],
+  "tacojohns.com": [
+   {
+    "createdate": "2026-11-30T13:56:23.034Z",
+    "domain": "tacojohns.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:34.700Z",
+    "hs_object_id": "61776306446",
+    "lifecyclestage": "lead",
+    "name": "Taco John's",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "tastyrg.com": [
+   {
+    "createdate": "2025-05-07T21:20:24.241Z",
+    "domain": "tastyrg.com",
+    "hs_lastmodifieddate": "2025-05-07T21:20:31.971Z",
+    "hs_object_id": "33138989839",
+    "lifecyclestage": "lead",
+    "name": "Tasty Restaurant Group",
+    "notes_last_updated": null,
+    "num_associated_contacts": "9",
+    "num_associated_deals": null
+   }
+  ],
+  "teriyakimadness.com": [
+   {
+    "createdate": "2025-04-04T17:24:07.968Z",
+    "domain": "teriyakimadness.com",
+    "hs_lastmodifieddate": "2026-07-07T03:45:35.046Z",
+    "hs_object_id": "31710787434",
+    "lifecyclestage": "lead",
+    "name": "Teriyaki Madness",
+    "notes_last_updated": "2025-04-04T21:25:46.717Z",
+    "num_associated_contacts": "2",
+    "num_associated_deals": null
+   }
+  ],
+  "thehalalguys.com": [
+   {
+    "createdate": "2025-09-21T22:44:53.592Z",
+    "domain": "thehalalguys.com",
+    "hs_lastmodifieddate": "2026-11-01T00:38:51.859Z",
+    "hs_object_id": "39710023529",
+    "lifecyclestage": "lead",
+    "name": "The Halal Guys",
+    "notes_last_updated": "2025-09-22T14:25:52.772Z",
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "tikitaco.com": [
+   {
+    "createdate": "2025-09-04T17:00:17.584Z",
+    "domain": "tikitaco.com",
+    "hs_lastmodifieddate": "2026-09-13T18:40:46.703Z",
+    "hs_object_id": "39129296495",
+    "lifecyclestage": "lead",
+    "name": "Tiki Taco",
+    "notes_last_updated": null,
+    "num_associated_contacts": "4",
+    "num_associated_deals": null
+   }
+  ],
+  "togos.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.701Z",
+    "domain": "togos.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:32.804Z",
+    "hs_object_id": "61820822683",
+    "lifecyclestage": "lead",
+    "name": "TOGO'S",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "torchystacos.com": [
+   {
+    "createdate": "2025-05-07T21:20:27.966Z",
+    "domain": "torchystacos.com",
+    "hs_lastmodifieddate": "2025-05-07T21:27:13.830Z",
+    "hs_object_id": "33150215719",
+    "lifecyclestage": "lead",
+    "name": "Torchy's Tacos",
+    "notes_last_updated": null,
+    "num_associated_contacts": "9",
+    "num_associated_deals": null
+   }
+  ],
+  "unclecharleys.com": [
+   {
+    "createdate": "2026-11-30T13:56:23.111Z",
+    "domain": "unclecharleys.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:36.137Z",
+    "hs_object_id": "61836507833",
+    "lifecyclestage": "lead",
+    "name": "Uncle Charley's",
+    "notes_last_updated": null,
+    "num_associated_contacts": "1",
+    "num_associated_deals": null
+   }
+  ],
+  "vanleeuwenicecream.com": [
+   {
+    "createdate": "2025-05-07T21:23:33.684Z",
+    "domain": "vanleeuwenicecream.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:36.139Z",
+    "hs_object_id": "33140073823",
+    "lifecyclestage": "lead",
+    "name": "Van Leeuwen Ice Cream",
+    "notes_last_updated": null,
+    "num_associated_contacts": "3",
+    "num_associated_deals": null
+   }
+  ],
+  "ziggiscoffee.com": [
+   {
+    "createdate": "2026-11-30T13:56:19.392Z",
+    "domain": "ziggiscoffee.com",
+    "hs_lastmodifieddate": "2026-11-30T13:57:33.130Z",
+    "hs_object_id": "61780178741",
+    "lifecyclestage": "lead",
+    "name": "Ziggi's Coffee",
+    "notes_last_updated": null,
+    "num_associated_contacts": "4",
+    "num_associated_deals": null
+   }
+  ]
+ },
+ "sent_email": {
+  "andy@wildeggs.com": "lf_uploaded_2026-11-25.csv"
+ },
+ "sent_domain": {
+  "cafishgrill.com": "H-multi-location_no-name_leads.csv",
+  "crustpizzaco.com": "H-multi-location_named_leads.csv",
+  "fatburger.com": "D-opening_no-name_leads.csv",
+  "gusfriedchicken.com": "H-multi-location_no-name_leads.csv",
+  "hattieb.com": "H-multi-location_no-name_leads.csv",
+  "honeygrow.com": "G-own-ordering_no-name_leads.csv",
+  "jeffsbagelrun.com": "H-multi-location_no-name_leads.csv",
+  "larosas.com": "D-opening_no-name_leads.csv",
+  "lunagrill.com": "lf_uploaded_2026-11-25.csv",
+  "mamannyc.com": "H-multi-location_no-name_leads.csv",
+  "paninikabobgrill.com": "G-own-ordering_no-name_leads.csv",
+  "philzcoffee.com": "E-pos_no-name_leads.csv",
+  "qahwahhouse.com": "H-multi-location_no-name_leads.csv",
+  "salata.com": "H-multi-location_no-name_leads.csv",
+  "smallssliders.com": "H-multi-location_named_leads.csv",
+  "tikitaco.com": "G-own-ordering_no-name_leads.csv",
+  "urbanecafe.com": "H-multi-location_no-name_leads.csv",
+  "wildeggs.com": "lf_uploaded_2026-11-25.csv",
+  "wingsover.com": "H-multi-location_no-name_leads.csv",
+  "ziggiscoffee.com": "D-opening_named_leads.csv"
+ }
+}

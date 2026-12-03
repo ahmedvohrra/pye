@@ -15,6 +15,28 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Remind Ahmed: Guru follow-up on lp.mypyepos.com (Ahmed, 2026-12-02)
+
+Checked 2026-12-02: all 79 casino posts now 404, hidden links gone from
+/learn-more/ and /dealer-program-2/, 34 normal posts left. Guru replied
+2026-12-02: removed the spam, will do 3-4 hours of security upgrades on
+2026-12-03 and update us. Next: after his update, re-check the site (spam
+URLs, hidden links, plugin versions, admin users). Raise this in every
+"pending tasks" answer until Ahmed says done.
+
+## Remind Ahmed when the landing page is final: Jègil's LocaliQ tag (Ahmed, 2026-12-02)
+
+Jègil asked to add this to the global header of his site and subdomains:
+`<script type="text/javascript" src="//cdn.rlets.com/capture_configs/00f/0a5/ad1/b1f4d9c855ab0e22ede5899.js" async="async"></script>`
+
+It is LocaliQ (ReachLocal, advertiser USA_627818), the tag WEBOUM removed on 2026-11-23
+because it caused the Instantly "Pixel conflict" on lp.mypyepos.com. Not added yet.
+Ahmed parked it until the new landing page (site-drafts C3/C4) is final. Then decide:
+mypyepos.com only (recommended, keeps Instantly clean on the cold-email page), or both
+sites and rerun the Instantly pixel test. Install the same way as the Instantly pixel (new
+mu-plugin file, nothing else edited). Draft reply to Jègil is in the 2026-12-02 chat.
+Raise this as soon as the landing page is finalized.
+
 ## Copy angle test: parked until v2 has data (Ahmed, 2026-11-25)
 
 Copy v2 went live on SO 2026-11-19 and on E/G/D/H 2026-11-21. Let it run
@@ -900,3 +922,12 @@ Files: build/franchisee_upload_2026-11-30.csv, build/franchisee_dropped_2026-11-
 Weekly report now checks lp.mypyepos.com: Safe Browsing, blacklists, casino posts (deliverability.link_site).
 2026-12-01: Pye cash is bills only (no coins, per website session/Ahmed). Removed 'and coins' from UK Step 2 + FU campaigns.
 2026-12-01: 18 'Pye FU-pyekiosks <src> <mailbox>' campaigns ACTIVE, 115 leads moved, each sends source live Step 2 (Re: original subject) then Step 3 from the same pyekiosks mailbox, 10/day each. State: build/pyekiosks_followups_state.json. 2 leads that already had Step 2 were left out.
+2026-12-01: Pye F-franchisee named ACTIVATED (Ahmed approved copy).
+
+2026-12-02 (Ahmed): reports now go to ahmed.vohra@mypyepos.com instead of
+ahmedarkham@gmail.com. Changed: scheduled tasks pye-daily-replies-digest,
+pye-weekly-runway, pye-weekly-client-update, pye-weekly-fdd-filings;
+pipeline/mail_ahmed.py TO; Postmark DMARC digest email for trypye.com and
+getpye.com; n8n "Pye - LP trial form" toEmail and "Pye - forward replies" cc.
+Gmail stays the sender. ahmed.vohra@mypyepos.com warmup off and removed
+from Instantly (it was in no campaign): internal mail only.

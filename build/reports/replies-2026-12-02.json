@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-02",
+ "since_utc": "2026-12-01T06:40",
+ "replies": [
+  {
+   "id": "01a232ce-0e83-7f20-9537-3747abe85b87",
+   "received": "2026-12-01T18:11:35.000Z",
+   "from": "veneziapizzarestaurant@gmail.com",
+   "to": "littrell@getpye.com",
+   "subject": "Re: Venezia Pizza's SkyTab setup",
+   "campaign": "E-pos no-name",
+   "kind": "no",
+   "text": "Not interested.",
+   "answered": null,
+   "draft": "",
+   "actions": [
+    "suppress.csv",
+    "Instantly blocklist"
+   ]
+  },
+  {
+   "id": "01a232a4-4648-7f0d-8c6b-50c6a67e9123",
+   "received": "2026-12-01T17:25:57.000Z",
+   "from": "bannthaiinc@gmail.com",
+   "to": "littrell@getpye.com",
+   "subject": "Re: your SkyTab setup",
+   "campaign": "SO-spoton-skytab no-name",
+   "kind": "other",
+   "text": "No, but thank you!",
+   "answered": false,
+   "draft": "",
+   "actions": []
+  },
+  {
+   "id": "01a23276-16bb-750f-8f81-302fba86da89",
+   "received": "2026-12-01T16:35:30.000Z",
+   "from": "mrgyrosofindianapolis@gmail.com",
+   "to": "littrell@pyekiosks.com",
+   "subject": "Re: your SkyTab setup",
+   "campaign": "SO-spoton-skytab no-name",
+   "kind": "other",
+   "text": "917-403-1257. After 5pm would be best.",
+   "answered": false,
+   "draft": "Thanks, got it.\n\nWe will call you after 5pm Eastern and walk you through the costs. Which day works best this week?\n\nLittrell",
+   "actions": []
+  },
+  {
+   "id": "01a2325b-2815-7ffe-b2cb-eb1acf5feb43",
+   "received": "2026-12-01T16:06:05.000Z",
+   "from": "dave@verantgroup.com",
+   "to": "rodrigo@getpye.com",
+   "subject": "Re: the counter at Tavern",
+   "campaign": "H-multi-location no-name",
+   "kind": "no",
+   "text": "No thank you DAVID JONES DIRECTOR OF OPERATIONS VERANT",
+   "answered": null,
+   "draft": "",
+   "actions": [
+    "suppress.csv",
+    "Instantly blocklist"
+   ]
+  },
+  {
+   "id": "01a23254-aae9-707a-a64a-7d020e12c905",
+   "received": "2026-12-01T15:59:00.000Z",
+   "from": "ryan@goodyssavannah.com",
+   "to": "littrell@getpye.com",
+   "subject": "Re: Goody's's SpotOn setup",
+   "campaign": "E-pos no-name",
+   "kind": "no",
+   "text": "No thank you *Order BST Catering Here! <http://order.spoton.com/6993758bb24198cc7dd4fb3b> * *Order Goody's Catering Here! <http://order.spoton.com/699384ea2c3565b2c58ea463>*",
+   "answered": null,
+   "draft": "",
+   "actions": [
+    "Instantly blocklist"
+   ]
+  },
+  {
+   "id": "01a2323d-ac37-7590-b48f-06ca64acebaa",
+   "received": "2026-12-01T15:33:53.000Z",
+   "from": "edsbistrolaporte@gmail.com",
+   "to": "littrell@pyekiosks.com",
+   "subject": "Re: your SkyTab setup",
+   "campaign": "FU-pyekiosks SO littrell",
+   "kind": "no",
+   "text": "I'm not interested at this time. Thank you very much Edward Revak CSW Owner-Ed’s Bistro Mobile 916-704-8688",
+   "answered": null,
+   "draft": "",
+   "actions": [
+    "suppress.csv",
+    "Instantly blocklist"
+   ]
+  }
+ ],
+ "hidden": {
+  "auto reply": 0,
+  "bounce": 0
+ },
+ "interested": [
+  {
+   "email": "mrgyrosofindianapolis@gmail.com",
+   "business": "Mr. Gyro's",
+   "contact": "Owner",
+   "asked": "Card processing cost, monthly or yearly fees",
+   "next_step": "Call to walk through pricing",
+   "last_ours": "2026-12-01T16:34:22Z",
+   "last_theirs": "2026-12-01T16:35:30.000Z"
+  },
+  {
+   "email": "rebarderek@gmail.com",
+   "business": "Arty's Steakhouse + reBar (Las Vegas)",
+   "contact": "Derek Stonebarger",
+   "asked": "Where he can see Pye working in Vegas",
+   "next_step": "Set up the trial at Arty's",
+   "last_ours": "2026-11-24T18:55:05Z",
+   "last_theirs": "2026-11-10T17:45:30.000Z"
+  },
+  {
+   "email": "malelanicafe.com@gmail.com",
+   "business": "Malelani Cafe",
+   "contact": "Dexter",
+   "asked": "Price",
+   "next_step": "Said not now (12 Nov), maybe later",
+   "last_ours": "2026-12-01T16:39:42Z",
+   "last_theirs": "2026-11-30T19:39:00.000Z"
+  },
+  {
+   "email": "info@mannyandolgas.com",
+   "business": "Manny & Olga's Pizza",
+   "contact": "Bobby",
+   "asked": "What it looks like and cost",
+   "next_step": "Lead with the price",
+   "last_ours": "2026-12-01T16:58:41Z",
+   "last_theirs": "2026-10-21T21:07:56.000Z"
+  },
+  {
+   "email": "lawonda@luxedaqs.com",
+   "business": "Luxe Daqs",
+   "contact": "Kay Williams",
+   "asked": "Does it only work with SkyTab?",
+   "next_step": "Short call to book a time",
+   "last_ours": "2026-12-01T17:01:01Z",
+   "last_theirs": "2026-10-27T15:10:27.000Z"
+  },
+  {
+   "email": "falafelcitysf@gmail.com",
+   "business": "Falafel City",
+   "contact": "Owner",
+   "asked": "Cost per transaction and contract",
+   "next_step": "Open with contract terms",
+   "last_ours": "2026-12-01T17:21:15Z",
+   "last_theirs": "2026-10-28T17:58:37.000Z"
+  },
+  {
+   "email": "rajdeol73@gmail.com",
+   "business": "CA Tiger Foods (Dunkin')",
+   "contact": "Jasraj Deol",
+   "asked": "Booked a meeting",
+   "next_step": "Meeting via HubSpot",
+   "last_ours": "2026-11-05T15:21:59.000Z",
+   "last_theirs": null
+  },
+  {
+   "email": "runizeelinvestment@gmail.com",
+   "business": "Runizee Investment (new Dunkin')",
+   "contact": "Unnamed",
+   "asked": "More info",
+   "next_step": "Ask where the store is (non-traditional only)",
+   "last_ours": "2026-12-01T17:16:34Z",
+   "last_theirs": null
+  },
+  {
+   "email": "danaopus1@gmail.com",
+   "business": "New Baskin-Robbins",
+   "contact": "Dana",
+   "asked": "Is Pye an approved Baskin-Robbins vendor?",
+   "next_step": "Needs Jegil on vendor approval",
+   "last_ours": "2026-11-05T05:10:59Z",
+   "last_theirs": null
+  },
+  {
+   "email": "mysdeerfieldtc@gmail.com",
+   "business": "Dunkin'",
+   "contact": "",
+   "asked": "",
+   "next_step": "Marked interested in Instantly, not in our list yet",
+   "last_ours": null,
+   "last_theirs": null
+  },
+  {
+   "email": "starvinmarvinshouse@gmail.com",
+   "business": "Starvin Marvins",
+   "contact": "",
+   "asked": "",
+   "next_step": "Marked interested in Instantly, not in our list yet",
+   "last_ours": "2026-12-01T17:18:55Z",
+   "last_theirs": null
+  },
+  {
+   "email": "ciaran.kettle@gmail.com",
+   "business": "Kettle",
+   "contact": "",
+   "asked": "",
+   "next_step": "Marked interested in Instantly, not in our list yet",
+   "last_ours": "2026-12-01T16:55:06Z",
+   "last_theirs": null
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "Pye F-franchisee named",
+   "sent": 31,
+   "bounced": 0
+  },
+  {
+   "name": "Pye H-multi-location no-name",
+   "sent": 30,
+   "bounced": 0
+  },
+  {
+   "name": "Pye UK-multi-site",
+   "sent": 30,
+   "bounced": 0
+  },
+  {
+   "name": "Pye SO-spoton-skytab no-name",
+   "sent": 30,
+   "bounced": 0
+  },
+  {
+   "name": "Pye E-pos no-name",
+   "sent": 28,
+   "bounced": 0
+  },
+  {
+   "name": "Pye H-multi-location named",
+   "sent": 27,
+   "bounced": 3
+  },
+  {
+   "name": "Pye FU-pyekiosks E littrell",
+   "sent": 8,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks E rodrigo",
+   "sent": 8,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks SO littrell",
+   "sent": 8,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks H jegil",
+   "sent": 7,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks SO jegil",
+   "sent": 7,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks E jegil",
+   "sent": 7,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks H littrell",
+   "sent": 7,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks SO rodrigo",
+   "sent": 7,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks H rodrigo",
+   "sent": 7,
+   "bounced": 0
+  },
+  {
+   "name": "Pye D-opening named",
+   "sent": 6,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks UK jegil",
+   "sent": 3,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks UK rodrigo",
+   "sent": 2,
+   "bounced": 0
+  },
+  {
+   "name": "Pye FU-pyekiosks UK littrell",
+   "sent": 1,
+   "bounced": 0
+  },
+  {
+   "name": "Pye D-opening no-name",
+   "sent": 1,
+   "bounced": 0
+  }
+ ],
+ "waiting": [],
+ "overdue": [],
+ "tomorrow": {
+  "date": "2026-12-03",
+  "new": 221,
+  "followups": 34,
+  "total": 255,
+  "capacity": 255
+ },
+ "paused": false,
+ "sending": [
+  {
+   "date": "2026-12-01",
+   "sent": 255,
+   "contacted": 255,
+   "new_leads_contacted": 137,
+   "opened": 0,
+   "unique_opened": 0,
+   "replies": 6,
+   "unique_replies": 6,
+   "replies_automatic": 0,
+   "unique_replies_automatic": 0,
+   "clicks": 0,
+   "unique_clicks": 0,
+   "opportunities": 0,
+   "unique_opportunities": 0
+  }
+ ],
+ "mailboxes": [
+  {
+   "email": "jegil@pyeorders.com",
+   "status": -1
+  },
+  {
+   "email": "ahmed.vohra@mypyepos.com",
+   "status": 1
+  },
+  {
+   "email": "rodrigo@pyekiosks.com",
+   "status": 1
+  },
+  {
+   "email": "littrell@pyekiosks.com",
+   "status": 1
+  },
+  {
+   "email": "jegil@pyekiosks.com",
+   "status": 1
+  },
+  {
+   "email": "rodrigo@trypye.com",
+   "status": 1
+  },
+  {
+   "email": "littrell@trypye.com",
+   "status": 1
+  },
+  {
+   "email": "jegil@trypye.com",
+   "status": 1
+  },
+  {
+   "email": "rodrigo@getpye.com",
+   "status": 1
+  },
+  {
+   "email": "littrell@getpye.com",
+   "status": 1
+  },
+  {
+   "email": "jegil@getpye.com",
+   "status": 1
+  }
+ ]
+}

@@ -77,3 +77,87 @@ Pye's Sketchfab account (`pyepos`) has models incl. "Delux-cash"; none are downl
   printer, long slit on the left unit = cash (bills in, change out). C2 fixed to match.
 - Next: C3 = C2 in Pye's own brand (dark plum + magenta, real logo, real kiosk renders). Need the
   logo file and the kiosk render images from Jègil.
+
+## C2 kiosk = the real Èclair photo (2026-12-01)
+
+- The drawn kiosk is gone. C2 now uses Pye's own Èclair product photo (`assets/eclair-real.webp`,
+  cropped from mypyepos.com, transparent background). The live demo screen is mapped onto the
+  curved display with a homography and clipped to the traced screen outline
+  (`assets/ref/eclair-screen.json`).
+- Bills fly into the long slit on the left unit, change comes out of it; receipt prints from the
+  tower slot. Positions measured in photo pixels.
+- Previous drawn version saved at `assets/ref/c2-drawn-kiosk-backup.html` (not deployed).
+- Photo is 676px wide on Pye's site, so it is a little soft on big retina screens. A higher-res
+  Èclair render from Jègil would sharpen it with no code change (same framing).
+
+## Jègil's C2 notes, round 3 (2026-12-01)
+
+- Real Pye logo (`assets/pye-logo.png`, from mypyepos.com, 183x68) in the header and on the receipt.
+- **Slots were swapped. Correct now:** tower slot under the card reader = cash (bills in, change out);
+  long slit on the low left unit = receipt printer. My earlier reading of the brand ad was wrong.
+- Demo now opens on a "Start order" screen. A 5-step guide under the kiosk says what to tap and why;
+  the button to press pulses; bills only work at step 4.
+- Margate Dairy Bar photo removed from C2: Pye no longer offers that model. Draft A still uses it
+  (hero photo) and the Èclair product photo also comes from that install's screen; check with Jègil.
+
+## C3 = C2 in Pye's brand (2026-12-01), live at /c3-brand/
+
+- Feedback (via Ahmed): B's fonts and hero are cleaner and consistent; 2D image is blurry; hot pink
+  looks better on black. C2 left untouched at /c2-cash-demo/.
+- Colors: logo pink #EE008B, near black #0B0B0D, plum #3A0F27 glow (from Jègil's brand ad).
+  Bills stay green because they are bills.
+- Fonts: Bricolage Grotesque + Manrope (from B). Two fonts only; Courier and Anybody dropped.
+- Blur fix: front Èclair photo from mypyepos.com/assets/images/eclair.webp (890x1040, was 611 px).
+  Screen quad (160,42)(500,42)(504,669)(138,669); bill slot centre (670,700); receipt slit (174-293, 847).
+
+## Form, claims, QA (2026-12-01, evening)
+
+- Trial form on B, C2, C3 posts to n8n workflow `vRKLQVftXgakvNaw` ("Pye - LP trial form",
+  https://vohru-n8n.duckdns.org/webhook/pye-trial). It emails ahmedarkham@gmail.com only, over
+  the existing SMTP credential. Allowed origins: pye-site-drafts.vercel.app, lp.mypyepos.com,
+  127.0.0.1:8791. Honeypot field `website`. Not in HubSpot yet.
+- Unbacked claims cut on all three. Full list and the open design issues: `REVIEW-2026-12-01.md`.
+- Chooser shows B, C2, C3 only. A and C are still deployed, just not listed.
+
+## All review fixes done (2026-12-01, late)
+
+- C3: one-line step guide, bigger kiosk screen text, pink only on buttons and "Free trial.",
+  proof as one centered band led by "4 Pye kiosks", cash steps as three cards, offer receipt moved
+  next to the form (offer section removed), type sizes cut to a small scale, "Pick one" stores,
+  privacy line + footer links (mypyepos.com/privacy-policy/), whole kiosk on the first phone screen,
+  share card `assets/share-c3.png`.
+- Product card photos: `assets/*-pink.webp` are Pye's photos with the blue screen recolored pink.
+  Their screens still show the Margate Dairy Bar menu; a clean render from Jègil would fix that.
+- B: Pye black/plum/pink, real logo, one accent, 3D screen and lights pink, "4 Pye kiosks" stat,
+  same form and privacy fixes.
+
+## C4 = C3 with a real burger (2026-12-01, night)
+
+- Burger photo: Unsplash photo-1599155253646-7989e08c05c1 ("burger with lettuce and tomato"), free
+  Unsplash license, background cut out to `assets/burger-real.webp`. C4 is rebuilt from C3 by script;
+  after editing C3, copy it again and swap the burger.
+- C3/C4: sample restaurant "Corner Grill" replaces "YOUR BRAND"; EN/ES is the menu language switch.
+- QA fixes: "Or try the kiosk" is now a real link, kiosk screen titles are not page headings,
+  no "$0.00 change" line on exact cash, form says what is wrong, kiosk cards side by side on tablets.
+
+## Before going live: LocaliQ tag (2026-12-02)
+
+Jègil wants his LocaliQ tag on the site and subdomains. Parked until this landing page is final.
+It clashed with the Instantly pixel before. Details in docs/TODO.md.
+
+## C5 = C4 + Ahmed's phone review (2026-12-02), live at /c5-final/
+
+- Step bar shows all 5 steps with a progress line and a tip; bills drawn like bills (corner values);
+  sticky trial button shows everywhere except the hero and the form.
+- Pain visual: two lanes (card-only kiosk vs Pye kiosk) with people icons instead of the chips.
+- Case study: impact first (faster service, shorter waits, calmer staff, all from Pye's Dunkin'
+  Meadowlands case study), Jennifer Jordan quote, Naked Pizza quote, Pye's own client logo strip
+  (from lp.mypyepos.com, Margate left out). Placeholders: real numbers and quote logos from Jègil.
+- Cash in 3 simple steps with small looping animations. Kiosk cards: white photo panel on top,
+  details below, "Try the ... free" link. Trial heading is "Start your free trial."
+- Everything left aligned; sections 88px (56px on phones). Scroll fade-in, hero line stagger,
+  reduced-motion respected.
+- SEO: title 50 chars, description 145, canonical, og/twitter, LCP image preload, JSON-LD
+  (Organization, 2 Products, FAQPage), one h1, all images with alt and size. Draft stays noindex;
+  swap canonical/og:url to the real lp URL when it goes live and remove noindex there.
+- Spelling: Pye's own site writes "Èclair"; correct French is "Éclair". Kept Pye's spelling; ask Jègil.

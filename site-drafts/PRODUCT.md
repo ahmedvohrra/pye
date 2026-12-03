@@ -45,7 +45,7 @@ landing page = the visitor starts a free trial request. Primary CTA: **Start a f
 - Email-only outreach: the page should not push "call us" as the main path.
 
 ## Evidence on Hand
-- A Pye kiosk runs in the Dunkin' at Meadowlands Racetrack; designed, integrated and installed in 90 days.
+- Four Pye Beignet kiosks run in the Dunkin' at Meadowlands Racetrack. Pye's case study (lp.mypyepos.com/dunkin-case-study-2/) gives 90 days as the deadline to design, integrate and install before opening; a temporary device was used until the kiosks arrived. Say "had 90 days", never "installed in 90 days".
   Never write "Dunkin' uses Pye" (Pye is not an approved Dunkin' vendor).
 - Naked Pizza, Las Vegas quote (current QSR page).
 - Product photos at mypyepos.com/assets/images/, Pye's own Sketchfab models (user `pyepos`).

@@ -13,6 +13,25 @@ for word, and the script will not send anything that is not in it.
   python send_followups.py manny --dry-run
   python send_followups.py manny --send
   python send_followups.py margies luxe runizee --send
+
+Scheduling (1 Dec 2026): never hold an approved send in a sleeping
+background shell. On 25 Nov a reply Mr Gyro's had said yes to was lost that
+way when the app closed, and nobody noticed for 7 days. Instead give the
+entry a 'send_after' (UTC, 'YYYY-MM-DDTHH:MM') and run
+
+  python send_followups.py --due        # sends what is due, in window, once
+  python send_followups.py --pending    # approved but not yet sent
+
+The Windows task "Pye send due replies" runs pipeline/run_due.py (pythonw,
+no Claude session) every 15 minutes; log in build/due-runner.log. Never
+schedule a send through a Claude scheduled task: on 2 Dec one hit the
+Claude usage limit and silently sent nothing.
+
+--due is safe to run that often: the
+8-17 local weekday window and the one-send-per-key log still apply, and a
+failed POST (network, ACC_UNKNOWN_ERROR) is retried only after reading the
+thread back to make sure it did not go through. The daily digest also flags
+an interested lead whose last message is newer than ours.
 """
 import argparse
 import datetime
@@ -24,6 +43,31 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from instantly_api import api                                # noqa: E402
+
+
+def api_retry(method, path, body=None, params=None, tries=3, wait=60):
+    """api() that survives a dropped connection or Instantly's ACC_UNKNOWN_ERROR.
+
+    On 24 Nov three replies failed with ACC_UNKNOWN_ERROR and one with a DNS
+    error after the laptop woke; each went through on a plain retry. Before
+    retrying a POST we re-read the thread, so a send that did go through is
+    never sent twice.
+    """
+    import time
+    last = None
+    for i in range(tries):
+        try:
+            r = api(method, path, body=body, params=params)
+        except Exception as e:                                   # network
+            r = {'_status': 0, '_error': {'message': '%s: %s' % (type(e).__name__, e)}}
+        err = isinstance(r, dict) and r.get('_error')
+        if not err:
+            return r
+        last = r
+        print('  attempt %d failed: %s' % (i + 1, json.dumps(r)[:160]))
+        if i + 1 < tries:
+            time.sleep(wait)
+    return last
 
 LOG = os.path.join(HERE, '..', 'build', 'followups-sent.log')
 
@@ -60,6 +104,91 @@ KETTLE2A_HTML = (
     "Rodrigo")
 
 MESSAGES = {
+    'gyros_call': {
+        'to': 'mrgyrosofindianapolis@gmail.com',
+        'who': "Adam, Mr Gyro's, confirm 5 PM call",
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a23276-16bb-750f-8f81-302fba86da89',
+        # cancelled by Ahmed 3 Dec: the scheduled run never sent it; do not send
+        'cancelled': True,
+        'cc': 'karl@mypyepos.com',
+        'text': "Hi Adam,\n\nOur team called yesterday and spoke with Alejandro. We'll call you today at 5 PM.\n\nIf another time works better, just reply here or call us back.\n\nBest,\nLittrell",
+    },
+    'bump_manny': {
+        'to': 'info@mannyandolgas.com',
+        'who': "Bobby, Manny & Olga's, trial bump",
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: your HungerRush setup',
+        'reply_to_uuid': '01a1604a-c786-7392-b584-67735bd9bb7f',
+        'text': 'Hi Bobby,\n\nJust checking you saw this. Happy to set up the free 90-day trial at whichever store suits you.\n\nBest,\nLittrell',
+    },
+    'bump_luxe': {
+        'to': 'lawonda@luxedaqs.com',
+        'who': 'Kay, Luxe Daqs, trial bump',
+        'zone': 'US Central',
+        'eaccount': 'jegil@getpye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a17de9-a644-78e7-8948-730f1b9b1ffd',
+        'text': 'Hi Kay,\n\nChecking you saw my note on the free 90-day trial. Would you like one at Luxe Daqs?\n\nBest,\nJegil',
+    },
+    'bump_bannthai': {
+        'to': 'bannthaiinc@gmail.com',
+        'who': 'Bann Thai, trial bump',
+        'zone': 'US Central',
+        'eaccount': 'littrell@getpye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1f383-95d1-7cde-bfef-ba15649d5780',
+        'text': 'Hi there,\n\nJust checking you saw this. The 90-day trial is free, and we handle shipping and setup.\n\nWould you like one?\n\nBest,\nLittrell',
+    },
+    'bump_starvin': {
+        'to': 'starvinmarvinshouse@gmail.com',
+        'who': 'Starvin Marvins, trial bump',
+        'zone': 'US Pacific',
+        'eaccount': 'jegil@trypye.com',
+        'subject': "Re: Re: Starvin Marvins's SpotOn setup",
+        'reply_to_uuid': '01a1fb05-5538-742c-9a41-b9d565e04211',
+        'text': 'Hi,\n\nJust checking you saw this. Would you like to try the kiosk free for 90 days?\n\nBest,\nJegil',
+    },
+    'bump_falafel': {
+        'to': 'falafelcitysf@gmail.com',
+        'who': 'Falafel City, trial bump',
+        'zone': 'US Pacific',
+        'eaccount': 'littrell@getpye.com',
+        'subject': 'Re: the counter at Falafel City',
+        'reply_to_uuid': '01a183a9-f7c3-7623-bd36-68d22f37575a',
+        'text': 'Hi there,\n\nJust checking you saw this. If you let me know which POS you use, I can set up the free 90-day trial.\n\nBest,\nLittrell',
+    },
+    'bump_runizee': {
+        'to': 'runizeelinvestment@gmail.com',
+        'who': "Runizee, new Dunkin', trial bump",
+        'zone': 'US Central',
+        'eaccount': 'rodrigo@trypye.com',
+        'subject': 'Re: your new location',
+        'reply_to_uuid': '01a1413e-fbd6-7eb7-9f10-7077699e5f83',
+        'text': "Hi there,\n\nQuick check on this. Is your new Dunkin' inside a gas station or similar site? If so, the 90-day trial is free.\n\nBest,\nRodrigo",
+    },
+    'kettle4': {
+        'to': 'ciaran.kettle@gmail.com',
+        'who': 'Ciaran, Kettle, Havertown PA, after the 19 Nov call',
+        'zone': 'US Eastern',
+        'eaccount': 'rodrigo@trypye.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a1f561-264b-72a0-98cb-fb04df7e4579',
+        'cc': 'wilson@mypyepos.com',
+        'text': "Hi Ciaran,\n\nWe've tried to reach you by phone since your call with Jegil, but haven't been able to connect.\n\nTo make it easy to decide, we can put a kiosk at Kettle free for 90 days: no monthly fee, and shipping and setup on us. It takes orders at the counter when it gets busy, so your team can keep up.\n\nWant me to set it up? Or let me know a good time to call this week.\n\nBest,\nRodrigo",
+    },
+    'malelani_spring': {
+        'to': 'malelanicafe.com@gmail.com',
+        'who': 'Dexter, Malelani Cafe, said wait until spring',
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@trypye.com',
+        'subject': 'Re: your SpotOn setup',
+        'reply_to_uuid': '01a22df7-ba27-742c-b1bb-3888c9accbd4',
+        'text': "Sounds good, Dexter. I'll check back in the spring. Thanks for letting me know.\n\nBest,\nLittrell",
+    },
     'trial_gyros2': {
         'to': 'mrgyrosofindianapolis@gmail.com',
         'who': "Mr Gyro's, Indianapolis, said yes to the trial, book setup call",
@@ -67,7 +196,7 @@ MESSAGES = {
         'eaccount': 'littrell@pyekiosks.com',
         'subject': 'Re: your SkyTab setup',
         'reply_to_uuid': '01a20ef5-ff2e-775f-967b-4c658c22baa9',
-        'text': "Great. To set it up, we just need a quick 10-minute call to go over your menu and where the kiosk will sit.\n\nWhat's the best number and time to reach you? Or you can pick a slot here: https://meetings.hubspot.com/jegil\n\nBest,\nLittrell",
+        'text': "Hi there,\n\nTo set it up and start your free trial, we just need a quick 10-minute call to go over your menu and where the kiosk will sit.\n\nWhat's the best number and time to reach you? Or you can pick a slot here: https://meetings.hubspot.com/jegil\n\nBest,\nLittrell",
     },
     # Free 90-day trial, approved by Jegil 2026-11-23; words edited by Ahmed in the sheet 2026-11-24.
     'trial_gyros': {
@@ -869,13 +998,75 @@ def note(key, m, result):
             '' if result is True else json.dumps(result)[:200]))
 
 
+def delivered_since(m, since_iso):
+    """True if Instantly already shows our reply to this lead after since_iso."""
+    r = api_retry('GET', '/api/v2/emails', params={'lead': m['to'], 'limit': 20})
+    for x in (r.get('items', []) if isinstance(r, dict) else []):
+        if (x.get('ue_type') == 3 and x['timestamp_created'] >= since_iso
+                and (x.get('from_address_email') or '').lower() == m['eaccount'].lower()):
+            return True
+    return False
+
+
+def send_once(k, m, body):
+    """POST the reply, retrying failures, never twice."""
+    import time
+    start = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S')
+    r = None
+    for i in range(3):
+        if i and delivered_since(m, start):
+            print('  an earlier attempt did go through; not sending again.')
+            return {}
+        try:
+            r = api('POST', '/api/v2/emails/reply', body)
+        except Exception as e:
+            r = {'_status': 0, '_error': {'message': '%s: %s' % (type(e).__name__, e)}}
+        if not (isinstance(r, dict) and r.get('_error')):
+            return r
+        print('  attempt %d failed: %s' % (i + 1, json.dumps(r)[:160]))
+        time.sleep(60)
+    return r
+
+
+def due_keys():
+    """Approved entries with a send_after time that has passed and no SENT line."""
+    now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M')
+    return [k for k, m in MESSAGES.items()
+            if m.get('send_after') and not m.get('cancelled') and m['send_after'] <= now and not already_sent(k)]
+
+
+def pending_keys():
+    """Approved entries with a send_after time and no SENT line yet, due or not."""
+    return [k for k, m in MESSAGES.items() if m.get('send_after') and not m.get('cancelled') and not already_sent(k)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('names', nargs='*', help='manny margies luxe runizee')
     ap.add_argument('--send', action='store_true')
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--list', action='store_true')
+    ap.add_argument('--due', action='store_true',
+                    help='send every approved entry whose send_after has passed '
+                         '(safe to run every 30 min: window and one-send rules still apply)')
+    ap.add_argument('--pending', action='store_true',
+                    help='list approved entries not yet sent')
     a = ap.parse_args()
+
+    if a.pending:
+        ks = pending_keys()
+        for k in ks:
+            print('PENDING %-18s %-34s after %s UTC  %s' % (
+                k, MESSAGES[k]['to'], MESSAGES[k]['send_after'], in_window(MESSAGES[k])[1]))
+        if not ks:
+            print('nothing pending')
+        return
+    if a.due:
+        a.names = due_keys()
+        a.send = True
+        if not a.names:
+            print('nothing due')
+            return
 
     if a.list or not a.names:
         for k, m in MESSAGES.items():
@@ -897,6 +1088,9 @@ def main():
         if already_sent(k):
             print('ALREADY SENT, skipping.')
             continue
+        if m.get('cancelled'):
+            print('CANCELLED by Ahmed, not sending.')
+            continue
         ok, local = in_window(m)
         print('lead local time: %s (%s)' % (local, 'ok' if ok else 'OUTSIDE 8-17 weekday'))
         if not a.send or a.dry_run:
@@ -912,14 +1106,14 @@ def main():
         # 2026-11-10 we found eight follow-ups (3, 7 and 10 Nov) that had
         # gone to our own mailboxes and never reached the lead. Only ever
         # reply to a message the lead sent.
-        src = api('GET', '/api/v2/emails/' + m['reply_to_uuid'])
+        src = api_retry('GET', '/api/v2/emails/' + m['reply_to_uuid'])
         frm = (src.get('from_address_email') or '').lower() if isinstance(src, dict) else ''
         if not isinstance(src, dict) or src.get('ue_type') != 2 or frm == m['eaccount'].lower():
             print('REFUSED: reply_to_uuid is not a message from the lead '
                   '(from %r, ue_type %r). Nothing sent.'
                   % (frm, src.get('ue_type') if isinstance(src, dict) else src))
             continue
-        r = api('POST', '/api/v2/emails/reply', {
+        r = send_once(k, m, {
             'reply_to_uuid': m['reply_to_uuid'],
             'eaccount': m['eaccount'],
             'subject': m['subject'],
@@ -927,6 +1121,8 @@ def main():
             # 2026-11-19); 'text' stays the plain version of the same words.
             'body': {'text': m['text'],
                      'html': m.get('html') or m['text'].replace('\n', '<br>')},
+            # optional cc, only when Ahmed names the address (1 Dec: Wilson on Ciaran)
+            **({'cc_address_email_list': m['cc']} if m.get('cc') else {}),
         })
         bad = isinstance(r, dict) and r.get('_error')
         note(k, m, r if bad else True)

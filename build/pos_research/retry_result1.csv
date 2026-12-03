@@ -1,0 +1,20 @@
+domain,company,pos,pos_source,pos_url,confidence
+barberitos.com,"Barberitos Franchising, Inc.",Qu,"WOWorks (parent) press release, Jan 2023: Qu POS rolled out across WOWorks brands incl. newly acquired Barberitos",https://www.prnewswire.com/news-releases/woworks-fast-casual-restaurant-brands-backed-by-technology-and-talent-closes-out-2022-primed-for-continued-growth-in-the-new-year-301729590.html,medium
+burgerville.com,"Burgerville, LLC",Restaurant Data Concepts iTouch,"Extreme Networks / RDC case study, undated (pre-2019); Burgerville adopted an unnamed new POS in 2019, so likely stale",https://cdn.featuredcustomers.com/CustomerCaseStudy.document/extreme-networks_burgerville_0.pdf,low
+captainds.com,Captain D's,NCR Aloha or Oracle Micros,"Indeed job posts 2026 (Memphis asst manager) name 'Aloha POS or Micros POS'; template wording, vendor not settled",https://www.indeed.com/q-captain-d's-jobs.html,low
+cleaneatz.com,Clean Eatz,,,,
+cousinsmainelobster.com,COUSINS MAINE LOBSTER LLC,,,,
+donutnv.com,DonutNV,Square,"Square Online order sites for several franchisees (Tampa, NW Houston, Webster TX), 2026",https://donutnv-tampa-riverview.square.site/order,medium
+ellianos.com,Ellianos Coffee,Toast,"Toast location pages for 10+ stores (Millbrook AL, St Marys GA, Jacksonville, Gainesville...), 2026",https://www.toasttab.com/local/ellianos-coffee-millbrook-al/r-0cdac0cb-b9c9-45a6-9487-bfd4bd976807,high
+foxtailcoffee.com,Foxtail Coffee Co,Toast,"Toast online ordering pages for several stores (SoDo Orlando, Hotel Melby, Sanford), 2026",https://www.toasttab.com/local/order/foxtail-coffee-sodo-2423-south-orange-avenue/r-e28eccf9-1ab1-49fe-899a-76dde0e0cd35,high
+handelsicecream.com,Handel's Homemade Ice Cream,,"2025 FDD says franchisor designates a POS (tablet + KDS) but summaries do not name the vendor",,
+honeygrow.com,honeygrow,Toast,"Toast location pages for 10+ stores (Philadelphia, Boston Seaport, Brooklyn, Reston...), 2026",https://www.toasttab.com/local/honeygrow-11th-street-pa/r-2b56a6e8-c41d-4764-bc78-336db79f9db7,high
+jeremiahsice.com,Jeremiah's Italian Ice,Revel,"Restaurant Dive franchise spotlight, Feb 2023",https://www.restaurantdive.com/news/franchise-spotlight-jeremiahs-italian-ice-targets-300-units/642459/,medium
+lotaburger.com,Blake's Lotaburger,,,,
+mission-bbq.com,MISSION BBQ,,,,
+paninikabobgrill.com,Panini Kabob Grill,,,,
+robeks.com,Robeks,Toast,"Toast location pages with Robeks store numbers (0427 Van Nuys, 0480 Temecula, 0463 Phoenix...), 2026",https://www.toasttab.com/local/robeks-427-van-nuys-ca/r-543d7127-1dae-46a3-904c-125740a18cc7,high
+salata.com,Salata,Toast,"Toast location pages with Salata store numbers (F-104 Madison Yards, F-010 Dallas, F-036 Frisco...), 2026",https://www.toasttab.com/local/salata-madison-yards/r-106e9c03-3b92-461c-a798-2e80c9021d24,high
+smallssliders.com,Smalls Sliders,,"QSR Magazine notes a new POS investment, vendor unnamed",,
+togos.com,Togo's Eateries,Toast,"Toast location pages with Togo's store numbers (335014 RSM, 336863 San Jose...), 2026; replaced Squirrel (2018)",https://www.toasttab.com/local/togos-rsm/r-7bfa31bc-7f7a-4011-b6f7-54ea45d2343a,high
+wabagrill.com,Waba Grill Franchise Corp.,Toast,"Food Chain Magazine, Jul 2023: 'The brand operates on Toast'",https://foodchainmagazine.com/news/many-could-learn-from-waba-grills-it-takes-a-village-mentality/,medium

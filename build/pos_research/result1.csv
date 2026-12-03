@@ -1,0 +1,48 @@
+domain,company,pos,pos_source,pos_url,ordering_platform,confidence
+andpizza.com,&pizza,Toast,Restaurant Business (undated; Toast+Olo+Thanx stack overhaul),https://www.restaurantbusinessonline.com/operations/how-pizza-bringing-its-edgy-mojo-back,Olo,medium
+badasscoffee.com,Bad Ass Coffee of Hawaii,PAR POS,PAR press release 2026,https://www.franchising.com/news/20261021_bad_ass_coffee_of_hawaii_builds_its_franchise_future_with_par_technology.html,PAR Ordering,high
+bentosushi.com,Bento Sushi,,,,,
+bobbysburgers.com,Bobby's Burgers by Bobby Flay,Toast,HospitalityTech interview 2024,https://hospitalitytech.com/ht-talks-tech-patric-knapp-vp-operations-bobbys-burgers-bobby-flay,Olo,high
+burgerville.com,"Burgerville, LLC",,,,,
+capriottis.com,Capriotti's Sandwich Shop,,,,"Koala (NRN sponsored, undated)",
+carvel.com,Carvel,Revel,Revel/Focus Brands deployment (c.2016); Micros e7 in 2013,https://hospitalitytech.com/focus-brands-deploys-revel-ipad-pos-1300-locations,,medium
+choptsalad.com,Chopt Creative Salad Company,Toast,Toast online-ordering store page (current); older undated HT piece says Future POS,https://order.toasttab.com/online/chopt-creative-salad-co-brentwood,Bite (kiosks),low
+cleaneatz.com,Clean Eatz,,,,,
+cousinsmainelobster.com,COUSINS MAINE LOBSTER LLC,,,,,
+daybreakcoffee.com,Daybreak Coffee,,,,,
+doghaus.com,Dog Haus,Toast,Dog Haus FDD 2025 (via fdd.ninja),https://www.fdd.ninja/brands/dog_haus/2025/often_require_franchisee_replace_pos_system_tech_stack,,high
+dutchbros.com,Dutch Bros Coffee,Xenial,"Xenial case study (undated, ~400 shops era)",https://www.xenial.com/case-studies/dutch-bros/,Olo (2024),medium
+eatpdq.com,PDQ Restaurants,,,,GRUBBRR (kiosks),
+famousdaves.com,BBQ Holdings,Mixed: Oracle Micros 3700/Simphony + NCR Aloha,Punchh case study 2025,https://punchh.com/wp-content/uploads/2025/02/Punchh-Famous-Daves-CS.pdf,Olo,medium
+fiveguys.com,Five Guys Enterprises,PAR Brink,PAR press release 2015,https://www.businesswire.com/news/home/20150617005150/en/Five-Guys-Selects-PAR-Technology-Corporation-for-New-POS-Solution,,medium
+freddys.com,Freddy's Frozen Custard & Steakburgers,Mixed: NCR Aloha / Revel,"Netchex vendor page (undated, third-party claim)",https://netchex.com/food-and-drink/payroll-hr-for-freddys-operators/,Olo; Tillster,low
+goldenchick.com,Golden Chick,Qu,Qu press release / Food On Demand 2024,https://www.qubeyond.com/golden-chick-builds-for-growth-by-partnering-with-qu,,high
+gusfriedchicken.com,Gus's World Famous Fried Chicken,,,,,
+hatcreekburgers.com,Hat Creek Burger Company,,,,,
+honeygrow.com,honeygrow,,,,Olo,
+hteao.com,HTeaO,Revel,Revel press release 2023 (expanded to 350 units),https://www.prweb.com/releases/americas-leading-and-largest-iced-tea-franchise-hteao-expands-agreement-with-revel-systems-to-350-locations-301960316.html,,high
+insomniacookies.com,Insomnia Cookies,,,,,
+jeffsbagelrun.com,Jeff's Bagel Run,Proprietary (started on Square),Jeff's Bagel Run press page 2024,https://www.jeffsbagelrun.com/press/this-florida-bagel-chain-built-a-proprietary-tech-stack-when-off-the-shelf-solutions-werent-enough,,low
+jonespetroleum.com,Jones Petroleum,,,,,
+larosas.com,LaRosa's,,,,,
+lunagrill.com,Luna Grill,PAR Brink,unPLUG case study 2024,https://unplugdining.com/case-studies/luna-grill,unPLUG,high
+mazzios.com,Mazzio's,,,,,
+mission-bbq.com,MISSION BBQ,,,,,
+mountainmikespizza.com,"Mountain Mike's Pizza, LLC",Adora POS,Adora vendor case study (undated),https://adorapos.com/mountain-mikes-pizza,,medium
+newks.com,Newk's Eatery,,,,Olo; Bite (kiosks),
+onohawaiianbbq.com,Ono Hawaiian BBQ,Oracle MICROS,AppsRunTheWorld database 2020,https://www.appsruntheworld.com/customers-database/purchases/view/ono-hawaiian-bbq-united-states-selects-oracle-micros-for-restaurants-to-automate-point-of-sale,,low
+papaginos.com,Papa Gino's,SpeedLine,QSRweb / Pizza Marketplace 2012-2013,https://www.qsrweb.com/news/papa-ginos-completes-speedline-pos-rollout,,medium
+playabowls.com,Playa Bowls,Qu,Qu press release 2024,https://www.qubeyond.com/resource-center/playa-bowls-chooses-qu-to-support-rapid-growth-streamline-operations,,high
+primohoagies.com,"PrimoHoagies Franchising, Inc.",Revel,Chowly case study (undated),https://chowly.com/wp-content/uploads/PrimoHoagies-Case-Study.pdf,,medium
+qargocoffee.com,Qargo Coffee,,,,,
+rubios.com,Rubio's Restaurant Group,NCR Aloha,Radiant Systems deal 2011; AppsRunTheWorld 2013,https://www.fastcasual.com/news/rubios-signs-technology-deal-with-radiant-systems/,,medium
+saladworks.com,Saladworks,"Gusto POS (Dovetail, now Qu)",Franchising.com press release 2017,https://www.franchising.com/news/20170901_saladworks_refreshes_brand_with_gusto_pos_technolo.html,,medium
+sbarro.com,Sbarro,NCR Aloha Next,NCR Voyix press release Oct 2026,https://www.qsrmagazine.com/news/ncr-voyix-and-sbarro-announce-multi-year-agreement/,,high
+shakeys.com,Shakey's USA,,,,,
+smallssliders.com,Smalls Sliders,,,,,
+tattebakery.com,Tatte Bakery & Cafe,Toast,Tatte FAQ + Toast storefronts (current),https://www.toasttab.com/tatte-south-end,Toast Online Ordering,medium
+thehalalguys.com,The Halal Guys Inc.,Revel,Revel press release 2020,https://hospitalitytech.com/halal-guys-selects-revel-systems-preferred-point-sale-provider-all-franchises,,medium
+togos.com,Togo's Eateries,,,,,
+unclecharleys.com,Uncle Charley's Sausage,,,,,
+wabagrill.com,WaBa Grill Franchise Corp.,,,,GRUBBRR (kiosks),
+wingsover.com,Wings Over,,,,,

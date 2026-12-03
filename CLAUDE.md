@@ -86,6 +86,14 @@ peer that has not finished, so the business stops qualifying and the script
 silently un-releases live leads. The uploaded list is a record, not something
 to recompute. Same reason `build/second-contacts-ready.csv` is in git.
 
+## Timed sends: send_after + the Windows runner, never a Claude task (Ahmed, 2026-12-03)
+
+To send an approved reply later, give its `MESSAGES` entry a `send_after` (UTC). The Windows task "Pye send due replies" runs `pipeline/run_due.py` every 15 minutes with no Claude session and sends what is due, in the lead's window, once (log: `build/due-runner.log`). Background `sleep` shells died when the app closed (25 Nov) and a Claude scheduled task hit the usage limit (2 Dec); both lost a Mr Gyro's reply. `--pending` lists what is waiting; `'cancelled': True` stops an entry for good.
+
+## Catch-all addresses are blocked at upload (Ahmed, 2026-12-02)
+
+`instantly_api.api()` refuses POST /api/v2/leads and /leads/add for any address MillionVerifier called `catch_all` or `invalid` in `data/verified.csv` or `build/*verified*.csv`, unless it is in `data/catch_all_released.csv`. Guessed addresses on catch-all domains bounced 3 of 5 on 1 Dec. Upload through `instantly_api`, not raw requests, so the guard applies. 104 unsent catch-alls sit in the paused "Pye HOLD catch-all 2026-12-02" campaign; origins in `build/catch_all_held_2026-12-02.csv`.
+
 ## Instantly inserts, it never updates
 
 Uploading a lead that already exists does nothing. A copy fix therefore never

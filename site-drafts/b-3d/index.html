@@ -24,8 +24,8 @@ Models are built in code from Pye's product photos (no third-party 3D files). Sc
 <style>
 :root{
   /* layout: full-bleed showroom hero, then a narrow dark column with spec-sheet sections */
-  --bg:#06090F; --bg-2:#0C1220; --ink:#EEF1F7; --ink-2:#9AA6BD; --line:#1E2840;
-  --led:#FF3DA5; --screen:#3ED0F0; --panel:#111A2C;
+  --bg:#0B0B0D; --bg-2:#120C11; --ink:#F6F1F4; --ink-2:#B9AAB4; --line:#2E2029;
+  --led:#EE008B; --pink-text:#FF3FA6; --screen:#FF3FA6; --panel:#1A1118;
   --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:dark;
 }
@@ -43,29 +43,30 @@ a{color:inherit}
 .draft-flag{background:#000;color:var(--ink-2);font-size:13px;text-align:center;padding:6px 16px;position:relative;z-index:3}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;border:0;cursor:pointer;
-  background:var(--led);color:#1A0610;font:700 17px/1 var(--body);text-decoration:none;
+  background:var(--led);color:#fff;font:800 19px/1 var(--body);text-decoration:none;
   box-shadow:0 8px 18px -8px rgba(0,0,0,.6);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 12px 22px -10px rgba(0,0,0,.7)}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px #34405C}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
 
 /* SHOWROOM */
 .showroom{position:relative;min-height:min(900px,100svh);overflow:hidden;
-  background:radial-gradient(70% 60% at 68% 72%,#16223A 0%,#0A101C 55%,var(--bg) 100%)}
+  background:radial-gradient(70% 60% at 68% 72%,#3A0F27 0%,#1C0A15 55%,var(--bg) 100%)}
 .showroom::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
 #stage{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
 #stage:active{cursor:grabbing}
 .show-top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding-block:20px}
 .wordmark{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:-.04em;text-decoration:none}
-.wordmark span{color:var(--led)}
+.big small{display:block;font-size:.35em;letter-spacing:-.01em;color:var(--ink-2);margin-top:6px}
+.logo img{height:38px;width:auto}
 .hero-copy{position:relative;z-index:2;max-width:520px;display:grid;gap:22px;padding-block:7vh 40px;pointer-events:none}
 .hero-copy a,.hero-copy button{pointer-events:auto}
-.lede{font-size:1.18rem;color:var(--ink-2);max-width:36ch}
+.lede{font-size:19px;color:var(--ink-2);max-width:36ch}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
 .risk{font-size:15px;color:var(--ink-2)}
 .risk b{color:var(--ink)}
 
 .picker{position:absolute;z-index:2;right:max(20px,env(safe-area-inset-right,0px));bottom:48px;display:grid;gap:12px;justify-items:end}
-.tabs{display:flex;gap:6px;padding:6px;border-radius:999px;background:rgba(17,26,44,.75);backdrop-filter:blur(10px);border:1px solid var(--line)}
+.tabs{display:flex;gap:6px;padding:6px;border-radius:999px;background:rgba(26,17,24,.8);backdrop-filter:blur(10px);border:1px solid var(--line)}
 .tabs button{font:700 15px var(--body);color:var(--ink-2);background:transparent;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;min-height:44px}
 .tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 .model-note{font-size:14px;color:var(--ink-2);text-align:right;max-width:300px}
@@ -78,7 +79,7 @@ a{color:inherit}
 .hs[data-hidden="1"]{opacity:0;pointer-events:none}
 .hs button{width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:rgba(255,61,165,.9);cursor:pointer;padding:0;
   box-shadow:0 0 0 0 rgba(255,61,165,.6);animation:ping 2.4s infinite}
-.hs .tip{position:absolute;left:34px;top:50%;transform:translateY(-50%);white-space:nowrap;background:rgba(10,15,26,.88);border:1px solid var(--line);
+.hs .tip{position:absolute;left:34px;top:50%;transform:translateY(-50%);white-space:nowrap;background:rgba(20,12,18,.9);border:1px solid var(--line);
   padding:8px 12px;border-radius:10px;font-size:14px;line-height:1.3;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
 .hs .tip b{display:block;font-size:14px}
 .hs .tip span{color:var(--ink-2);font-size:13px}
@@ -93,42 +94,40 @@ a{color:inherit}
 section{padding-block:96px;position:relative}
 .proof{padding-block:56px;border-block:1px solid var(--line);background:var(--bg-2)}
 .proof .wrap{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
-.big{font-family:var(--display);font-weight:800;font-size:clamp(3rem,6vw,5rem);line-height:.9;letter-spacing:-.05em;color:var(--screen)}
-.proof p{font-size:1.2rem;max-width:52ch}
+.big{font-family:var(--display);font-weight:800;font-size:clamp(3rem,6vw,5rem);line-height:.9;letter-spacing:-.05em;color:var(--ink)}
+.proof p{font-size:19px;max-width:52ch}
 .head{display:grid;gap:14px;max-width:620px;margin-bottom:44px}
-.head p{color:var(--ink-2);font-size:1.12rem}
+.head p{color:var(--ink-2);font-size:19px}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
 .three > div{background:var(--bg);padding:32px;display:grid;gap:10px;align-content:start}
-.three h3{font-size:1.5rem;letter-spacing:-.02em}
-.three p{color:var(--ink-2);font-size:15.5px}
+.three h3{font-size:22px;letter-spacing:-.02em}
+.three p{color:var(--ink-2);font-size:15px}
 .three .glow{width:38px;height:6px;border-radius:6px;background:var(--led);box-shadow:0 0 18px var(--led)}
-.three > div:nth-child(2) .glow{background:var(--screen);box-shadow:0 0 18px var(--screen)}
-.three > div:nth-child(3) .glow{background:var(--ink);box-shadow:0 0 18px rgba(255,255,255,.6)}
 
 .spec{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 .spec dl{margin:0;display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--line)}
 .spec dt,.spec dd{margin:0;padding:16px 0;border-bottom:1px solid var(--line)}
 .spec dt{color:var(--ink-2);padding-right:24px;font-size:15px}
 .spec dd{font-weight:500;text-align:right}
-.spec dd.zero{font-family:var(--display);font-size:1.6rem;font-weight:800;color:var(--led)}
+.spec dd.zero{font-family:var(--display);font-size:1.6rem;font-weight:800;color:var(--ink)}
 .extras{margin-top:20px;color:var(--ink-2);font-size:15px}
 .extras b{color:var(--ink)}
 
 .quote p{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,2.8vw,2.3rem);line-height:1.2;letter-spacing:-.02em;max-width:30ch;text-wrap:balance}
 .quote cite{display:block;margin-top:18px;font-style:normal;color:var(--ink-2)}
 
-.trial{background:radial-gradient(60% 80% at 80% 20%,#1B1230 0%,var(--bg) 70%)}
+.trial{background:radial-gradient(60% 80% at 80% 20%,#3A0F27 0%,var(--bg) 70%)}
 .trial .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:18px;counter-reset:s}
 .steps li{display:grid;grid-template-columns:40px 1fr;gap:14px;counter-increment:s;color:var(--ink-2)}
-.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #34405C;color:var(--ink);font-weight:700}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #4A3343;color:var(--ink);font-weight:700}
 .steps b{color:var(--ink);display:block}
-.tbd{display:inline-block;margin-top:18px;padding:6px 12px;border-radius:8px;border:1px dashed #4A5674;color:var(--ink-2);font-size:13px}
+.tbd{display:inline-block;margin-top:18px;padding:6px 12px;border-radius:8px;border:1px dashed var(--ink-2);color:var(--ink-2);font-size:13px}
 form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px;display:grid;gap:16px}
-form h3{font-size:1.7rem;letter-spacing:-.02em}
+form h3{font-size:28px;letter-spacing:-.02em}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{display:grid;gap:6px;font-size:14px;font-weight:700}
-input,select{font:400 16px var(--body);min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid #283350;background:var(--bg);color:var(--ink);width:100%}
+label{display:grid;gap:6px;font-size:15px;font-weight:700}
+input,select{font:400 16px var(--body);min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid #3A2A35;background:var(--bg);color:var(--ink);width:100%}
 input:focus,select:focus{outline:none;border-color:var(--screen)}
 .fine{font-size:13px;color:var(--ink-2);text-align:center}
 .done{display:none;text-align:center;padding:24px 0}
@@ -136,12 +135,13 @@ form.sent .fields{display:none}
 form.sent .done{display:grid;gap:8px}
 details{border-top:1px solid var(--line);padding:18px 0}
 details:last-child{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:700;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::after{content:"+";color:var(--led);font-size:1.3rem;line-height:1}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--ink-2);font-size:1.3rem;line-height:1}
 details[open] summary::after{content:"–"}
 details p{color:var(--ink-2);margin-top:8px;max-width:62ch}
 .faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
-footer{border-top:1px solid var(--line);padding-block:32px;color:var(--ink-2);font-size:14px}
+footer{border-top:1px solid var(--line);padding-block:32px;color:var(--ink-2);font-size:15px}
+footer a{color:var(--ink-2)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 
 @media (max-width:900px){
@@ -158,8 +158,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   section{padding-block:64px}
   .fallback{position:relative;right:auto;bottom:auto;width:60%;margin:0 auto 30px;order:3}
 }
-@media (max-width:560px){.row{grid-template-columns:1fr}.hs .tip{display:none}.hs.open .tip{display:block}}
+@media (max-width:560px){.show-top .btn{display:none}.logo img{height:32px}.row{grid-template-columns:1fr}.hs .tip{display:none}.hs.open .tip{display:block}}
 @media (prefers-reduced-motion:reduce){.hs button{animation:none}*{scroll-behavior:auto!important}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-err{margin:0;color:#FF6B6B;font-weight:600}
+.form-err:empty{display:none}
 </style>
 </head>
 <body>
@@ -170,7 +173,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <div id="hotspots" aria-hidden="false"></div>
   <img class="fallback" src="../assets/eclair.webp" alt="Èclair countertop cash kiosk" width="676" height="997">
   <div class="wrap show-top">
-    <a class="wordmark" href="#top" aria-label="Pye home">pye<span>.</span></a>
+    <a class="logo" href="#top"><img src="../assets/pye-logo.png" alt="Pye" width="183" height="68"></a>
     <a class="btn ghost" href="#trial" style="min-height:44px;padding:0 18px;font-size:15px">Start my free trial</a>
   </div>
   <div class="wrap" id="top">
@@ -193,15 +196,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 
 <main>
 <div class="proof"><div class="wrap">
-  <div class="big">90<br>days</div>
-  <p>A Pye kiosk runs in the Dunkin' at Meadowlands Racetrack. We designed it, connected it to their POS and installed it in 90 days.</p>
+  <div class="big">4<small>Pye kiosks</small></div>
+  <p>Four Pye kiosks run in the Dunkin' at Meadowlands Racetrack. Pye had 90 days to design them, connect them to the POS and get them in before opening day.</p>
 </div></div>
 
 <section><div class="wrap">
-  <div class="head"><h2>Three things other kiosks miss.</h2></div>
+  <div class="head"><h2>Three things to know.</h2></div>
   <div class="three">
-    <div><span class="glow"></span><h3>Cash, with change</h3><p>Most kiosks are card only. So cash guests still wait at the counter. Pye takes bills and pays change back in bills.</p></div>
-    <div><span class="glow"></span><h3>Your POS stays</h3><p>Pye sits on top of your current POS. Orders land where they do today. No new system, no retraining.</p></div>
+    <div><span class="glow"></span><h3>Cash, with change</h3><p>Card-only kiosks send cash guests back to the counter. Pye takes bills and pays change back in bills.</p></div>
+    <div><span class="glow"></span><h3>Your POS stays</h3><p>Pye sits on top of your current POS. Orders land where they do today.</p></div>
     <div><span class="glow"></span><h3>$0 upfront</h3><p>One monthly fee, subject to approval. Install, menu, upgrades and support are in it.</p></div>
   </div>
 </div></section>
@@ -210,14 +213,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <div class="head" style="margin:0">
     <h2>What your monthly fee covers.</h2>
     <p>The kiosk, and all the work around it.</p>
-    <p class="extras">Also on every kiosk: <b>upsell prompts</b> on each order, <b>multi-language</b> and <b>allergen</b> menus, and screens and LEDs in <b>your brand colors</b>. Short on space? <b>Beignet</b> mounts on the wall.</p>
+    <p class="extras">Kiosks can also run <b>upsell prompts</b> and <b>multi-language</b> and <b>allergen</b> menus, and match <b>your brand colors</b>. Short on space? <b>Beignet</b> mounts on the wall.</p>
   </div>
   <dl>
     <dt>Upfront hardware cost</dt><dd class="zero">$0</dd>
     <dt>Installation</dt><dd>Included</dd>
     <dt>Menu setup</dt><dd>Included</dd>
     <dt>Software and upgrades</dt><dd>Included</dd>
-    <dt>Hardware upgrades</dt><dd>Included</dd>
     <dt>Tech support</dt><dd>Included</dd>
     <dt>Warranty</dt><dd>Lifetime</dd>
   </dl>
@@ -230,9 +232,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 
 <section class="trial" id="trial"><div class="wrap">
   <div>
-    <div class="head"><h2>Try it in your store.</h2><p>Judge Pye on your own numbers before you commit.</p></div>
+    <div class="head"><h2>Try it in your store.</h2><p>See it work before you decide.</p></div>
     <ol class="steps">
-      <li><div><b>Tell us your POS and store count</b>Two minutes. We confirm the fit.</div></li>
+      <li><div><b>Tell us your POS and store count</b>We check it works with your setup.</div></li>
       <li><div><b>We build your menu and install</b>Your items, colors and prices.</div></li>
       <li><div><b>Run it with real guests</b>Cash and card orders, live.</div></li>
     </ol>
@@ -242,19 +244,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
     <div class="fields" style="display:grid;gap:16px">
       <h3>Start my free trial</h3>
       <div class="row">
-        <label for="b-name">Your name<input id="b-name" autocomplete="name" required></label>
-        <label for="b-email">Work email<input id="b-email" type="email" autocomplete="email" required></label>
+        <label for="b-name">Your name<input id="b-name" name="name" autocomplete="name" required></label>
+        <label for="b-email">Work email<input id="b-email" name="email" type="email" autocomplete="email" required></label>
       </div>
-      <label for="b-rest">Restaurant name<input id="b-rest" autocomplete="organization" required></label>
+      <label for="b-rest">Restaurant name<input id="b-rest" name="restaurant" autocomplete="organization" required></label>
       <div class="row">
-        <label for="b-stores">Stores<select id="b-stores"><option>1</option><option>2</option><option selected>3 to 5</option><option>6 to 20</option><option>More than 20</option></select></label>
-        <label for="b-pos">Your POS<select id="b-pos"><option value="">Pick one</option><option>Toast</option><option>Square</option><option>Clover</option><option>Shift4 / SkyTab</option><option>SpotOn</option><option>Other</option></select></label>
+        <label for="b-stores">Stores<select id="b-stores" name="stores" required><option value="">Pick one</option><option>1</option><option>2</option><option>3 to 5</option><option>6 to 20</option><option>More than 20</option></select></label>
+        <label for="b-pos">Your POS<select id="b-pos" name="pos"><option value="">Pick one</option><option>Toast</option><option>Square</option><option>Clover</option><option>Shift4 / SkyTab</option><option>SpotOn</option><option>Other</option></select></label>
       </div>
-      <label for="b-kiosk">Kiosk you like<select id="b-kiosk"><option>Èclair</option><option>Crème Lite Deluxe</option><option>Not sure yet</option></select></label>
+      <label for="b-kiosk">Kiosk you like<select id="b-kiosk" name="kiosk"><option>Èclair</option><option>Crème Lite Deluxe</option><option>Not sure yet</option></select></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
       <button class="btn" type="submit">Start my free trial</button>
-      <p class="fine">No upfront hardware cost. We reply by email.</p>
+      <p class="form-err" role="alert"></p>
+      <p class="fine">We use your details only to reply about your trial. <a href="https://mypyepos.com/privacy-policy/" target="_blank" rel="noopener">Privacy policy</a></p>
     </div>
-    <div class="done" role="status"><h3>Thanks. We got it.</h3><p style="color:var(--ink-2)">We will email you within one business day. (Draft: nothing was sent.)</p></div>
+    <div class="done" role="status"><h3>Thanks. We got it.</h3><p style="color:var(--ink-2)">We will reply by email.</p></div>
   </form>
 </div></section>
 
@@ -262,23 +266,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <div class="head"><h2>Questions owners ask.</h2></div>
   <div>
     <details><summary>Will it work with my POS?</summary><p>Pye runs on top of your current POS. Tell us which one you run and we confirm the fit before anything is installed.</p></details>
-    <details><summary>What does it cost?</summary><p>No upfront hardware cost. One monthly subscription, subject to approval. We quote after a short look at your store.</p></details>
+    <details><summary>What does it cost?</summary><p>No upfront hardware cost. One monthly subscription, subject to approval. We quote once we know your store and POS.</p></details>
     <details><summary>How does cash work?</summary><p>Guests feed in bills. The smart cash recycler checks each bill, pays change back in bills and locks the rest in a cashbox. No coins.</p></details>
-    <details><summary>How long does install take?</summary><p>It depends on your menu and POS. The Dunkin' at Meadowlands Racetrack went from design to install in 90 days.</p></details>
+    <details><summary>How long does install take?</summary><p>It depends on your menu and POS. For the Dunkin' at Meadowlands Racetrack, Pye had 90 days to design, connect and install before opening day.</p></details>
   </div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>Pye Self-Service Solutions · 3552 Lorna Ridge Dr, Hoover, AL 35216</span><a href="#trial">Start my free trial</a></div></footer>
+<footer><div class="wrap"><span>Pye Self-Service Solutions · 3552 Lorna Ridge Dr, Hoover, AL 35216</span><span><a href="https://mypyepos.com/" target="_blank" rel="noopener">mypyepos.com</a> · <a href="https://mypyepos.com/privacy-policy/" target="_blank" rel="noopener">Privacy</a></span><a href="#trial">Start my free trial</a></div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/environments/RoomEnvironment.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/geometries/RoundedBoxGeometry.js"></script>
 <script>
+function pyeSend(f){
+  var btn=f.querySelector('button[type=submit]'),err=f.querySelector('.form-err'),label=btn.textContent,d={};
+  new FormData(f).forEach(function(v,k){d[k]=v});d.page=location.href;
+  btn.disabled=true;btn.textContent='Sending...';err.textContent='';
+  fetch('https://vohru-n8n.duckdns.org/webhook/pye-trial',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+    .then(function(r){if(!r.ok)throw new Error(r.status);f.classList.add('sent')})
+    .catch(function(){btn.disabled=false;btn.textContent=label;err.textContent='That did not go through. Please try again.'});
+}
+</script>
+<script>
 document.getElementById('trial-form').addEventListener('submit',function(e){
   e.preventDefault();var f=e.target,bad=[].filter.call(f.querySelectorAll('[required]'),function(i){return !i.value.trim()||(i.type==='email'&&!/^\S+@\S+\.\S+$/.test(i.value))});
-  f.querySelectorAll('input').forEach(function(i){i.style.borderColor=''});
-  if(bad.length){bad.forEach(function(i){i.style.borderColor='var(--led)'});bad[0].focus();return}f.classList.add('sent');
+  f.querySelectorAll('input,select').forEach(function(i){i.style.borderColor=''});
+  if(bad.length){bad.forEach(function(i){i.style.borderColor='var(--led)'});bad[0].focus();return}pyeSend(f);
 });
 
 (function(){
@@ -301,12 +315,12 @@ controls.minPolarAngle=Math.PI*.28;controls.maxPolarAngle=Math.PI*.52;
 controls.autoRotate=!reduce;controls.autoRotateSpeed=1.1;
 
 // lights
-scene.add(new T.HemisphereLight(0xbfd4ff,0x0b0f18,.35));
+scene.add(new T.HemisphereLight(0xffe4f1,0x0d080b,.35));
 const key=new T.DirectionalLight(0xffffff,1.25);key.position.set(1.6,3,2.2);key.castShadow=true;
 key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-1;key.shadow.camera.right=1;key.shadow.camera.top=2;key.shadow.camera.bottom=-1;key.shadow.radius=6;key.shadow.bias=-.0005;
 scene.add(key);
 const rim=new T.DirectionalLight(0xff6fbf,.9);rim.position.set(-2,1.5,-2);scene.add(rim);
-const fill=new T.DirectionalLight(0x6fd8ff,.5);fill.position.set(-2,1,2);scene.add(fill);
+const fill=new T.DirectionalLight(0xffd6ec,.5);fill.position.set(-2,1,2);scene.add(fill);
 
 // floor: soft shadow catcher + light pool
 const floor=new T.Mesh(new T.CircleGeometry(3,64),new T.ShadowMaterial({opacity:.45}));
@@ -324,7 +338,7 @@ const black=new T.MeshStandardMaterial({color:0x0b0d12,roughness:.35,metalness:.
 const slot=new T.MeshStandardMaterial({color:0x05060a,roughness:.6});
 const tan=new T.MeshStandardMaterial({color:0xC9B497,roughness:.5,metalness:.3});
 const led=new T.MeshBasicMaterial({color:0xFF3DA5});
-const ledCyan=new T.MeshBasicMaterial({color:0x3ED0F0});
+const ledCyan=new T.MeshBasicMaterial({color:0xEE008B});
 
 function glowSprite(color,size){const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d');
   const r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,color);r.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=r;g.fillRect(0,0,128,128);
@@ -334,11 +348,11 @@ function glowSprite(color,size){const c=document.createElement('canvas');c.width
 function screenTexture(mode){
   const c=document.createElement('canvas');c.width=540;c.height=900;const g=c.getContext('2d');
   g.fillStyle='#ffffff';g.fillRect(0,0,540,900);
-  g.fillStyle='#19B5D8';g.fillRect(0,0,540,96);
-  g.fillStyle='#fff';g.font='800 34px system-ui,sans-serif';g.fillText('YOUR BRAND',34,62);
+  g.fillStyle='#EE008B';g.fillRect(0,0,540,96);
+  g.fillStyle='#fff';g.font='800 34px system-ui,sans-serif';g.fillText('CORNER GRILL',34,62);
   g.font='600 22px system-ui';g.textAlign='right';g.fillText('EN | ES',506,60);g.textAlign='left';
   g.fillStyle='#0E2236';g.font='800 46px system-ui';g.fillText('Double Burger',34,170);
-  g.fillStyle='#E0218A';g.font='800 40px system-ui';g.fillText('$7.49',34,222);
+  g.fillStyle='#E0218A';g.font='800 40px system-ui';g.fillText('$9.00',34,222);
   // burger illustration
   const bx=380,by=200;g.fillStyle='#E8A64B';g.beginPath();g.ellipse(bx,by-22,100,52,0,Math.PI,0);g.fill();
   g.fillStyle='#5DB04F';g.fillRect(bx-104,by-14,208,14);g.fillStyle='#6B3A22';g.fillRect(bx-98,by,196,26);
@@ -346,17 +360,17 @@ function screenTexture(mode){
   g.fillStyle='#E8A64B';g.beginPath();g.roundRect?g.roundRect(bx-100,by+58,200,30,14):g.rect(bx-100,by+58,200,30);g.fill();
   g.fillStyle='#E0218A';g.font='700 26px system-ui';g.fillText('Make it a meal?',34,330);
   const opts=[['Fries','+$2.49'],['Shake','+$3.29'],['Drink','+$1.99']];
-  opts.forEach((o,i)=>{const x=34+i*162;g.fillStyle='#F2F5F9';g.fillRect(x,352,148,170);g.fillStyle=['#F2C230','#F7A8CF','#9DDCF0'][i];
+  opts.forEach((o,i)=>{const x=34+i*162;g.fillStyle='#F2F5F9';g.fillRect(x,352,148,170);g.fillStyle=['#F2C230','#F7A8CF','#F2C230'][i];
     g.beginPath();g.arc(x+74,420,40,0,7);g.fill();g.fillStyle='#0E2236';g.font='700 22px system-ui';g.fillText(o[0],x+16,488);g.fillStyle='#5A6B80';g.font='500 20px system-ui';g.fillText(o[1],x+16,512)});
   g.fillStyle='#0E2236';g.font='600 22px system-ui';g.fillText('Allergens: wheat, milk, egg',34,572);
   if(mode==='cash'){
-    g.fillStyle='#0E2236';g.fillRect(34,610,472,150);g.fillStyle='#9DDCF0';g.font='600 24px system-ui';g.fillText('Paid in cash  $10.00',60,660);
-    g.fillStyle='#fff';g.font='800 44px system-ui';g.fillText('Change  $2.51',60,724);
+    g.fillStyle='#1A1218';g.fillRect(34,610,472,150);g.fillStyle='#F7A8CF';g.font='600 24px system-ui';g.fillText('Paid in cash  $10.00',60,660);
+    g.fillStyle='#fff';g.font='800 44px system-ui';g.fillText('Change  $1.00',60,724);
   }else{
     g.fillStyle='#F2F5F9';g.fillRect(34,610,472,150);g.fillStyle='#0E2236';g.font='700 26px system-ui';g.fillText('Pay with',60,660);
     g.font='800 34px system-ui';g.fillText('Card · Tap · Cash',60,712);
   }
-  g.fillStyle='#E0218A';g.fillRect(0,800,540,100);g.fillStyle='#fff';g.font='800 34px system-ui';g.textAlign='center';g.fillText('ADD TO ORDER  $7.49',270,862);
+  g.fillStyle='#E0218A';g.fillRect(0,800,540,100);g.fillStyle='#fff';g.font='800 34px system-ui';g.textAlign='center';g.fillText('ADD TO ORDER  $9.00',270,862);
   const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;return t;
 }
 function keypadTexture(){const c=document.createElement('canvas');c.width=128;c.height=256;const g=c.getContext('2d');
@@ -409,10 +423,10 @@ function buildEclair(){
   k.userData.screen=scr.children[1];
   k.userData.hotspots=[
     {p:[-.12,.62,.06],n:[0,0,1],t:'Large curved touchscreen',s:'Your menu, your colors'},
-    {p:[-.16,.2,.18],n:[0,0,1],t:'Takes bills',s:'Smart cash recycler',left:true},
-    {p:[.2,.27,.19],n:[0,0,1],t:'Gives change',s:'Change back in bills'},
-    {p:[.2,.43,.0],n:[0,1,.3],t:'Card and tap to pay',s:'EMV and contactless'},
-    {p:[.31,.2,.09],n:[1,0,0],t:'LED in your brand color',s:'Changes in one click'}
+    {p:[-.16,.2,.18],n:[0,0,1],t:'Receipt printer',s:'Prints each order',left:true},
+    {p:[.2,.27,.19],n:[0,0,1],t:'Bills in, change out',s:'Smart cash recycler'},
+    {p:[.2,.43,.0],n:[0,1,.3],t:'Card and tap to pay',s:'Reader on the tower'},
+    {p:[.31,.2,.09],n:[1,0,0],t:'LED light',s:'In your brand color'}
   ];
   k.userData.view={target:[.02,.3,0],dist:3.1,note:'<b>Èclair</b>Countertop. Smart cash recycler. Saves floor space.'};
   return k;
@@ -439,7 +453,7 @@ function buildDeluxe(){
     {p:[0,1.5,.06],n:[0,0,1],t:'23.6" curved touchscreen',s:'Bilingual and allergen menus'},
     {p:[.25,1.2,.08],n:[0,0,1],t:'Card and tap to pay',s:'Cash, card and tap in one unit'},
     {p:[0,.6,.14],n:[0,0,1],t:'Bill acceptor',s:'Built-in cash handler',left:true},
-    {p:[0,.04,.16],n:[0,0,1],t:'Floor model',s:'Wi-Fi or ethernet'}
+    {p:[0,.04,.16],n:[0,0,1],t:'Floor model',s:'Stands on its own'}
   ];
   k.userData.view={target:[0,.66,0],dist:5.3,note:'<b>Crème Lite Deluxe</b>Floor model. Cash, card and tap in one.'};
   return k;

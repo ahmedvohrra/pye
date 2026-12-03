@@ -1,0 +1,48 @@
+domain,company,pos,pos_source,pos_url,ordering_platform,confidence
+aromajoes.com,Aroma Joe's Coffee,Franchise Technologies Inc (FTI),CardFree client spotlight (undated),https://cardfree.com/?p=3032,CardFree,medium
+barberitos.com,"Barberitos Franchising, Inc.",,,,,
+biscuitville.com,Biscuitville Fresh Southern,PAR (POS4Xp terminals),Hospitality Technology ~2000,https://hospitalitytech.com/building-better-service,,medium
+bonchon.com,Bonchon,NCR Aloha,Bonchon FDD 2025 (fdd.ninja); ARTW 2019,https://www.fdd.ninja/brands/bonchon/2025/point_sale_system_currently_requiring_franchisees_use,,high
+caferio.com,Cafe Rio Fresh Modern Mexican,NCR Aloha (Radiant),"Hospitality Technology (undated, ~2008)",https://hospitalitytech.com/cafe-rio-mexican-grill-names-exclusive-pos-provider-50-corporate-locations,,medium
+captainds.com,Captain D's,,,,Chowly (marketplace-to-POS integration),
+charleys.com,Charleys Philly Steaks,PAR Brink,PAR press release 2018,https://www.qsrmagazine.com/news/charleys-philly-steaks-picks-par-technologys-cloud-based-brink-posr-software/,,medium
+churchs.com,Church's Texas Chicken,Qu,Church's FDD 2025 (QuBeyond approved); Qu press release 2021,https://www.fdd.ninja/brands/churchs_chicken/2025/approved_suppliers_franchisees_obtain_pos_system,,high
+coffeebean.com,The Coffee Bean & Tea Leaf®,,,,,
+cousinssubs.com,"Cousins Submarines, Inc.",PAR Brink (via Retail Data Systems),Franchising.com 2018,https://www.franchising.com/news/20181218_cousins_subsreg_unveils_new_pointofsale_across_sys.html,,medium
+dickeys.com,"Dickey's Barbecue Restaurants, Inc.",Proprietary (in-house),Chowly case study (undated),https://get.chowlyinc.com/hubfs/Dickeys%20Case%20Study-1.pdf,Proprietary (SPARK); Olo earlier,medium
+donutnv.com,DonutNV,,,,,
+eatandys.com,Andy's Frozen Custard,,,,,
+ellianos.com,Ellianos Coffee,,,,,
+farmerboys.com,Farmer Boys,,,,Checkmate,
+flamebroilerusa.com,Flame Broiler,,,,,
+freebirds.com,Freebirds World Burrito,Qu,Qu press release 2021 (replaced Aloha),https://www.prweb.com/releases/freebirds-world-burrito-reimagines-guest-experience-for-faster-growth-using-qu-s-unified-platform-814067960.html,Qu,medium
+graeters.com,Graeter's Ice Cream,PAR Brink,PAR press release 2016,https://www.mromagazine.com/press-releases/graeters-ice-cream-completes-deployment-of-pars-brink-pos-software-and-par-everserv500-terminals/,,medium
+habitburger.com,Habit Burger & Grill,Oracle Micros,"Hospitality Technology (undated, pre-2020); Byte by Yum POS offered 2025, rollout unconfirmed",https://hospitalitytech.com/habit-burger-grill-selects-above-store-reporting-bi-tool,,low
+hawaiianbarbecue.com,L&L Hawaiian Barbecue,Clover,Clover case study (merchant since 2020),https://blog.clover.com/media/clover-l-and-l-hawaiian-bbq-case-study.pdf,,medium
+hooters.com,Hooters of America,PAR Brink,PAR press release 2024,https://www.businesswire.com/news/home/20240221768648/en/Hooters-of-America-LLC-Selects-PAR-Technology-to-Redefine-Excellence-in-Table-Service,,high
+hungryhowies.com,Hungry Howie's Pizza,Toast,Pizza Marketplace 2026 (prev. HungerRush/Revention),https://www.pizzamarketplace.com/news/hungry-howies-to-implement-toast-technology-suite-across-national-footprint/,,high
+jackinthebox.com,Jack in the Box,Qu,Qu / Jack in the Box press release 2026,https://www.qubeyond.com/resource-center/jack-in-the-box-completes-roll-out-with-qu-to-2100-restaurants-in-15-months,,high
+jeremiahsice.com,Jeremiah's Italian Ice,,,,,
+kneaders.com,Kneaders Bakery and Cafe,,,,,
+ljsilvers.com,"Long John Silver's, LLC",,,,,
+mamannyc.com,maman,Toast,"Toast customer story (undated, recent)",https://pos.toasttab.com/customers/maman,Toast Online Ordering,high
+menchies.com,Menchie's Frozen Yogurt,Shift4 SkyTab,Shift4 Menchie's launch deck 2024,https://www.shift4.com/pdf/SkyTab_Launch_Menchies.pdf,,high
+modpizza.com,MOD Pizza,PAR Brink,Fast Casual 2016,https://www.fastcasual.com/news/mod-pizza-completes-115th-install-of-pars-brink-pos/,,medium
+mrpickles.com,Mr. Pickle's Franchise Systems,PAR,Fast Casual 2025,https://www.fastcasual.com/news/mr-pickles-unifying-loyalty-ordering-guest-data-with-par,"Paytronix (2022), moving to PAR",high
+noodles.com,Noodles & Company,NCR Aloha,Noodles FDD 2025 summary (fdd.ninja),https://www.fdd.ninja/brands/noodles_company/2025/franchisees_subscribe_aloha_essentials_package_pos_software,,medium
+pancheros.com,Pancheros Mexican Grill,PAR Brink,QSR Magazine 2015,https://www.qsrmagazine.com/news/pancheros-deploys-brink-pos-all-65-locations,,medium
+parisbaguette.com,Paris Baguette,Toast,AppsRunTheWorld profile (undated),https://www.appsruntheworld.com/customers-database/customers/view/paris-baguette-usa-inc-united-states,Olo; Lunchbox (catering),low
+portillos.com,Portillo's,NCR Aloha,AppsRunTheWorld 2021; Portillo's careers page (NCR POS),https://careers.portillos.com/?p=1412,,medium
+pterrys.com,P. Terry's Burger Stand,,,,,
+quiznos.com,quiznos,Hula POS,PR.com press release 2013,https://www.pr.com/press-release/501180,,medium
+rushbowls.com,Rush Bowls,,,,,
+salata.com,Salata,,,,,
+schlotzskys.com,schlotzskys,Qu,Qu / GoTo Foods press release 2024 (rollout ongoing),https://www.qubeyond.com/resource-center/goto-foods-selects-qu-as-its-single-pos-platform-across-all-seven-brands,,high
+skylinechili.com,Skyline Chili,PCMS Vision BeanStore,NRN (undated); Hospitality Tech 2010,https://nrn.com/restaurant-technology/skyline-moving-to-new-restaurant-technology,Otter (delivery),medium
+smoothieking.com,Smoothie King (SKFI),PAR,"PAR press release 2022 (POS, back office, payments)",https://markets.financialcontent.com/statesmanexaminer/article/bizwire-2022-2-3-smoothie-king-selects-par-technology-for-payment-processing,,medium
+tazikis.com,Taziki's Mediterranean Cafe,Square,Square press release 2024,https://squareup.com/us/en/press/square-tazikis,,high
+thewaldwingroup.com,The Waldwin Group,,,,,
+toppers.com,Toppers Pizza Inc.,Proprietary (in-house),NRN 2023,https://www.nrn.com/restaurant-franchising/ceo-of-pizza-restaurant-franchise-toppers-talks-pros-cons-of-building-your-own-pos,,high
+urbanecafe.com,Urbane Cafe,,,,,
+wetzels.com,"Wetzel's Pretzels, LLC",Treatware,Restaurant365 integration page (undated),https://www.restaurant365.com/wetzels-pretzels/,,medium
+yumyumdonuts.com,Yum Yum Donut Shops Inc,,,,,

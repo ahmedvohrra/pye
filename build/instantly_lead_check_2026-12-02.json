@@ -1,0 +1,26 @@
+{
+ "wendym@gusfriedchicken.com": [
+  {
+   "campaign": null,
+   "status": 0,
+   "sent": 0,
+   "opens": 0,
+   "step": {}
+  }
+ ],
+ "andy@wildeggs.com": [
+  {
+   "campaign": "Pye H-multi-location named",
+   "status": 1,
+   "sent": 0,
+   "opens": 0,
+   "step": {
+    "lastStep": {
+     "from": "jegil@getpye.com",
+     "stepID": "0_0_0",
+     "timestamp_executed": "2026-12-01T15:15:43.664Z"
+    }
+   }
+  }
+ ]
+}

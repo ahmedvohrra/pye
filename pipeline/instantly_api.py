@@ -32,6 +32,87 @@ HEADERS = {
 }
 
 
+
+# ---------------------------------------------------------------------------
+# Catch-all guard (Ahmed, 2026-12-02).
+#
+# On 1 Dec the Exa batch put five guessed addresses on catch-all domains into
+# H-multi-location named and three of them bounced (11% for the campaign).
+# The main pipeline already holds catch-all rows (build_master.py, since
+# 14 Oct), but side uploaders went straight to the API and skipped that hold.
+# So the block lives here, where every upload passes: any address that
+# MillionVerifier called catch_all (or invalid) in any of our verified files
+# is dropped from POST /api/v2/leads and /api/v2/leads/add, unless it is
+# listed in data/catch_all_released.csv. The call returns a 409-style error
+# for a single lead; for a bulk add the blocked rows are removed and printed.
+# ---------------------------------------------------------------------------
+_VERDICTS = None
+BLOCK_RESULTS = {'catch_all', 'invalid'}
+
+
+def _verdicts():
+    global _VERDICTS
+    if _VERDICTS is not None:
+        return _VERDICTS
+    import csv, glob
+    v, released = {}, set()
+    files = [os.path.join(ROOT, 'data', 'verified.csv')] + sorted(
+        glob.glob(os.path.join(ROOT, 'build', '*verified*.csv')))
+    for f in files:
+        try:
+            for r in csv.DictReader(open(f, encoding='utf-8')):
+                e = (r.get('email') or '').strip().lower()
+                res = (r.get('result') or r.get('mv_result') or '').strip().lower()
+                if e and res:
+                    # a later "ok" for the same address wins over an older verdict
+                    if res == 'ok' or e not in v:
+                        v[e] = res
+        except (OSError, csv.Error):
+            continue
+    try:
+        for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'catch_all_released.csv'), encoding='utf-8')):
+            e = (r.get('email') or '').strip().lower()
+            if e:
+                released.add(e)
+    except OSError:
+        pass
+    _VERDICTS = (v, released)
+    return _VERDICTS
+
+
+def blocked_reason(email):
+    """'catch_all' / 'invalid' if this address must not be uploaded, else ''."""
+    v, released = _verdicts()
+    e = (email or '').strip().lower()
+    res = v.get(e, '')
+    if res in BLOCK_RESULTS and not (res == 'catch_all' and e in released):
+        return res
+    return ''
+
+
+def _guard_upload(method, path, body):
+    """Strip blocked addresses from a lead upload. Returns (body, error_or_None)."""
+    if method.upper() != 'POST' or not isinstance(body, dict):
+        return body, None
+    p = path.rstrip('/')
+    if p == '/api/v2/leads':
+        why = blocked_reason(body.get('email'))
+        if why:
+            print('BLOCKED upload of %s: MillionVerifier %s' % (body.get('email'), why))
+            return body, {'_status': 409, '_error': {'message': 'blocked: %s (MillionVerifier)' % why,
+                                                      'email': body.get('email')}}
+    elif p == '/api/v2/leads/add' and isinstance(body.get('leads'), list):
+        keep, drop = [], []
+        for l in body['leads']:
+            (drop if blocked_reason((l or {}).get('email')) else keep).append(l)
+        for l in drop:
+            print('BLOCKED upload of %s: MillionVerifier %s' % (l.get('email'), blocked_reason(l.get('email'))))
+        if drop:
+            body = dict(body, leads=keep)
+        if not keep:
+            return body, {'_status': 409, '_error': {'message': 'blocked: every lead is catch_all/invalid'}}
+    return body, None
+
 def api(method, path, body=None, params=None, timeout=60):
     # HEADERS always declares application/json, and Instantly rejects a
     # DELETE that says so and then sends nothing:
@@ -41,6 +122,9 @@ def api(method, path, body=None, params=None, timeout=60):
     # failed delete as a successful one. That happened on 2026-10-13: a lead
     # was reported removed twice and was still in the campaign both times.
     # An empty object satisfies the content-type and changes nothing else.
+    body, blocked = _guard_upload(method, path, body)
+    if blocked:
+        return blocked
     if body is None and method.upper() == 'DELETE':
         body = {}
     r = requests.request(method, BASE + path, headers=HEADERS,

@@ -8,8 +8,8 @@ VP Digital, VP Ops, VP Franchise Ops, COO). Not sent, not uploaded.
 | Point | Source |
 |---|---|
 | Works with the POS they already run | QSR page "Integrate with existing POS" |
-| Takes **cash and coins**, gives change (cash recycler) | QSR page, product pages, blog "cashless" posts |
-| **No upfront hardware cost**, monthly subscription ("installments") | Home and product pages, "subject to approval" |
+| Takes **cash (bills only, no coins)**, gives change in bills | QSR page, product pages, blog "cashless" posts |
+| **No upfront hardware cost**, monthly subscription ("installments") | Home and product pages; kept by Ahmed 2026-12-02 |
 | Install, menu setup, software, upgrades, support included | Home page |
 | Lifetime hardware warranty | Home page |
 | Free trial | Ahmed, 2026-11-26 (terms to confirm with Jègil) |
@@ -45,7 +45,7 @@ Hi {{Greet}},
 
 Most kiosks are card only, so cash guests still line up at the counter.
 
-Ours take cash and coins and give change, so every guest can use them and
+Ours take cash and give change in bills, so every guest can use them and
 the counter staff can cook.
 
 Is cash still a real share of orders at {{Brand}}?
@@ -60,7 +60,7 @@ A rollout usually stalls on the hardware budget. With Pye there is no upfront
 hardware cost. It is a monthly plan that covers install, menu setup,
 upgrades, support and a lifetime warranty.
 
-So a pilot does not need a capex request.
+So a pilot does not need a big capex request.
 
 Who at {{Brand}} owns in-store ordering?
 
@@ -96,7 +96,7 @@ $0.025, 52 raw, 13 kept. Church's gave its SVP and CIO, VP Digital & Loyalty.
 ## To confirm with Jègil before this goes out
 
 1. Free trial: how many stores, how long, who pays shipping.
-2. OK to say "no upfront hardware cost" to chains (site says "subject to approval").
+2. "No upfront cost" kept by Ahmed 2026-12-02. Never "$0 today" or "free shipping" (Jègil).
 3. OK to use the 20% order size claim (not used above, kept in reserve).
 4. Dunkin' case study page has leftover template text ("It is recommended to
    complete the Executive Summary last...") under "The Situation". Fix before
@@ -118,14 +118,14 @@ Worth a short call?
 **T2 (day 3). Subject: cash at the kiosk**
 Hi {{Greet}},
 Most kiosks are card only, so cash guests still wait at the counter.
-Ours take cash and coins and give change. Every guest can use them, and your team can focus on food.
+Ours take cash and give change in bills. Every guest can use them, and your team can focus on food.
 Is cash still a real share of orders at {{Brand}}?
 
 **T3 (day 7). Subject: no hardware bill**
 Hi {{Greet}},
 Kiosk rollouts often stall on the hardware budget.
 With Pye there is no upfront hardware cost. You pay in small monthly installments, and that covers install, menu setup, upgrades, support and a lifetime warranty.
-So a pilot does not need a capex request. Who at {{Brand}} owns in-store ordering?
+So a pilot does not need a big capex request. Who at {{Brand}} owns in-store ordering?
 
 **T4 (day 11). Subject: fits the store**
 Hi {{Greet}},

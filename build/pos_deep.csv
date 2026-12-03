@@ -1,0 +1,157 @@
+domain,pos_seen,ordering_seen,pages_read,home_ok,evidence
+andpizza.com,,Thanx|Rally (Olo)|Olo,1,True,Thanx: thanx.com (https://andpizza.com); Rally (Olo): olo.com (https://andpizza.com/catering/); Olo: olo.com (https://andpizza.com/catering/)
+anotherbrokenegg.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (https://anotherbrokenegg.com); Olo: olo.com (https://anotherbrokenegg.com)
+aromajoes.com,,,1,True,
+awrestaurants.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.awrestaurants.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.awrestaurants.com -> whitelabel.olo.com.)
+badasscoffee.com,Square,Paytronix|OrderExperience|Open Dining,1,True,Square: squarecdn.com (https://badasscoffee.orderexperience.net/locations); Paytronix: myguestaccount.com (https://badasscoffee.com); OrderExperience: orderexperience.net (https://badasscoffee.com); Open Dining: opendining.net (https://badasscoffee.orderexperience.net/locations)
+barberitos.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.barberitos.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.barberitos.com -> whitelabel.olo.com.)
+barrybagels.com,,Incentivio,1,True,Incentivio: incentivio.com (https://barrybagels.com)
+bentosushi.com,,,1,True,
+biscuitville.com,,,1,False,
+blazepizza.com,,Rally (Olo)|Olo,1,False,Rally (Olo): olo.com (CNAME order.blazepizza.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.blazepizza.com -> whitelabel.olo.com.)
+bobbysburgers.com,,Rally (Olo)|Olo|Thanx,1,True,Rally (Olo): olo.com (CNAME order.bobbysburgers.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.bobbysburgers.com -> whitelabel.olo.com.); Thanx: thanx.com (https://bobbysburgers.com)
+bojangles.com,,,1,False,
+bonchon.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.bonchon.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.bonchon.com -> whitelabel.olo.com.)
+bubbakoos.com,,Rally (Olo)|Olo|Thanx,1,True,Rally (Olo): olo.com (CNAME order.bubbakoos.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.bubbakoos.com -> whitelabel.olo.com.); Thanx: thanx.com (https://bubbakoos.com)
+buona.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.buona.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.buona.com -> whitelabel.olo.com.)
+burgerville.com,,Rally (Olo)|Olo|Paytronix|Punchh (PAR),1,True,Rally (Olo): olo.com (CNAME order.burgerville.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.burgerville.com -> whitelabel.olo.com.); Paytronix: paytronix (https://apps.apple.com/us/app/burgerville-ordering/id1087442505); Punchh (PAR): punchh.com (https://www.burgerville.com/new-locations/)
+caferio.com,,,1,True,
+cafishgrill.com,,,1,True,
+capriottis.com,,,1,False,
+captainds.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.captainds.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.captainds.com -> whitelabel.olo.com.)
+cariboucoffee.com,,,1,False,
+carvel.com,,,1,True,
+charleys.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.charleys.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.charleys.com -> whitelabel.olo.com.)
+chickensaladchick.com,,,1,False,
+choptsalad.com,,,1,True,
+churchs.com,,,1,True,
+citybbq.com,,,1,False,
+cleaneatz.com,,Punchh (PAR)|Givex,1,True,Punchh (PAR): punchh.com (https://cleaneatz.com); Givex: givex.com (https://cleaneatz.com)
+coffeebean.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (https://coffeebean.com); Olo: olo.com (https://coffeebean.com)
+cornerbakerycafe.com,,Rally (Olo)|Olo|Thanx,1,True,Rally (Olo): olo.com (CNAME order.cornerbakerycafe.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.cornerbakerycafe.com -> whitelabel.olo.com.); Thanx: thanx.com (https://cornerbakerycafe.com/order-online)
+costavida.com,,,1,True,
+cousinsmainelobster.com,,,1,True,
+cousinssubs.com,,Rally (Olo)|Olo|Punchh (PAR),1,True,Rally (Olo): olo.com (CNAME order.cousinssubs.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.cousinssubs.com -> whitelabel.olo.com.); Punchh (PAR): punchh.com (https://cousinssubs.com)
+crustpizzaco.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.crustpizzaco.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.crustpizzaco.com -> whitelabel.olo.com.)
+daveshotchicken.com,,Givex,1,True,Givex: givex.com (https://daveshotchicken.com)
+daybreakcoffee.com,,,1,True,
+dickeys.com,,Paytronix,1,True,Paytronix: myguestaccount.com (https://dickeys.com)
+dippindots.com,,,1,True,
+doghaus.com,,Rally (Olo)|Olo|Thanx,1,True,Rally (Olo): olo.com (CNAME order.doghaus.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.doghaus.com -> whitelabel.olo.com.); Thanx: thanx.com (https://doghaus.com)
+donatos.com,,,1,True,
+donutnv.com,,,1,True,
+duckdonuts.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.duckdonuts.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.duckdonuts.com -> whitelabel.olo.com.)
+dunnbrothers.com,Qu POS,,1,True,Qu POS: qubeyond.com (https://dunnbrothers.com)
+dutchbros.com,,,1,True,
+eatandys.com,,Punchh (PAR),1,True,Punchh (PAR): punchh.com (https://eatandys.com)
+eatatjacks.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.eatatjacks.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.eatatjacks.com -> whitelabel.olo.com.)
+eatpdq.com,,Rally (Olo)|Olo|Paytronix,1,True,Rally (Olo): olo.com (CNAME order.eatpdq.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.eatpdq.com -> whitelabel.olo.com.); Paytronix: myguestaccount.com (https://eatpdq.com)
+ellianos.com,,Paytronix,1,True,Paytronix: myguestaccount.com (https://ellianos.com)
+elpolloloco.com,,,1,True,
+famousdaves.com,,,1,True,
+farmerboys.com,,Punchh (PAR),1,True,Punchh (PAR): punchh.com (https://farmerboys.com)
+fatburger.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.fatburger.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.fatburger.com -> whitelabel.olo.com.)
+fiveguys.com,,,1,True,
+flamebroilerusa.com,,,1,True,
+foxtailcoffee.com,,,1,True,
+freddys.com,,,1,False,
+freebirds.com,,Thanx|Rally (Olo)|Olo,1,True,Thanx: thanx.com (https://freebirds.com); Rally (Olo): olo.com (https://freebirds.com); Olo: olo.com (https://freebirds.com)
+gogreekyogurt.com,,,1,True,
+goldenchick.com,,Paytronix|Rally (Olo)|Olo,1,True,Paytronix: myguestaccount.com (https://goldenchick.com); Rally (Olo): olo.com (https://goldenchick.com); Olo: olo.com (https://goldenchick.com)
+graeters.com,,,1,True,
+greatharvest.com,,,1,True,
+gusfriedchicken.com,,,1,True,
+habitburger.com,,,1,True,
+handelsicecream.com,,ChowNow,1,True,ChowNow: chownow.com (https://handelsicecream.com/order/)
+hatcreekburgers.com,,Rally (Olo)|Olo,1,False,Rally (Olo): olo.com (CNAME order.hatcreekburgers.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.hatcreekburgers.com -> whitelabel.olo.com.)
+hawaiianbarbecue.com,,ChowNow,1,True,ChowNow: chownow.com (https://order.hawaiianbarbecue.com/)
+hawaiianbros.com,,Paytronix|Lunchbox,1,True,Paytronix: myguestaccount.com (https://hawaiianbros.com); Lunchbox: lunchbox.io (https://hawaiianbros.com/locations)
+hisshosushi.com,,,1,True,
+honeygrow.com,,Rally (Olo)|Olo|BentoBox,1,True,Rally (Olo): olo.com (CNAME order.honeygrow.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.honeygrow.com -> whitelabel.olo.com.); BentoBox: Powered by BentoBox (https://honeygrow.com)
+hooters.com,,,1,True,
+hopdoddy.com,,Thanx,1,True,Thanx: thanx.com (https://hopdoddy.com)
+hteao.com,,Paytronix|Rally (Olo)|Olo,1,True,Paytronix: myguestaccount.com (https://hteao.com); Rally (Olo): olo.com (https://hteao.com); Olo: olo.com (https://hteao.com)
+hueymagoos.com,,Incentivio,1,True,Incentivio: incentivio.com (CNAME order.hueymagoos.com -> hueymagoos.custom-domain.incentivio.com.)
+hungryhowies.com,HungerRush,,1,False,HungerRush: hungerrush.com (CNAME order.hungryhowies.com -> hungryhowies.hungerrush.com.)
+hwy55.com,Toast,Paytronix|Rally (Olo)|Olo,1,True,Toast: toasttab.com (https://hwy55.com/locations); Paytronix: myguestaccount.com (https://hwy55.com); Rally (Olo): olo.com (https://hwy55.com/locations); Olo: olo.com (https://hwy55.com/locations)
+insomniacookies.com,,,1,False,
+jackinthebox.com,,,1,True,
+jasonsdeli.com,,,1,False,
+jeffsbagelrun.com,,,1,True,
+jenis.com,,,1,True,
+jeremiahsice.com,,Punchh (PAR)|Rally (Olo)|Olo,1,True,Punchh (PAR): punchh.com (https://jeremiahsice.com); Rally (Olo): olo.com (https://jeremiahsice.com); Olo: olo.com (https://jeremiahsice.com)
+jetspizza.com,HungerRush,,1,True,HungerRush: hungerrush (https://jetspizza.com)
+jonespetroleum.com,,,1,False,
+kneaders.com,Square,Paytronix|Open Dining|OrderExperience,1,True,Square: squarecdn.com (https://order.kneaders.com); Paytronix: Paytronix (https://order.kneaders.com); Open Dining: opendining.net (https://order.kneaders.com); OrderExperience: orderexperience.net (https://order.kneaders.com)
+krispykreme.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.krispykreme.com -> krispykreme.olo.com.); Olo: olo.com (CNAME order.krispykreme.com -> krispykreme.olo.com.)
+larosas.com,,,1,True,
+ljsilvers.com,,,1,True,
+lotaburger.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (https://lotaburger.com); Olo: olo.com (https://lotaburger.com)
+lunagrill.com,,,1,True,
+mamannyc.com,,,1,True,
+marcos.com,,,1,True,
+mazzios.com,,,1,True,
+menchies.com,,,1,False,
+mendocinofarms.com,,Rally (Olo)|Olo,1,False,Rally (Olo): olo.com (CNAME order.mendocinofarms.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.mendocinofarms.com -> whitelabel.olo.com.)
+mission-bbq.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.mission-bbq.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.mission-bbq.com -> whitelabel.olo.com.)
+modpizza.com,,,1,True,
+moes.com,,,1,True,
+mountainmikespizza.com,,Punchh (PAR),1,True,Punchh (PAR): punchh.com (https://mountainmikespizza.com)
+mrpickles.com,,,1,True,
+nationsrestaurants.com,Toast,,1,False,Toast: toasttab.com (CNAME order.nationsrestaurants.com -> sites.toasttab.com.)
+newks.com,,,1,True,
+noodles.com,,,1,True,
+nothingbundtcakes.com,,,1,True,
+onohawaiianbbq.com,,,1,True,
+pancheros.com,,Rally (Olo)|Olo|Punchh (PAR),1,True,Rally (Olo): olo.com (CNAME order.pancheros.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.pancheros.com -> whitelabel.olo.com.); Punchh (PAR): punchh.com (https://pancheros.com)
+paninikabobgrill.com,,Paytronix|Rally (Olo)|Olo,1,True,Paytronix: myguestaccount.com (https://paninikabobgrill.com); Rally (Olo): olo.com (https://paninikabobgrill.com); Olo: olo.com (https://paninikabobgrill.com)
+papaginos.com,,,1,False,
+parisbaguette.com,,Rally (Olo)|Olo|Givex,1,True,Rally (Olo): olo.com (CNAME order.parisbaguette.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.parisbaguette.com -> whitelabel.olo.com.); Givex: givex.com (https://parisbaguette.com)
+peiwei.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (https://www.peiwei.com/locations/); Olo: olo.com (https://www.peiwei.com/locations/)
+philzcoffee.com,,,1,False,
+pizzaguys.com,,,1,False,
+playabowls.com,,,1,True,
+portillos.com,,Rally (Olo)|Olo,1,False,Rally (Olo): olo.com (CNAME order.portillos.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.portillos.com -> whitelabel.olo.com.)
+potbelly.com,,,1,False,
+primohoagies.com,,,1,False,
+pterrys.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (https://pterrys.com); Olo: olo.com (https://pterrys.com)
+qahwahhouse.com,,Incentivio,1,True,Incentivio: incentivio.com (CNAME order.qahwahhouse.com -> custom-domains.incentivio.com.)
+qargocoffee.com,Lightspeed,,1,True,Lightspeed: mylightspeed.app (https://qargocoffee.com/locations)
+quiznos.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.quiznos.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.quiznos.com -> whitelabel.olo.com.)
+robeks.com,,Rally (Olo)|Olo|Givex,1,True,Rally (Olo): olo.com (CNAME order.robeks.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.robeks.com -> whitelabel.olo.com.); Givex: givex.com (https://robeks.com)
+rubios.com,,,1,True,
+rushbowls.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.rushbowls.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.rushbowls.com -> whitelabel.olo.com.)
+saladandgo.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.saladandgo.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.saladandgo.com -> whitelabel.olo.com.)
+saladworks.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.saladworks.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.saladworks.com -> whitelabel.olo.com.)
+salata.com,,Paytronix,1,True,Paytronix: myguestaccount.com (https://salata.com)
+saltandstraw.com,,Rally (Olo)|Olo|Thanx,1,True,Rally (Olo): olo.com (CNAME orders.saltandstraw.com -> whitelabel.olo.com.); Olo: olo.com (CNAME orders.saltandstraw.com -> whitelabel.olo.com.); Thanx: thanx.com (https://saltandstraw.com)
+sbarro.com,,,1,True,
+schlotzskys.com,,,1,True,
+scooterscoffee.com,,,1,True,
+shakeys.com,,,1,True,
+shipleydonuts.com,,Paytronix|Rally (Olo)|Olo,1,True,Paytronix: myguestaccount.com (https://shipleydonuts.com); Rally (Olo): olo.com (https://shipleydonuts.com/locations); Olo: olo.com (https://shipleydonuts.com/locations)
+skylinechili.com,,,1,True,
+slimchickens.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.slimchickens.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.slimchickens.com -> whitelabel.olo.com.)
+smallssliders.com,,Rally (Olo)|Olo|Thanx,1,True,Rally (Olo): olo.com (CNAME order.smallssliders.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.smallssliders.com -> whitelabel.olo.com.); Thanx: thanx.com (https://smallssliders.com)
+smoothieking.com,,,1,True,
+tacojohns.com,,Rally (Olo)|Olo|Punchh (PAR),1,True,Rally (Olo): olo.com (CNAME order.tacojohns.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.tacojohns.com -> whitelabel.olo.com.); Punchh (PAR): punchh.com (https://tacojohns.com)
+tattebakery.com,,,1,True,
+tazikis.com,Square,,1,True,Square: squareup.com (https://tazikis.com)
+teriyakimadness.com,,Rally (Olo)|Olo|Punchh (PAR),1,True,Rally (Olo): olo.com (CNAME order.teriyakimadness.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.teriyakimadness.com -> whitelabel.olo.com.); Punchh (PAR): punchh.com (https://teriyakimadness.com)
+thehalalguys.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.thehalalguys.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.thehalalguys.com -> whitelabel.olo.com.)
+thewaldwingroup.com,,,1,True,
+tijuanaflats.com,,Rally (Olo)|Olo|Punchh (PAR),1,True,Rally (Olo): olo.com (CNAME order.tijuanaflats.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.tijuanaflats.com -> whitelabel.olo.com.); Punchh (PAR): punchh.com (https://tijuanaflats.com)
+togos.com,,Rally (Olo)|Olo|Punchh (PAR)|Paytronix,1,True,Rally (Olo): olo.com (CNAME order.togos.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.togos.com -> whitelabel.olo.com.); Punchh (PAR): punchh.com (https://togos.com); Paytronix: paytronix (https://togos.com)
+toppers.com,,,1,False,
+torchystacos.com,,,1,True,
+unclecharleys.com,,,1,False,
+urbanecafe.com,,Thanx,1,True,Thanx: thanx.com (https://urbanecafe.com)
+urbanplates.com,,,1,False,
+vanleeuwenicecream.com,,,1,True,
+wabagrill.com,,,1,True,
+waybackburgers.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.waybackburgers.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.waybackburgers.com -> whitelabel.olo.com.)
+wetzels.com,,Rally (Olo)|Olo,1,True,Rally (Olo): olo.com (CNAME order.wetzels.com -> whitelabel.olo.com.); Olo: olo.com (CNAME order.wetzels.com -> whitelabel.olo.com.)
+wildeggs.com,Toast,,1,True,Toast: toasttab.com (https://wildeggs.com)
+wingsover.com,,,1,True,
+yumyumdonuts.com,Toast,,1,False,Toast: toasttab.com (CNAME order.yumyumdonuts.com -> sites.toasttab.com.)
+ziggiscoffee.com,Square,Paytronix|OrderExperience|Open Dining,1,True,Square: squarecdn.com (https://ziggiscoffee.orderexperience.net/locations); Paytronix: myguestaccount.com (https://ziggiscoffee.com); OrderExperience: orderexperience.net (https://ziggiscoffee.com); Open Dining: opendining.net (https://ziggiscoffee.orderexperience.net/locations)

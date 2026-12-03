@@ -15,7 +15,7 @@ import sys
 from email.mime.text import MIMEText
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TO = 'ahmedarkham@gmail.com'
+TO = 'ahmed.vohra@mypyepos.com'  # Ahmed, 2026-12-02: all reports here
 
 
 def env(name):

@@ -1,0 +1,19 @@
+domain,company,pos,pos_source,pos_url,confidence
+bentosushi.com,Bento Sushi,,,,
+capriottis.com,Capriotti's Sandwich Shop,NCR Aloha,"Capriotti's FDD Item 11, issued 2023-07-21 (""currently NCR"", Aloha software in FA 8.18)",https://storage.googleapis.com/franchiseindx_fdds/Food-Beverage/Capriotti%E2%80%99s_2023_oAINmhA3,medium
+citybbq.com,City Barbeque,,,,
+cornerbakerycafe.com,Corner Bakery,PAR (ViGo terminals),"FastCasual 2006; stale, chain sold out of bankruptcy 2023",https://www.fastcasual.com/news/corner-bakery-cafeacute-selects-par,low
+dippindots.com,"Dippin' Dots, LLC",Square,"Dippin' Dots FDD 05/2025 (via search excerpt; PDF rate-limited, not read directly)",https://www.restfinance.com/app/pdf/fdd/Dippin-Dots-2024.pdf,medium
+eatpdq.com,PDQ Restaurants,Revel,QSR Web 2023-09-22,https://www.qsrweb.com/articles/redefining-qsrs-how-pdq-journeyed-to-superior-quality-service/,medium
+flamebroilerusa.com,Flame Broiler,,,,
+gusfriedchicken.com,Gus's World Famous Fried Chicken,,,,
+hisshosushi.com,Hissho Sushi Inc.,,,,
+insomniacookies.com,Insomnia Cookies,,,,
+ljsilvers.com,"Long John Silver's, LLC",Genius POS (Global Payments; ex-Xenial),"LJS FDD 2025 (via search excerpt, PDF rate-limited); third-party FDD summaries say Xenial",https://www.restfinance.com/app/pdf/fdd/Long-John-Silvers-2025.pdf,medium
+mendocinofarms.com,Mendocino Farms,Toast,Toast customer story with CTO 2025-04,https://pos.toasttab.com/news/a-toast-to-the-10-4-rule-reliability-and-being-present,high
+nothingbundtcakes.com,Nothing Bundt Cakes,,,,
+qahwahhouse.com,Qahwah House,,,,
+saladandgo.com,Salad and Go,,,,
+slimchickens.com,Slim Chickens,PAR Brink,"Slim Chickens FDD 2025 Item 11 (via excerpt); FranCloud 2026 FDD summary says Bite, conflict",https://www.restfinance.com/app/pdf/fdd/Slim-Chickens-2024.pdf,medium
+tijuanaflats.com,tijuana flats texmex,,,,
+urbanplates.com,Urban Plates,,,,
