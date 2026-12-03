@@ -90,6 +90,10 @@ to recompute. Same reason `build/second-contacts-ready.csv` is in git.
 
 To send an approved reply later, give its `MESSAGES` entry a `send_after` (UTC). The Windows task "Pye send due replies" runs `pipeline/run_due.py` every 15 minutes with no Claude session and sends what is due, in the lead's window, once (log: `build/due-runner.log`). Background `sleep` shells died when the app closed (25 Nov) and a Claude scheduled task hit the usage limit (2 Dec); both lost a Mr Gyro's reply. `--pending` lists what is waiting; `'cancelled': True` stops an entry for good.
 
+## GitHub backup: Windows task, Monday night (Ahmed, 2026-12-03)
+
+The Windows task "Pye GitHub backup" runs `pipeline/git_backup.py` every Tuesday 03:00 PKT (runs late if the PC was off). It holds back any file that matches a secret pattern, commits the rest as "Backup <date>" and pushes to the private repo ahmedvohrra/pye; never force. Log: `build/git-backup.log`. The Claude task `pye-weekly-github-sync` (Tue 11:00) still writes the weekly note.
+
 ## Catch-all addresses are blocked at upload (Ahmed, 2026-12-02)
 
 `instantly_api.api()` refuses POST /api/v2/leads and /leads/add for any address MillionVerifier called `catch_all` or `invalid` in `data/verified.csv` or `build/*verified*.csv`, unless it is in `data/catch_all_released.csv`. Guessed addresses on catch-all domains bounced 3 of 5 on 1 Dec. Upload through `instantly_api`, not raw requests, so the guard applies. 104 unsent catch-alls sit in the paused "Pye HOLD catch-all 2026-12-02" campaign; origins in `build/catch_all_held_2026-12-02.csv`.
