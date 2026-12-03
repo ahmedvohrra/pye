@@ -28,7 +28,7 @@ SECRET = re.compile(
     r'|apify_api_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|xox[bpa]-[A-Za-z0-9-]{10,}'
     r'|hooks\.slack\.com/services/[A-Za-z0-9/]+|AIza[0-9A-Za-z_-]{35}'
     r'|pat-na1-[0-9a-f-]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----'
-    r'|(?:API_KEY|TOKEN|SECRET|PASSWORD)\s*[=:]\s*["\']?[A-Za-z0-9_\-]{20,}')
+    r'|(?:API_KEY|KEY|TOKEN|SECRET|PASSWORD)[A-Z0-9_]*\s*[=:]\s*["\']?[A-Za-z0-9_\-]{20,}')
 
 
 def log(msg):
@@ -48,9 +48,15 @@ def git(*args, check=True):
 
 def private():
     try:
-        r = subprocess.run(['gh', 'repo', 'view', 'ahmedvohrra/pye', '--json', 'visibility',
-                            '-q', '.visibility'], capture_output=True, text=True, timeout=60)
-        return r.stdout.strip().upper() == 'PRIVATE'
+        gh = r'C:\Program Files\GitHub CLI\gh.exe'
+        r = subprocess.run([gh if os.path.exists(gh) else 'gh', 'repo', 'view', 'ahmedvohrra/pye',
+                            '--json', 'visibility', '-q', '.visibility'],
+                           capture_output=True, text=True, timeout=60,
+                           creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+        v = r.stdout.strip().upper()
+        if v in ('PUBLIC', 'INTERNAL'):
+            return False
+        return True if v == 'PRIVATE' else None   # empty/error: unknown
     except Exception:
         return None   # gh missing or offline: unknown
 
