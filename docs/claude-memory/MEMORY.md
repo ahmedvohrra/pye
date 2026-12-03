@@ -1,0 +1,18 @@
+- [Expansion order: UK and Canada first](expansion-order-uk-canada.md) — small pilots, widen gradually
+- [Keep free extraction running](keep-free-extraction-running.md) — chain free UK lead methods nonstop; paid steps and downloads still need a yes
+- [Show data, not advice](show-data-not-advice.md) — show exact writes before adding; no unasked coaching text
+- [Instantly pixel on lp.mypyepos.com](instantly-pixel-lp.md) — mu-plugin install, GTM/ZoomInfo removed 23 Nov, visitors not yet verified
+- [Apollo phones allowed](apollo-phones-allowed.md) — Ahmed 25 Nov: SDR numbers may come from Apollo; confirm leads + credit cap
+- [Lead Finder leads need move, not upload](instantly-leadfinder-move.md) — POST /leads skips them silently; use /leads/move + PATCH + read back
+- [Reply in short English](reply-short-english.md) — short, simple, concise English replies, even to Roman Urdu
+- [Ask before each spend](ask-before-each-spend.md) — fresh yes before every Apify run / MV batch; "work on this" is not a yes
+- [Site drafts next round](site-drafts-next-round.md) — Jègil picked C for ads; Èclair-accurate kiosk, offers up front, cut claims
+- [Timed sends via Windows runner](timed-sends-windows-runner.md) — send_after + "Pye send due replies" task; never sleep shells or Claude tasks
+- [Send only on explicit yes](send-only-on-explicit-yes.md) — "do the followups" is not a send; show exact text, wait for "send"
+- [Cash is bills only](pye-cash-bills-only.md) — no coins in or out; ITL NV22 recycler gives change in bills
+- [Reports go to mypyepos](reports-to-mypyepos.md) — since 2 Dec all reports to ahmed.vohra@mypyepos.com; mailbox out of Instantly, internal only
+- [LocaliQ tag after LP is final](localiq-tag-after-lp-final.md) — remind Ahmed when landing page is final; it clashed with Instantly pixel
+- [Trial needs upfront payment](trial-needs-upfront-payment.md) — Jègil 2 Dec: shipping or first month upfront; never say no upfront cost / $0 today / free shipping
+- [Job check every batch](job-check-every-batch.md) — LinkedIn "still in job" check is a default step after any person pull; cost in the same ask
+- [Hotel pantry vertical](hotel-pantry-vertical.md) — Jègil 2 Dec: self-pay kiosk for hotel grab-and-go pantries, Shift4-family POS; Holiday Inn on Future POS closing Jan 2027
+- [Update email format](update-email-format.md) — no 'What we need' unless asked; weekly = numbers + findings; explain data sources simply

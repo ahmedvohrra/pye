@@ -61,7 +61,28 @@ def private():
         return None   # gh missing or offline: unknown
 
 
+MEMORY = os.path.expanduser(r'~/.claude/projects/C--Users-muhammad-ahmed6-projects-gtm-pye/memory')
+MEMORY_COPY = os.path.join(ROOT, 'docs', 'claude-memory')
+
+
+def copy_memory():
+    """Mirror Claude's memory notes into the repo so another account or laptop gets them."""
+    if not os.path.isdir(MEMORY):
+        return
+    os.makedirs(MEMORY_COPY, exist_ok=True)
+    keep = set()
+    for name in os.listdir(MEMORY):
+        if name.endswith('.md'):
+            keep.add(name)
+            with open(os.path.join(MEMORY, name), 'rb') as a, open(os.path.join(MEMORY_COPY, name), 'wb') as b:
+                b.write(a.read())
+    for name in os.listdir(MEMORY_COPY):
+        if name.endswith('.md') and name not in keep and name != 'README.md':
+            os.remove(os.path.join(MEMORY_COPY, name))
+
+
 def main():
+    copy_memory()
     vis = private()
     if vis is False:
         log('STOP: github repo is not private, nothing pushed')

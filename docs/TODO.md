@@ -15,6 +15,25 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Next work, from Ahmed and Jègil on 2026-12-03
+
+- **Weekly update to Jègil and Juan** (Juan Ardila, Head of Global Partnerships):
+  short, owner-friendly, positive. Replaces the current weekly client digest.
+  Drafts go to Ahmed only; he approves and forwards. First one 2026-12-03.
+- **Pain-signal lead scoring** (Jègil's ChatGPT brief): score leads 0-100 on
+  phone orders, pay at pickup, counter service, DoorDash/Uber Eats, review
+  complaints (long line, phone busy), cashier hiring, POS, locations. Free
+  signals first; Google reviews (`review_signal.py`, Apify) and job boards
+  cost money: ask first. Pilot on ~200 current leads, scored sheet to Jègil.
+- **New kiosk features in design** (Jègil's Figma "Py Kiosk"): order food,
+  pickup (find, pay, collect phone/online orders), delivery driver check-in,
+  rewards, offers, plus AI phone ordering. Roadmap only: never pitch them in
+  copy until Jègil says they are live. Asked him for a timeline.
+- **Exa new-openings source:** weekly run inside the $10 free monthly credit.
+  Check how many of the 73 Exa leads actually send (21 catch-alls, 7 in the
+  completed D named campaign). Explore Exa's other signals.
+- **Hotels** (pantry kiosks) and **big chains** keep going in their sessions.
+
 ## Remind Ahmed: Guru follow-up on lp.mypyepos.com (Ahmed, 2026-12-02)
 
 Checked 2026-12-02: all 79 casino posts now 404, hidden links gone from
@@ -931,3 +950,8 @@ pipeline/mail_ahmed.py TO; Postmark DMARC digest email for trypye.com and
 getpye.com; n8n "Pye - LP trial form" toEmail and "Pye - forward replies" cc.
 Gmail stays the sender. ahmed.vohra@mypyepos.com warmup off and removed
 from Instantly (it was in no campaign): internal mail only.
+
+2026-12-03: pyeorders.com mailboxes all connected in Instantly (Microsoft),
+warmup on, daily limit 30, in no campaign: jegil@ (since 1 Dec), rodrigo@
+and littrell@ (since 3 Dec). Add to campaigns after ~2 weeks of warmup:
+around 17 Dec. That takes sending from 180 to 270 a day.
