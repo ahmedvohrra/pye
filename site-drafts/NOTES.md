@@ -161,3 +161,27 @@ It clashed with the Instantly pixel before. Details in docs/TODO.md.
   (Organization, 2 Products, FAQPage), one h1, all images with alt and size. Draft stays noindex;
   swap canonical/og:url to the real lp URL when it goes live and remove noindex there.
 - Spelling: Pye's own site writes "Èclair"; correct French is "Éclair". Kept Pye's spelling; ask Jègil.
+
+## C6 (2026-12-04): Jègil's 3 Dec answers
+
+New folder `c6-jegil/`, built from C5 (C5 untouched). Scripts: scratchpad `c6build.py`, `c6arrow.py`.
+- Proof: Pye customer averages from Jègil (15% higher order, 30% faster ordering, 99% accuracy,
+  $27,000 labor a year, 90-day payback), with "Averages across Pye customers" under them. He does
+  not want Meadowlands numbers shared. Naked Pizza dropped (old customer). Jennifer Jordan quote kept
+  with the Dunkin' logo (Meadowlands logo not on Pye's sites). Melao Bakery YouTube video (Pye's own,
+  click-to-load, youtube-nocookie) and a link to Instagram @mypyepos. Dunkin' and Hunt Brothers added
+  to the logo strip (from mypyepos.com client logos).
+- Trial: 60 days, customer pays shipping upfront, subject to approval. "$0 upfront" removed everywhere.
+  Only the Éclair is offered; Crème Lite Deluxe shown but "not part of the trial, heavy to ship".
+- Spelling: Éclair (Jègil confirmed).
+- Clean screens: `assets/eclair-front-clean.webp`, `assets/creme-lite-deluxe-clean.webp`. A Corner Grill
+  item screen (`assets/ref/screen-item.html`, rendered with headless Chrome) warped onto the screen.
+  The floor model has a sample Corner Grill logo on the base below the bill acceptor
+  (`assets/ref/base-logo.html`); its foot LED recolored to pink.
+- Demo: "Click to try an order" label with a drawn arrow to Start, outside the screen; hides after Start.
+- Form: store options now 1 / 2 / 3 / 4 or more (HubSpot's `how_many_locations_`). n8n workflow
+  `vRKLQVftXgakvNaw` now also upserts the contact into Jègil's HubSpot (email, first/last name,
+  company, `pos`, `how_many_locations_`, `message`), after the email. HubSpot errors do not block the
+  visitor's reply. Token sits in n8n credential "HubSpot Pye (contacts write)". Tested 4 Dec, test
+  contact archived. Lifecycle and lead status are not touched.
+- Still open: install photos from Instagram or YouTube frames need a download (ask first).

@@ -16,3 +16,4 @@
 - [Job check every batch](job-check-every-batch.md) — LinkedIn "still in job" check is a default step after any person pull; cost in the same ask
 - [Hotel pantry vertical](hotel-pantry-vertical.md) — Jègil 2 Dec: self-pay kiosk for hotel grab-and-go pantries, Shift4-family POS; Holiday Inn on Future POS closing Jan 2027
 - [Update email format](update-email-format.md) — no 'What we need' unless asked; weekly = numbers + findings; explain data sources simply
+- [Opening package](opening-package.md) — Jègil 3 Dec: new single-location openings get Shift4 Dine $29/mo + free online ordering + kiosk + delivery setup; chains get integration only

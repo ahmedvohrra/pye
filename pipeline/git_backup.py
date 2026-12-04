@@ -85,8 +85,8 @@ def main():
     copy_memory()
     vis = private()
     if vis is False:
-        log('STOP: github repo is not private, nothing pushed')
-        return 1
+        # Ahmed made the repo public on 2026-12-04 and chose to keep it public.
+        log('note: github repo is public (Ahmed\'s choice, 2026-12-04)')
     if vis is None:
         log('note: could not confirm repo visibility with gh, continuing (repo was private)')
 
