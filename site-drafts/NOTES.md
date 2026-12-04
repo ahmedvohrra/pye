@@ -172,7 +172,8 @@ New folder `c6-jegil/`, built from C5 (C5 untouched). Scripts: scratchpad `c6bui
   click-to-load, youtube-nocookie) and a link to Instagram @mypyepos. Dunkin' and Hunt Brothers added
   to the logo strip (from mypyepos.com client logos).
 - Trial: 60 days, customer pays shipping upfront, subject to approval. "$0 upfront" removed everywhere.
-  Only the Éclair is offered; Crème Lite Deluxe shown but "not part of the trial, heavy to ship".
+  Only the Éclair is offered. The Deluxe card links "Talk to our team" (mypyepos.com/contact_us); Ahmed 4 Dec:
+  do not say it is not in the trial.
 - Spelling: Éclair (Jègil confirmed).
 - Clean screens: `assets/eclair-front-clean.webp`, `assets/creme-lite-deluxe-clean.webp`. A Corner Grill
   item screen (`assets/ref/screen-item.html`, rendered with headless Chrome) warped onto the screen.
@@ -185,3 +186,6 @@ New folder `c6-jegil/`, built from C5 (C5 untouched). Scripts: scratchpad `c6bui
   visitor's reply. Token sits in n8n credential "HubSpot Pye (contacts write)". Tested 4 Dec, test
   contact archived. Lifecycle and lead status are not touched.
 - Still open: install photos from Instagram or YouTube frames need a download (ask first).
+
+## C7 (2026-12-05)
+`c7/` from C6. Hero per Ahmed 4 Dec: "Takes Cash. Runs on Your POS. Try Free for 60 Days.", new lede, tagline "Every guest. Every payment. More opportunities to grow." Headline sized so each sentence is one line (desktop 4vw max 3.9rem, phone 2.15rem). Video is now Pye Dunkin Experience (6czcX-l-cuU), Jègil said Melao was not good; other option he sent: YvNDphpIxaI.
