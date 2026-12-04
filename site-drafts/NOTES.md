@@ -189,3 +189,6 @@ New folder `c6-jegil/`, built from C5 (C5 untouched). Scripts: scratchpad `c6bui
 
 ## C7 (2026-12-05)
 `c7/` from C6. Hero per Ahmed 4 Dec: "Takes Cash. Runs on Your POS. Try Free for 60 Days.", new lede, tagline "Every guest. Every payment. More opportunities to grow." Headline sized so each sentence is one line (desktop 4vw max 3.9rem, phone 2.15rem). Video is now Pye Dunkin Experience (6czcX-l-cuU), Jègil said Melao was not good; other option he sent: YvNDphpIxaI.
+
+## C8 (2026-12-05)
+`c8/` from C7. Jègil: "When they get step 4 how will they know to click the bills below?" Cash screen now says "Tap a bill below to pay" in pink, the wallet moved from under the step bar to right under the kiosk, it gets a pink dashed frame and "Tap a bill to pay with cash" label at the cash step, and the page scrolls just enough to show the bills (kiosk screen stays in view at 375 and 1280).
