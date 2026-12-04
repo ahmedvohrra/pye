@@ -31,7 +31,13 @@ To rebuild everything after changing any pipeline step:
   copy until Jègil says they are live. Asked him for a timeline.
 - **Exa new-openings source:** weekly run inside the $10 free monthly credit.
   Check how many of the 73 Exa leads actually send (21 catch-alls, 7 in the
-  completed D named campaign). Explore Exa's other signals.
+  completed D named campaign). Other signals tested 2026-12-03, see
+  docs/EXA-SOURCE.md. Next: verify the 209 emails in build/exa_emails2.csv
+  (ask first), then check and upload. Run weekly: new owner, permits,
+  hiring, hotel pantries.
+- **Review signal re-test this weekend** (told Jègil 2026-12-05): ~20
+  counter-service stores via Claude in Chrome, free, low-star reviews only.
+  See docs/REVIEW-SIGNAL-SUMMARY.md, "Status 2026-12-05".
 - **Hotels** (pantry kiosks) and **big chains** keep going in their sessions.
 
 ## Remind Ahmed: Guru follow-up on lp.mypyepos.com (Ahmed, 2026-12-02)

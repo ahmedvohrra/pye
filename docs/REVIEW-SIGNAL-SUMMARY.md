@@ -119,3 +119,24 @@ and the current copy has never been read by Jegil.
 **It needs his sign-off before it sends**, more than any other sequence,
 because it is his brand making a critical observation about a stranger's
 business.
+
+## Status 2026-12-05
+
+What the 12 Sep run actually showed, read by hand from the quarantined file:
+cost 5.80 USD, reviews were read for 40 of the 120 stores, 18 were scored,
+and about 6 were real complaints a kiosk fixes (a rude or impolite cashier at
+Adyar Ananda Bhavan NY and SUSHI Chicago; counter waits at Ackee Bamboo LA,
+Deli Board SF, 3CAT San Diego). The rest were praise ("can't wait to come
+back") or table waits at sit-down restaurants, which a kiosk does not fix.
+So the honest hit rate was about 15% of stores read.
+
+Told Jègil on 2026-12-05 (he already knows the idea): the September test cost
+5.80 USD, budget then moved to SpotOn/SkyTab site leads, we re-test this
+weekend at no cost, about 1.35 USD per 100 restaurants at scale, and he sees
+the results and the copy before anything sends.
+
+Weekend re-test plan: about 20 counter-service restaurants from the send list,
+read through Claude in Chrome (free), 1 to 3 star reviews only, and a store
+counts only with 2 or more recent reviews that clearly name the counter wait,
+wrong orders or rude counter staff. Store the quoted review text as evidence.
+Exa coverage of Google or Yelp reviews is still unchecked.
