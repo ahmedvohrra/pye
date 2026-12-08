@@ -373,3 +373,26 @@ Draft titles for the live site fixes:
   the coin fix?
 - Pricing he is happy to publish (even "from $X/month").
 - 5 to 10 customers who would leave a review.
+
+## Keyword research, round 2 (2026-12-08, free: Google autocomplete US + competitor pages)
+
+[AC] = Google autocomplete suggests it (shows people search it, not how many).
+
+- **Shift4 / SkyTab:** skytab kiosk [AC], skytab kiosk shift4 [AC], shift4 dine kiosk [AC], skytab self order kiosk [AC], skytab pos kiosk [AC], shift4 dine reviews [AC]
+- **Cash:** self ordering kiosk that accept cash [AC], self ordering kiosk with cash [AC], self service kiosk with cash [AC], does kiosk accept cash [AC]
+- **Cost:** self order kiosk price / cost [AC], self ordering kiosk for restaurants price [AC], toast kiosk price, square kiosk price [AC]
+- **POS:** self order kiosk pos [AC], restaurant kiosk ordering system [AC], restaurant kiosk software [AC], kiosk pos system [AC]
+- **QSR:** self order kiosk fast food [AC], self ordering kiosk for restaurants [AC], self ordering kiosk for cafe [AC]
+- **Hotel:** micro market kiosks [AC]. "hotel pantry kiosk" and "self service kiosk hotel" are weak (check-in kiosks).
+- **No demand (no suggestions):** cash kiosk restaurant, harbortouch kiosk, kiosk for small restaurant, hotel pantry kiosk.
+
+**Competitor gap:** none of Grubbrr, Bite, SpotOn, Toast, Shift4 kiosk pages mention cash. Toast sends cash payers to the counter (QR receipt). Square users ask for cash in its forum. SpotOn's 7 FAQs: POS fit, labor, ticket size, ease of use.
+
+**Shift4 sells its own kiosk** ("no upfront fees for merchants", their claim). Our SkyTab page must answer "why not Shift4's kiosk?" honestly, or it should not exist.
+
+**First 3 pages:**
+1. Self-order kiosk for Shift4 Dine (SkyTab): `skytab kiosk`, `shift4 dine kiosk`.
+2. Self-ordering kiosk that takes cash (bills only): `self ordering kiosk that accept cash`.
+3. How much does a restaurant kiosk cost: `self order kiosk price`. Harder (Otter, Menusifu, Chowbus own it). Needs real Pye prices; trial needs shipping or first month upfront.
+
+**Buyer questions to answer:** works with SkyTab / vs Shift4's kiosk; takes cash?; cost; must I switch POS?; how orders reach the kitchen; ticket size; labor; ease for guests; best restaurant types; hotel grab-and-go.

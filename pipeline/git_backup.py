@@ -1,7 +1,7 @@
-"""Weekly backup of the Pye repo to GitHub (Ahmed, 2026-12-03).
+"""Daily backup of the Pye repo to GitHub (Ahmed, 2026-12-03; daily since 2026-12-08).
 
-Runs from the Windows task "Pye GitHub backup", Monday night (Tuesday 03:00
-PKT), with no Claude session, so the usage limit or a closed app can't stop
+Runs from the Windows task "Pye GitHub backup", every night at 03:00 PKT,
+with no Claude session, so the usage limit or a closed app can't stop
 it. It only records what exists: no pipeline runs, no uploads, no emails.
 
   python pipeline/git_backup.py          # scan, commit, push
@@ -17,6 +17,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 LOG = os.path.join(ROOT, 'build', 'git-backup.log')
@@ -39,10 +40,18 @@ def log(msg):
 
 
 def git(*args, check=True):
-    r = subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True,
-                       encoding='utf-8', errors='replace')
+    # another git (a Claude session, the weekly sync) may hold index.lock for a
+    # moment; wait for it instead of failing the night's backup (2026-12-08)
+    for t in range(6):
+        r = subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True,
+                           encoding='utf-8', errors='replace')
+        if not (r.returncode and 'index.lock' in (r.stderr or '')):
+            break
+        time.sleep(20)
     if check and r.returncode:
-        raise RuntimeError('git %s: %s' % (' '.join(args), (r.stderr or r.stdout).strip()[:300]))
+        # drop the CRLF warnings, which hid the real error in the log on 2026-12-08
+        err = ' | '.join(l for l in (r.stderr or r.stdout).splitlines() if not l.startswith('warning:'))
+        raise RuntimeError('git %s: %s' % (' '.join(args), err.strip()[:300]))
     return r
 
 

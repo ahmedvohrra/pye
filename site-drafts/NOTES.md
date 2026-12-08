@@ -229,3 +229,9 @@ Built from C8 (C8 unchanged). Live: https://pye-site-drafts.vercel.app/ads/
 - GTM-NRTCNQK added to /ads/ (Tyler's container: it holds Meta pixel 738225724805896 = "5896", GA G-BRNZEQBBE7, LinkedIn). GTM-P8MPNRG7 (on restaurant-growth-platform) has no ad tags.
 - On a successful submit: dataLayer `generate_lead` + `fbq('trackSingle','738225724805896','Lead')`. Container's own Lead tags fire only on gform_1/contactus forms, so no double count.
 - Plan: move the page to mypyepos.com/ads/ on Jègil's existing GoDaddy hosting (needs his yes). Vercel free plan is non-commercial only.
+
+### Ads page live on mypyepos.com, 8 Dec
+- Uploaded to cPanel (restaurantkiosk.com Deluxe plan, user naresh55): /home/naresh55/public_html/mypyepos.com/ads/ (index.html + assets/, 13 images). Nothing else touched.
+- Live: https://mypyepos.com/ads/ . Built from site-drafts/ads/index.html with links rewritten (upload-mypyepos/ is the copy).
+- Edits to site-drafts/ads/ do NOT reach mypyepos.com: re-upload after any change. Lead email routing still works (n8n checks "/ads/" in the page URL).
+- 8 Dec, Jègil: logo row is now Dunkin' (2022 wordmark, Wikimedia), 30 Burgers, Wilson Creek Winery, Anthony & Luca's Pizza Kitchen, Margate Dairy Bar & Burger, in full colour (grey filter removed). Wingstop, Courtyard, Tom N Toms, Bagels R Us, Krispy Krunchy, Hunt Brothers dropped from the row. Logos from each business's own site. Live on Vercel and mypyepos.com/ads/.

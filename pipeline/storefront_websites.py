@@ -43,12 +43,12 @@ def token():
 def get(url, **kw):
     # the connection here drops for a minute at a time (2026-12-08); the run
     # keeps going on Apify, so retry instead of dying and paying for a rerun
-    for t in range(15):
+    for t in range(60):          # 30 min; a 7-min outage beat 15 tries on 2026-12-08
         try:
             return requests.get(url, **kw)
         except requests.RequestException:
             time.sleep(30)
-    raise SystemExit('Apify unreachable')
+    raise SystemExit('Apify unreachable, rerun with --run to collect it (no new spend)')
 
 
 def city_of(row):
@@ -78,6 +78,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--run', help='attach to a run already started, so it is not paid for twice')
     a = ap.parse_args()
     rows = list(csv.DictReader(open(SRC, encoding='utf-8')))
     seen, todo = set(), []
@@ -94,12 +95,12 @@ def main():
         todo = todo[:a.limit]
     cost = len(todo) * PRICE
     print('%d lookups, about $%.2f' % (len(todo), cost))
-    if a.dry_run:
+    if a.dry_run and not a.run:
         for q, _ in todo[:8]:
             print(' ', q)
         return
     tok = token()
-    run = requests.post('https://api.apify.com/v2/acts/apify~google-search-scraper/runs',
+    run = {'id': a.run} if a.run else requests.post('https://api.apify.com/v2/acts/apify~google-search-scraper/runs',
                         params={'token': tok, 'maxTotalChargeUsd': max(0.5, round(cost * 1.15, 2))},
                         json={'queries': '\n'.join(q for q, _ in todo), 'maxPagesPerQuery': 1,
                               'resultsPerPage': 10}, timeout=60).json()['data']

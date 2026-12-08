@@ -85413,7 +85413,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Toast at 1 location(s); needs 3+ or Shift4/SpotOn
-henrysend@gmail.com,person,,,,Henry's End,,New York,NY,New York,,https://www.henrysend.com,gmail.com,+1-718-834-1776,,,,,,"in HubSpot, quiet 183+ days",,,,,our_scrape,independent,1,SkyTab,high,&quot;href&quot;: &quot;https://online.skytab.com/a7ebdc4e6df1781ff69,,,,,,,,live,ok,1,,under 3,POS detected: SkyTab,E - we can see their POS,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,your SkyTab setup,"Hi there,
+henrysend@gmail.com,person,,,,Henry's End,,New York,NY,New York,,https://www.henrysend.com,gmail.com,+1-718-834-1776,,,,,,"in HubSpot, quiet 183+ days",,,,,our_scrape,independent,1,SkyTab,high,&quot;href&quot;: &quot;https://online.skytab.com/a7ebdc4e6df1781ff69,,,,,,,,live,ok,1,,under 3,POS detected: SkyTab,E - we can see their POS,no,suppressed: opted out,,,,,unknown,unknown,unknown,unknown,,no-name,your SkyTab setup,"Hi there,
 
 You're running SkyTab at Henry's End.
 
@@ -126052,7 +126052,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,fail: Square at 1 location(s); needs 3+ or Shift4/SpotOn
-veneziapizzarestaurant@gmail.com,person,,,,venezia pizza,venezia pizza,Yardley,PA,,672 STONY HILL RD,https://veneziapizza.com,gmail.com,2153213333,,,,,,,,,,,our_scrape,independent,1,SkyTab,high,https://online.skytab.com/s/veneziapizza,,,,,,,,live,ok,1,,under 3,POS detected: SkyTab,E - we can see their POS,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,your SkyTab setup,"Hi there,
+veneziapizzarestaurant@gmail.com,person,,,,venezia pizza,venezia pizza,Yardley,PA,,672 STONY HILL RD,https://veneziapizza.com,gmail.com,2153213333,,,,,,,,,,,our_scrape,independent,1,SkyTab,high,https://online.skytab.com/s/veneziapizza,,,,,,,,live,ok,1,,under 3,POS detected: SkyTab,E - we can see their POS,no,suppressed: marked do not contact,,,,,unknown,unknown,unknown,unknown,,no-name,your SkyTab setup,"Hi there,
 
 You're running SkyTab at Venezia Pizza.
 
@@ -126920,7 +126920,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,"pass: pays for BentoBox; POS unknown, and the copy claims none"
-jmorgan@chopshopco.com,person,,,CEO,Original ChopShop,,Chandler,AZ,,,https://originalchopshop.com,chopshopco.com,,,,,,"Jason Morgan (kept on the row; nothing in jmorgan corroborates it, so this row takes the no-name copy)",colleague in HubSpot:  at Original ChopShop (lead),,,,,leads_finder,multi-location,8,Olo,low,"href=""https://originalchopshopcatering.olo.com/"">Order Catering</a",,,,,,,,,ok,8,"osm (discovery): Chandler, AZ 85225-7872 | Tempe, AZ 85284 | ?, AZ  | Atlanta, GA 30309 | Atlanta, GA 30339 | Dallas, TX 75205 | ?, TX  | Southlake, TX 76092",,online ordering: Olo,G - they pay for their own ordering,yes,,,,,,"apify bulkleads/leads-finder (B2B database, keyed on originalchopshop.com)",2026-11-07,unknown,unknown,,no-name,the counter at Original ChopShop,"Hi there,
+jmorgan@chopshopco.com,person,,,CEO,Original ChopShop,,Chandler,AZ,,,https://originalchopshop.com,chopshopco.com,,,,,,"Jason Morgan (kept on the row; nothing in jmorgan corroborates it, so this row takes the no-name copy)",colleague in HubSpot:  at Original ChopShop (lead),,,,,leads_finder,multi-location,8,Olo,low,"href=""https://originalchopshopcatering.olo.com/"">Order Catering</a",,,,,,,,,ok,8,"osm (discovery): Chandler, AZ 85225-7872 | Tempe, AZ 85284 | ?, AZ  | Atlanta, GA 30309 | Atlanta, GA 30339 | Dallas, TX 75205 | ?, TX  | Southlake, TX 76092",,online ordering: Olo,G - they pay for their own ordering,no,suppressed: opted out,,,,,"apify bulkleads/leads-finder (B2B database, keyed on originalchopshop.com)",2026-11-07,unknown,unknown,,no-name,the counter at Original ChopShop,"Hi there,
 
 You take online orders through Olo at Original ChopShop.
 
@@ -139949,7 +139949,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,"pass: pays for ChowNow; POS unknown, and the copy claims none"
-info@ivanramen.com,role,,,,Ivan Ramen,,New York,NY,nyc,,https://www.ivanramen.com/location/clinton-st/,ivanramen.com,+1-646-678-3859,,,,,,colleague in HubSpot:  at Ivan Ramen (lead),,,,,our_scrape,independent,1,BentoBox,low,s + Location | Ivan Ramen</title> <!-- Powered by BentoBox http://getbento.com,,,,,,,,,catch_all,2,25 clinton street NY 10002 | 3355 s las NV 89109,under 3,pays for their own ordering: BentoBox,G - they pay for their own ordering,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at Ivan Ramen,"Hi there,
+info@ivanramen.com,role,,,,Ivan Ramen,,New York,NY,nyc,,https://www.ivanramen.com/location/clinton-st/,ivanramen.com,+1-646-678-3859,,,,,,colleague in HubSpot:  at Ivan Ramen (lead),,,,,our_scrape,independent,1,BentoBox,low,s + Location | Ivan Ramen</title> <!-- Powered by BentoBox http://getbento.com,,,,,,,,,catch_all,2,25 clinton street NY 10002 | 3355 s las NV 89109,under 3,pays for their own ordering: BentoBox,G - they pay for their own ordering,no,suppressed: marked do not contact,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at Ivan Ramen,"Hi there,
 
 You take online orders through BentoBox at Ivan Ramen.
 
@@ -195006,7 +195006,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 4 locations
-alex.groesbeck@fooda.com,person,,,,Fooda At Cafe Q,11 DINING LLC,San Diego,CA,,,,fooda.com,,,,,,,,,,,,sd_permits,multi-location,5,,,,,,,,,,,,ok,5,"SD County food permits, 5 sites: San Diego",,runs 5 locations,H - they run several locations,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at Fooda At Cafe Q,"Hi there,
+alex.groesbeck@fooda.com,person,,,,Fooda At Cafe Q,11 DINING LLC,San Diego,CA,,,,fooda.com,,,,,,,,,,,,sd_permits,multi-location,5,,,,,,,,,,,,ok,5,"SD County food permits, 5 sites: San Diego",,runs 5 locations,H - they run several locations,no,suppressed: not an operator,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at Fooda At Cafe Q,"Hi there,
 
 You run Fooda At Cafe Q across several locations, including San Diego.
 
@@ -197391,7 +197391,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-jwork@integritygolf.us,person,,,,Monserate Winery,GIRD VALLEY INC,Fallbrook,CA,,,,integritygolf.us,,,,,,,,,,,,sd_permits,multi-location,3,,,,,,,,,,,,ok,3,"SD County food permits, 3 sites: Fallbrook",,runs 3 locations,H - they run several locations,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at Monserate Winery,"Hi there,
+jwork@integritygolf.us,person,,,,Monserate Winery,GIRD VALLEY INC,Fallbrook,CA,,,,integritygolf.us,,,,,,,,,,,,sd_permits,multi-location,3,,,,,,,,,,,,ok,3,"SD County food permits, 3 sites: Fallbrook",,runs 3 locations,H - they run several locations,no,suppressed: not an operator,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at Monserate Winery,"Hi there,
 
 You run Monserate Winery across several locations, including Fallbrook.
 
@@ -199551,7 +199551,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 5 locations
-dave@verantgroup.com,person,,,,Tavern,BEACH AND BAY BEVERAGE CO LLC,San Diego,CA,,,,verantgroup.com,,,,,,,,,,,,sd_permits,multi-location,3,,,,,,,,,,,,ok,3,"SD County food permits, 3 sites: San Diego",,runs 3 locations,H - they run several locations,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at Tavern,"Hi there,
+dave@verantgroup.com,person,,,,Tavern,BEACH AND BAY BEVERAGE CO LLC,San Diego,CA,,,,verantgroup.com,,,,,,,,,,,,sd_permits,multi-location,3,,,,,,,,,,,,ok,3,"SD County food permits, 3 sites: San Diego",,runs 3 locations,H - they run several locations,no,suppressed: marked do not contact,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at Tavern,"Hi there,
 
 You run Tavern across several locations, including San Diego.
 
@@ -199641,7 +199641,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-shipping@thebridgesrsf.com,person,,,,The Bridges Club At Rancho Santa Fe,THE BRIDGES CLUB AT RANCHO SANTA FE INC,Rancho Santa Fe,CA,,,,thebridgesrsf.com,,,,,,,,,,,,sd_permits,multi-location,3,,,,,,,,,,,,ok,3,"SD County food permits, 3 sites: Rancho Santa Fe",,runs 3 locations,H - they run several locations,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at The Bridges Club At Rancho Santa Fe,"Hi there,
+shipping@thebridgesrsf.com,person,,,,The Bridges Club At Rancho Santa Fe,THE BRIDGES CLUB AT RANCHO SANTA FE INC,Rancho Santa Fe,CA,,,,thebridgesrsf.com,,,,,,,,,,,,sd_permits,multi-location,3,,,,,,,,,,,,ok,3,"SD County food permits, 3 sites: Rancho Santa Fe",,runs 3 locations,H - they run several locations,no,suppressed: not an operator,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at The Bridges Club At Rancho Santa Fe,"Hi there,
 
 You run The Bridges Club At Rancho Santa Fe across several locations, including Rancho Santa Fe.
 
@@ -199731,7 +199731,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: 3 locations
-jfreyberg@thecrosbyclub.com,person,,,,The Crosby,THE CROSBY NATIONAL GOLF CLUB LLC,Rancho Santa Fe,CA,,,,thecrosbyclub.com,,,,,,,,,,,,sd_permits,multi-location,3,,,,,,,,,,,,ok,3,"SD County food permits, 3 sites: Rancho Santa Fe; San Diego",,runs 3 locations,H - they run several locations,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at The Crosby,"Hi there,
+jfreyberg@thecrosbyclub.com,person,,,,The Crosby,THE CROSBY NATIONAL GOLF CLUB LLC,Rancho Santa Fe,CA,,,,thecrosbyclub.com,,,,,,,,,,,,sd_permits,multi-location,3,,,,,,,,,,,,ok,3,"SD County food permits, 3 sites: Rancho Santa Fe; San Diego",,runs 3 locations,H - they run several locations,no,suppressed: not an operator,,,,,unknown,unknown,unknown,unknown,,no-name,the counter at The Crosby,"Hi there,
 
 You run The Crosby across several locations, including Rancho Santa Fe.
 
@@ -211836,7 +211836,7 @@ Best,
 --
 Pye, 3552 Lorna Ridge Drive, Hoover AL 35216
 Not for you? Reply and I'll stop.",,,pass: single location on SkyTab
-edsbistrolaporte@gmail.com,person,,,,Ed's Bistro,,La Porte,TX,,,https://edsbistro.com,gmail.com,,,,,,,"in HubSpot, quiet 183+ days",,,,,pos_storefront,independent,,SkyTab,high,"age-bar-text-1""><a href=""https://online.skytab.com/5898745431b773619f4",,,,,,,,,ok,,,,online ordering: SkyTab,SO - found by their POS,yes,,,,,,unknown,unknown,unknown,unknown,,no-name,your SkyTab setup,"Hi there,
+edsbistrolaporte@gmail.com,person,,,,Ed's Bistro,,La Porte,TX,,,https://edsbistro.com,gmail.com,,,,,,,"in HubSpot, quiet 183+ days",,,,,pos_storefront,independent,,SkyTab,high,"age-bar-text-1""><a href=""https://online.skytab.com/5898745431b773619f4",,,,,,,,,ok,,,,online ordering: SkyTab,SO - found by their POS,no,suppressed: marked do not contact,,,,,unknown,unknown,unknown,unknown,,no-name,your SkyTab setup,"Hi there,
 
 You're running SkyTab at Ed's Bistro.
 

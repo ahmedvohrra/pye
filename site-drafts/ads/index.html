@@ -244,7 +244,7 @@ section{padding-block:88px}
 .logos{display:grid;gap:14px;padding-top:8px}
 .logos p{font-size:13px;color:var(--ink-2);font-weight:800;letter-spacing:.12em;text-transform:uppercase}
 .logo-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-around;gap:20px 36px;background:#F4EEF2;border-radius:18px;padding:20px 24px}
-.logo-row img{height:52px;width:auto;filter:grayscale(1) contrast(1.4) brightness(.7);mix-blend-mode:multiply}
+.logo-row img{height:60px;width:auto}.logo-row img.lg-dunkin{height:34px}.logo-row img.lg-wine{height:52px}
 
 .how .wrap{display:grid;gap:32px}
 .three{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:t}
@@ -346,8 +346,8 @@ footer img{height:26px;width:auto}
   .sticky-cta{left:auto;width:calc(100% - 172px);min-width:170px;font-size:16px;padding:0 14px;white-space:nowrap;bottom:calc(30px + env(safe-area-inset-bottom,0px))}
   footer{padding-bottom:96px}
   .demo{padding-bottom:24px}
-  .logo-row img{height:34px}
-  .logo-row{gap:16px 26px}
+  .logo-row img{height:44px}.logo-row img.lg-dunkin{height:24px}.logo-row img.lg-wine{height:36px}
+  .logo-row{gap:18px 20px;justify-content:center;padding:20px 16px}
 }
 @media (max-width:560px){
   .shot{height:280px}
@@ -524,13 +524,11 @@ footer img{height:26px;width:auto}
   </div>
   <div class="logos reveal"><p>Pye kiosks also run at</p>
     <div class="logo-row">
-      <img src="../assets/logos/dunkin.webp" alt="Dunkin'" width="200" height="81" loading="lazy">
-      <img src="../assets/logos/wingstop.webp" alt="Wingstop" width="261" height="90" loading="lazy">
-      <img src="../assets/logos/courtyard-marriott.webp" alt="Courtyard by Marriott" width="160" height="101" loading="lazy">
-      <img src="../assets/logos/tom-n-toms.webp" alt="Tom N Toms Coffee" width="124" height="124" loading="lazy">
-      <img src="../assets/logos/bagels-r-us.webp" alt="Bagels R Us" width="150" height="123" loading="lazy">
-      <img src="../assets/logos/krispy-krunchy.webp" alt="Krispy Krunchy Chicken" width="186" height="122" loading="lazy">
-      <img src="../assets/logos/hunt-brothers.webp" alt="Hunt Brothers Pizza" width="183" height="88" loading="lazy">
+      <img class="lg-dunkin" src="../assets/logos/dunkin-wordmark.webp" alt="Dunkin'" width="496" height="96" loading="lazy">
+      <img src="../assets/logos/30-burgers.webp" alt="30 Burgers" width="217" height="128" loading="lazy">
+      <img class="lg-wine" src="../assets/logos/wilson-creek.webp" alt="Wilson Creek Winery" width="381" height="128" loading="lazy">
+      <img src="../assets/logos/anthony-lucas.webp" alt="Anthony &amp; Luca's Pizza Kitchen" width="231" height="128" loading="lazy">
+      <img src="../assets/logos/margate-dairy-bar.webp" alt="Margate Dairy Bar &amp; Burger" width="213" height="128" loading="lazy">
     </div></div>
 </div></section>
 

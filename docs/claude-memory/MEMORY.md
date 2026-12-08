@@ -22,6 +22,6 @@
 - [MillionVerifier account](millionverifier-account.md) — paid account is jdugger@mypyepos.com; new key in .env since 5 Dec, 4,670 credits
 - [Two Exa accounts](exa-two-accounts.md) — connector + EXA_API_KEY in .env (ahmedassylum@gmail.com)
 - [One suggestion](one-suggestion.md) — give one recommendation, not a menu; once agreed, execute, don't add alternatives
-- [Verify before writing](verify-before-writing.md) — Ahmed's rule: verify every fact, count, link and format before any email; do the work instead of asking needless questions
+- [Verify before saying](verify-before-writing.md) — Ahmed: verify every claim live before saying it, in chat or in any draft; say plainly what could not be checked
 - [Site edits need Jègil's OK](site-edits-need-jegil-approval.md) — no live page edits (rgp-live) until Jègil approves; plan doc first
 - [HubSpot no-action leads go in](hubspot-no-action-mail.md) — Ahmed 8 Dec: lead stage + no deal = mail it, no 6-month wait
