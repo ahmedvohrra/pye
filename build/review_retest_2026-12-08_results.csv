@@ -1,0 +1,2 @@
+restaurant,city,state,maps_rating,total_reviews,low_reviews_read,pain_hit,pain_count,pain_quotes,cash_mention,cash_quotes,notes
+Marinara Pizza,New York,NY,4.3,696,0,unclear,,,,,"6 NYC locations, no address in input; picked 1376 Lexington Ave (most reviews). BLOCKED: Maps 'Sort reviews' opens a Google sign-in prompt instead of the menu; scrolling stops at 5 reviews when signed out. Fallback to google.com/search returned HTTP 429 + reCAPTCHA, so run stopped here (2026-12-08)."

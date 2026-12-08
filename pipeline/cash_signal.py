@@ -79,7 +79,11 @@ def scan(site):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--missing', action='store_true',
+                    help='scan only sites not in build/cash_signal.csv yet and add them (after a network drop)')
     a = ap.parse_args()
+    prev = list(csv.DictReader(open(OUT, encoding='utf-8'))) if a.missing and os.path.exists(OUT) else []
+    have = {r['website'].lower().rstrip('/') for r in prev}
     sites = {}
     for f, sc, nc, ec in SOURCES:
         p = os.path.join(ROOT, f)
@@ -92,9 +96,9 @@ def main():
             k = s.lower().rstrip('/')
             sites.setdefault(k, {'website': s, 'restaurant': r.get(nc, ''), 'email': r.get(ec, ''),
                                  'source_file': f})
-    todo = list(sites.values())[:a.limit or None]
+    todo = [v for k, v in sites.items() if k not in have][:a.limit or None]
     print('%d sites to scan' % len(todo), flush=True)
-    out, done = [], 0
+    out, done = list(prev), 0
     with cf.ThreadPoolExecutor(24) as ex:
         for row, res in zip(todo, ex.map(lambda r: scan(r['website']), todo)):
             done += 1
@@ -109,7 +113,7 @@ def main():
         w.writeheader()
         w.writerows(out)
     import collections
-    print('%d reachable of %d -> %s' % (len(out), len(todo), OUT))
+    print('%d reachable of %d new, %d in file -> %s' % (len(out) - len(prev), len(todo), len(out), OUT))
     print(collections.Counter(r['cash_level'] or 'none' for r in out))
     print(collections.Counter(r['phrase'].lower() for r in out if r['cash_level']).most_common(15))
 

@@ -1,0 +1,21 @@
+restaurant,city,state,email,sequence,segment,address
+Marinara Pizza,New York,NY,catering@marinarapizza.com,G - they pay for their own ordering,independent,
+Viva Chicken,Charlotte,NC,adam.mcintosh@vivachicken.com,H - they run several locations,independent,"4500 Park Rd # 100, Charlotte, NC 28209"
+Piesanos Stone Fired Pizza,Tallahassee,FL,jerry@jrmgmt.com,E - we can see their POS,multi-location,
+Joyride Pizza,San Francisco,CA,hello@joyridepizza.com,H - they run several locations,independent,
+Garden State Bagels,Carlsbad,CA,royalbialy@gmail.com,H - they run several locations,multi-location,
+Davanni's Pizza & Hot Hoagies,Woodbury,MN,kprois@davannis.com,H - they run several locations,independent,"1905 Donegal Dr, Woodbury, MN 55125"
+Gordo Taqueria,San Francisco,CA,jose@gordotaqueria.com,H - they run several locations,independent,"1239 9th Ave, San Francisco, CA 94122"
+SIMO PIZZA,Brooklyn,NY,info@simopizza.com,H - they run several locations,multi-location,
+Jilbertos Taco Shop,Escondido,CA,aaronpinal@yahoo.com,H - they run several locations,multi-location,
+Smitty's Pizza,Reno,OH,smittyspizza3@gmail.com,H - they run several locations,multi-location,
+Tony’s Tacos,Huntington,NY,anthony@umbertosnhp.com,H - they run several locations,multi-location,
+HipBurger,Anderson,SC,info@hipburger.com,E - we can see their POS,multi-location,
+Westside Pizza,Bellingham,WA,kylegrote@westsidepizza.com,H - they run several locations,multi-location,
+Mighty Taco,Buffalo,NY,bcollins@mightytaco.com,H - they run several locations,independent,"5117 Sheridan Dr, Buffalo, NY 14221"
+Pho Ca Dao,Escondido,CA,phocadao@gmail.com,H - they run several locations,multi-location,
+Flippin' Pizza,Vista,CA,cdurazo@flippinpizza.com,E - we can see their POS,independent,"2440 S Melrose Dr, Vista, CA 92081"
+Al's Burger Shack,Chapel Hill,NC,cfarris12@gmail.com,E - we can see their POS,multi-location,
+Taco Burrito King,Chicago,IL,info@tacoburritoking.com,E - we can see their POS,independent,5601 S HARLEM AVE 1ST
+Harland Brewing Co Llc,San Diego,CA,anthony@ocotilloholdings.com,H - they run several locations,multi-location,
+El Jefe's Taqueria,Cambridge,MA,justin@eljefestaqueria.com,H - they run several locations,multi-location,

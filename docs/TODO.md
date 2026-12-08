@@ -39,6 +39,11 @@ To rebuild everything after changing any pipeline step:
   counter-service stores via Claude in Chrome, free, low-star reviews only.
   See docs/REVIEW-SIGNAL-SUMMARY.md, "Status 2026-12-05".
 - **Hotels** (pantry kiosks) and **big chains** keep going in their sessions.
+- **Enterprise campaign is not live** (checked 2026-12-08): no such campaign in
+  Instantly. 183 MV-ok execs in build/enterprise_ready_2026-11-26.csv plus 3
+  job movers (Freddy's, Blaze Pizza, Tasty Restaurant Group) wait on copy OK
+  and campaign creation. Movers Evergreens and Saigon Hustle went to H named
+  on 2026-12-08; TikiTaco skipped (colleague already in G).
 
 ## Remind Ahmed: Guru follow-up on lp.mypyepos.com (Ahmed, 2026-12-02)
 

@@ -28,6 +28,13 @@ import time
 from urllib.parse import urljoin, urlparse
 
 import requests
+import socket
+import urllib3.util.connection
+
+# IPv6 is broken on Ahmed's connection: Python tried it first and waited 10s on
+# every page before falling back (11s vs 1s a page, found 2026-12-08), which
+# made a 573-site scrape run 8+ hours and the cash scan miss half its sites.
+urllib3.util.connection.allowed_gai_family = lambda: socket.AF_INET
 
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
                     '(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'}
@@ -291,6 +298,7 @@ def main():
     ap.add_argument('--site-col', default='website')
     ap.add_argument('-o', '--out', default='restaurant_emails.csv')
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--workers', type=int, default=1, help='sites checked at once (free; 16 is fine)')
     a = ap.parse_args()
 
     if a.site:
@@ -306,7 +314,28 @@ def main():
     serper = os.environ.get('SERPER_API_KEY', '')
     rows = list(csv.DictReader(open(a.infile, encoding='utf-8-sig')))
     done = hits = 0
-    for r in rows:
+    if a.workers > 1:
+        # one site at a time took 8+ hours for 573 sites on a slow line (2026-12-08)
+        import concurrent.futures as cf
+        todo = [r for r in rows[:a.limit or None] if r.get(a.site_col)]
+        for r in rows:
+            if not r.get(a.site_col):
+                r['rest_email'], r['rest_email_grade'] = '', 'no site'
+        with cf.ThreadPoolExecutor(a.workers) as ex:
+            futs = {ex.submit(lambda s: pick_best(emails_on_site(s)), r[a.site_col]): r for r in todo}
+            for fut in cf.as_completed(futs):
+                r = futs[fut]
+                try:
+                    e, g = fut.result()
+                except Exception:
+                    e, g = '', 'error'
+                r['rest_email'], r['rest_email_grade'] = e, g
+                hits += bool(e)
+                done += 1
+                if done % 25 == 0:
+                    print('  {} of {} checked, {} with an email'.format(done, len(todo), hits), flush=True)
+        rows = rows[:a.limit or None]
+    for r in ([] if a.workers > 1 else rows):
         if a.limit and done >= a.limit:
             break
         site = r.get(a.site_col, '')

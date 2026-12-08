@@ -90,9 +90,9 @@ to recompute. Same reason `build/second-contacts-ready.csv` is in git.
 
 To send an approved reply later, give its `MESSAGES` entry a `send_after` (UTC). The Windows task "Pye send due replies" runs `pipeline/run_due.py` every 15 minutes with no Claude session and sends what is due, in the lead's window, once (log: `build/due-runner.log`). Background `sleep` shells died when the app closed (25 Nov) and a Claude scheduled task hit the usage limit (2 Dec); both lost a Mr Gyro's reply. `--pending` lists what is waiting; `'cancelled': True` stops an entry for good.
 
-## GitHub backup: Windows task, Monday night (Ahmed, 2026-12-03)
+## GitHub backup: Windows task, every night (Ahmed, 2026-12-03; daily since 2026-12-08)
 
-The Windows task "Pye GitHub backup" runs `pipeline/git_backup.py` every Tuesday 03:00 PKT (runs late if the PC was off). It holds back any file that matches a secret pattern, commits the rest as "Backup <date>" and pushes to ahmedvohrra/pye (made public by Ahmed on 2026-12-04, his choice); never force. Log: `build/git-backup.log`. The Claude task `pye-weekly-github-sync` (Tue 11:00) still writes the weekly note. Each backup also copies Claude's memory notes into `docs/claude-memory/`: on another account or laptop with no memory, read `docs/claude-memory/MEMORY.md` and the notes it lists first.
+The Windows task "Pye GitHub backup" runs `pipeline/git_backup.py` every night at 03:00 PKT (runs late if the PC was off; weekly until Ahmed asked for daily on 2026-12-08). It holds back any file that matches a secret pattern, commits the rest as "Backup <date>" and pushes to ahmedvohrra/pye (made public by Ahmed on 2026-12-04, his choice); never force. Log: `build/git-backup.log`. The Claude task `pye-weekly-github-sync` (Tue 11:00) still writes the weekly note. Each backup also copies Claude's memory notes into `docs/claude-memory/`: on another account or laptop with no memory, read `docs/claude-memory/MEMORY.md` and the notes it lists first.
 
 ## Catch-all addresses are blocked at upload (Ahmed, 2026-12-02)
 

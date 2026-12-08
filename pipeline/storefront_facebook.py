@@ -28,6 +28,9 @@ import time
 import sys
 
 import requests
+import socket
+import urllib3.util.connection
+urllib3.util.connection.allowed_gai_family = lambda: socket.AF_INET   # IPv6 is broken here, see restaurant_email.py
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')

@@ -24,4 +24,6 @@
 - [One suggestion](one-suggestion.md) — give one recommendation, not a menu; once agreed, execute, don't add alternatives
 - [Verify before saying](verify-before-writing.md) — Ahmed: verify every claim live before saying it, in chat or in any draft; say plainly what could not be checked
 - [Site edits need Jègil's OK](site-edits-need-jegil-approval.md) — no live page edits (rgp-live) until Jègil approves; plan doc first
+- [GoDaddy email is ours to admin](godaddy-email-admin.md) — M365 Email Essentials; change mailbox settings in GoDaddy via Chrome, don't ask Jègil
 - [HubSpot no-action leads go in](hubspot-no-action-mail.md) — Ahmed 8 Dec: lead stage + no deal = mail it, no 6-month wait
+- [IPv6 broken, force IPv4](ipv6-broken-force-ipv4.md) — Python requests waits 10s/page here; force AF_INET in any site scraper
