@@ -104,6 +104,25 @@ KETTLE2A_HTML = (
     "Rodrigo")
 
 MESSAGES = {
+    'gyros_quote': {
+        'to': 'mrgyrosofindianapolis@gmail.com',
+        'who': "Adam, Mr Gyro's, HubSpot quote (90-day trial, $250 shipping)",
+        'zone': 'US Eastern',
+        'eaccount': 'littrell@pyekiosks.com',
+        'subject': 'Re: your SkyTab setup',
+        'reply_to_uuid': '01a23276-16bb-750f-8f81-302fba86da89',
+        'cc': 'karl@mypyepos.com',
+        'text': ("Hi Adam,\n\n"
+                 "Here's your quote for the kiosk at Mr Gyro's:\n"
+                 "https://19497497.hs-sites.com/gABHCmVeveQG\n\n"
+                 "In short:\n"
+                 "- Installation, setup and menu integration are free.\n"
+                 "- First 90 days: free trial.\n"
+                 "- From March 7, 2027: $378.45 a month ($289.45 kiosk + $89 software), 12-month contract.\n"
+                 "- The kiosk takes cash and card, and gives change in bills.\n\n"
+                 "You can accept the quote online from the link. We will only charge shipping cost, which will be around $250.\n\n"
+                 "Best,\nLittrell"),
+    },
     'gyros_call': {
         'to': 'mrgyrosofindianapolis@gmail.com',
         'who': "Adam, Mr Gyro's, confirm 5 PM call",

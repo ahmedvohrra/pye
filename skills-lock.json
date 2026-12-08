@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "build-with-exa": {
+      "source": "exa-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/build-with-exa/SKILL.md",
+      "computedHash": "d2269a6bb7d8a94e8e7cb2a612240244c62f368d4ba3453b18e231e3a8e028f1"
+    }
+  }
+}

@@ -113,6 +113,23 @@ def _guard_upload(method, path, body):
             return body, {'_status': 409, '_error': {'message': 'blocked: every lead is catch_all/invalid'}}
     return body, None
 
+# pyekiosks.com is SURBL-listed (2026-11-22). Its 3 mailboxes may only send
+# follow-ups to threads they already started, from the 'Pye FU-pyekiosks ...'
+# campaigns (one mailbox each, leads moved in by hand). Ahmed, 2026-12-07:
+# never let them start a new lead. D-opening named still listed them and
+# started 3 new threads on 1 Dec, a day after the 30 Nov clean-up.
+def _guard_pyekiosks(method, path, body):
+    if method.upper() not in ('POST', 'PATCH') or not isinstance(body, dict):
+        return None
+    if not path.startswith('/api/v2/campaigns'):
+        return None
+    pk = [e for e in body.get('email_list') or [] if str(e).lower().endswith('@pyekiosks.com')]
+    if pk and not str(body.get('name') or '').startswith('Pye FU-pyekiosks'):
+        print('BLOCKED: %s may only be in a Pye FU-pyekiosks campaign' % ', '.join(pk))
+        return {'_status': 409, '_error': {'message': 'blocked: pyekiosks.com mailboxes only in Pye FU-pyekiosks campaigns'}}
+    return None
+
+
 def api(method, path, body=None, params=None, timeout=60):
     # HEADERS always declares application/json, and Instantly rejects a
     # DELETE that says so and then sends nothing:
@@ -123,6 +140,7 @@ def api(method, path, body=None, params=None, timeout=60):
     # was reported removed twice and was still in the campaign both times.
     # An empty object satisfies the content-type and changes nothing else.
     body, blocked = _guard_upload(method, path, body)
+    blocked = blocked or _guard_pyekiosks(method, path, body)
     if blocked:
         return blocked
     if body is None and method.upper() == 'DELETE':

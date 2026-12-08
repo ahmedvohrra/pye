@@ -125,6 +125,14 @@ def mailboxes():
     return rows
 
 
+def held_in_campaigns():
+    """Campaigns other than 'Pye FU-pyekiosks ...' that list a held-domain mailbox.
+    Those can start new leads from a blacklisted domain (D-opening named did, 1 Dec)."""
+    return sorted(c['name'] for c in paged('/api/v2/campaigns')
+                  if not c['name'].startswith('Pye FU-pyekiosks')
+                  and any(e.lower().split('@')[-1] in HELD for e in c.get('email_list') or []))
+
+
 def bounces(today):
     r = api('GET', '/api/v2/campaigns/analytics',
             params={'start_date': (today - dt.timedelta(days=6)).isoformat(), 'end_date': today.isoformat()})
@@ -196,7 +204,7 @@ def status(today=None):
     today = today or dt.date.today()
     out = {}
     for k, f in (('blacklists', blacklists), ('link_site', link_site), ('mailboxes', mailboxes),
-                 ('bounces', lambda: bounces(today)),
+                 ('held_in_campaigns', held_in_campaigns), ('bounces', lambda: bounces(today)),
                  ('dmarc', lambda: dmarc(today)), ('placement', placement)):
         try:
             out[k] = f()
@@ -239,6 +247,11 @@ def render(s):
         lines.append('Mailboxes: %d, limit %s a day each, warmup score lowest %s. %s' % (
             len(mb), '/'.join(map(str, limits)), min((m['score'] or 0) for m in mb),
             (R % ('Problem: ' + ', '.join(down + low))) if down or low else G % 'all healthy'))
+    hc = s.get('held_in_campaigns')
+    if isinstance(hc, list):
+        lines.append('pyekiosks.com mailboxes: ' + (
+            R % ('in %s, can start new leads. Remove them.' % ', '.join(map(e, hc))) if hc
+            else G % 'follow-up campaigns only'))
     b = s.get('bounces') or {}
     if b.get('sent'):
         p = 100.0 * b['bounced'] / b['sent']

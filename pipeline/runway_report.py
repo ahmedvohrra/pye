@@ -312,11 +312,22 @@ def blacklist():
     return out
 
 
+def other_campaign_emails(skip_ids):
+    """Emails in every campaign gather() skips (completed, draft, HOLD).
+    Without them 'ready, not uploaded' said 602 on 2026-12-07 when only 1 was:
+    the rest were already mailed in completed campaigns or held as catch-alls."""
+    out = set()
+    for c in paged('/api/v2/campaigns'):
+        if c['id'] not in skip_ids:
+            out |= {(x.get('email') or '').lower() for x in campaign_leads(c['id'])}
+    return out
+
+
 def build(today=None):
     today = today or dt.date.today()
     camps, capacity, queue, per, in_inst = gather()
     days = simulate(queue, capacity, today)
-    ready, held = master_pools(in_inst)
+    ready, held = master_pools(in_inst | other_campaign_emails({c['id'] for c in camps}))
     cr = credits()
     try:
         import deliverability

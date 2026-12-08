@@ -17,3 +17,11 @@
 - [Hotel pantry vertical](hotel-pantry-vertical.md) — Jègil 2 Dec: self-pay kiosk for hotel grab-and-go pantries, Shift4-family POS; Holiday Inn on Future POS closing Jan 2027
 - [Update email format](update-email-format.md) — no 'What we need' unless asked; weekly = numbers + findings; explain data sources simply
 - [Opening package](opening-package.md) — Jègil 3 Dec: new single-location openings get Shift4 Dine $29/mo + free online ordering + kiosk + delivery setup; chains get integration only
+- [Plan before files](plan-before-files.md) — agree the plan in chat first; max one file per task; brief sub-sessions the same
+- [Opinion before action](opinion-before-action.md) — 'I think we should X' means give a checked opinion and wait; act only on 'do it'
+- [MillionVerifier account](millionverifier-account.md) — paid account is jdugger@mypyepos.com; new key in .env since 5 Dec, 4,670 credits
+- [Two Exa accounts](exa-two-accounts.md) — connector + EXA_API_KEY in .env (ahmedassylum@gmail.com)
+- [One suggestion](one-suggestion.md) — give one recommendation, not a menu; once agreed, execute, don't add alternatives
+- [Verify before writing](verify-before-writing.md) — Ahmed's rule: verify every fact, count, link and format before any email; do the work instead of asking needless questions
+- [Site edits need Jègil's OK](site-edits-need-jegil-approval.md) — no live page edits (rgp-live) until Jègil approves; plan doc first
+- [HubSpot no-action leads go in](hubspot-no-action-mail.md) — Ahmed 8 Dec: lead stage + no deal = mail it, no 6-month wait

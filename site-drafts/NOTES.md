@@ -192,3 +192,40 @@ New folder `c6-jegil/`, built from C5 (C5 untouched). Scripts: scratchpad `c6bui
 
 ## C8 (2026-12-05)
 `c8/` from C7. Jègil: "When they get step 4 how will they know to click the bills below?" Cash screen now says "Tap a bill below to pay" in pink, the wallet moved from under the step bar to right under the kiosk, it gets a pink dashed frame and "Tap a bill to pay with cash" label at the cash step, and the page scrolls just enough to show the bills (kiosk screen stays in view at 375 and 1280).
+
+## Opening (2026-12-05)
+`opening/` from C8, for the new restaurant openings campaign (plan: Claude doc "Pye openings campaign plan"). New hero "Opening a Restaurant? Set Up Your Counter in One Go.", lede naming POS, kiosk, online ordering; new "One package. One team to call." section with 6 cards (Shift4 Dine POS, kiosk, online ordering, DoorDash/Uber Eats, gift cards, setup by our team); 3 package FAQs. No prices. Form unchanged (sends page URL to n8n). Build script: scratchpad `opening_build.py`. To confirm with Jègil: kiosk-only trial without the package, naming Shift4 Dine and gift cards.
+
+## Ads page (2026-12-07): `ads/`, for Tyler Davis (Weeping Willow Digital, Meta ads)
+Built from C8 (C8 unchanged). Live: https://pye-site-drafts.vercel.app/ads/
+- Form: Name, Phone (type=tel, 10 digits or 11 starting with 1), Email. All required. Hidden utm_source,
+  utm_medium, utm_campaign, utm_term filled from the URL on load and kept in sessionStorage (`pye_utm`)
+  for the visit; a new URL with UTMs replaces them.
+- LocaliQ tracking number (833) 318-9073 as tel:8333189073 in the header (also on phones) and footer.
+- Tracking in head, this page only: GA4 G-JE3C8576BL, HubSpot js.hs-scripts.com/19497497.js, LocaliQ
+  capture script. No Meta Pixel yet (Tyler to choose the pixel ending 4189 or 5896). Marked spots:
+  "META PIXEL" comment in head for the base code, and in pyeSend() success for fbq('track','Lead').
+- n8n `vRKLQVftXgakvNaw`: Clean now accepts phone and the 4 UTMs; valid needs name + email + (restaurant
+  or a 10 to 15 digit phone), so older pages behave as before. HubSpot upsert adds `phone` and the 4 utm_*
+  properties when present. Email shows Phone and UTM lines. Backup of the previous workflow JSON in the
+  session scratchpad (wf_before_ads.json). No Wilson or Karl notifications yet.
+- Tested 7 Dec from the live test URL: HubSpot read-back had phone and all 4 UTMs; old-style payload
+  still sets company, pos, locations; bad input returns 400. Test contacts archived.
+- Note: the page is still noindex and canonical points to the drafts URL. Before ads run on a real domain,
+  switch canonical and og:url, and drop the draft banner.
+- Ads lead email (Ahmed approved 7 Dec via the main session): n8n "Ads page?" IF node sends /ads/ submissions
+  to "Email ad lead" (To ahmed.vohra@mypyepos.com, CC jegil@, wilson@, karl@mypyepos.com; subject "New Pye ad
+  lead: <name>", tel: link, 4 UTMs, page, time). Other pages still go to "Email Ahmed" only. Tested with
+  Ahmed only, then CC switched on. The tracking scripts also add a LocaliQ "Text Us" chat and a HubSpot chat
+  bubble to the page.
+
+### Ads page QA, 7 Dec
+- HubSpot chat hidden on /ads/ (`hsConversationsSettings.loadImmediately=false`), tracking kept. LocaliQ Text Us kept.
+- Phone sticky CTA moved right of Text Us so they never overlap.
+- Link preview image now `assets/share-ads.png` (from `assets/ref/share-ads.html`). Old share-c3.png said "$0 upfront".
+- Checked live at 375, 768, 1280: no overflow, all images load, demo runs to change, tel links intact, UTMs fill and persist. Only console error is LinkedIn's insight script that HubSpot loads (timed out on this network).
+
+### Ads page tracking, 8 Dec
+- GTM-NRTCNQK added to /ads/ (Tyler's container: it holds Meta pixel 738225724805896 = "5896", GA G-BRNZEQBBE7, LinkedIn). GTM-P8MPNRG7 (on restaurant-growth-platform) has no ad tags.
+- On a successful submit: dataLayer `generate_lead` + `fbq('trackSingle','738225724805896','Lead')`. Container's own Lead tags fire only on gform_1/contactus forms, so no double count.
+- Plan: move the page to mypyepos.com/ads/ on Jègil's existing GoDaddy hosting (needs his yes). Vercel free plan is non-commercial only.

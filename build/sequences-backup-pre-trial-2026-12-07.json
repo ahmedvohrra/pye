@@ -1,0 +1,317 @@
+{
+ "Pye SO-spoton-skytab no-name": {
+  "id": "43cad7f0-4b23-4094-b13e-18d407022b1f",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "{{POS}} at {{Restaurant}}",
+        "body": "<div>Hi there,</div><div><br /></div><div>You're running {{POS}} at {{Restaurant}}.</div><div><br /></div><div>Pye's kiosk takes cash or card, gives change, and sends every order into {{POS}}. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Want me to send a mockup of your menu on the kiosk?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>The cash part is the bit most kiosks skip. Card only, so anyone paying cash is back at the counter.</div><div><br /></div><div>Pye takes the notes and gives the change at the kiosk itself, and the sale lands in {{POS}} the same as any other. No upfront cost.</div><div><br /></div><div>Worth ten minutes?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't replace {{POS}}. Pye runs on top of it, so your menu, reporting and back office stay where they are.</div><div><br /></div><div>It fits where you have room: wall, countertop or free standing, on a curved touchscreen you can colour to match the brand. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ]
+ },
+ "Pye E-pos no-name": {
+  "id": "72c01b1b-3fa3-4748-8812-2cf7cd3a2b9f",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "{{POS}} at {{Restaurant}}",
+        "body": "<div>Hi there,</div><div><br /></div><div>You're running {{POS}} at {{Restaurant}}.</div><div><br /></div><div>Pye's kiosk takes cash or card, gives change, and sends every order into {{POS}}. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Want me to send a mockup of your menu on the kiosk?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>The cash part is the bit most kiosks skip. Card only, so anyone paying cash is back at the counter.</div><div><br /></div><div>Pye takes the notes and gives the change at the kiosk itself, and the sale lands in {{POS}} the same as any other. No upfront cost.</div><div><br /></div><div>Worth ten minutes?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't replace {{POS}}. Pye runs on top of it, so your menu, reporting and back office stay where they are.</div><div><br /></div><div>It fits where you have room: wall, countertop or free standing, on a curved touchscreen you can colour to match the brand. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ]
+ },
+ "Pye H-multi-location no-name": {
+  "id": "1838b8ec-cc25-4062-934e-84400e15db40",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "the counter at {{Restaurant}}",
+        "body": "<div>Hi there,</div><div><br /></div><div>You run {{Restaurant}} {{Where}}.</div><div><br /></div><div>Pye's kiosk takes cash or card, gives change, and sends every order into the POS you already have. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Want me to send a mockup of your menu on the kiosk?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>Most kiosks are card only, so anyone paying cash still lines up at the counter.</div><div><br /></div><div>Pye takes the notes, gives the change, and the sale lands in your POS like any other. Across all your stores, with no upfront cost.</div><div><br /></div><div>Want me to show you what it looks like?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't replace your POS. Pye runs on top of it, so your menu, reporting and back office stay where they are, in every location.</div><div><br /></div><div>It fits on a wall, a countertop or free standing. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ]
+ },
+ "Pye H-multi-location named": {
+  "id": "1b6a6775-daf4-42f4-81ae-93c155d71f22",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "the counter at {{Restaurant}}",
+        "body": "<div>Hi {{Greet}},</div><div><br /></div><div>You run {{Restaurant}} {{Where}}.</div><div><br /></div><div>Pye's kiosk takes cash or card, gives change, and sends every order into the POS you already have. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Want me to send a mockup of your menu on the kiosk?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>Most kiosks are card only, so anyone paying cash still lines up at the counter.</div><div><br /></div><div>Pye takes the notes, gives the change, and the sale lands in your POS like any other. Across all your stores, with no upfront cost.</div><div><br /></div><div>Want me to show you what it looks like?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't replace your POS. Pye runs on top of it, so your menu, reporting and back office stay where they are, in every location.</div><div><br /></div><div>It fits on a wall, a countertop or free standing. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ]
+ },
+ "Pye F-franchisee named": {
+  "id": "7d78bc5f-0893-4b5a-b781-76d2b3b62e7a",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "the counter at your {{Brand}}",
+        "body": "<div>Hi {{Greet}},</div><div><br /></div><div>You own the {{Brand}}{{Where}}.</div><div><br /></div><div>Pye's kiosk takes cash or card, gives change, and sends every order into the POS you already have. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Want me to send a mockup of your menu on the kiosk?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>Most kiosks are card only, so anyone paying cash still lines up at the counter.</div><div><br /></div><div>Pye takes the notes, gives the change, and the sale lands in your POS like any other. No upfront cost.</div><div><br /></div><div>Want me to show you what it looks like?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't replace your POS. Pye runs on top of it, so your menu, reporting and back office stay where they are.</div><div><br /></div><div>It fits on a wall, a countertop or free standing. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ]
+ },
+ "Pye D-opening no-name": {
+  "id": "3a94427d-10ff-46f7-bf4d-847f5b1df025",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "the counter at {{Restaurant}}",
+        "body": "<div>Hi there,</div><div><br /></div><div>You signed on for {{Article}} {{Restaurant}} location{{NewLocation}}.</div><div><br /></div><div>Pye's kiosk takes cash or card, gives change, and sends every order into the POS you already have. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Want me to send a mockup of your menu on the kiosk?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>Most kiosks are card only, so anyone paying cash still lines up at the counter.</div><div><br /></div><div>Pye takes the notes and gives the change, so a new crew isn't stuck at the register. It takes orders from the first day it's switched on. No upfront cost.</div><div><br /></div><div>Worth ten minutes?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't change the POS the franchise runs. Pye sits on top of it, so the menu and reporting stay where they are.</div><div><br /></div><div>It fits on a wall, a countertop or free standing. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ]
+ },
+ "Pye D-opening named": {
+  "id": "5b238ab4-423b-45ec-8f17-71055a332e86",
+  "sequences": [
+   {
+    "steps": [
+     {
+      "type": "email",
+      "delay": 3,
+      "variants": [
+       {
+        "subject": "the counter at {{Restaurant}}",
+        "body": "<div>Hi {{Greet}},</div><div><br /></div><div>You signed on for {{Article}} {{Restaurant}} location{{NewLocation}}.</div><div><br /></div><div>Pye's kiosk takes orders at the counter and takes cash as well as card. It gives change too, which most kiosks can't. It runs on the POS you already have. No upfront cost.</div><div><br /></div><div>{{Proof}}</div><div><br /></div><div>We have a limited number of free kiosks left. Want me to send a mockup of your menu on the kiosk?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 4,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>Most kiosks are card only, so anyone paying cash still lines up at the counter.</div><div><br /></div><div>Pye takes the notes and gives the change, so a new crew isn't stuck at the register. It takes orders from the first day it's switched on. No upfront cost.</div><div><br /></div><div>Worth ten minutes?</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     },
+     {
+      "type": "email",
+      "delay": 7,
+      "variants": [
+       {
+        "subject": "",
+        "body": "<div>You don't change the POS the franchise runs. Pye sits on top of it, so the menu and reporting stay where they are.</div><div><br /></div><div>It fits on a wall, a countertop or free standing. Here's what it looks like: https://lp.mypyepos.com/quick-service-restaurant/</div><div><br /></div><div>Worth ten minutes? You can pick a time here: https://meetings.hubspot.com/jegil</div><div><br /></div><div>Best,</div><div>{{sendingAccountFirstName}}</div><div><br /></div><div>--</div><div>Pye, 3552 Lorna Ridge Drive, Hoover AL 35216</div><div>Not for you? Reply and I'll stop.</div>"
+       }
+      ],
+      "delay_unit": "days",
+      "pre_delay_unit": "days"
+     }
+    ]
+   }
+  ]
+ }
+}

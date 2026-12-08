@@ -1,0 +1,113 @@
+[
+ {
+  "email": "fahad.hanif@thgmoks.com",
+  "field": "Brand",
+  "old": "The Halal Guys",
+  "new": "Halal Guys",
+  "readback": "Halal Guys"
+ },
+ {
+  "email": "ssiddig@mubadalacapital.ae",
+  "field": "Brand",
+  "old": "The Halal Guys",
+  "new": "Halal Guys",
+  "readback": "Halal Guys"
+ },
+ {
+  "email": "contact@mexicanrestaurantatlas.com",
+  "field": "Restaurant",
+  "old": "Castaneda's Mexican Restaurant- Denver",
+  "new": "Castaneda's",
+  "readback": "Castaneda's"
+ },
+ {
+  "email": "onogrindscafe@gmail.com",
+  "field": "Restaurant",
+  "old": "Chris Ono Grinds Island Grill North Park",
+  "new": "Ono Grinds Island Grill",
+  "readback": "Ono Grinds Island Grill"
+ },
+ {
+  "email": "manager@hamiltonsteak.com",
+  "field": "Restaurant",
+  "old": "Hamilton's Urban Steakhouse & Bourbon Bar",
+  "new": "Hamilton's",
+  "readback": "Hamilton's"
+ },
+ {
+  "email": "losarcoiris@live.com",
+  "field": "Restaurant",
+  "old": "Los Arcoiris Mexican Grill and Cantina",
+  "new": "Los Arcoiris",
+  "readback": "Los Arcoiris"
+ },
+ {
+  "email": "ftlogevents@gmail.com",
+  "field": "Restaurant",
+  "old": "For The Love of God Brewing and Pizzeria",
+  "new": "For The Love of God",
+  "readback": "For The Love of God"
+ },
+ {
+  "email": "luisatorres976@gmail.com",
+  "field": "Restaurant",
+  "old": "Quintana's Mexican Restaurant & Bakery",
+  "new": "Quintana's",
+  "readback": "Quintana's"
+ },
+ {
+  "email": "mammamiahollysprings@gmail.com",
+  "field": "Restaurant",
+  "old": "Mamma Mia Italian Bistro of Holly Springs",
+  "new": "Mamma Mia",
+  "readback": "Mamma Mia"
+ },
+ {
+  "email": "jen@clementinescreamery.com",
+  "field": "Restaurant",
+  "old": "Clementine's Naughty and Nice Creamery",
+  "new": "Clementine's",
+  "readback": "Clementine's"
+ },
+ {
+  "email": "info@gavinospizzeria.com",
+  "field": "Restaurant",
+  "old": "Gavino's Restaurant and Pizzeria",
+  "new": "Gavino's",
+  "readback": "Gavino's"
+ },
+ {
+  "email": "info@piccolomondopottstown.com",
+  "field": "Restaurant",
+  "old": "Piccolo Mondo Italian Restaurant",
+  "new": "Piccolo Mondo",
+  "readback": "Piccolo Mondo"
+ },
+ {
+  "email": "info@jimmyjohns1940.com",
+  "field": "Restaurant",
+  "old": "Jimmy John's Pipin Hot Sandwiches",
+  "new": "Jimmy John's",
+  "readback": "Jimmy John's"
+ },
+ {
+  "email": "fernandosgrille@gmail.com",
+  "field": "Restaurant",
+  "old": "Fernando's Grille Hightstown NJ",
+  "new": "Fernando's Grille",
+  "readback": "Fernando's Grille"
+ },
+ {
+  "email": "tj@killerburger.com",
+  "field": "Greet",
+  "old": "Tj",
+  "new": "TJ",
+  "readback": "TJ"
+ },
+ {
+  "email": "info@tampamagazines.com",
+  "field": "Restaurant",
+  "old": "The Press Box- Tampa",
+  "new": "The Press Box"
+ }
+]

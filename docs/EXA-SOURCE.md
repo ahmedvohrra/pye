@@ -33,6 +33,7 @@ MillionVerifier.
 | Run | Searches | Output | Files |
 |---|---|---|---|
 | Nov: new openings (news + company) | 50 + ~300 for sites/owners | 145 new ICP-fit leads, 81 with a usable email, 73 uploaded 2026-12-01 | `build/exa_emails.csv`, `build/exa_verified.csv`, `build/exa_upload_*.csv`, `build/exa_upload.log` |
+| Dec 5: UK + Canada emails | 191 + free site scrape | 159 leads, 108 with an email, page URL stored, not verified | `build/exa_emails3_uk_ca.csv` |
 | Dec: 8 signals | 160 + 331 for emails | 647 rows, 254 new US ICP-fit, 209 with an email (179 role inboxes), not verified | `build/exa_test2.csv` (gitignored), `build/exa_emails2.csv` |
 
 Per signal, December (new + ICP fit, US unless noted):
@@ -46,8 +47,8 @@ Per signal, December (new + ICP fit, US unless noted):
 | Dunkin' at host sites | 54 | 39 | Good finds; emails often reach the airport or concessionaire |
 | SkyTab / SpotOn users | 48 | 40 | Weak: case studies mostly old or undated |
 | New executive | 16 | 13 | Not worth running |
-| UK openings | 75 | not searched | Strong; held, US focus for now |
-| Canada openings | 84 | not searched | Many single-store franchisees; needs email provenance (CASL) |
+| UK openings | 75 | 56 (2026-12-05) | Strong; Adil Group (135 KFC), Queensway (30 Starbucks), DRG (30) |
+| Canada openings | 84 | 52 (2026-12-05) | Area developers (25 to 50 units) have no email; page URL stored per email for CASL |
 
 The 73 uploaded on 2026-12-01 had no results yet as of 2026-12-05. 21 of them
 were catch-all addresses uploaded before the 2026-12-02 catch-all block.

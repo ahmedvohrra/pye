@@ -1,0 +1,24 @@
+id,email,result,subresult,group
+U193,drew@hatcreekburgers.com,ok,ok,already checked
+U206,eanders@woodranch.com,invalid,no_mailbox,opening
+U194,clinton.short@duckstache.com,catch_all,ok,opening
+U200,danny.lye@nanxiangusa.com,catch_all,ok,opening
+U202,john.rigos@aurifybrands.com,ok,ok,opening
+U196,zachgreves@twocitiespizza.com,catch_all,ok,opening
+U197,baldwin@acairepublic.com,catch_all,ok,opening
+U198,josh@foxspizza.com,catch_all,ok,opening
+U003,tfoley@eyascapital.com,ok,ok,opening
+U030,olivia@jamrestaurantgroup.com,invalid,dns_error,opening
+U024,erin@bambuza.com,ok,ok,opening
+U032,taylor@oystersrock.net,ok,ok,opening
+U010,kmitchell@theindigoroad.com,ok,ok,opening
+U164,jwade@aesgroupllc.com,unknown,unknown,strong
+U168,tdoherty@dohertyinc.com,catch_all,ok,strong
+U171,david@chubbygroup.com,ok,ok,strong
+U173,tom@zaoasiancafe.com,ok,ok,strong
+U174,michael@michaelwaltripbrewing.com,invalid,no_mailbox,strong
+U177,jgrossman@marcandrosehospitality.com,unknown,greylisted,strong
+U182,kevin@waynestabilercompanies.com,ok,ok,strong
+U183,kasia@foodbyfare.com,ok,ok,strong
+U184,troy@krpusa.com,ok,ok,strong
+U186,patrick@thesportsman.com,catch_all,ok,strong

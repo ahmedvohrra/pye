@@ -98,6 +98,15 @@ The Windows task "Pye GitHub backup" runs `pipeline/git_backup.py` every Tuesday
 
 `instantly_api.api()` refuses POST /api/v2/leads and /leads/add for any address MillionVerifier called `catch_all` or `invalid` in `data/verified.csv` or `build/*verified*.csv`, unless it is in `data/catch_all_released.csv`. Guessed addresses on catch-all domains bounced 3 of 5 on 1 Dec. Upload through `instantly_api`, not raw requests, so the guard applies. 104 unsent catch-alls sit in the paused "Pye HOLD catch-all 2026-12-02" campaign; origins in `build/catch_all_held_2026-12-02.csv`.
 
+## pyekiosks.com sends follow-ups only (Ahmed, 2026-12-07)
+
+pyekiosks.com is SURBL-listed. Its 3 mailboxes may only finish threads they
+already started, from the one-mailbox `Pye FU-pyekiosks ...` campaigns. Never
+add them to a campaign that can take new leads, and never add new leads to an
+FU campaign. `instantly_api.api()` refuses a campaign create or PATCH that
+puts a pyekiosks mailbox anywhere else, and the weekly deliverability block
+flags one in red. D-opening named slipped through on 1 Dec.
+
 ## Instantly inserts, it never updates
 
 Uploading a lead that already exists does nothing. A copy fix therefore never

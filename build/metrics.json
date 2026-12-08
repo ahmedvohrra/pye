@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-30 10:19",
+ "generated_at": "2026-12-07 10:41",
  "open_tracking": false,
  "totals": {
-  "sent": 6833,
-  "reached": 2375,
-  "human": 19,
-  "robot": 56,
-  "bounced": 44,
-  "completed": 1800
+  "sent": 7847,
+  "reached": 2875,
+  "human": 28,
+  "robot": 57,
+  "bounced": 49,
+  "completed": 1961
  },
- "bounce_rate": 0.64,
- "reply_rate": 0.93,
+ "bounce_rate": 0.62,
+ "reply_rate": 0.77,
  "replies": {
   "total": 53,
   "a_person": 22,
@@ -22,63 +22,73 @@
  "campaigns": [
   {
    "name": "H-multi-location no-name",
-   "sent": 1236,
-   "reached": 457,
+   "sent": 1413,
+   "reached": 514,
    "human": 0,
    "robot": 18,
    "bounced": 13,
-   "completed": 310,
+   "completed": 348,
    "reply_rate": 0.0
   },
   {
    "name": "E-pos no-name",
-   "sent": 1114,
-   "reached": 396,
-   "human": 3,
+   "sent": 1268,
+   "reached": 436,
+   "human": 9,
    "robot": 6,
    "bounced": 6,
-   "completed": 273,
-   "reply_rate": 0.76
+   "completed": 308,
+   "reply_rate": 2.06
   },
   {
    "name": "D-opening no-name",
-   "sent": 860,
-   "reached": 259,
+   "sent": 863,
+   "reached": 260,
    "human": 7,
    "robot": 1,
    "bounced": 5,
-   "completed": 228,
-   "reply_rate": 2.7
+   "completed": 229,
+   "reply_rate": 2.69
+  },
+  {
+   "name": "SO-spoton-skytab no-name",
+   "sent": 835,
+   "reached": 366,
+   "human": 8,
+   "robot": 2,
+   "bounced": 2,
+   "completed": 179,
+   "reply_rate": 2.19
+  },
+  {
+   "name": "H-multi-location named",
+   "sent": 793,
+   "reached": 269,
+   "human": 0,
+   "robot": 5,
+   "bounced": 9,
+   "completed": 202,
+   "reply_rate": 0.0
   },
   {
    "name": "G-own-ordering no-name",
-   "sent": 742,
+   "sent": 755,
    "reached": 237,
    "human": 1,
    "robot": 7,
    "bounced": 3,
-   "completed": 219,
+   "completed": 230,
    "reply_rate": 0.42
   },
   {
-   "name": "H-multi-location named",
-   "sent": 667,
-   "reached": 207,
+   "name": "UK-multi-site",
+   "sent": 459,
+   "reached": 204,
    "human": 0,
-   "robot": 5,
-   "bounced": 6,
-   "completed": 193,
+   "robot": 13,
+   "bounced": 5,
+   "completed": 132,
    "reply_rate": 0.0
-  },
-  {
-   "name": "SO-spoton-skytab no-name",
-   "sent": 657,
-   "reached": 302,
-   "human": 6,
-   "robot": 1,
-   "bounced": 2,
-   "completed": 149,
-   "reply_rate": 1.99
   },
   {
    "name": "E-pos named",
@@ -88,16 +98,6 @@
    "robot": 2,
    "bounced": 2,
    "completed": 129,
-   "reply_rate": 0.0
-  },
-  {
-   "name": "UK-multi-site",
-   "sent": 360,
-   "reached": 155,
-   "human": 0,
-   "robot": 13,
-   "bounced": 3,
-   "completed": 96,
    "reply_rate": 0.0
   },
   {
@@ -122,18 +122,118 @@
   },
   {
    "name": "D-opening named",
-   "sent": 169,
-   "reached": 45,
+   "sent": 181,
+   "reached": 51,
    "human": 1,
    "robot": 0,
    "bounced": 0,
    "completed": 45,
-   "reply_rate": 2.22
+   "reply_rate": 1.96
+  },
+  {
+   "name": "F-franchisee named",
+   "sent": 144,
+   "reached": 113,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks SO jegil",
+   "sent": 13,
+   "reached": 13,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks H jegil",
+   "sent": 12,
+   "reached": 12,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks H rodrigo",
+   "sent": 12,
+   "reached": 12,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks SO rodrigo",
+   "sent": 12,
+   "reached": 12,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks SO littrell",
+   "sent": 11,
+   "reached": 11,
+   "human": 1,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 1,
+   "reply_rate": 9.09
+  },
+  {
+   "name": "FU-pyekiosks H littrell",
+   "sent": 11,
+   "reached": 11,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
   },
   {
    "name": "CA-A-multi-store",
    "sent": 10,
    "reached": 10,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks E littrell",
+   "sent": 8,
+   "reached": 8,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks E rodrigo",
+   "sent": 8,
+   "reached": 8,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks E jegil",
+   "sent": 7,
+   "reached": 7,
    "human": 0,
    "robot": 0,
    "bounced": 0,
@@ -154,6 +254,96 @@
    "name": "CA-C-shift4",
    "sent": 5,
    "reached": 4,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks UK jegil",
+   "sent": 3,
+   "reached": 3,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks CA-A littrell",
+   "sent": 2,
+   "reached": 2,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks UK rodrigo",
+   "sent": 2,
+   "reached": 2,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks CA-B littrell",
+   "sent": 2,
+   "reached": 2,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks CA-C rodrigo",
+   "sent": 1,
+   "reached": 1,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks CA-C jegil",
+   "sent": 1,
+   "reached": 1,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks UK littrell",
+   "sent": 1,
+   "reached": 1,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks CA-A rodrigo",
+   "sent": 1,
+   "reached": 1,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks CA-B rodrigo",
+   "sent": 1,
+   "reached": 1,
    "human": 0,
    "robot": 0,
    "bounced": 0,
@@ -240,10 +430,10 @@
   ]
  },
  "runway": {
-  "owed_emails": 3059,
+  "owed_emails": 2045,
   "owed_total": 9892,
   "per_day": 270,
-  "sending_days_left": 12,
+  "sending_days_left": 8,
   "dry_on": "2026-12-21",
   "mailboxes": 9,
   "per_mailbox": 30

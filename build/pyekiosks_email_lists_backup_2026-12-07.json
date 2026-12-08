@@ -1,0 +1,194 @@
+[
+ {
+  "id": "f4e245f1-a3cd-4997-be9d-3866ea28522f",
+  "name": "Pye FU-pyekiosks SO rodrigo",
+  "status": 1,
+  "email_list": [
+   "rodrigo@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "ee1360a0-0de9-4d58-8552-99d03635ad62",
+  "name": "Pye FU-pyekiosks H littrell",
+  "status": 1,
+  "email_list": [
+   "littrell@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "ebae04d0-dfb4-468e-9331-67a714beb5c6",
+  "name": "Pye FU-pyekiosks CA-B littrell",
+  "status": 2,
+  "email_list": [
+   "littrell@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "e8e51bd2-5429-490a-8dc9-429e65fa1021",
+  "name": "Pye FU-pyekiosks UK littrell",
+  "status": 1,
+  "email_list": [
+   "littrell@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "cd5fdda3-e015-42df-bdba-57fb266681d7",
+  "name": "Pye FU-pyekiosks UK rodrigo",
+  "status": 1,
+  "email_list": [
+   "rodrigo@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "c34915be-adae-4437-a6a7-98c5bd62f4ef",
+  "name": "Pye FU-pyekiosks CA-C rodrigo",
+  "status": 2,
+  "email_list": [
+   "rodrigo@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "ba680791-0121-432a-9b3e-f3a8450eea33",
+  "name": "Pye FU-pyekiosks CA-C jegil",
+  "status": 2,
+  "email_list": [
+   "jegil@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "9d8db54e-4e30-4063-a0e8-ecbc1a9082b5",
+  "name": "Pye FU-pyekiosks SO littrell",
+  "status": 1,
+  "email_list": [
+   "littrell@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "9a695620-dd81-4cfe-a62f-8c4bc1b80a76",
+  "name": "Pye SO-spoton-skytab named",
+  "status": 3,
+  "email_list": [
+   "rodrigo@pyekiosks.com",
+   "littrell@pyekiosks.com",
+   "jegil@pyekiosks.com",
+   "rodrigo@trypye.com",
+   "littrell@trypye.com",
+   "jegil@trypye.com",
+   "rodrigo@getpye.com",
+   "littrell@getpye.com",
+   "jegil@getpye.com"
+  ]
+ },
+ {
+  "id": "8fe6f282-cc9b-40d2-a372-4e01fc61705c",
+  "name": "Pye FU-pyekiosks UK jegil",
+  "status": 1,
+  "email_list": [
+   "jegil@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "6e069cca-461e-4b5f-bd35-ffb2d49d0f57",
+  "name": "Pye FU-pyekiosks CA-B rodrigo",
+  "status": 2,
+  "email_list": [
+   "rodrigo@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "5bb0c4a5-a59a-4d3c-8c7e-da0058f129e4",
+  "name": "Pye FU-pyekiosks E rodrigo",
+  "status": 1,
+  "email_list": [
+   "rodrigo@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "5b238ab4-423b-45ec-8f17-71055a332e86",
+  "name": "Pye D-opening named",
+  "status": 1,
+  "email_list": [
+   "rodrigo@pyekiosks.com",
+   "littrell@pyekiosks.com",
+   "jegil@pyekiosks.com",
+   "rodrigo@trypye.com",
+   "littrell@trypye.com",
+   "jegil@trypye.com",
+   "rodrigo@getpye.com",
+   "littrell@getpye.com",
+   "jegil@getpye.com"
+  ]
+ },
+ {
+  "id": "530124ae-e8bf-426e-8697-277030c229af",
+  "name": "Pye FU-pyekiosks E littrell",
+  "status": 1,
+  "email_list": [
+   "littrell@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "3fa85dff-b2d9-4f7e-ba98-e8332e42ea2c",
+  "name": "Pye FU-pyekiosks H rodrigo",
+  "status": 1,
+  "email_list": [
+   "rodrigo@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "373a418e-5eda-48d6-a981-6842cc133b04",
+  "name": "Pye FU-pyekiosks H jegil",
+  "status": 1,
+  "email_list": [
+   "jegil@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "2d56c8ee-c7fe-484f-8be8-1ce1c9ad2a51",
+  "name": "Pye FU-pyekiosks CA-A rodrigo",
+  "status": 2,
+  "email_list": [
+   "rodrigo@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "169c9b60-9809-4b0d-bc08-2f2687774446",
+  "name": "Pye FU-pyekiosks SO jegil",
+  "status": 1,
+  "email_list": [
+   "jegil@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "13107d5f-4198-478e-8656-caf5e1057426",
+  "name": "Pye CS-cold-stone no-name",
+  "status": 3,
+  "email_list": [
+   "rodrigo@pyekiosks.com",
+   "littrell@pyekiosks.com",
+   "jegil@pyekiosks.com",
+   "rodrigo@trypye.com",
+   "littrell@trypye.com",
+   "jegil@trypye.com",
+   "rodrigo@getpye.com",
+   "littrell@getpye.com",
+   "jegil@getpye.com"
+  ]
+ },
+ {
+  "id": "046460a6-6131-488d-9b16-67ac22a43e15",
+  "name": "Pye FU-pyekiosks CA-A littrell",
+  "status": 2,
+  "email_list": [
+   "littrell@pyekiosks.com"
+  ]
+ },
+ {
+  "id": "0338a0a1-08da-4200-aaa0-f0705199a3aa",
+  "name": "Pye FU-pyekiosks E jegil",
+  "status": 1,
+  "email_list": [
+   "jegil@pyekiosks.com"
+  ]
+ }
+]

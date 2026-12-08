@@ -948,6 +948,12 @@ Weekly report now checks lp.mypyepos.com: Safe Browsing, blacklists, casino post
 2026-12-01: Pye cash is bills only (no coins, per website session/Ahmed). Removed 'and coins' from UK Step 2 + FU campaigns.
 2026-12-01: 18 'Pye FU-pyekiosks <src> <mailbox>' campaigns ACTIVE, 115 leads moved, each sends source live Step 2 (Re: original subject) then Step 3 from the same pyekiosks mailbox, 10/day each. State: build/pyekiosks_followups_state.json. 2 leads that already had Step 2 were left out.
 2026-12-01: Pye F-franchisee named ACTIVATED (Ahmed approved copy).
+2026-12-07 storefront run 3 test (Ahmed's yes, $0.25): 50 smaller towns gave 269 new SpotOn/SkyTab storefronts (5.4 a town, 3 towns none), build/storefronts_google_run3_test.csv; run 2 kept as build/storefronts_google_run2.csv (about 800 of its 1,324 never went through the website step). Nov funnel: 2,957 storefronts looked up -> 1,578 sites -> 201 with email -> 86 MV ok (2.9%). The email step is the bottleneck; next test: Facebook page emails (apify~facebook-pages-scraper, $0.0082 a page live 2026-12-07) on 50 stores with a site but no email.
+2026-12-07 Facebook test (Ahmed's yes, $0.40): 67 of 200 no-email sites link a Facebook page; 33 of 50 pages gave an email (17 gmail-type, 16 own domain), 11 pages returned nothing. Saved build/storefront_fb_test_2026-12-07.csv (no phones kept), not verified. About 22% of no-email stores now get an email; 1,208 such stores from November.
+2026-12-07 full run (Ahmed's yes, $2.48): `pipeline/storefront_facebook.py links|scrape`. 393 of 1,208 sites link Facebook; 302 new pages -> 141 emails. With the test: 174 unique (81 gmail-type, 93 SpotOn, 81 SkyTab) in build/storefront_fb_emails.csv + build/storefront_fb_test_2026-12-07.csv. Not verified, not checked against HubSpot/Instantly/suppress yet. Next: MillionVerifier (needs yes), then storefront_leads-style checks and upload to SO no-name.
+2026-12-08 verified (Ahmed's yes): 170 after dropping 4 already in master; MV ok 117 (72 gmail-type; 64 SpotOn, 53 SkyTab), catch_all 30, unknown 12, invalid 11. 126 credits used, 4,416 left. File: build/storefront_fb_all_2026-12-07_verified.csv. Next: live HubSpot + Instantly + one-per-business checks, then upload to SO no-name (needs yes).
+2026-12-08 UPLOADED (Ahmed's yes): 68 to 'Pye SO-spoton-skytab no-name' (36 SkyTab, 32 SpotOn), read back 68/68 with POS + Restaurant. `storefront_facebook.py prep` dropped 19 live in HubSpot (stage lead, active < 6 months), 12 whose site did not back the match, 5 already held/in Instantly, 3 shared inboxes; hand read dropped 10 more, all "city" matches where the site was a directory, chamber, news site or another business (build/storefront_fb_handdrop_2026-12-08.csv). Lesson: a city-only site match is weak; read every one. Log: build/storefront_uploaded_2026-12-08.csv; recorded in data/locations/pos_storefront_leads.csv.
+2026-12-07 (Ahmed: pyekiosks follow-ups only, no new emails): D-opening named still listed the 3 pyekiosks mailboxes and started 3 new threads from them on 1 Dec. Those 3 leads (Capriotti's, Talkin' Tacos, Dunkin' gobrewgo) moved to 'Pye FU-pyekiosks D rodrigo/littrell/jegil' (1 step = D Step 3, "Re: the counter at {{Restaurant}}", start 2026-12-08, active). pyekiosks removed from D-opening named and from completed SO-spoton-skytab named and CS-cold-stone no-name. Backup: build/pyekiosks_email_lists_backup_2026-12-07.json. Guard: instantly_api refuses a pyekiosks mailbox in any campaign not named 'Pye FU-pyekiosks ...'; weekly deliverability block flags one in red.
 
 2026-12-02 (Ahmed): reports now go to ahmed.vohra@mypyepos.com instead of
 ahmedarkham@gmail.com. Changed: scheduled tasks pye-daily-replies-digest,
@@ -968,3 +974,8 @@ don't wait behind the main queue. Possible in Instantly: each campaign has
 its own mailbox list (same as the pyekiosks follow-ups). Start ~17 Dec after
 warmup, 90/day. Until then, optionally let a special campaign in at a small
 daily cap on the current 6 mailboxes.
+
+2026-12-05 (Ahmed): Canada paused. All 9 CA campaigns (CA-A, CA-B, CA-C and
+the 6 pyekiosks CA follow-ups) set to paused, read back status 2. Reason:
+CASL (no email provenance) and 0 interested from 12 owners. UK keeps running,
+no new UK leads; focus on the US.

@@ -55,6 +55,15 @@ Allentown|Berkeley|Richardson|Arvada|Ann Arbor|Cambridge|Sugar Land|Lansing|Evan
 Fairfield|Clearwater|Beaumont|Independence|Provo|West Jordan|Murrieta|Palm Bay|El Monte|Carlsbad
 Charleston SC|Temecula|Clovis|Meridian|Westminster|Costa Mesa|High Point|Manchester|Pueblo|Lakeland""".replace('\n', '|').split('|')
 
+# Run 3 (2026-12-07): smaller towns, about 100k-200k people, not in lists 1-2.
+# A 50-town test first (Ahmed's yes, $0.25) to measure new storefronts per town.
+CITIES3 = """Frisco|Cape Coral|Round Rock|League City|Allen|Lewisville|Tyler|Edinburg|San Angelo|Wichita Falls
+Broken Arrow|Las Cruces|Boulder|Greeley|Longmont|Gresham|Hillsboro|Bend|Nampa|Billings
+Green Bay|Kenosha|Davenport|South Bend|Sandy Springs|Roswell|Lee's Summit|Goodyear|Yuma|West Palm Beach
+Pompano Beach|Boca Raton|Deltona|Palm Coast|Jurupa Valley|Rialto|Antioch|Downey|Ventura|Santa Maria
+Daly City|San Mateo|Burbank|El Cajon|Lowell|Waterbury|Erie|Scranton|Asheville|Greenville
+Tuscaloosa|Hoover|Bowling Green|Fort Smith|Lake Charles|Gulfport|Missoula|Johnson City|Myrtle Beach|Reading""".replace('\n', '|').split('|')
+
 PLATFORMS = {'skytab': 'site:online.skytab.com', 'spoton': 'site:order.spoton.com'}
 
 
@@ -92,8 +101,12 @@ def main():
     ap.add_argument('--pages', type=int, default=2)
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--run2', action='store_true', help='use the second city list')
+    ap.add_argument('--run3', action='store_true', help='use the third (small town) list')
     a = ap.parse_args()
-    cities = list(dict.fromkeys(CITIES2 if a.run2 else CITIES))
+    cities = list(dict.fromkeys(CITIES3 if a.run3 else CITIES2 if a.run2 else CITIES))
+    if a.run3:   # never repeat a town already searched in lists 1-2
+        done = {c.lower() for c in CITIES + CITIES2}
+        cities = [c for c in cities if c.lower() not in done]
     queries = ['%s "%s"' % (p, c) for c in cities[:a.cities] for p in PLATFORMS.values()]
     cost = len(queries) * a.pages * PRICE_PER_PAGE
     print('%d queries x %d pages, about $%.2f' % (len(queries), a.pages, cost))

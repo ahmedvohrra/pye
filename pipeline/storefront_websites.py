@@ -40,6 +40,17 @@ def token():
             return line.split('=', 1)[1].strip()
 
 
+def get(url, **kw):
+    # the connection here drops for a minute at a time (2026-12-08); the run
+    # keeps going on Apify, so retry instead of dying and paying for a rerun
+    for t in range(15):
+        try:
+            return requests.get(url, **kw)
+        except requests.RequestException:
+            time.sleep(30)
+    raise SystemExit('Apify unreachable')
+
+
 def city_of(row):
     if row['city']:
         return row['city']
@@ -94,13 +105,13 @@ def main():
                               'resultsPerPage': 10}, timeout=60).json()['data']
     print('run', run['id'], flush=True)
     while True:
-        st = requests.get('https://api.apify.com/v2/actor-runs/%s' % run['id'],
+        st = get('https://api.apify.com/v2/actor-runs/%s' % run['id'],
                           params={'token': tok}, timeout=60).json()['data']
         if st['status'] not in ('READY', 'RUNNING'):
             break
         time.sleep(30)
     print('status', st['status'], 'cost $%.2f' % (st.get('usageTotalUsd') or 0))
-    items = requests.get('https://api.apify.com/v2/datasets/%s/items' % st['defaultDatasetId'],
+    items = get('https://api.apify.com/v2/datasets/%s/items' % st['defaultDatasetId'],
                          params={'token': tok, 'clean': 1}, timeout=300).json()
     by_q = {(it.get('searchQuery') or {}).get('term', ''): it for it in items}
     out = []
