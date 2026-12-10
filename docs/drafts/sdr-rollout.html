@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SDR rollout, step by step</title>
+<meta name="claude:search" content="A step-by-step rollout page for handing sales leads to two sales reps. A vertical transit-style line runs through dated stations, each with step cards tagged by who does them, with buttons to show only one person's steps and a progress bar of steps done. Works like a launch checklist or project timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm launch checklist for one busy founder
+   IDEA the same transit line as the plan page, now running through dated stations to go-live
+   PICTURE a vertical line with big station dots, today's station lit orange, step cards beside each
+   COLOUR white ground, sky band on top, owner colours: you orange, Claude sky, SDRs ink, Jègil pink
+   TYPE Outfit 600 titles + Inter text
+   LAYOUT band with answer, figures and progress; owner chips; timeline with date column, line, cards; phone: date above cards */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1f8);--muted:light-dark(#4a5b70,#a9bccd);--sky:light-dark(#4fb3e8,#16557f);--bandink:light-dark(#10223a,#ffffff);--rule:light-dark(#dfe7ee,#1d3247);--panel:light-dark(#f4f9fd,#102236);--you:#ff7a1a;--cl:#4fb3e8;--jg:#ff5c8a;--dark:#10223a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,48px);text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.top{background:var(--sky);color:var(--bandink)}
+.lead{font-size:clamp(17px,2vw,20px);max-width:62ch;margin:14px 0 24px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fig{background:light-dark(rgba(255,255,255,.55),rgba(0,0,0,.22));border-radius:10px;padding:14px 16px}
+.fig b{display:block;font:600 clamp(28px,4vw,40px)/1 Outfit,sans-serif;white-space:nowrap}
+.fig span{font-size:14px}
+.prog{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.ptrack{height:14px;border-radius:7px;background:light-dark(rgba(255,255,255,.6),rgba(0,0,0,.3));overflow:hidden}
+.ptrack span{display:block;height:100%;width:32%;background:var(--dark);border-radius:7px}
+:root[data-theme=dark] .ptrack span{background:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ptrack span{background:#fff}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips span{color:var(--muted);font-size:15px;margin-right:4px}
+.chip{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.chip[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.chip:focus-visible{outline:3px solid var(--cl);outline-offset:2px}
+.tl{margin-top:26px}
+.st{display:grid;grid-template-columns:8.5em 40px minmax(0,1fr);gap:0 18px}
+.when{padding-top:2px;text-align:right}
+.when b{display:block;font:600 21px Outfit,sans-serif;white-space:nowrap}
+.when span{color:var(--muted);font-size:14px}
+.rail{position:relative}
+.rail::before{content:"";position:absolute;left:17px;top:0;bottom:0;width:6px;background:var(--dark);border-radius:3px}
+:root[data-theme=dark] .rail::before{background:#8fd0f2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .rail::before{background:#8fd0f2}}
+.st:last-child .rail::before{bottom:auto;height:34px}
+.dot{position:absolute;left:3px;top:0;width:34px;height:34px;border-radius:50%;background:var(--bg);border:7px solid var(--dark);z-index:1}
+:root[data-theme=dark] .dot{border-color:#8fd0f2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .dot{border-color:#8fd0f2}}
+.st.done .dot{background:var(--dark);border-color:var(--dark)}
+.st.now .dot{background:var(--you);border-color:var(--you);box-shadow:0 0 0 0 rgba(255,122,26,.5);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(255,122,26,0)}100%{box-shadow:0 0 0 0 rgba(255,122,26,0)}}
+@media(prefers-reduced-motion:reduce){.st.now .dot{animation:none}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5em,1fr));gap:12px;padding-bottom:34px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;transition:opacity .2s}
+.card p{margin:8px 0 0;font-size:15px}
+.card small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.who{display:flex;flex-wrap:wrap;gap:6px}
+.who em{font:600 13px Inter,sans-serif;font-style:normal;padding:3px 10px;border-radius:12px;color:#10223a;white-space:nowrap}
+.who .you{background:var(--you)}.who .cl{background:var(--cl)}.who .jg{background:var(--jg)}
+.who .sdr{background:var(--ink);color:var(--bg)}
+.card.ok{opacity:.62}
+.card.ok p{text-decoration:line-through;text-decoration-thickness:1px}
+.card.ok .who::after{content:"Done";font:600 13px Inter,sans-serif;color:var(--muted);padding:3px 0}
+body[data-who=you] .card:not([data-who~=you]),body[data-who=cl] .card:not([data-who~=cl]),body[data-who=sdr] .card:not([data-who~=sdr]),body[data-who=jg] .card:not([data-who~=jg]){opacity:.18}
+.note{font-size:14px;color:var(--muted)}
+@media(max-width:640px){
+.st{grid-template-columns:40px minmax(0,1fr);gap:0 12px}
+.when{grid-column:2;text-align:left;padding-bottom:10px}
+.rail{grid-row:1/span 2;grid-column:1}
+.cards{grid-column:2}
+.when b{font-size:19px}
+}
+</style>
+</head>
+<body>
+
+<section class="band top"><div class="wrap">
+<h1>SDR rollout, step by step</h1>
+<p class="lead">Wilson and Karl can start today. Three things from you get them going. At 20 new people a day each, the sheet holds about 7 working days, so the weekly batch starts on Mon 21 Dec.</p>
+<div class="figs">
+<div class="fig"><b>8</b><span>steps done</span></div>
+<div class="fig"><b>3</b><span>waiting on you today</span></div>
+<div class="fig"><b>268</b><span>people in the sheet, about 7 working days</span></div>
+<div class="fig"><b>Today</b><span>SDRs start</span></div>
+</div>
+<div class="prog"><div class="ptrack" role="img" aria-label="8 of 25 steps done"><span></span></div><span>8 of 25 steps done</span></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="chips" role="group" aria-label="Show steps for">
+<span>Show steps for</span>
+<button class="chip" data-f="all" aria-pressed="true">Everyone</button>
+<button class="chip" data-f="you" aria-pressed="false"><i style="background:var(--you)"></i>You</button>
+<button class="chip" data-f="cl" aria-pressed="false"><i style="background:var(--cl)"></i>Claude</button>
+<button class="chip" data-f="sdr" aria-pressed="false"><i style="background:var(--ink)"></i>Wilson and Karl</button>
+<button class="chip" data-f="jg" aria-pressed="false"><i style="background:var(--jg)"></i>Jègil</button>
+</div>
+
+<div class="tl">
+
+<div class="st done">
+<div class="when"><b>Done</b><span>by Thu 10 Dec</span></div>
+<div class="rail"><i class="dot"></i></div>
+<div class="cards">
+<div class="card ok" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>325 emails verified with MillionVerifier</p></div>
+<div class="card ok" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>Leads split 50/50 by company, with POS and store counts</p></div>
+<div class="card ok" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>17 owner mobiles found for call leads, $0.30</p></div>
+<div class="card ok" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>Braden Turner added to HubSpot, with a task for 17 Dec</p></div>
+<div class="card ok" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>Braden's alert sent to your inbox, ready to forward</p></div>
+<div class="card ok" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>Plan page: <a href="https://claude.ai/artifact/Akdz88ipbZrdezubA56DhT">Lead assignment to SDRs</a></p></div>
+</div>
+</div>
+
+<div class="st now">
+<div class="when"><b>Today</b><span>SDRs start</span></div>
+<div class="rail"><i class="dot"></i></div>
+<div class="cards">
+<div class="card" data-who="you"><div class="who"><em class="you">You</em></div><p>Send the Braden email, then the context email to Wilson</p><small>Both are ready in your Outlook Drafts, Wilson and Jègil in CC</small></div>
+<div class="card" data-who="you"><div class="who"><em class="you">You</em></div><p>Share the <a href="https://docs.google.com/spreadsheets/d/10uC9EGdC8UPbyjmdaDPSH4XXpjRCvSR_aFQYPBWtUF8/edit">SDR sheet</a> with Wilson, Karl and Jègil, as editors</p></div>
+<div class="card" data-who="you"><div class="who"><em class="you">You</em></div><p>Send the kickoff email to Wilson and Karl</p><small>Ready in your Outlook Drafts, Jègil in CC. The sheet's Rules tab matches it</small></div>
+<div class="card ok" data-who="you cl"><div class="who"><em class="you">You</em><em class="cl">Claude</em></div><p>112 new people and 8 mobiles added to the sheet</p><small>134 each. One SDR per company, at most 3 people per company</small></div>
+<div class="card ok" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>New rows checked against live email campaigns</p><small>15 companies held out on 10 Dec</small></div>
+<div class="card" data-who="sdr"><div class="who"><em class="sdr">Wilson and Karl</em></div><p>Start the sheet: 20 new people a day each</p></div>
+</div>
+</div>
+
+<div class="st">
+<div class="when"><b>Fri 11 Dec</b><span>day 2</span></div>
+<div class="rail"><i class="dot"></i></div>
+<div class="cards">
+<div class="card" data-who="sdr"><div class="who"><em class="sdr">Wilson and Karl</em></div><p>Tell us about any bounce or spam warning in week 1</p><small>They send from mypyepos.com, Jègil's main domain</small></div>
+<div class="card" data-who="you"><div class="who"><em class="you">You</em></div><p>Log in to HubSpot in Chrome, so we can read Wilson's and Karl's owner IDs</p></div>
+<div class="card" data-who="you jg"><div class="who"><em class="you">You</em><em class="jg">Jègil</em></div><p>Ask Jègil: SDRs pick a call outcome after every call</p><small>None of the 492 calls since 20 Nov has one</small></div>
+<div class="card" data-who="you cl"><div class="who"><em class="you">You</em><em class="cl">Claude</em></div><p>Approve 3 or 4 sample first lines, then Claude writes the rest</p></div>
+<div class="card" data-who="you cl"><div class="who"><em class="you">You</em><em class="cl">Claude</em></div><p>Look at the 6 interested replies we already emailed</p></div>
+<div class="card" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>Find out why Karl did not get the Mr. Gyro's email</p></div>
+</div>
+</div>
+
+<div class="st">
+<div class="when"><b>Mon 14 Dec</b><span>Jègil sees it</span></div>
+<div class="rail"><i class="dot"></i></div>
+<div class="cards">
+<div class="card" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>Every SDR lead goes into HubSpot with its owner and signal note</p><small>Needs the owner IDs from Friday</small></div>
+<div class="card" data-who="cl you jg"><div class="who"><em class="cl">Claude</em><em class="you">You</em><em class="jg">Jègil</em></div><p>First Monday summary to Jègil: new leads, signals, replies, meetings</p><small>Claude drafts, you send</small></div>
+</div>
+</div>
+
+<div class="st">
+<div class="when"><b>Thu 17 Dec</b><span>first switch</span></div>
+<div class="rail"><i class="dot"></i></div>
+<div class="cards">
+<div class="card" data-who="sdr"><div class="who"><em class="sdr">Wilson and Karl</em></div><p>No reply from Braden? Wilson moves to Michael Lapid</p><small>The HubSpot task reminds him</small></div>
+</div>
+</div>
+
+<div class="st">
+<div class="when"><b>Fri 18 Dec</b><span>weekly loop starts</span></div>
+<div class="rail"><i class="dot"></i></div>
+<div class="cards">
+<div class="card" data-who="cl you"><div class="who"><em class="cl">Claude</em><em class="you">You</em></div><p>First weekly batch: about 200 people, built with the expiring Instantly credits</p><small>In the sheet Mon 21 Dec. About $2 to $4, one yes from you each Friday</small></div>
+</div>
+</div>
+
+<div class="st">
+<div class="when"><b>Wed 23 Dec</b><span>credits expire</span></div>
+<div class="rail"><i class="dot"></i></div>
+<div class="cards">
+<div class="card" data-who="you jg"><div class="who"><em class="you">You</em><em class="jg">Jègil</em></div><p>Get Jègil's OK on the Instantly plan switch, saves $111 a month</p></div>
+</div>
+</div>
+
+<div class="st">
+<div class="when"><b>Mon 28 Dec</b><span>two-week review</span></div>
+<div class="rail"><i class="dot"></i></div>
+<div class="cards">
+<div class="card" data-who="cl"><div class="who"><em class="cl">Claude</em></div><p>Compare replies, connected calls and meetings for each SDR and track</p></div>
+<div class="card" data-who="you jg"><div class="who"><em class="you">You</em><em class="jg">Jègil</em></div><p>Set a weekly target, and decide if a paid phone source is worth it</p></div>
+</div>
+</div>
+
+</div>
+<p class="note">I update this page as steps get done. Dates after today are targets.</p>
+</div></section>
+
+<script>
+{
+const chips=[...document.querySelectorAll('.chip')];
+const set=f=>{
+  if(f==='all')delete document.body.dataset.who;else document.body.dataset.who=f;
+  chips.forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.f===f)));
+  try{localStorage.setItem('rollout-who',f)}catch(e){}
+};
+chips.forEach(c=>c.addEventListener('click',()=>set(c.dataset.f)));
+let saved='all';
+try{saved=localStorage.getItem('rollout-who')||'all'}catch(e){}
+if(chips.some(c=>c.dataset.f===saved))set(saved);
+}
+</script>
+</body>
+</html>

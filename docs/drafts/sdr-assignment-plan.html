@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lead assignment to SDRs</title>
+<meta name="claude:search" content="A one-page plan for how sales leads are found, checked and handed to two sales reps each week. Two route lines show the same-day hot lead path and the weekly batch path, followed by example leads, weekly volumes, costs per week, the split rules and who does what. Reads like a transit line map with a short operations brief under it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an operations brief for one busy founder, calm and plain
+   IDEA a transit line map: two lines (hot, weekly) with stations a lead passes through
+   PICTURE the two route lines, full width under the title band
+   COLOUR white ground, sky band on top, orange for hot, ink for weekly; night navy
+   TYPE Outfit 600 titles + Inter text
+   LAYOUT band with answer and 4 figures, map full width, then sections in two columns that stack under 760px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1f8);--muted:light-dark(#4a5b70,#a9bccd);--sky:light-dark(#4fb3e8,#16557f);--bandink:light-dark(#10223a,#ffffff);--hot:#ff7a1a;--wk:light-dark(#10223a,#8fd0f2);--rule:light-dark(#dfe7ee,#1d3247);--panel:light-dark(#f1f7fc,#102236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,48px);text-wrap:balance}
+h2{font-size:clamp(24px,3vw,30px);margin-bottom:12px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.top{background:var(--sky);color:var(--bandink)}
+.lead{font-size:clamp(17px,2vw,20px);max-width:60ch;margin:14px 0 26px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px}
+.fig{background:light-dark(rgba(255,255,255,.55),rgba(0,0,0,.22));border-radius:10px;padding:14px 16px}
+.fig b{display:block;font:600 clamp(28px,4vw,40px)/1 Outfit,sans-serif;white-space:nowrap}
+.fig span{font-size:14px}
+.map{display:grid;gap:34px}
+.line{--c:var(--wk)}
+.line.hot{--c:var(--hot)}
+.lname{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.lname b{font:600 20px Outfit,sans-serif;color:var(--c)}
+.lname span{color:var(--muted);font-size:15px}
+.stops{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.stops::before{content:"";position:absolute;left:8%;right:8%;top:11px;height:6px;border-radius:3px;background:var(--c)}
+.stops li{position:relative;text-align:center;padding:0 6px;font-size:14px;color:var(--muted)}
+.stops li b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.stops i{display:block;width:28px;height:28px;margin:0 auto 10px;border-radius:50%;background:var(--bg);border:6px solid var(--c);position:relative;z-index:1}
+.stops li.you i{background:var(--c)}
+.stops li.you b::after{content:" (you)";color:var(--hot)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:18px 20px}
+.card{border-left:6px solid var(--c);padding:4px 0 4px 16px;margin:14px 0}
+.card dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:8px 0 0;font-size:15px}
+.card dt{color:var(--muted)}
+.card dd{margin:0}
+ol.steps{margin:0;padding-left:22px}
+ol.steps li{margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:14px}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.tot td{font-weight:600;border-bottom:0}
+.bars{display:grid;gap:10px;margin-top:8px}
+.bar{display:grid;grid-template-columns:5.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:15px}
+.track{height:22px;border-radius:4px;background:var(--rule);overflow:hidden;display:flex}
+.track span{height:100%}
+.now{background:var(--wk)}
+.add{background:var(--sky)}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.key{font-size:13px;color:var(--muted);margin-top:6px}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px;vertical-align:-1px}
+.days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:6px}
+.day{border-top:5px solid var(--wk);padding-top:8px;font-size:15px}
+.day b{display:block;font:600 17px Outfit,sans-serif}
+.todo li{margin-bottom:8px}
+.note{font-size:13px;color:var(--muted)}
+hr{border:0;border-top:1px solid var(--rule);margin:0}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+.stops{grid-template-columns:minmax(0,1fr);gap:14px}
+.stops::before{left:11px;right:auto;top:14px;bottom:14px;width:6px;height:auto}
+.stops li{text-align:left;padding-left:44px;min-height:28px}
+.stops i{position:absolute;left:0;top:0;margin:0}
+table{font-size:13px}th,td{padding:6px 4px}
+.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--muted);text-align:left}
+}
+</style>
+</head>
+<body>
+
+<section class="band top"><div class="wrap">
+<h1>Lead assignment to SDRs</h1>
+<p class="lead">Every week about 200 new people go to Wilson and Karl, 100 each (20 a day). Hot leads go the same day. The cash cost is about $2 to $4 a week.</p>
+<div class="figs">
+<div class="fig"><b>200</b><span>new people a week, 100 each</span></div>
+<div class="fig"><b>Same day</b><span>for hot leads, about 1 to 3 a week</span></div>
+<div class="fig"><b>$2 to $4</b><span>cash a week, on top of tools we already pay for</span></div>
+<div class="fig"><b>268</b><span>in the sheet now, 134 each</span></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap map" aria-label="Two routes a lead can take to an SDR">
+<div class="line hot">
+<div class="lname"><b>Hot line</b><span>same day, any day</span></div>
+<ol class="stops">
+<li><i></i><b>Signal</b>interested reply, form, kiosk news</li>
+<li><i></i><b>Claude checks</b>email verified, not a live HubSpot deal</li>
+<li><i></i><b>HubSpot</b>contact, note, 7-day task</li>
+<li><i></i><b>Drafts for you</b>email to the lead, context email to the SDR</li>
+<li class="you"><i></i><b>Edit and send</b>SDR in turn and Jègil in CC</li>
+<li><i></i><b>SDR takes over</b>LinkedIn, call, replies</li>
+</ol>
+</div>
+<div class="line">
+<div class="lname"><b>Weekly line</b><span>found Friday, assigned Monday</span></div>
+<ol class="stops">
+<li><i></i><b>Find companies</b>news, chains, hotels, openings</li>
+<li><i></i><b>Find the person</b>name, email, LinkedIn, mobile</li>
+<li><i></i><b>Checks</b>free checks, then email verified</li>
+<li class="you"><i></i><b>One yes</b>for the week's spend</li>
+<li><i></i><b>Split 50/50</b>by company, into the sheet and HubSpot</li>
+<li><i></i><b>SDRs work it</b>20 new people a day each</li>
+</ol>
+</div>
+</div></section>
+
+<hr>
+
+<section class="band"><div class="wrap cols">
+<div class="line hot">
+<h2>Hot leads</h2>
+<p>A hot lead has shown kiosk intent. It skips the weekly batch.</p>
+<ol class="steps">
+<li><b>What counts:</b> an interested reply to our emails, a website or ad form, a franchise filing that plans kiosks, news of a kiosk test or a POS change.</li>
+<li><b>Ad forms</b> already run on their own in n8n: welcome email, SDR in turn, Jègil in CC.</li>
+<li><b>We email the lead first.</b> Interested replies in Instantly get our answer in the same thread. New hot leads get a draft in your Outlook. Either way you approve the words, and the SDR in turn and Jègil are in CC.</li>
+<li><b>The SDR gets a short context email:</b> the signal, LinkedIn, who is next. When the lead replies, the SDR replies to all and takes over.</li>
+<li><b>Turn order:</b> Wilson, Karl, Wilson. One person at a company at a time; no reply in 7 days, the next person.</li>
+</ol>
+<div class="card">
+<h3>Example: Wilson's context email</h3>
+<dl>
+<dt>Company</dt><dd>Tropical Smoothie Cafe, Atlanta head office, about 1,750 cafes</dd>
+<dt>Why now</dt><dd>Their 2026 franchise filing expects in-cafe kiosks to become a requirement in Q1 2027</dd>
+<dt>Person</dt><dd>Braden Turner, VP Digital and Restaurant Technology</dd>
+<dt>Email</dt><dd>Verified 10 Dec</dd>
+<dt>Next</dt><dd>Michael Lapid if no reply by 17 Dec</dd>
+</dl>
+</div>
+</div>
+<div class="line">
+<h2>Weekly leads</h2>
+<p>Found and checked on Friday. In the sheet and HubSpot on Monday.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Source</th><th>What it finds</th><th>People a week</th></tr></thead>
+<tbody>
+<tr><td data-l="Source">News signals (Exa)</td><td data-l="What it finds">Groups with 3+ stores that opened, sold or got a permit in the last 60 days</td><td class="n" data-l="People a week">about 100</td></tr>
+<tr><td data-l="Source">Chain head offices</td><td data-l="What it finds">COO, CTO and VP Ops at Top 500 chains</td><td class="n" data-l="People a week">about 70</td></tr>
+<tr><td data-l="Source">Hotels and openings</td><td data-l="What it finds">Hotel groups, franchisees opening a store</td><td class="n" data-l="People a week">about 30</td></tr>
+<tr class="tot"><td data-l="Source">Total</td><td data-l="What it finds"></td><td class="n" data-l="People a week">about 200</td></tr>
+</tbody></table></div>
+<div class="card">
+<h3>Example: call track</h3>
+<dl><dt>Person</dt><dd>Joe Daly, CEO, Daly Seven Hotels</dd><dt>Has</dt><dd>Verified email, owner mobile, LinkedIn</dd><dt>SDR does</dt><dd>Email and LinkedIn day 1, call day 3</dd></dl>
+</div>
+<div class="card">
+<h3>Example: email track</h3>
+<dl><dt>Person</dt><dd>Mike Repetti, Chief Digital and Technology Officer, Habit Burger and Grill</dd><dt>Has</dt><dd>Verified email, LinkedIn, no mobile</dd><dt>SDR does</dt><dd>Email and LinkedIn day 1, second email day 7</dd></dl>
+</div>
+</div>
+</div></section>
+
+<hr>
+
+<section class="band"><div class="wrap cols">
+<div>
+<h2>How the split works</h2>
+<ol class="steps">
+<li><b>By company, not by person.</b> One company has one SDR, for good.</li>
+<li><b>50/50</b> on three things: number of people, call leads, big accounts.</li>
+<li><b>No double touch.</b> A company with an SDR is not in our email campaigns at the same time.</li>
+<li><b>Call track</b> only when we have the owner's own mobile. No store lines.</li>
+<li><b>LinkedIn</b> only for people with 200+ connections. Invite with no note, message after they accept.</li>
+</ol>
+<h3 style="margin-top:18px">The sheet now</h3>
+<div class="bars">
+<div class="bar"><span>Wilson</span><div class="track"><span class="now" style="width:60.4%"></span><span class="add" style="width:39.6%"></span></div><em>134</em></div>
+<div class="bar"><span>Karl</span><div class="track"><span class="now" style="width:56%"></span><span class="add" style="width:44%"></span></div><em>134</em></div>
+</div>
+<div class="key"><i class="now"></i>added 9 Dec (81, 75)<i class="add"></i>added 10 Dec (53, 59)</div>
+</div>
+<div>
+<h2>Cost per week</h2>
+<div class="scroll"><table>
+<thead><tr><th>Step</th><th>Tool</th><th style="text-align:right">A week</th></tr></thead>
+<tbody>
+<tr><td>Find companies</td><td>Exa, free $10 a month on each of 2 accounts</td><td class="n">$0</td></tr>
+<tr><td>Find the person, with mobile when there is one</td><td>Apify Leads Finder, $0.000475 a person</td><td class="n">about $1</td></tr>
+<tr><td>Backup person finder</td><td>Instantly Lead Finder, plan credits (8,100 expire 23 Dec)</td><td class="n">$0</td></tr>
+<tr><td>Verify emails</td><td>MillionVerifier, about $0.004 each</td><td class="n">about $1.20</td></tr>
+<tr><td>Phones for hot leads</td><td>Lusha free plan, 8 phones a month</td><td class="n">$0</td></tr>
+<tr class="tot"><td>Total</td><td></td><td class="n">$2 to $4</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:8px">Weekly numbers are estimates from our December runs. You approve each week's spend once, on Friday.</p>
+</div>
+</div></section>
+
+<hr>
+
+<section class="band"><div class="wrap">
+<h2>What the SDR does with each person</h2>
+<div class="days">
+<div class="day"><b>Day 1</b>Email from their Pye mailbox. LinkedIn invite if 200+ connections.</div>
+<div class="day"><b>Day 3</b>Call, only if we have the owner's mobile.</div>
+<div class="day"><b>Day 7</b>Second email.</div>
+<div class="day"><b>Day 8 on</b>No reply: move to the next person at that company.</div>
+</div>
+<p style="margin-top:14px">After every call, the SDR picks an outcome in HubSpot: Connected, Voicemail, Wrong number, Not the owner or Meeting. Meetings go on Jègil's booking link.</p>
+</div></section>
+
+<hr>
+
+<section class="band"><div class="wrap cols">
+<div>
+<h2>Who does what</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Who</th><th>Job</th></tr></thead>
+<tbody>
+<tr><td data-l="Who">Claude</td><td data-l="Job">Finds, checks, splits, fills the sheet and HubSpot, drafts hot alerts and the Monday summary</td></tr>
+<tr><td data-l="Who">You</td><td data-l="Job">One yes a week for spend, edit and forward hot leads, send the Monday summary</td></tr>
+<tr><td data-l="Who">Wilson and Karl</td><td data-l="Job">Email, LinkedIn, calls, log outcomes, book meetings</td></tr>
+<tr><td data-l="Who">Jègil</td><td data-l="Job">Sees every hot lead and HubSpot addition, takes meetings, messages big accounts on LinkedIn</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:20px">Links</h3>
+<ul>
+<li><a href="https://docs.google.com/spreadsheets/d/10uC9EGdC8UPbyjmdaDPSH4XXpjRCvSR_aFQYPBWtUF8/edit">SDR sheet: Wilson and Karl tabs</a></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1nadSGTq225lMz_tWz9SiQAdv9hEFuuwTV0miHdSp9EI/edit">Tropical Smoothie decision makers</a></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1nJobo2L0Oec7ov1rirphlJqdBD-3z3dxomWI704dRhI/edit">Exa signals review (sent to Jègil 9 Dec)</a></li>
+<li><a href="https://app.hubspot.com/contacts/_/record/0-1/269177530022">Braden Turner in HubSpot</a></li>
+<li><a href="https://meetings.hubspot.com/jegil">Jègil's booking link</a></li>
+</ul>
+</div>
+<div class="panel">
+<h2>Next steps</h2>
+<p>Every step, its date and who does it is on the rollout page. Four things from you today let Wilson and Karl start on Friday 11 Dec.</p>
+<p><a href="https://claude.ai/artifact/4QDJspC8inkseXtRZD31G8"><b>Open the rollout, step by step</b></a></p>
+<p class="note">After 2 weeks we compare replies, connected calls and meetings for each SDR and each track, then set a target.</p>
+</div>
+</div></section>
+
+</body>
+</html>

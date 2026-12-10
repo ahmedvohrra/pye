@@ -2,7 +2,7 @@
 - [Keep free extraction running](keep-free-extraction-running.md) — chain free UK lead methods nonstop; paid steps and downloads still need a yes
 - [Show data, not advice](show-data-not-advice.md) — show exact writes before adding; no unasked coaching text
 - [Instantly pixel on lp.mypyepos.com](instantly-pixel-lp.md) — mu-plugin install, GTM/ZoomInfo removed 23 Nov, visitors not yet verified
-- [Apollo phones allowed](apollo-phones-allowed.md) — Ahmed 25 Nov: SDR numbers may come from Apollo; confirm leads + credit cap
+- [Apollo phones allowed](apollo-phones-allowed.md) — SDR numbers = Apollo owner mobiles only, no store lines (10 Dec); confirm leads + credit cap
 - [Lead Finder leads need move, not upload](instantly-leadfinder-move.md) — POST /leads skips them silently; use /leads/move + PATCH + read back
 - [Reply in short English](reply-short-english.md) — short, simple, concise English replies, even to Roman Urdu
 - [Ask before each spend](ask-before-each-spend.md) — fresh yes before every Apify run / MV batch; "work on this" is not a yes
@@ -13,7 +13,7 @@
 - [Reports go to mypyepos](reports-to-mypyepos.md) — since 2 Dec all reports to ahmed.vohra@mypyepos.com; mailbox out of Instantly, internal only
 - [LocaliQ tag after LP is final](localiq-tag-after-lp-final.md) — remind Ahmed when landing page is final; it clashed with Instantly pixel
 - [Trial needs upfront payment](trial-needs-upfront-payment.md) — Jègil 2 Dec: shipping or first month upfront; never say no upfront cost / $0 today / free shipping
-- [Job check every batch](job-check-every-batch.md) — LinkedIn "still in job" check is a default step after any person pull; cost in the same ask
+- [Job check every batch](job-check-every-batch.md) — LinkedIn "still in job" check after person pulls; NOT for SDR batches (SDRs check by hand, 10 Dec)
 - [Hotel pantry vertical](hotel-pantry-vertical.md) — Jègil 2 Dec: self-pay kiosk for hotel grab-and-go pantries, Shift4-family POS; Holiday Inn on Future POS closing Jan 2027
 - [Update email format](update-email-format.md) — no 'What we need' unless asked; weekly = numbers + findings; explain data sources simply
 - [Opening package](opening-package.md) — Jègil 3 Dec: new single-location openings get Shift4 Dine $29/mo + free online ordering + kiosk + delivery setup; chains get integration only
@@ -31,3 +31,5 @@
 - [Lusha account](lusha-account.md) — key in pye/.env as LUSHA_API_KEY (ahmed.vohra@mypyepos.com); ask before spending credits
 - [SignalHire account](signalhire-account.md) — key in pye/.env as SIGNALHIRE_API_KEY (ahmedassylum@gmail.com); 10 credits 10 Dec; ask before spending
 - [Apify phone chain](apify-phone-chain.md) — harvestapi name->LinkedIn + parvenu mobile found Jonathan correct; 10-lead benchmark pending
+- [Jègil CC on hot leads](jegil-cc-hot-leads.md) — hot lead: we email the lead first (Outlook draft Ahmed sends, or Instantly thread reply), SDR + Jègil in CC, plus context email to SDR
+- [Outlook drafts need signature](outlook-drafts-need-signature.md) — connector drafts skip Ahmed's signature; add the text one in the body, logo can't go in
