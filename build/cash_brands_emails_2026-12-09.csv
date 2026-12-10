@@ -1,0 +1,76 @@
+brand,domain,website,osm_units,units_in_metros,metros,states,amenity,wikidata,cash_evidence,city,state,rest_email,rest_email_grade
+Dos Toros Taqueria,dostoros.com,https://www.dostoros.com/dc,18,16,New York 16,NY 16 DC 2,fast_food,,,,NY,dearborn@dostoros.com,owner_direct
+Roberto's Taco Shop,robertostacoshop.com,https://robertostacoshop.com/,10,10,Las Vegas 10,NV 10,fast_food,Q101109953,,,NV,,none
+Shah's Halal Food,shahshalalfood.com,https://shahshalalfood.com/,19,8,New York 7; Atlanta 1,NY 8 PA 2 VA 2 CT 1,fast_food,Q135009954,,,NY,support@shahshalalfood.com,business
+Tacombi,tacombi.com,https://www.tacombi.com/,9,8,New York 7; Chicago 1,NY 7 IL 1 VA 1,restaurant,Q123165959,,,NY,info@tacombi.com,business
+Taco Burrito King,tacoburritoking.com,https://www.tacoburritoking.com/,8,8,Chicago 8,IL 8,restaurant,,,,IL,info@tacoburritoking.com,business
+Laredo Taco Company,laredotacocompany.com,https://www.laredotacocompany.com/restaurant-locator/detail/41743,15,7,Houston 6; Chicago 1,TX 8 CO 2 CT 2 IL 1,fast_food,Q114108971,,,TX,,none
+Atomic Wings,atomicwings.com,https://www.atomicwings.com,12,7,New York 7,NY 9 CT 2 IL 1,fast_food,,,,NY,info@atomicwings.com,business
+Cap't Loui,captloui.com,https://captloui.com/los-angeles-koreatown-ca,8,7,New York 6; Las Vegas 1,NY 4 NJ 2 CA 1 NV 1,restaurant,,,,NY,ca028@captloui.com,owner_direct
+Stan's Donuts & Coffee,stansdonuts.com,https://www.stansdonuts.com/location/magnificent-mile/,7,7,Chicago 7,IL 7,cafe,Q120985884,,,IL,employment@stansdonuts.com,owner_direct
+Fat Rosie's Taco & Tequila Bar,fatrosies.com,https://www.fatrosies.com/location/waterford-lakes/,7,6,Chicago 6,IL 6 FL 1,restaurant,,,,IL,waterfordlakes@fatrosies.com,owner_direct
+Rreal Tacos,rrealtacos.com,https://www.rrealtacos.com,6,6,Atlanta 6,GA 6,restaurant,,,,GA,hiring@rrealtacos.com,owner_direct
+Roberto's Taco Shop,robertos.com,https://robertos.com/,6,6,Las Vegas 6,NV 6,fast_food,Q101109953,,,NV,,none
+Homemade Taqueria,homemadetaqueria.com,https://www.homemadetaqueria.com/,6,6,New York 6,NY 6,restaurant,,,,NY,,none
+Gus's World Famous Fried Chicken,gusfriedchicken.com,http://gusfriedchicken.com/birmingham-alabama-location/,14,5,Atlanta 2; New Orleans 1; Memphis 1; Houston 1,CA 2 GA 2 KS 2 TN 2,restaurant,,,,CA,,none
+American Deli,americandeli.com,https://americandeli.com/,8,5,Atlanta 5,GA 6 AL 1 NC 1,fast_food,Q119993570,,,GA,,none
+Brisas Bakery & Restaurant,brisasempanadas.com,https://brisasempanadas.com/,6,5,New York 5,NJ 5 FL 1,restaurant,,,,NJ,,none
+Tin Lizzy's Cantina,tinlizzyscantina.com,https://www.tinlizzyscantina.com/,6,5,Atlanta 5,GA 5 FL 1,restaurant,,,,GA,,none
+Taco Pros,tacopros.com,https://tacopros.com/,6,5,Chicago 5,IL 5 WI 1,fast_food,,,,IL,,none
+5411 Empanadas,5411empanadas.com,https://www.5411empanadas.com,5,5,Chicago 5,IL 5,restaurant,,,,IL,info@5411empanadas.com,business
+Do-Rite Donuts & Chicken,doritedonuts.com,http://doritedonuts.com/,5,5,Chicago 5,IL 5,cafe,,,,IL,donuts@doritedonuts.com,owner_direct
+Apollo Bagels,apollobagels.com,https://apollobagels.com/,5,5,New York 5,NY 5,fast_food,,,,NY,careers@apollobagels.com,business
+Roosters,roosterswings.com,https://roosterswings.com,13,4,Columbus OH 4,OH 11 KY 2,restaurant,,,,OH,,none
+Hartz Chicken Buffet,hartz-chicken.com,https://www.hartz-chicken.com/,6,4,Houston 4,TX 4 LA 2,fast_food,,,,TX,,none
+Laredo's Mexican Bar & Grill,laredosmexicanrestaurant.com,https://laredosmexicanrestaurant.com/,4,4,Atlanta 4,GA 4,restaurant,,,,GA,,none
+Gio's Chicken Amalfitano,littleitalia.com,https://littleitalia.com/gios-chicken/,4,4,Atlanta 4,GA 4,restaurant,,,,GA,events@littleitalia.com,business
+Stan's Donuts & Coffee,stansdonutschicago.com,http://www.stansdonutschicago.com/,4,4,Chicago 4,IL 4,cafe,Q120985884,,,IL,,none
+Taqueria Los Comales 3,loscomales.com,https://www.loscomales.com/,4,4,Chicago 4,IL 4,restaurant,,,,IL,,none
+A.P. Deli,apdeli.com,https://apdeli.com/,4,4,Chicago 4,IL 4,fast_food,,,,IL,,none
+Tacos Los Barrios,tacoslosbarrios.com,https://www.tacoslosbarrios.com/,4,4,Las Vegas 4,NV 4,restaurant,,,,NV,,none
+Zucker's Bagels & Smoked Fish,zuckersbagels.com,https://www.zuckersbagels.com,4,4,New York 4,NY 4,cafe,,,,NY,info@zuckersbagels.com,business
+Los Tacos No.1,lostacos1.com,https://www.lostacos1.com,4,4,New York 4,NY 4,fast_food,,,,NY,,none
+Pizza Twist,pizzatwist.com,https://pizzatwist.com,16,3,New York 2; Houston 1,WA 4 TX 3 CA 2 VA 2,restaurant,,,,WA,harpreet@pizzatwist.com,owner_direct
+Hook & Reel,hookreel.com,https://hookreel.com/location/revere/,15,3,New York 3,MD 5 NY 3 TX 2 UT 2,restaurant,,,,MD,,none
+WNB Factory,wnbfactory.com,https://wnbfactory.com/,12,3,Atlanta 2; New York 1,GA 4 AL 2 CO 1 MD 1,restaurant,,,,GA,,none
+Hot Potato 1.2.3. Express | Wing Xscape,hotpotato123express.com,https://www.hotpotato123express.com/,6,3,Chicago 1; Las Vegas 1; Houston 1,TX 2 IL 1 MN 1 NV 1,restaurant,,,,TX,,none
+Seoul Taco,seoultaco.com,https://www.seoultaco.com/,5,3,Chicago 3,IL 3 MO 2,restaurant,,,,IL,info@seoultaco.com,business
+Pelicana Chicken,pelicanausa.com,https://www.pelicanausa.com,5,3,New York 3,NY 3 PA 2,restaurant,Q17575847,,,NY,,none
+Taqueria Tsunami,taqueriatsunami.com,http://www.taqueriatsunami.com/,4,3,Atlanta 3,GA 4,restaurant,,,,GA,info@taqueriatsunami.com,business
+Antique Taco,antiquetaco.com,https://www.antiquetaco.com/wickerpark,3,3,Chicago 3,IL 3,restaurant,,,,IL,info@antiquetaco.com,business
+Penelope's Vegan Taqueria,penelopesvegantaqueria.com,https://penelopesvegantaqueria.com/pilsen-18th-st,3,3,Chicago 3,IL 3,restaurant,,,,IL,,none
+Brown Bag Seafood Co.,brownbagseafood.com,https://www.brownbagseafood.com/home/,3,3,Chicago 3,IL 3,restaurant,,,,IL,hiring@brownbagseafood.com,owner_direct
+Somethin’ Sweet Donuts,somethinsweetdonuts.com,https://somethinsweetdonuts.com/,3,3,Chicago 3,IL 3,cafe,,,,IL,,none
+Harold's Chicken Shack,haroldschicken55.com,https://www.haroldschicken55.com/,3,3,Chicago 3,IL 3,fast_food,Q5659832,,,IL,,none
+Brown's Chicken,brownschicken.com,https://www.brownschicken.com/,3,3,Chicago 3,IL 3,fast_food,Q4975925,,,IL,,none
+Soru Ramen Sushi and Seafood,soruramen.com,https://www.soruramen.com,3,3,Las Vegas 3,NV 3,restaurant,,,,NV,,none
+Sagar Chinese,sagarchinese.com,https://sagarchinese.com/locations/jamaica/,3,3,New York 3,NY 3,restaurant,,,,NY,,none
+Nieves Tia Mimi,nievestiamimi.com,https://www.nievestiamimi.com,3,3,New York 3,NY 3,ice_cream,,,,NY,,none
+Mad for Chicken,madforchicken.com,https://www.madforchicken.com/,3,3,New York 3,NY 3,restaurant,,,,NY,support@madforchickenusa.com,business
+Taqueria Diana,taqueriadiana.com,https://www.taqueriadiana.com/menu-hells-kitchen,3,3,New York 3,NY 3,fast_food,,,,NY,,none
+Dan & John's Wings,danandjohns.com,https://danandjohns.com,3,3,New York 3,NY 3,fast_food,,,,NY,info@danandjohns.com,business
+Teriyaki One,teriyakione.com,https://teriyakione.com/,3,3,New York 3,NY 3,restaurant,,,,NY,,none
+La Pupusa Loca,lapupusaloca.com,https://lapupusaloca.com/,3,3,Houston 3,TX 3,restaurant,,,,TX,,none
+Big City Wings,bigcitywings.com,https://bigcitywings.com/locations/atascocita/,3,3,Houston 3,TX 3,restaurant,,,,TX,tuckerton@bigcitywings.com,owner_direct
+Urban Bird Hot Chicken,urbanbirdhotchicken.com,https://www.urbanbirdhotchicken.com/hours-and-locations/,3,3,Houston 3,TX 3,fast_food,,,,TX,,none
+Barrio,barrio-tacos.com,https://barrio-tacos.com/locations/yborcity/,9,2,Columbus OH 2,OH 5 FL 1 MA 1 MI 1,restaurant,,,,OH,tampa@barrio-tacos.com,owner_direct
+China House,eatchinahouse.com,http://eatchinahouse.com/,7,2,New York 2,NY 3 MD 2 OH 1 TX 1,restaurant,,,,NY,,none
+Red Crab,redcrabseafood.com,https://redcrabseafood.com/locations/sterling-heights-mi/,7,2,New York 1; Houston 1,TX 2 VA 2 MI 1 NC 1,restaurant,,,,TX,info@redcrabseafood.com,business
+Pier 88 Boiling Seafood & Bar,pier88seafood.com,https://www.pier88seafood.com/location/huntsville-al/,6,2,Las Vegas 2,NV 2 AL 1 CA 1 TN 1,restaurant,,,,NV,pier88seafood@gmail.com,freemail
+Tacos El Gordo,tacoselgordobc.com,https://tacoselgordobc.com/,4,2,Las Vegas 2,CA 2 NV 2,fast_food,,,,CA,media@tacoselgordobc.com,owner_direct
+Felipe's Taqueria,felipestaqueria.com,https://www.felipestaqueria.com/locations/florida/north-naples/,4,2,New Orleans 2,FL 2 LA 2,restaurant,,,,FL,operations@felipestaqueria.com,owner_direct
+Taqueria del Sol,taqueriadelsol.com,http://taqueriadelsol.com,3,2,Atlanta 2,GA 3,restaurant,,,,GA,solcatering@taqueriadelsol.com,owner_direct
+Parson's Chicken & Fish,parsonschickenandfish.com,https://www.parsonschickenandfish.com/,3,2,Chicago 2,IL 2 TN 1,restaurant,,,,IL,infopcfls@parsonschickenandfish.com,owner_direct
+Mini Donut Factory,minidonutfactories.com,https://www.minidonutfactories.com/,3,2,Chicago 2,IL 3,cafe,,,,IL,info@minidonutfactories.com,business
+Umi Sushi & Seafood Buffet,umibuffet.com,https://www.umibuffet.com/,3,2,Chicago 1; New York 1,NJ 2 IL 1,restaurant,,,,NJ,,none
+Soul Fish Cafe,soulfishcafe.com,https://soulfishcafe.com/,3,2,Memphis 2,TN 2 MS 1,restaurant,,,,TN,catering@soulfishcafe.com,business
+Tony’s Tacos,tonystaco.com,https://www.tonystaco.com,3,2,New York 2,NY 3,restaurant,,,,NY,,none
+Hangry Joe's Hot Chicken,hangryjoes.com,https://hangryjoes.com,13,1,New York 1,VA 6 NC 2 PA 2 MD 1,fast_food,Q131378216,,,VA,info@hangryjoes.com,business
+Taco Palenque,tacopalenque.com,https://tacopalenque.com/,8,1,Houston 1,TX 8,fast_food,Q7673965,,,TX,,none
+The Taco Stand,letstaco.com,https://letstaco.com/,7,1,Las Vegas 1,CA 5 NV 1 TX 1,restaurant,,,,CA,hola@letstaco.com,owner_direct
+Layne's Chicken Fingers,layneschickenfingers.com,https://www.layneschickenfingers.com,6,1,Houston 1,TX 4 AR 1 VA 1,fast_food,Q138970746,,,TX,,none
+Waldo's Chicken & Beer,waldoschicken.com,https://waldoschicken.com/auburn-alabama,4,1,Memphis 1,TN 2 AL 1 OK 1,restaurant,,,,TN,,none
+Big Chicken,bigchicken.com,https://www.bigchicken.com/rosemont-il,4,1,Chicago 1,IL 1 PA 1 TN 1 WA 1,fast_food,,,,IL,,none
+CM Chicken,cmchickenusa.com,https://cmchickenusa.com/,4,1,Columbus OH 1,VA 2 KY 1 OH 1,restaurant,,,,VA,,none
+Bodega Taqueria,bodegataqueria.com,https://www.bodegataqueria.com/,3,1,Chicago 1,FL 2 IL 1,restaurant,,,,FL,hr@bodegataqueria.com,business
+Mad Chicken,madchickenusa.com,https://madchickenusa.com/,3,1,Chicago 1,IL 1 MN 1 WI 1,fast_food,,,,IL,info@madchickenusa.com,business

@@ -40,7 +40,7 @@ OURS = ('pyekiosks.com', 'trypye.com', 'getpye.com', 'mypyepos.com')
 # first match wins
 RULES = [
     ('bounce', r'undeliverable|delivery (status|has failed)|mailer-daemon|address not found|could not be delivered'),
-    ('unsubscribe', r'^\W*(stop|unsubscribe|remove)\b|remove (me|us)|take (me|us) off|do not (contact|email)|unsubscribe'),
+    ('unsubscribe', r'^\W*(stop|unsubscribe|remove)\b|remove (me|us)|please remove\b|take (me|us) off|do not (contact|email)|unsubscribe'),
     ('not now', r'not (right )?now|no immediate need|maybe later|next year|reach out (again )?in|not at this time|in the future'),
     ('auto reply', r'out of (the )?office|auto(matic)? ?reply|not regularly monitored|(thank you|thanks) for (emailing|contacting|reaching)|will respond within|we have received your'),
     ('referral', r'no longer (with|at|part)|forward(ed)? (all|to)|please contact|reach out to|the right person|in charge of'),

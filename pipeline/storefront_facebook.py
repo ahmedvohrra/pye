@@ -240,12 +240,14 @@ def prep(verified=None):
     final = []
     for k in keep:
         h = hs.get(k['email'])
-        if h and not HA.quiet(k['email'], {k['email']: h}):
+        # Ahmed 2026-12-08: a HubSpot contact at lead/blank stage with no deal is
+        # mailed now (no 6-month wait); only a later stage or a deal blocks
+        if h and not ((h.get('lifecyclestage') or '') in HA.OPEN_STAGES and (h.get('deals') or '0') in ('', '0')):
             drops['live in HubSpot'] += 1
             print('drop  %-34s %-28s HubSpot %s, deals %s' % (k['email'][:34], k['restaurant'][:28],
                                                             h['lifecyclestage'], h['deals']))
             continue
-        k['hubspot'] = '' if not h else 'quiet'
+        k['hubspot'] = '' if not h else 'lead, no deal'
         final.append(k)
     with open(READY, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=list(final[0].keys()))

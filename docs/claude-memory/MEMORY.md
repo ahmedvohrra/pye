@@ -27,3 +27,7 @@
 - [GoDaddy email is ours to admin](godaddy-email-admin.md) — M365 Email Essentials; change mailbox settings in GoDaddy via Chrome, don't ask Jègil
 - [HubSpot no-action leads go in](hubspot-no-action-mail.md) — Ahmed 8 Dec: lead stage + no deal = mail it, no 6-month wait
 - [IPv6 broken, force IPv4](ipv6-broken-force-ipv4.md) — Python requests waits 10s/page here; force AF_INET in any site scraper
+- [Google Sheets for review](google-sheets-for-review.md) — review/comment sheets go to Google Sheets, not just xlsx
+- [Lusha account](lusha-account.md) — key in pye/.env as LUSHA_API_KEY (ahmed.vohra@mypyepos.com); ask before spending credits
+- [SignalHire account](signalhire-account.md) — key in pye/.env as SIGNALHIRE_API_KEY (ahmedassylum@gmail.com); 10 credits 10 Dec; ask before spending
+- [Apify phone chain](apify-phone-chain.md) — harvestapi name->LinkedIn + parvenu mobile found Jonathan correct; 10-lead benchmark pending

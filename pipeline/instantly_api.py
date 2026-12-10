@@ -11,6 +11,12 @@ The API key lives in .env as INSTANTLY_API_KEY and is never printed.
 import json, os
 
 import requests
+import socket
+import urllib3.util.connection
+
+# IPv6 is broken on Ahmed's connection: calls hung or failed with WinError 10051
+# (runway_report died on it 2026-12-09). Force IPv4.
+urllib3.util.connection.allowed_gai_family = lambda: socket.AF_INET
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 BASE = 'https://api.instantly.ai'

@@ -1,0 +1,7 @@
+brand,domain,website,osm_units,units_in_metros,metros,states,amenity,wikidata,cash_evidence,city,state,rest_email,rest_email_grade,email,mv_result
+Tacombi,tacombi.com,https://www.tacombi.com/,9,8,New York 7; Chicago 1,NY 7 IL 1 VA 1,restaurant,Q123165959,,,NY,info@tacombi.com,business,info@tacombi.com,ok
+Fat Rosie's Taco & Tequila Bar,fatrosies.com,https://www.fatrosies.com/location/waterford-lakes/,7,6,Chicago 6,IL 6 FL 1,restaurant,,,,IL,waterfordlakes@fatrosies.com,owner_direct,waterfordlakes@fatrosies.com,ok
+Pizza Twist,pizzatwist.com,https://pizzatwist.com,16,3,New York 2; Houston 1,WA 4 TX 3 CA 2 VA 2,restaurant,,,,WA,harpreet@pizzatwist.com,owner_direct,harpreet@pizzatwist.com,ok
+Seoul Taco,seoultaco.com,https://www.seoultaco.com/,5,3,Chicago 3,IL 3 MO 2,restaurant,,,,IL,info@seoultaco.com,business,info@seoultaco.com,ok
+Pier 88 Boiling Seafood & Bar,pier88seafood.com,https://www.pier88seafood.com/location/huntsville-al/,6,2,Las Vegas 2,NV 2 AL 1 CA 1 TN 1,restaurant,,,,NV,pier88seafood@gmail.com,freemail,pier88seafood@gmail.com,ok
+Hangry Joe's Hot Chicken,hangryjoes.com,https://hangryjoes.com,13,1,New York 1,VA 6 NC 2 PA 2 MD 1,fast_food,Q131378216,,,VA,info@hangryjoes.com,business,info@hangryjoes.com,ok
