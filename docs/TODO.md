@@ -15,6 +15,18 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Later: rerun the franchisee campaign (Ahmed, 2026-12-11)
+
+- Ahmed paused **Pye F-franchisee named** in Instantly on 2026-12-11 (done by the
+  Pye chat). 157 reached, 0 replies; 63 leads still unsent inside it.
+- Why: these leads are chain head-office staff at brand domains (mostly
+  Microsoft mail), not owners. Interested leads so far are owner Gmails at small
+  sites, and franchisee owners from the Dunkin' FDD (CA Tiger Foods meeting came
+  from D-opening no-name, not this campaign).
+- Before rerunning: swap the list toward franchisee owners' own addresses (FDD
+  Item 20, owner Gmail) instead of head-office names, then reactivate.
+- Meanwhile its mailbox capacity goes to SO SpotOn/SkyTab no-name (~270 unsent).
+
 ## Next work, from Ahmed and Jègil on 2026-12-03
 
 - **Weekly update to Jègil and Juan** (Juan Ardila, Head of Global Partnerships):
