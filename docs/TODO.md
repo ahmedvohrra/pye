@@ -15,6 +15,79 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Open as of 12 Dec 2026 (Ahmed asked for every pending item, 2026-12-12)
+
+Nothing below has been sent to anyone. Every send, spend or change waits on
+Ahmed's yes.
+
+**Use a 60-day trial in all copy** (Ahmed, 2026-12-11). Not 90. Older notes in
+this file that say 90 days are out of date.
+
+### HubSpot bill
+- 24,520 contacts set to non-marketing on 2026-12-11; HubSpot applies it on
+  2026-12-27 (next renewal). About 1,444 stay marketing (plan includes 2,000).
+- Contact tier not lowered yet. The bill only drops once it is.
+- HubSpot sent Jègil a Marketing Hub adjustment quote (effective 27 Dec). He
+  has to accept it at checkout.
+- Invoice 830386692, $3,821.62, due 2026-12-26 (HubSpot's collections mail).
+- Refund request for $1,947.75 (extra contacts fee) sent to HubSpot billing
+  2026-12-11. Waiting on their answer.
+- Reply to Jègil about all this: saved in Ahmed's Outlook drafts, unsent.
+- Turn off import workflows that mark contacts as marketing.
+
+### Jègil updates
+- Meta leads note: 19 leads since 2026-12-09, 2 meetings (Michael McCants
+  held 11 Dec; Augistine Bik 18 Dec), 9 contacted. Draft ready, unsent.
+- Weekly update (7-11 Dec draft in Claude Doc "Pye weekly update for
+  Jègil"): on hold by Ahmed.
+
+### Landing page /try/ (spec: docs/drafts/try-page-2026-12-11.md)
+- Claude Code builds mypyepos.com/try/: noindex, UTM per campaign, Instantly
+  pixel, no LocaliQ or Meta tag. Make /ads/ noindex too.
+- Then swap email links in all Instantly campaigns, UK and Canada included,
+  and switch Instantly Website Visitors to /try/.
+- A daily check watches /try/. Checked 2026-12-11: not built yet.
+- Delete the stray "main" branch in this repo (same commit as master).
+
+### Leads waiting on Ahmed
+- Follow-ups to Luxe Daqs and Starvin Marvins (60-day trial): in Ahmed's
+  inbox, wait on his yes to send.
+- Mr. Gyro's: Ahmed says meeting booked. Open point: the 24 Nov trial mail
+  said shipping on us, the 7 Dec quote charges ~$250 shipping.
+- CA Tiger Foods meeting (6 Nov): outcome not known.
+
+### SDRs
+- Email to Wilson and Karl (log every call in HubSpot): waits on Ahmed's Send.
+- Karl's mailbox expired 2026-12-11.
+- About 492 SDR calls since 20 Nov have no outcome logged.
+- Apollo/Lusha phone lookups (pye-sdr/phone-lookups-2026-12-11.csv): wait on
+  Ahmed's yes. Apollo credits (~598 left on 28 Nov) expire 2027-01-09.
+
+### Exa and campaigns
+- 38 Exa leads: 22 with checked emails, not yet in Instantly.
+- Intent-signal sequences drafted: new store, multi-unit, drive-thru.
+- Franchisee head-office campaign paused; rerun with owner emails (see
+  section below). Offer to add more franchise owners: no answer yet.
+
+### Sending mailboxes
+- The 3 pyeorders.com mailboxes (jegil, rodrigo, littrell) are down in
+  Instantly since 3-4 Dec: SMTP AUTH is off for the whole Microsoft 365
+  tenant. They have not warmed, so the "add to campaigns ~17 Dec" plan below
+  waits. Fix: turn on SMTP AUTH (tenant and each mailbox), then reconnect in
+  Instantly.
+
+### Instantly plan
+- On the Scale bundle, $265/month, 25,000 lead limit, 3,697 used. Renews
+  ~2026-12-22. Hypergrowth ($107/month, 25k contacts, no credits) could save
+  money. Ahmed's call.
+
+### Still open from before (sections below)
+- Copy v1 vs v2 comparison, due ~2026-12-10.
+- Guru security re-check of lp.mypyepos.com.
+- LocaliQ tag: parked until the landing page is final.
+
+---
+
 ## Later: rerun the franchisee campaign (Ahmed, 2026-12-11)
 
 - Ahmed paused **Pye F-franchisee named** in Instantly on 2026-12-11 (done by the
@@ -31,7 +104,8 @@ To rebuild everything after changing any pipeline step:
 
 - **Weekly update to Jègil and Juan** (Juan Ardila, Head of Global Partnerships):
   short, owner-friendly, positive. Replaces the current weekly client digest.
-  Drafts go to Ahmed only; he approves and forwards. First one 2026-12-03.
+  Drafts go to Ahmed only; he approves and forwards. First one 2026-12-03. On hold
+  by Ahmed as of 2026-12-12.
 - **Pain-signal lead scoring** (Jègil's ChatGPT brief): score leads 0-100 on
   phone orders, pay at pickup, counter service, DoorDash/Uber Eats, review
   complaints (long line, phone busy), cashier hiring, POS, locations. Free
@@ -288,7 +362,7 @@ pipeline/runway_page.py). Both email ahmedarkham@gmail.com only.
   multi-unit, which still replies at 0.2%).
 - Follow-ups on hold: manny4 and falafel4 wait for Jegil to confirm
   pricing ($179/month vs "processing is where we earn", and whether the
-  90-day trial is for everyone). runizee4 waits: Jegil's HubSpot has
+  90-day trial is for everyone; Ahmed 2026-12-11: trial is 60 days). runizee4 waits: Jegil's HubSpot has
   Runizee (AL Hari Investments, Dunkin' 2026 FDD developers list) as an SQL.
 - Pending pools not in Instantly: 277 second contacts not verified, 303
   catch-alls held, 88 unknown. No first contacts are send-ready.
@@ -984,6 +1058,8 @@ from Instantly (it was in no campaign): internal mail only.
 warmup on, daily limit 30, in no campaign: jegil@ (since 1 Dec), rodrigo@
 and littrell@ (since 3 Dec). Add to campaigns after ~2 weeks of warmup:
 around 17 Dec. That takes sending from 180 to 270 a day.
+(2026-12-11: on hold. All 3 are down, SMTP AUTH off in the tenant; see
+"Open as of 12 Dec 2026".)
 
 2026-12-03 (Ahmed): dedicate the 3 pyeorders.com mailboxes to special
 low-volume campaigns (Exa openings, big chains, franchise, hotels) so they
