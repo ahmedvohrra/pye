@@ -9,5 +9,8 @@ Exports of what was made on 12 Dec. The live versions are Claude Docs and a Clau
 | `jegil-linkedin-profile-preview.dc.html` | Source of the profile-style preview (design canvas file). His photo and banner are not in the repo, so those images will not load here. |
 | `try-landing-page-hubspot.md` | State of the /try/ landing page draft in HubSpot and what it still needs. |
 | `hubspot-credit-request.md` | State of the HubSpot credit request. |
+| `hubspot-cleanup-and-sdr-reminders.md` | HubSpot record gaps, six SDR reminder workflows with triggers, and the order of work. Nothing changed in HubSpot. |
+| `lead-flow-and-fixes.md` | Where each lead source goes today (HubSpot, who is told) and 9 fixes in order. |
+| `seo-blog-drafts.md` | Three SEO blog post drafts (kiosk cost, SkyTab kiosk options, adding a kiosk without changing POS) and points to confirm with Jègil. Nothing published. |
 
-Docs still being written (CRM cleanup and SDR reminders, SEO blog posts, sales and lead setup review) are added here when they are finished.
+In this public copy, SDR names, per-person call numbers, a former rep's name, individual lead names and billing amounts are left out. The full versions are in the Claude Docs.
