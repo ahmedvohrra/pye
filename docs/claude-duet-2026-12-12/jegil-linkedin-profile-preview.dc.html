@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jègil Dugger profile preview</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f3f2ef}
+a{color:#0a66c2}a:hover{color:#004182}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1d1d1f; background: #f3f2ef; min-height: 100vh; padding-bottom: 48px">
+
+<div style="background: #fff4d6; border-bottom: 1px solid #ecd9a0; padding: 10px 20px; font-size: 14px; color: #5c4400; text-align: center">Draft preview for Jègil to review. This is not a live profile, and nothing has been changed on LinkedIn.</div>
+
+<div style="max-width: 1128px; margin: 0 auto; padding: 20px 16px 0; box-sizing: border-box">
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 16px">
+<span style="font-size: 14px; color: #555">Show:</span>
+<div style="display: flex; gap: 0; border: 1px solid #c8c8c8; border-radius: 999px; overflow: hidden; background: #fff">
+<button onClick="{{ showNew }}" style="border: 0; padding: 10px 18px; min-height: 44px; font-size: 14px; font-weight: 600; cursor: pointer; background: {{ newBg }}; color: {{ newFg }}">Proposed profile</button>
+<button onClick="{{ showNow }}" style="border: 0; padding: 10px 18px; min-height: 44px; font-size: 14px; font-weight: 600; cursor: pointer; background: {{ nowBg }}; color: {{ nowFg }}">Today's profile</button>
+</div>
+<span style="font-size: 13px; color: #666">Labels marked “to confirm” need Jègil's word.</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; overflow: hidden">
+<img src="/_blob/ca54286ddadaccfe171728de01a84f30" alt="Jègil's current banner: Helping restaurants unlock more revenue through better experiences" style="display: block; width: 100%; aspect-ratio: 4 / 1; object-fit: cover; background: #111111">
+<div style="padding: 0 24px 24px; position: relative">
+<img src="/_blob/64ab6ce6232ec9ce804f059f24b315ae" alt="Jègil Dugger" style="display: block; width: 152px; height: 152px; border-radius: 50%; border: 4px solid #fff; margin-top: -96px; object-fit: cover; background: #ddd">
+<h1 style="margin: 12px 0 4px; font-size: 26px; font-weight: 700">Jègil Dugger</h1>
+<sc-if value="{{ isNew }}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 16px; line-height: 1.45; color: #1d1d1f">Founder of Pye | Self-order kiosks that take cash and card, on the POS you already run | For restaurants and franchise operators | Former pro running back</p>
+</sc-if>
+<sc-if value="{{ isNow }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 16px; line-height: 1.45; color: #1d1d1f">Inventor| Patent Holder| Serial Entrepreneur|CEO | Former Pro Athlete | Dad | Philanthropist | Visionary</p>
+</sc-if>
+<p style="margin: 8px 0 0; font-size: 14px; color: #666">Greater Birmingham, Alabama Area · Pye · University of Alabama at Birmingham</p>
+<p style="margin: 6px 0 0; font-size: 14px; color: #666">7,287 followers · 500+ connections</p>
+<sc-if value="{{ isNew }}" hint-placeholder-val="{{ true }}">
+<p style="margin: 8px 0 0; font-size: 14px"><span style="color: #0a66c2; font-weight: 600">mypyepos.com</span> <span style="color: #666">· profile link: linkedin.com/in/jegildugger</span></p>
+</sc-if>
+</div>
+</section>
+
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; padding: 24px">
+<h2 style="margin: 0 0 12px; font-size: 20px; font-weight: 600">About</h2>
+<sc-if value="{{ isNew }}" hint-placeholder-val="{{ true }}">
+<div style="font-size: 15px; line-height: 1.55; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0">I build self-order kiosks for restaurants. They take cash and card, and they run on top of the POS you already have, so your kitchen does not change.</p>
+<p style="margin: 0">Most kiosks are card only. Ours takes bills and gives change in bills, so no guest gets turned away for paying cash.</p>
+<p style="margin: 0">You can find Pye at the Dunkin' at Meadowlands Racetrack, at Orlando International Airport, and in family restaurants like B&amp;M BBQ in Ohio and Hemingway's Cuban Kitchen. Boys Burgers in California runs Pye on SkyTab. We work with Shift4 (SkyTab), SpotOn and other POS systems.</p>
+<p style="margin: 0">I grew up watching my dad run a small business and struggle to find good help. Before Pye I played running back at UAB <span style="font-size: 12px; background: #fff4d6; color: #5c4400; padding: 2px 6px; border-radius: 4px">to confirm</span> and in the pros, with the Buffalo Bills, the Oakland Raiders and the Edmonton Eskimos. Football taught me to plan for a no. Restaurants taught me that the rush is the whole job. I'm an inventor and patent holder based in Birmingham, Alabama.</p>
+<p style="margin: 0">If you run one store or twenty, message me. I'll tell you straight if Pye fits.</p>
+</div>
+</sc-if>
+<sc-if value="{{ isNow }}" hint-placeholder-val="{{ false }}">
+<div style="font-size: 15px; line-height: 1.55">
+<p style="margin: 0">A thriving entrepreneur who believes hard work, perseverance, and dedication are tenets of the business world. Draws these values from experience as a standout collegiate and pro-athlete. Equipped with leadership skills that elevate companies to their full potential. Visionary and patent holder. Dedicated philanthropist and mentor who never meets a stranger and is always open to new ideas. Ever motivated and passionate about the journey of life and always open to connect with new people!</p>
+</div>
+</sc-if>
+</section>
+
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; padding: 24px">
+<h2 style="margin: 0 0 12px; font-size: 20px; font-weight: 600">Featured</h2>
+<sc-if value="{{ isNew }}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px">
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; color: #666">Post</span><span style="font-size: 14px; font-weight: 600; line-height: 1.4">Our install at Orlando International Airport: food, retail and cash or card in one kiosk</span><span style="font-size: 12px; color: #666">28 reactions</span></div>
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; color: #666">Post</span><span style="font-size: 14px; font-weight: 600; line-height: 1.4">Does your kiosk take cash? The Éclair, in 4 pages</span><span style="font-size: 12px; color: #666">From Pye's page</span></div>
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; color: #666">Video</span><span style="font-size: 14px; font-weight: 600; line-height: 1.4">Terry at B&amp;M BBQ: “If you can use a cell phone, you can use this!”</span><span style="font-size: 12px; color: #666">From Pye's page</span></div>
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; color: #666">Image</span><span style="font-size: 14px; font-weight: 600; line-height: 1.4">Boys Burgers on Pye and SkyTab, in their own words</span><span style="font-size: 12px; color: #666">Image still to make</span></div>
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; color: #666">Link</span><span style="font-size: 14px; font-weight: 600; line-height: 1.4">mypyepos.com</span><span style="font-size: 12px; color: #666">Pye website</span></div>
+</div>
+</sc-if>
+<sc-if value="{{ isNow }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px">
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; color: #666">Post</span><span style="font-size: 14px; font-weight: 600; line-height: 1.4">Keynote at the USASBE 2024 conference</span><span style="font-size: 12px; color: #666">88 reactions · 5 comments</span></div>
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; color: #666">Post</span><span style="font-size: 14px; font-weight: 600; line-height: 1.4">PyePOS 60-second product video</span><span style="font-size: 12px; color: #666">11 reactions · 4 comments</span></div>
+</div>
+</sc-if>
+</section>
+
+<sc-if value="{{ isNew }}" hint-placeholder-val="{{ true }}">
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; padding: 24px">
+<h2 style="margin: 0 0 4px; font-size: 20px; font-weight: 600">Activity</h2>
+<p style="margin: 0 0 16px; font-size: 13px; color: #666">Sample posts for the next three weeks. Plain text with a real photo, no hashtags, link in the first comment.</p>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px"><p style="margin: 0 0 6px; font-size: 12px; color: #666">Week of 15 Dec</p><p style="margin: 0; font-size: 15px; line-height: 1.5">Most self-order kiosks are card only. Ours takes cash. Some guests don't have a card. Some just prefer cash. So the Pye kiosk takes bills and gives change in bills.</p></div>
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px"><p style="margin: 0 0 6px; font-size: 12px; color: #666">Week of 15 Dec</p><p style="margin: 0; font-size: 15px; line-height: 1.5">The first question owners ask me: do I have to change my POS? No. Pye runs on top of the POS you already use. What POS are you on? Tell me and I'll tell you straight if we work with it.</p></div>
+<div style="border: 1px solid #e0dfdc; border-radius: 8px; padding: 14px"><p style="margin: 0 0 6px; font-size: 12px; color: #666">Week of 22 Dec</p><p style="margin: 0; font-size: 15px; line-height: 1.5">Erik at Hemingway's Cuban Kitchen never stopped taking care of guests while we talked. That's the job. The kiosk takes the order so he can stay on the food.</p></div>
+</div>
+</section>
+</sc-if>
+
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; padding: 24px">
+<h2 style="margin: 0 0 16px; font-size: 20px; font-weight: 600">Experience</h2>
+<div style="display: flex; gap: 14px; padding-bottom: 16px; border-bottom: 1px solid #ebebeb">
+<div style="width: 52px; height: 52px; flex: 0 0 52px; border: 1px solid #e0dfdc; border-radius: 6px; display: flex; align-items: center; justify-content: center; background: #fff"><img src="/_blob/8851f7dfb49ca39392954fa6529e9379" alt="Pye" style="width: 44px; height: 18px; object-fit: contain"></div>
+<div style="min-width: 0; flex: 1">
+<sc-if value="{{ isNew }}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 16px; font-weight: 600">Founder and CEO <span style="font-size: 12px; font-weight: 500; background: #fff4d6; color: #5c4400; padding: 2px 6px; border-radius: 4px">to confirm</span></p>
+</sc-if>
+<sc-if value="{{ isNow }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 16px; font-weight: 600">Founder</p>
+</sc-if>
+<p style="margin: 2px 0 0; font-size: 14px">Pye</p>
+<p style="margin: 2px 0 0; font-size: 13px; color: #666">Oct 2019 – Present · Greater Birmingham, Alabama Area</p>
+<sc-if value="{{ isNew }}" hint-placeholder-val="{{ true }}">
+<div style="margin-top: 10px; font-size: 14px; line-height: 1.55">
+<p style="margin: 0 0 8px">Pye makes self-order kiosks for restaurants, airports and other counters. The kiosk takes cash and card, scans barcodes, and sends each order to the POS the store already runs.</p>
+<ul style="margin: 0 0 8px; padding-left: 20px">
+<li>Built and installed 4 kiosks at the Dunkin' at Meadowlands Racetrack <span style="font-size: 12px; background: #fff4d6; color: #5c4400; padding: 2px 6px; border-radius: 4px">to confirm</span> and a kiosk at Orlando International Airport with Crystal Hospitality Systems.</li>
+<li>Runs on Shift4 (SkyTab), SpotOn and other POS systems.</li>
+<li>Started Pye Originals, a film series about restaurant owners. The first is The Price of a Dream.</li>
+</ul>
+<p style="margin: 0; color: #0a66c2; font-weight: 600">mypyepos.com</p>
+</div>
+</sc-if>
+<sc-if value="{{ isNow }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 10px 0 0; font-size: 14px; color: #666; font-style: italic">No description today.</p>
+</sc-if>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 16px; font-size: 14px">
+<div><p style="margin: 0; font-weight: 600">Co-Founder · Civil</p><p style="margin: 2px 0 0; color: #666; font-size: 13px">Oct 2019 – Nov 2022 · Greater Birmingham, Alabama Area</p></div>
+<div><p style="margin: 0; font-weight: 600">Founder · Evolution Gaming International</p><p style="margin: 2px 0 0; color: #666; font-size: 13px">Jan 2008 – Feb 2014 · Greater Birmingham, Alabama Area</p></div>
+<div><p style="margin: 0; font-weight: 600">History Teacher and Varsity Football and Track Coach · Baldwin County School District</p><p style="margin: 2px 0 0; color: #666; font-size: 13px">Aug 2006 – May 2007 · Bay Minette, Alabama</p></div>
+<div><p style="margin: 0; font-weight: 600">Athlete · Oakland Raiders</p><p style="margin: 2px 0 0; color: #666; font-size: 13px">Aug 2004 – Dec 2004 · Oakland, California</p></div>
+<div><p style="margin: 0; font-weight: 600">Athlete · Buffalo Bills</p><p style="margin: 2px 0 0; color: #666; font-size: 13px">Aug 2003 – Dec 2003 · Buffalo, New York Area</p></div>
+<div><p style="margin: 0; font-weight: 600">Running Back · Edmonton Eskimo Football Club</p><p style="margin: 2px 0 0; color: #666; font-size: 13px">Apr 2002 – May 2003 · Edmonton, Canada</p></div>
+</div>
+</section>
+
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; padding: 24px">
+<h2 style="margin: 0 0 12px; font-size: 20px; font-weight: 600">Education</h2>
+<p style="margin: 0; font-size: 15px; font-weight: 600">University of Alabama at Birmingham</p>
+</section>
+
+</div>
+
+<aside style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; padding: 20px">
+<h2 style="margin: 0 0 10px; font-size: 16px; font-weight: 600">What changes</h2>
+<ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.55; display: flex; flex-direction: column; gap: 6px">
+<li>Headline says what Pye does for an operator.</li>
+<li>About leads with the kiosk and names real stores.</li>
+<li>Pye role gets a description.</li>
+<li>Featured shows Pye in real stores, not a 2024 keynote.</li>
+<li>Website: add mypyepos.com, remove civilcities.com.</li>
+<li>Short profile link: linkedin.com/in/jegildugger, if free.</li>
+</ul>
+</section>
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; padding: 20px">
+<h2 style="margin: 0 0 10px; font-size: 16px; font-weight: 600">For Jègil to confirm</h2>
+<ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.55; display: flex; flex-direction: column; gap: 6px">
+<li>Title: Founder, or Founder and CEO.</li>
+<li>Played running back at UAB.</li>
+<li>The Meadowlands Dunkin' has 4 kiosks and can be named.</li>
+<li>Whether hotel pantry kiosks are live.</li>
+<li>Whether Boxie pickup counts as live.</li>
+<li>Whether to mention the 60-day trial.</li>
+</ul>
+</section>
+<section style="background: #fff; border-radius: 8px; border: 1px solid #e0dfdc; padding: 20px">
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #666">Photo and banner are his current ones. The real profile changes only after this draft is approved.</p>
+</section>
+</aside>
+
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2700}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { view: 'new' }; }
+  renderVals() {
+    const isNew = this.state.view === 'new';
+    return {
+      isNew: isNew,
+      isNow: !isNew,
+      showNew: () => this.setState({ view: 'new' }),
+      showNow: () => this.setState({ view: 'now' }),
+      newBg: isNew ? '#1e1530' : '#ffffff',
+      newFg: isNew ? '#ffffff' : '#1d1d1f',
+      nowBg: isNew ? '#ffffff' : '#1e1530',
+      nowFg: isNew ? '#1d1d1f' : '#ffffff'
+    };
+  }
+}
+</script>
+</body>
+</html>
