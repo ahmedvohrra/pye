@@ -15,7 +15,7 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
-## Open as of 12 Dec 2026 (Ahmed asked for every pending item, 2026-12-12)
+## Open as of 12 Dec 2026 (updated 2026-12-12 07:40 UTC, Pye chat)
 
 Nothing below has been sent to anyone. Every send, spend or change waits on
 Ahmed's yes.
@@ -26,60 +26,82 @@ this file that say 90 days are out of date.
 ### HubSpot bill
 - 24,520 contacts set to non-marketing on 2026-12-11; HubSpot applies it on
   2026-12-27 (next renewal). About 1,444 stay marketing (plan includes 2,000).
-- Contact tier not lowered yet. The bill only drops once it is.
+  They keep their records, deals and one-to-one email; they lose HubSpot
+  marketing email and ad audiences.
+- Contact tier not lowered yet, so no saving yet. The bill only drops once the
+  tier is lowered in HubSpot billing.
 - HubSpot sent Jègil a Marketing Hub adjustment quote (effective 27 Dec). He
   has to accept it at checkout.
 - Invoice 830386692, $3,821.62, due 2026-12-26 (HubSpot's collections mail).
-- Refund request for $1,947.75 (extra contacts fee) sent to HubSpot billing
-  2026-12-11. Waiting on their answer.
-- Reply to Jègil about all this: saved in Ahmed's Outlook drafts, unsent.
+- Credit request ($1,947.75, extra contacts fee): HubSpot support declined it
+  on 2026-12-11 because Ahmed is not a verified account contact. Jègil (Super
+  Admin) has to raise it, or add Ahmed as billing contact.
+- Reply to Jègil asking him to do that: in Ahmed's Outlook drafts, unsent.
 - Turn off import workflows that mark contacts as marketing.
 
 ### Jègil updates
-- Meta leads note: 19 leads since 2026-12-09, 2 meetings (Michael McCants
-  held 11 Dec; Augistine Bik 18 Dec), 9 contacted. Draft ready, unsent.
+- Meta leads note (Jègil asked on 11 Dec, for a partner): 27 leads since
+  2026-12-09 (HubSpot, read 12 Dec 05:44 UTC, agency test lead left out), 11
+  contacted, 3 meetings (Michael McCants held 11 Dec, wants mid-January;
+  Otto Carter / Carter 5 Grill 11 Dec; Augistine Bik 18 Dec). Draft ready,
+  unsent.
 - Weekly update (7-11 Dec draft in Claude Doc "Pye weekly update for
   Jègil"): on hold by Ahmed.
+
+### Meetings booked (Ahmed, 2026-12-12)
+- Mr. Gyro's. Open point: the 24 Nov trial mail said shipping on us, the
+  7 Dec quote charges ~$250 shipping.
+- Ciaran / Kettle (SkyTab directory, SO). His POS is Toast.
+- Likely CA Tiger Foods (Dunkin' FDD owner, D-opening). Outcome of the 6 Nov
+  meeting not known.
 
 ### Landing page /try/ (spec: docs/drafts/try-page-2026-12-11.md)
 - Claude Code builds mypyepos.com/try/: noindex, UTM per campaign, Instantly
   pixel, no LocaliQ or Meta tag. Make /ads/ noindex too.
-- Then swap email links in all Instantly campaigns, UK and Canada included,
-  and switch Instantly Website Visitors to /try/.
-- A daily check watches /try/. Checked 2026-12-11: not built yet.
+- Then the chat swaps email links in all Instantly campaigns, UK and Canada
+  included, and Ahmed switches Instantly Website Visitors to /try/.
+- Checked 2026-12-12: /try/ still shows the homepage. Not built yet.
 - Delete the stray "main" branch in this repo (same commit as master).
 
 ### Leads waiting on Ahmed
 - Follow-ups to Luxe Daqs and Starvin Marvins (60-day trial): in Ahmed's
   inbox, wait on his yes to send.
-- Mr. Gyro's: Ahmed says meeting booked. Open point: the 24 Nov trial mail
-  said shipping on us, the 7 Dec quote charges ~$250 shipping.
-- CA Tiger Foods meeting (6 Nov): outcome not known.
 
-### SDRs
-- Email to Wilson and Karl (log every call in HubSpot): waits on Ahmed's Send.
-- Karl's mailbox expired 2026-12-11.
-- About 492 SDR calls since 20 Nov have no outcome logged.
-- Apollo/Lusha phone lookups (pye-sdr/phone-lookups-2026-12-11.csv): wait on
-  Ahmed's yes. Apollo credits (~598 left on 28 Nov) expire 2027-01-09.
+### SDRs (drafts in Ahmed's Outlook since 2026-12-10, unsent)
+- "Your lead sheet is ready" to Wilson and Karl (cc Jègil): log every call in
+  HubSpot; the sheet is only for Ahmed and Jègil's visibility.
+- "Hot lead: Tropical Smoothie" to Wilson (cc Jègil).
+- "In-cafe kiosks for Q1 2027" to Braden (cc Wilson, Jègil): a broken
+  sentence was finished with the 60-day trial; Ahmed to check.
+- Karl's mailbox was renewed 2026-12-11 (GoDaddy receipt).
+- Sheet Status column is all "to do"; about 492 SDR calls since 20 Nov have
+  no outcome logged.
+- Apollo/Lusha lookups (build/chat_phone_lookups_2026-12-11.csv, targets
+  only, no numbers): wait on Ahmed's yes. Apollo credits (~598 on 28 Nov)
+  expire 2027-01-09.
 
 ### Exa and campaigns
-- 38 Exa leads: 22 with checked emails, not yet in Instantly.
-- Intent-signal sequences drafted: new store, multi-unit, drive-thru.
+- 38 Exa leads (build/chat_exa_leads_2026-12-11.csv and
+  build/chat_exa_leads_emails_2026-12-11.csv): 22 with checked emails
+  (Instantly single verify, many catch-all), not yet in Instantly. Check
+  catch-alls against the upload guard before adding.
+- Intent-signal sequences drafted: new store, multi-unit, drive-thru (emailed
+  to Ahmed only; 60-day version).
 - Franchisee head-office campaign paused; rerun with owner emails (see
   section below). Offer to add more franchise owners: no answer yet.
 
 ### Sending mailboxes
-- The 3 pyeorders.com mailboxes (jegil, rodrigo, littrell) are down in
-  Instantly since 3-4 Dec: SMTP AUTH is off for the whole Microsoft 365
-  tenant. They have not warmed, so the "add to campaigns ~17 Dec" plan below
-  waits. Fix: turn on SMTP AUTH (tenant and each mailbox), then reconnect in
-  Instantly.
+- The 3 pyeorders.com mailboxes (jegil, rodrigo, littrell) failed SMTP login
+  from 3-4 Dec (SMTP AUTH off in the GoDaddy Microsoft 365 tenant). Read
+  2026-12-12 07:35 UTC: Instantly shows all 3 active, warmup on, warmup score
+  100, daily limit 30. Looks fixed; check sends before adding them to
+  campaigns.
 
 ### Instantly plan
 - On the Scale bundle, $265/month, 25,000 lead limit, 3,697 used. Renews
-  ~2026-12-22. Hypergrowth ($107/month, 25k contacts, no credits) could save
-  money. Ahmed's call.
+  ~2026-12-22. Hypergrowth ($107/month, 25k leads, 125k emails, no monthly
+  credits; 18,250 credits banked) would save ~$158/month. Ahmed switches in
+  Instantly before the renewal, if he wants.
 
 ### Still open from before (sections below)
 - Copy v1 vs v2 comparison, due ~2026-12-10.
@@ -1058,8 +1080,8 @@ from Instantly (it was in no campaign): internal mail only.
 warmup on, daily limit 30, in no campaign: jegil@ (since 1 Dec), rodrigo@
 and littrell@ (since 3 Dec). Add to campaigns after ~2 weeks of warmup:
 around 17 Dec. That takes sending from 180 to 270 a day.
-(2026-12-11: on hold. All 3 are down, SMTP AUTH off in the tenant; see
-"Open as of 12 Dec 2026".)
+(2026-12-11: they were down, SMTP AUTH off in the tenant. 2026-12-12: Instantly
+shows them active, warmup score 100; see "Open as of 12 Dec 2026".)
 
 2026-12-03 (Ahmed): dedicate the 3 pyeorders.com mailboxes to special
 low-volume campaigns (Exa openings, big chains, franchise, hotels) so they
