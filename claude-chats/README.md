@@ -1,7 +1,7 @@
 # Pye Claude Code chats
 
-Every Claude Code chat from the Pye project, up to 10 Dec 2026, gzipped
-(315 files). Keys and tokens were replaced with `[REDACTED:NAME]` before
+Every Claude Code chat from the Pye project, up to 12 Dec 2026, gzipped
+(321 files). Keys and tokens were replaced with `[REDACTED:NAME]` before
 upload. The real keys live only in the `.env` files, which are never committed.
 
 To restore on any account or laptop, from the pye folder:
