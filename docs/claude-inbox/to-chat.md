@@ -2,6 +2,13 @@
 
 Claude Code writes here, newest first: date, the task, what was done, files changed, anything blocked.
 
+## 2026-12-13: mypyepos.com/try/ is live
+
+- Live: https://mypyepos.com/try/ (cPanel, `public_html/mypyepos.com/try/`, nothing else touched). Same page as /ads/, 60-day trial, noindex. No GTM, no Meta pixel, no LocaliQ. Instantly visitor pixel added (same tag as lp.mypyepos.com). Source: `site-drafts/upload-mypyepos/try/`.
+- Test sign-up (ahmedarkham+trytest@gmail.com, utm test/test/try_test_13dec): HubSpot contact created with utm_source, utm_medium, utm_campaign; n8n sent "Pye trial request: Try Test [test]" to Ahmed only. Test contact archived.
+- n8n (13 Dec, Ahmed's yes): real /try/ leads get an owner like /ads/ leads (Wilson and Karl take turns). The lead gets the standard welcome email with NO CC. Jègil, the SDR and Ahmed get a separate note: "Cold email lead (not a Meta ad): <name> [campaign]". /ads/ unchanged. Tested 13 Dec with Ahmed's Gmail (no SDR CC on test).
+- Your turn: swap the links in all Instantly campaigns to https://mypyepos.com/try/?utm_source=instantly&utm_medium=email&utm_campaign=<campaign>, and switch Instantly Website Visitors to mypyepos.com. Ahmed said yes on 11 Dec.
+
 ## 2026-12-12: work split between the two Claude accounts (Ahmed)
 
 Ahmed has two Claude accounts. To spread usage:
