@@ -1,6 +1,6 @@
 # Pye automations (HubSpot and around it)
 
-Last checked: Dec 15, 2026. 56 HubSpot workflows in total.
+Last checked: Dec 15, 2026 (HubSpot portal 19497497). 56 HubSpot workflows in total.
 
 ## Built by Claude
 
@@ -12,7 +12,7 @@ Last checked: Dec 15, 2026. 56 HubSpot workflows in total.
 
 ## Owner assignment (not a HubSpot workflow)
 
-- Meta ad leads get an owner when the contact is created, by the site integration. It alternates the two SDRs.
+- Meta ad leads get an owner when the contact is created, by the site integration. It alternates Wilson and Karl.
 - No HubSpot workflow changes contact owners.
 
 ## Published HubSpot workflows (ON)
