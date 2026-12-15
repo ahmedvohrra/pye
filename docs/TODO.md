@@ -15,6 +15,41 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Latest session: 15 Dec 2026 (Claude Duet, before account switch)
+
+Handoff: [claude-duet-2026-12-15/README.md](claude-duet-2026-12-15/README.md).
+All HubSpot workflows: [claude-duet-2026-12-15/workflows.md](claude-duet-2026-12-15/workflows.md).
+Lead contact details are not in this public file; look leads up in HubSpot.
+
+### Ahmed to decide or do
+
+- [ ] Fathom test call (11 PM PKT, 15 Dec, only Ahmed on it). Then Claude checks recording, summary and HubSpot log end to end.
+- [ ] Who runs Fathom on demos. Pick so far: Jègil gets his own free Fathom with HubSpot connected (setup note for him not written yet).
+- [ ] Add `+1` to the phone numbers of 55 Meta leads (fixes Zoom Phone duplicates going forward). Backup of current numbers exists. Waits on yes.
+- [ ] Zoom admin: turn off Zoom Phone "create contact" (Nick or Jègil manage Zoom).
+- [ ] Site integration: save new lead phones with `+1` (lasting fix).
+- [ ] About 90 "Auto Zoom Phone" duplicate contacts: merge or delete? Nothing done.
+- [ ] OK the one-table daily dashboard email (demo sent to Ahmed). Then set it up as a daily scheduled task.
+- [ ] 6 text-only ad leads (11 to 14 Dec) not in HubSpot. Ask the team group first, then Claude adds them with owners and follow-ups.
+- [ ] 3 unsent team notes (2 to Jègil, 1 to the SDRs). Send, edit or drop.
+- [ ] Delete the dummy test contact from the workflow test ("TEST Demo Meta Lead (delete me)").
+- [ ] Food-truck deal: add the standard software fee line or not (Jègil's list leaves it out). Then someone clicks Create quote on the deal.
+- [ ] Instantly lead move order (from 14 Dec scoring): approve or change. Nothing moved yet.
+- [ ] Move the 7 staged Exa leads into the live X-exa new-store campaign (API can't add to live campaigns).
+- [ ] HubSpot renewal: alternate quote expires 26 Dec; past-due invoice blocks the quote page.
+- [ ] Intent signal tools: pick one or none (see the Pye intent signals doc).
+- [ ] Gaps with no fix yet: Instantly "Interested" replies into HubSpot; LocaliQ text and call leads into HubSpot.
+- [ ] Moving a Sales Pro seat to Jègil: held, nothing changed.
+
+### Claude to do (after Ahmed's yes where noted)
+
+- [ ] Check the Fathom test call and the next real demo end to end (recording, HubSpot note, tasks).
+- [ ] After yes: add the 6 text leads; reformat the 55 phone numbers; set up the daily one-table email.
+- [ ] Recreate wanted scheduled jobs on the new account (list in the handoff).
+- [ ] Apollo lookup for Exa groups with no email: not started.
+
+---
+
 ## Open as of 12 Dec 2026 (updated 2026-12-12 07:40 UTC, Pye chat)
 
 Nothing below has been sent to anyone. Every send, spend or change waits on
