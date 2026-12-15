@@ -23,6 +23,7 @@ Lead contact details are not in this public file; look leads up in HubSpot.
 
 ### Ahmed to decide or do
 
+- [ ] Draft email (new account): share the one-table daily dashboard demo as a sample visibility email that could go out every day. To Juan, CC Jègil and the SDR who books demos. Ask for recommendations and whether any important details are missing. Draft only; Ahmed approves before it goes.
 - [ ] Fathom test call (11 PM PKT, 15 Dec, only Ahmed on it). Then Claude checks recording, summary and HubSpot log end to end.
 - [ ] Who runs Fathom on demos. Pick so far: Jègil gets his own free Fathom with HubSpot connected (setup note for him not written yet).
 - [ ] Add `+1` to the phone numbers of 55 Meta leads (fixes Zoom Phone duplicates going forward). Backup of current numbers exists. Waits on yes.
