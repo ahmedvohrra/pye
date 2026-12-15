@@ -1,0 +1,364 @@
+{
+  "name": "Pye - LocaliQ texts and calls to HubSpot",
+  "nodes": [
+    {
+      "name": "LocaliQ email",
+      "type": "n8n-nodes-base.microsoftOutlookTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "5e37e502-be8c-453f-aa2c-6473f6ee89ac",
+      "credentials": {
+        "microsoftOutlookOAuth2Api": {
+          "id": "SET_ME",
+          "name": "Outlook (ahmed.vohra@mypyepos.com)"
+        }
+      },
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyX",
+              "value": 5,
+              "unit": "minutes"
+            }
+          ]
+        },
+        "event": "messageReceived",
+        "output": "raw",
+        "filters": {
+          "sender": "software@localiq.com"
+        },
+        "options": {}
+      }
+    },
+    {
+      "name": "Parse LocaliQ email",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ],
+      "id": "9159ccd2-708f-45ca-9562-73dcad82a35b",
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// n8n Code node \"Parse LocaliQ email\" (mode: Run Once for Each Item).\n// Input: one Outlook message from the Microsoft Outlook Trigger.\n// Output: {skip:true} or {kind, name, first, last, phone10, phoneE164, email, message, when, emailId}\n// Kept as a plain function so `node test_parse.js` can check it on real samples.\n\nfunction toLines(html) {\n  return String(html || '')\n    .replace(/<style[\\s\\S]*?<\\/style>/gi, '')\n    .replace(/<br\\s*\\/?>/gi, '\\n')\n    .replace(/<\\/(div|p|td|tr|a|li|h\\d)>/gi, '\\n')\n    .replace(/<[^>]+>/g, ' ')\n    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '\"')\n    .replace(/&#39;|&rsquo;|&#8217;/g, \"'\").replace(/&lt;/g, '<').replace(/&gt;/g, '>')\n    .split('\\n').map(s => s.replace(/\\s+/g, ' ').trim()).filter(Boolean);\n}\n\nfunction digits10(s) {\n  const d = String(s || '').replace(/\\D/g, '');\n  if (d.length === 11 && d[0] === '1') return d.slice(1);\n  return d.length === 10 ? d : '';\n}\n\nfunction after(lines, label) {\n  const i = lines.findIndex(l => l.toLowerCase() === label.toLowerCase());\n  return i >= 0 && i + 1 < lines.length ? lines[i + 1] : '';\n}\n\nfunction parseLocaliq(subject, html, sender) {\n  subject = String(subject || '');\n  if (!/localiq\\.com$/i.test(String(sender || 'software@localiq.com'))) return { skip: true, why: 'not LocaliQ' };\n  let kind = '';\n  if (/new SMS message/i.test(subject)) kind = 'Text';\n  else if (/^Call from/i.test(subject)) kind = 'Call';\n  else if (/^Form Submission/i.test(subject)) kind = 'Form';\n  else return { skip: true, why: 'other LocaliQ email: ' + subject };\n\n  const lines = toLines(html);\n  // First line that is a US phone (+1XXXXXXXXXX, (XXX) XXX-XXXX or 10 digits) is the lead's phone.\n  const pIdx = lines.findIndex(l => /^\\+?1?[\\s(.-]*\\d{3}[\\s).-]*\\d{3}[\\s.-]*\\d{4}$/.test(l));\n  let phone10 = pIdx >= 0 ? digits10(lines[pIdx]) : '';\n  if (!phone10 && kind === 'Call') phone10 = digits10((subject.match(/\\(?\\d{3}\\)?[\\s.-]*\\d{3}[\\s.-]*\\d{4}/) || [''])[0]);\n  if (!phone10) return { skip: true, why: 'no US phone found', kind };\n\n  // Name: the line just before the phone, unless it is a header line.\n  let name = pIdx > 0 ? lines[pIdx - 1] : '';\n  if (/new lead|for pye pos|sms messages|you have a new/i.test(name)) name = '';\n  if (kind === 'Form') name = after(lines, 'Name') || after(lines, 'Your Name') || name;\n  const parts = name.split(' ').filter(Boolean);\n  const first = parts[0] || '';\n  const last = parts.slice(1).join(' ');\n\n  let message = '';\n  const m = lines.join(' ').match(/Message:\\s*([\\s\\S]*?)\"?\\s*(January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}, \\d{4}/);\n  if (m) message = m[1].replace(/\"\\s*$/, '').trim();\n  let duration = '';\n  if (kind === 'Call') duration = (lines.find(l => /^\\d+ minutes?$|^\\d+ seconds?$/i.test(l)) || '');\n  const email = kind === 'Form' ? (after(lines, 'Email').match(/[^\\s@]+@[^\\s@]+\\.[^\\s@]+/) || [''])[0].toLowerCase() : '';\n  const pageUrl = kind === 'Form' ? after(lines, 'Page Post Url') : '';\n  // Website /ads/ form fills already reach HubSpot through n8n \"Pye - LP trial form\". Skip those copies.\n  if (kind === 'Form' && /\\/webhook\\/pye-trial/.test(pageUrl)) return { skip: true, why: 'website form, already in HubSpot', kind };\n\n  const dateLine = lines.find(l => /^(January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}, \\d{4}/.test(l)) || '';\n  const timeLine = lines.find(l => /^\\d{1,2}:\\d{2}(:\\d{2})? ?[AP]M [A-Z]{2,4}$/.test(l)) || '';\n  return {\n    skip: false, kind, name, first, last, phone10, phoneE164: '+1' + phone10,\n    email, message, duration, when: (dateLine + ' ' + timeLine).trim(),\n  };\n}\n\n// ---- n8n entry point (ignored by node when required from the test) ----\nif (typeof $input !== 'undefined') {\n  const j = $input.item.json;\n  const html = (j.body && j.body.content) || j.bodyHtml || j.html || '';\n  const sender = (j.from && j.from.emailAddress && j.from.emailAddress.address) || j.sender || '';\n  const out = parseLocaliq(j.subject, html, sender);\n  out.emailId = j.id || '';\n  out.receivedAt = j.receivedDateTime || new Date().toISOString();\n  return { json: out };\n}\nif (typeof module !== 'undefined') module.exports = { parseLocaliq, toLines, digits10 };\n"
+      }
+    },
+    {
+      "name": "Is a lead?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ],
+      "id": "95115bb1-0a6d-4a9e-b2c4-d85e4af34761",
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "91368a2e-44b9-415b-82ff-968bcad53e19",
+              "leftValue": "={{ $json.skip }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "false",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "name": "Find contact by phone",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        0
+      ],
+      "id": "7a37b2f6-d33a-412a-83a8-c974850946cb",
+      "credentials": {
+        "hubspotAppToken": {
+          "id": "SET_ME",
+          "name": "HubSpot app token (same one \"Pye - LP trial form\" uses)"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.hubapi.com/crm/v3/objects/contacts/search",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "hubspotAppToken",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  filterGroups: [\n    {filters: [{propertyName: 'hs_searchable_calculated_phone_number', operator: 'EQ', value: $json.phone10}]},\n    {filters: [{propertyName: 'hs_searchable_calculated_mobile_number', operator: 'EQ', value: $json.phone10}]}\n  ].concat($json.email ? [{filters: [{propertyName: 'email', operator: 'EQ', value: $json.email}]}] : []),\n  properties: ['firstname','lastname','hubspot_owner_id','createdate','pye_localiq_lead','hs_object_source_detail_1'],\n  limit: 20\n}) }}",
+        "options": {}
+      }
+    },
+    {
+      "name": "Pick contact and owner",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        0
+      ],
+      "id": "3bbf4f3f-5938-4c59-b419-df23eed654b0",
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// n8n Code node \"Pick contact and owner\" (Run Once for Each Item).\n// Input: the HubSpot contact search result. Reads the parsed lead from node \"Parse LocaliQ email\".\n// Picks the real contact for this phone (ignores Zoom Phone junk), keeps its owner,\n// or gives a new/unowned lead the next SDR in turn (Wilson, Karl, Wilson, ...).\nconst SDRS = [\n  { name: 'Wilson Malbas', id: '100156885' },\n  { name: 'Karl Justine Buenaventura', id: '100156856' },\n];\nconst lead = $('Parse LocaliQ email').item.json;\nconst results = ($input.item.json.results || []);\nconst isJunk = c => /zoom/i.test(((c.properties.firstname || '') + ' ' + (c.properties.lastname || '')))\n  || /zoom/i.test(c.properties.hs_object_source_detail_1 || '');\nconst real = results.filter(c => !isJunk(c))\n  .sort((a, b) => String(a.properties.createdate).localeCompare(String(b.properties.createdate)));\nconst contact = real.find(c => c.properties.hubspot_owner_id) || real[0] || null;\n\nlet ownerId = contact && contact.properties.hubspot_owner_id;\nlet assigned = false;\nif (!ownerId) {\n  const sd = $getWorkflowStaticData('global');   // persists between production runs\n  const i = (sd.sdrTurn || 0) % SDRS.length;\n  ownerId = SDRS[i].id;\n  sd.sdrTurn = i + 1;\n  assigned = true;\n}\n\nconst kinds = new Set(String((contact && contact.properties.pye_localiq_lead) || '').split(';').filter(Boolean));\nkinds.add(lead.kind);\nconst props = { pye_localiq_lead: [...kinds].join(';') };\nif (assigned) props.hubspot_owner_id = ownerId;\nif (!contact) {\n  Object.assign(props, {\n    firstname: lead.first || 'LocaliQ',\n    lastname: lead.last || (lead.kind === 'Call' ? 'caller' : 'texter'),\n    phone: lead.phoneE164,\n    lifecyclestage: 'lead',\n  });\n  if (lead.email) props.email = lead.email;\n}\nreturn { json: {\n  contactId: contact ? contact.id : null,\n  isNew: !contact,\n  ownerId,\n  method: contact ? 'PATCH' : 'POST',\n  url: 'https://api.hubapi.com/crm/v3/objects/contacts' + (contact ? '/' + contact.id : ''),\n  body: { properties: props },\n}};\n"
+      }
+    },
+    {
+      "name": "Save contact",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        0
+      ],
+      "id": "bebdf9a5-f5ff-49b1-bc15-404e79ab04e2",
+      "credentials": {
+        "hubspotAppToken": {
+          "id": "SET_ME",
+          "name": "HubSpot app token (same one \"Pye - LP trial form\" uses)"
+        }
+      },
+      "parameters": {
+        "method": "={{ $json.method }}",
+        "url": "={{ $json.url }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "hubspotAppToken",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}",
+        "options": {}
+      }
+    },
+    {
+      "name": "Add note",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1320,
+        0
+      ],
+      "id": "e276c39b-c9b8-48a2-b4dc-08910fb9606a",
+      "credentials": {
+        "hubspotAppToken": {
+          "id": "SET_ME",
+          "name": "HubSpot app token (same one \"Pye - LP trial form\" uses)"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.hubapi.com/crm/v3/objects/notes",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "hubspotAppToken",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  properties: {\n    hs_timestamp: $('Parse LocaliQ email').item.json.receivedAt,\n    hubspot_owner_id: $('Pick contact and owner').item.json.ownerId,\n    hs_note_body: 'LocaliQ ' + $('Parse LocaliQ email').item.json.kind.toLowerCase() + ' from ' +\n      $('Parse LocaliQ email').item.json.phoneE164 + ' (' + $('Parse LocaliQ email').item.json.when + ')' +\n      ($('Parse LocaliQ email').item.json.duration ? '. Call length: ' + $('Parse LocaliQ email').item.json.duration : '') +\n      ($('Parse LocaliQ email').item.json.message ? '<br>Message: ' + $('Parse LocaliQ email').item.json.message.replace(/</g,'&lt;') : '')\n  },\n  associations: [{to: {id: $json.id}, types: [{associationCategory: 'HUBSPOT_DEFINED', associationTypeId: 202}]}]\n}) }}",
+        "options": {}
+      }
+    },
+    {
+      "name": "Open task?",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        0
+      ],
+      "id": "bfcad3c3-22d2-4e71-b484-24a78c0995a6",
+      "credentials": {
+        "hubspotAppToken": {
+          "id": "SET_ME",
+          "name": "HubSpot app token (same one \"Pye - LP trial form\" uses)"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.hubapi.com/crm/v3/objects/tasks/search",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "hubspotAppToken",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  filterGroups: [{filters: [\n    {propertyName: 'associations.contact', operator: 'EQ', value: $('Save contact').item.json.id},\n    {propertyName: 'hs_task_status', operator: 'NEQ', value: 'COMPLETED'}\n  ]}],\n  properties: ['hs_task_subject'], limit: 1\n}) }}",
+        "options": {}
+      }
+    },
+    {
+      "name": "No open task?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        0
+      ],
+      "id": "a9f3ce1d-cb37-4cb8-9de0-4e41d986f3c6",
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "f6143b88-260d-4c9e-9293-227a4019d1bd",
+              "leftValue": "={{ $json.total }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "equals"
+              }
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "name": "Create call task",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1980,
+        0
+      ],
+      "id": "f38105d7-a54e-41a3-9efa-532cba145aeb",
+      "credentials": {
+        "hubspotAppToken": {
+          "id": "SET_ME",
+          "name": "HubSpot app token (same one \"Pye - LP trial form\" uses)"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.hubapi.com/crm/v3/objects/tasks",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "hubspotAppToken",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  properties: {\n    hs_timestamp: new Date().toISOString(),\n    hubspot_owner_id: $('Pick contact and owner').item.json.ownerId,\n    hs_task_type: 'CALL', hs_task_priority: 'HIGH', hs_task_status: 'NOT_STARTED',\n    hs_task_subject: 'Call back ' + ($('Parse LocaliQ email').item.json.name || $('Parse LocaliQ email').item.json.phoneE164) +\n      ' (LocaliQ ' + $('Parse LocaliQ email').item.json.kind.toLowerCase() + ')',\n    hs_task_body: $('Parse LocaliQ email').item.json.message || ''\n  },\n  associations: [{to: {id: $('Save contact').item.json.id}, types: [{associationCategory: 'HUBSPOT_DEFINED', associationTypeId: 204}]}]\n}) }}",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "LocaliQ email": {
+      "main": [
+        [
+          {
+            "node": "Parse LocaliQ email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse LocaliQ email": {
+      "main": [
+        [
+          {
+            "node": "Is a lead?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is a lead?": {
+      "main": [
+        [
+          {
+            "node": "Find contact by phone",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Find contact by phone": {
+      "main": [
+        [
+          {
+            "node": "Pick contact and owner",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pick contact and owner": {
+      "main": [
+        [
+          {
+            "node": "Save contact",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save contact": {
+      "main": [
+        [
+          {
+            "node": "Add note",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Add note": {
+      "main": [
+        [
+          {
+            "node": "Open task?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Open task?": {
+      "main": [
+        [
+          {
+            "node": "No open task?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "No open task?": {
+      "main": [
+        [
+          {
+            "node": "Create call task",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Chicago"
+  }
+}

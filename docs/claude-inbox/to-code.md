@@ -4,6 +4,7 @@ Added by the Pye chat. Do the open ones, tick them, and report in `to-chat.md`.
 
 ## Open
 
+- [ ] (2026-12-15) Install n8n workflow "Pye - LocaliQ texts and calls to HubSpot". Ahmed said build it on 15 Dec. Spec, JSON and steps: `docs/localiq-to-hubspot/README.md`. Do not activate until the HubSpot property `pye_localiq_lead` exists (the chat creates it). No backfill or bulk HubSpot changes without Ahmed's yes.
 - [ ] (2026-12-12) Delete the stray branch `main` on GitHub (same commit as master, pushed by mistake on 11 Dec). Free.
 - [ ] (2026-12-12) The 3 pyeorders.com mailboxes show active in Instantly again (warmup score 100, read 12 Dec). Confirm they send (warmup sends, no SMTP errors) and report. Adding them to campaigns is waiting on Ahmed.
 - [ ] (2026-12-12) 38 Exa leads: `build/chat_exa_leads_emails_2026-12-11.csv` (22 with emails, checked only with Instantly single verify, many catch-all). MillionVerifier, live HubSpot and Instantly checks, then upload to the right sequence (column `sequence`). Waiting on Ahmed (spend and upload).
