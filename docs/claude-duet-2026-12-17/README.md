@@ -1,6 +1,6 @@
 # Work from 16 to 17 Dec 2026 (Claude Duet, new account)
 
-Handoff written 17 Dec 2026, about 07:45 UTC. Follows
+Handoff written 17 Dec 2026, about 07:45 UTC, updated about 11:15 UTC. Follows
 [claude-duet-2026-12-15](../claude-duet-2026-12-15/README.md).
 Pending items are in [docs/TODO.md](../TODO.md) under "Latest session: 17 Dec 2026".
 
@@ -12,6 +12,8 @@ leads up in HubSpot. SDRs: Wilson and Karl. HubSpot portal 19497497.
 | [hubspot-sdr-automations.md](hubspot-sdr-automations.md) | The 5 new HubSpot workflows (7-call and 3-call follow-ups, speed-to-lead ping, stale deal alert, no-show rebook), the 30-minute call rule, the gone-quiet dashboard table, how to turn each off, limits, open items. |
 | [localiq-and-text-leads.md](localiq-and-text-leads.md) | LocaliQ lead mails, the n8n build, the 2-hour backup routine, AI replies to texts. |
 | [zoom-fathom-findings.md](zoom-fathom-findings.md) | Why Zoom Phone makes duplicate contacts, the +1 test, why Fathom has recorded nothing yet. |
+| [meta-campaign-tracking.md](meta-campaign-tracking.md) | Meta Ads Dec 2026 campaign, self-updating Meta lead list, 11-stage Meta lead field, 82 leads staged; dashboard and daily email next. |
+| [shift4-loyalty-customer-data.md](shift4-loyalty-customer-data.md) | How kiosk customer data could reach Shift4 / SkyTab loyalty: "Save Customers" setting, memberGuid, CSV fallback. |
 
 ## Other findings
 

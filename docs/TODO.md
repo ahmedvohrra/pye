@@ -31,9 +31,16 @@ Lead names, phones and amounts are not in this public file.
   after-hours leads get the task at 8 AM next business day.
 - Dashboard 25337714: new "Engaged leads gone quiet (7+ days)" table.
 - Routine "LocaliQ lead backup check" every 2 hours until 23 Dec.
+- Meta Ads Dec 2026 campaign in HubSpot, self-updating Meta lead list (1174),
+  `meta_lead_stage` field with 11 stages, all 82 Meta leads staged.
 
 ### Ahmed to decide or do
 
+- [ ] Be at your phone for a HubSpot sign-in (2FA setup) so Claude can build
+  the Meta dashboard, daily Meta email and stage workflow.
+- [ ] Shift4 loyalty: test the "Save Customers" setting on a client, check Pye
+  sends customer email on orders, ask Shift4's partner team about memberGuid.
+  Fallback: weekly CSV export to Customer Hub. Which loyalty does the client use?
 - [ ] Booking alert: task and ping to the owning SDR when a lead books on
   Jègil's meeting link (or a round-robin link with the SDRs). Waiting on yes.
 - [ ] Give the unowned 14 Dec Facebook form lead an owner.
@@ -56,6 +63,8 @@ Lead names, phones and amounts are not in this public file.
 
 ### Claude to do (after Ahmed's yes where noted)
 
+- [ ] Meta Ads: stage workflow, "Meta Ads Leads" dashboard, daily email
+  (after sign-in; reports shown before saving).
 - [ ] 30-minute check that pings Ahmed if a new lead is still not contacted.
 - [ ] Check the next real Zoom-app call to the +1 test lead lands on the lead.
 - [ ] Check the other 6 pipelines require a lost reason.
