@@ -15,6 +15,53 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Latest session: 17 Dec 2026 (Claude Duet, new account)
+
+Handoff: [claude-duet-2026-12-17/README.md](claude-duet-2026-12-17/README.md).
+HubSpot automations and how to turn each off:
+[claude-duet-2026-12-17/hubspot-sdr-automations.md](claude-duet-2026-12-17/hubspot-sdr-automations.md).
+Lead names, phones and amounts are not in this public file.
+
+### Live now (built 16 to 17 Dec)
+
+- HubSpot workflows ON: 7-call follow-up for new leads (1953441204), 3-call
+  follow-up for older leads (1954195221), speed-to-lead ping (1954200415),
+  stale deal alert (1953558165), no-show rebook task (1954201870).
+- 30-minute rule: call tasks due immediately, Mon to Fri 8 AM to 5 PM Central;
+  after-hours leads get the task at 8 AM next business day.
+- Dashboard 25337714: new "Engaged leads gone quiet (7+ days)" table.
+- Routine "LocaliQ lead backup check" every 2 hours until 23 Dec.
+
+### Ahmed to decide or do
+
+- [ ] Booking alert: task and ping to the owning SDR when a lead books on
+  Jègil's meeting link (or a round-robin link with the SDRs). Waiting on yes.
+- [ ] Give the unowned 14 Dec Facebook form lead an owner.
+  Waiting on yes.
+- [ ] Split the 116 unowned leads from the 18 Nov call-list upload between the
+  SDRs. Ahmed said "later".
+- [ ] Instantly to HubSpot automation (positive reply > contact, note, task;
+  owner Ahmed). Needs the laptop for the HubSpot sign-in in Instantly.
+- [ ] Faster LocaliQ check: routine every 15 minutes, or n8n on an always-on
+  server. Waiting on yes.
+- [ ] Install the LocaliQ n8n workflow (branch claude/project-thread-oj7cyt,
+  docs/localiq-to-hubspot/) when the laptop is back.
+- [ ] LocaliQ AI text replies: waiting on the LocaliQ rep's answer.
+- [ ] +1 on the other 54 Meta lead phones, then merge Zoom duplicates in the
+  web app. Waiting on yes.
+- [ ] Fathom: nothing recorded since 16 Dec, including the 10 PM demo. Decide
+  who runs Fathom on demos.
+- [ ] Add the /try/ page in Instantly.
+- [ ] One SDR monthly price from Jègil (none in mail as of 16 Dec).
+
+### Claude to do (after Ahmed's yes where noted)
+
+- [ ] 30-minute check that pings Ahmed if a new lead is still not contacted.
+- [ ] Check the next real Zoom-app call to the +1 test lead lands on the lead.
+- [ ] Check the other 6 pipelines require a lost reason.
+
+---
+
 ## Latest session: 15 Dec 2026 (Claude Duet, before account switch)
 
 Handoff: [claude-duet-2026-12-15/README.md](claude-duet-2026-12-15/README.md).
