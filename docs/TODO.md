@@ -15,6 +15,56 @@ To rebuild everything after changing any pipeline step:
 
 ---
 
+## Latest session: 18 Dec 2026 (Claude Duet, back on this account)
+
+Handoff: [handoff-2026-12-18.md](handoff-2026-12-18.md) (from Ahmed's 18 Dec
+email; the account used 16 to 18 Dec could not push to GitHub).
+Lead names, phones and emails are not in this public file.
+
+### Done or changed on 18 Dec
+
+- [x] All 6 live Instantly campaigns send Mon to Fri 9:00 to 15:00 Detroit
+  (was 10:00 to 11:30). Check whether 18 Dec reached 180 after 3 PM Detroit.
+- [x] Deliverability check: 12 inboxes active, warmup 100%, SPF/DKIM/DMARC/MX
+  pass on all 4 domains, bounces 0.5% over 30 days.
+- [x] Meta dashboard and daily "Meta Ads Leads" email are live (email arrives
+  daily since 17 Dec).
+- [x] LocaliQ answered on AI replies (17 Dec): DASH AI, $199/mo. Jègil decides.
+- [x] HubSpot renewal: ready email for HubSpot billing sent to Jègil.
+
+### Ahmed to decide or do
+
+- [ ] Yes to add the 7 missing LocaliQ text leads to HubSpot (Wilson 4, Karl 3
+  plus the unowned one), then a 30-minute LocaliQ check in US hours; then turn
+  off the old 2-hour check on the other account (runs to 23 Dec).
+- [ ] Yes to fix the 8 interested Instantly replies in HubSpot (notes, tasks to
+  High, clear one contact's wrong details).
+- [ ] Connect HubSpot inside Instantly's workflow builder (reply trigger, then
+  Wilson/Karl rotation with a High call task).
+- [ ] Approve the wording of the 5 auto-reply drafts (60-day trial, meeting
+  link, no price). They stay off until then.
+- [ ] Press Resume on "Pye F-franchisee named" in Instantly, if wanted (63 clean
+  unsent leads; the API can't resume).
+- [ ] Fresh US leads (300 to 500) or the franchise list redone with owner
+  emails. SO-spoton-skytab no-name (about 224 left) is the only campaign with
+  new leads.
+- [ ] pyeorders.com inboxes: OK to start about 10/day each on small campaigns
+  (test one send first)?
+- [ ] Shift4 loyalty: get looped into the Shift4 thread (Corey, Katie) and ask
+  the open questions in the handoff.
+- [ ] LocaliQ: send Alan the two questions (what the existing AI is; can the
+  tracking number forward to a cheaper tool such as Quo).
+- [ ] HubSpot renewal: invoice 830386692 ($3,821.62) due 26 Dec; quote without
+  Marketing shows after it is paid. Waiting on Jègil and HubSpot.
+- [ ] Fathom: integrate it (nothing recorded since 16 Dec).
+
+### Claude to do
+
+- [ ] Check the 18 Dec send total after 3 PM Detroit (6 sent by 10:15 AM; the
+  3 days before were 142, 88, 63).
+
+---
+
 ## Latest session: 17 Dec 2026 (Claude Duet, new account)
 
 Handoff: [claude-duet-2026-12-17/README.md](claude-duet-2026-12-17/README.md).
@@ -36,11 +86,12 @@ Lead names, phones and amounts are not in this public file.
 
 ### Ahmed to decide or do
 
-- [ ] Be at your phone for a HubSpot sign-in (2FA setup) so Claude can build
-  the Meta dashboard, daily Meta email and stage workflow.
+- [x] Be at your phone for a HubSpot sign-in (2FA setup) so Claude can build
+  the Meta dashboard, daily Meta email and stage workflow. (Signed in 17 Dec.)
 - [ ] Shift4 loyalty: test the "Save Customers" setting on a client, check Pye
   sends customer email on orders, ask Shift4's partner team about memberGuid.
   Fallback: weekly CSV export to Customer Hub. Which loyalty does the client use?
+  (17 Dec: Shift4 says no loyalty API for third-party kiosks; see 18 Dec.)
 - [ ] Booking alert: task and ping to the owning SDR when a lead books on
   Jègil's meeting link (or a round-robin link with the SDRs). Waiting on yes.
 - [ ] Give the unowned 14 Dec Facebook form lead an owner.
@@ -48,12 +99,13 @@ Lead names, phones and amounts are not in this public file.
 - [ ] Split the 116 unowned leads from the 18 Nov call-list upload between the
   SDRs. Ahmed said "later".
 - [ ] Instantly to HubSpot automation (positive reply > contact, note, task;
-  owner Ahmed). Needs the laptop for the HubSpot sign-in in Instantly.
+  owner Ahmed). (18 Dec plan: owners rotate Wilson/Karl; see 18 Dec.) Needs the laptop for the HubSpot sign-in in Instantly.
 - [ ] Faster LocaliQ check: routine every 15 minutes, or n8n on an always-on
   server. Waiting on yes.
 - [ ] Install the LocaliQ n8n workflow (branch claude/project-thread-oj7cyt,
   docs/localiq-to-hubspot/) when the laptop is back.
-- [ ] LocaliQ AI text replies: waiting on the LocaliQ rep's answer.
+- [x] LocaliQ AI text replies: waiting on the LocaliQ rep's answer. (Answered
+  17 Dec: DASH AI $199/mo; see 18 Dec.)
 - [ ] +1 on the other 54 Meta lead phones, then merge Zoom duplicates in the
   web app. Waiting on yes.
 - [ ] Fathom: nothing recorded since 16 Dec, including the 10 PM demo. Decide
@@ -64,7 +116,8 @@ Lead names, phones and amounts are not in this public file.
 ### Claude to do (after Ahmed's yes where noted)
 
 - [ ] Meta Ads: stage workflow, "Meta Ads Leads" dashboard, daily email
-  (after sign-in; reports shown before saving).
+  (after sign-in; reports shown before saving). (Dashboard and daily email live
+  by 17 Dec; stage workflow not confirmed.)
 - [ ] 30-minute check that pings Ahmed if a new lead is still not contacted.
 - [ ] Check the next real Zoom-app call to the +1 test lead lands on the lead.
 - [ ] Check the other 6 pipelines require a lost reason.
