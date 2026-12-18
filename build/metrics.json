@@ -1,74 +1,74 @@
 {
- "generated_at": "2026-12-07 10:41",
+ "generated_at": "2026-12-15 21:48",
  "open_tracking": false,
  "totals": {
-  "sent": 7847,
-  "reached": 2875,
-  "human": 28,
-  "robot": 57,
-  "bounced": 49,
-  "completed": 1961
+  "sent": 9098,
+  "reached": 3148,
+  "human": 32,
+  "robot": 63,
+  "bounced": 55,
+  "completed": 2564
  },
- "bounce_rate": 0.62,
- "reply_rate": 0.77,
+ "bounce_rate": 0.6,
+ "reply_rate": 0.7,
  "replies": {
-  "total": 53,
+  "total": 112,
   "a_person": 22,
   "an_autoresponder": 21,
   "interested": 8,
   "said_no": 14,
-  "not_yet_read": 10
+  "not_yet_read": 69
  },
  "campaigns": [
   {
    "name": "H-multi-location no-name",
-   "sent": 1413,
-   "reached": 514,
+   "sent": 1712,
+   "reached": 606,
    "human": 0,
-   "robot": 18,
-   "bounced": 13,
-   "completed": 348,
+   "robot": 20,
+   "bounced": 15,
+   "completed": 463,
    "reply_rate": 0.0
   },
   {
    "name": "E-pos no-name",
-   "sent": 1268,
+   "sent": 1396,
    "reached": 436,
-   "human": 9,
+   "human": 11,
    "robot": 6,
    "bounced": 6,
-   "completed": 308,
-   "reply_rate": 2.06
+   "completed": 397,
+   "reply_rate": 2.52
+  },
+  {
+   "name": "SO-spoton-skytab no-name",
+   "sent": 1104,
+   "reached": 436,
+   "human": 10,
+   "robot": 4,
+   "bounced": 2,
+   "completed": 296,
+   "reply_rate": 2.29
+  },
+  {
+   "name": "H-multi-location named",
+   "sent": 914,
+   "reached": 295,
+   "human": 0,
+   "robot": 5,
+   "bounced": 9,
+   "completed": 263,
+   "reply_rate": 0.0
   },
   {
    "name": "D-opening no-name",
-   "sent": 863,
+   "sent": 864,
    "reached": 260,
    "human": 7,
    "robot": 1,
    "bounced": 5,
-   "completed": 229,
+   "completed": 230,
    "reply_rate": 2.69
-  },
-  {
-   "name": "SO-spoton-skytab no-name",
-   "sent": 835,
-   "reached": 366,
-   "human": 8,
-   "robot": 2,
-   "bounced": 2,
-   "completed": 179,
-   "reply_rate": 2.19
-  },
-  {
-   "name": "H-multi-location named",
-   "sent": 793,
-   "reached": 269,
-   "human": 0,
-   "robot": 5,
-   "bounced": 9,
-   "completed": 202,
-   "reply_rate": 0.0
   },
   {
    "name": "G-own-ordering no-name",
@@ -82,12 +82,12 @@
   },
   {
    "name": "UK-multi-site",
-   "sent": 459,
+   "sent": 566,
    "reached": 204,
    "human": 0,
    "robot": 13,
    "bounced": 5,
-   "completed": 132,
+   "completed": 193,
    "reply_rate": 0.0
   },
   {
@@ -98,6 +98,16 @@
    "robot": 2,
    "bounced": 2,
    "completed": 129,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "F-franchisee named",
+   "sent": 329,
+   "reached": 157,
+   "human": 0,
+   "robot": 0,
+   "bounced": 3,
+   "completed": 56,
    "reply_rate": 0.0
   },
   {
@@ -122,82 +132,112 @@
   },
   {
    "name": "D-opening named",
-   "sent": 181,
+   "sent": 184,
    "reached": 51,
    "human": 1,
    "robot": 0,
    "bounced": 0,
-   "completed": 45,
+   "completed": 48,
    "reply_rate": 1.96
   },
   {
-   "name": "F-franchisee named",
-   "sent": 144,
-   "reached": 113,
+   "name": "X-exa new-store",
+   "sent": 27,
+   "reached": 27,
    "human": 0,
-   "robot": 0,
+   "robot": 2,
    "bounced": 0,
    "completed": 0,
    "reply_rate": 0.0
   },
   {
    "name": "FU-pyekiosks SO jegil",
-   "sent": 13,
+   "sent": 26,
    "reached": 13,
    "human": 0,
    "robot": 0,
    "bounced": 0,
-   "completed": 0,
+   "completed": 13,
    "reply_rate": 0.0
   },
   {
    "name": "FU-pyekiosks H jegil",
-   "sent": 12,
+   "sent": 24,
    "reached": 12,
    "human": 0,
    "robot": 0,
    "bounced": 0,
-   "completed": 0,
-   "reply_rate": 0.0
-  },
-  {
-   "name": "FU-pyekiosks H rodrigo",
-   "sent": 12,
-   "reached": 12,
-   "human": 0,
-   "robot": 0,
-   "bounced": 0,
-   "completed": 0,
+   "completed": 12,
    "reply_rate": 0.0
   },
   {
    "name": "FU-pyekiosks SO rodrigo",
-   "sent": 12,
+   "sent": 24,
    "reached": 12,
    "human": 0,
    "robot": 0,
    "bounced": 0,
-   "completed": 0,
+   "completed": 12,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks H rodrigo",
+   "sent": 23,
+   "reached": 12,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 11,
    "reply_rate": 0.0
   },
   {
    "name": "FU-pyekiosks SO littrell",
-   "sent": 11,
+   "sent": 21,
    "reached": 11,
    "human": 1,
    "robot": 0,
    "bounced": 0,
-   "completed": 1,
+   "completed": 11,
    "reply_rate": 9.09
   },
   {
    "name": "FU-pyekiosks H littrell",
-   "sent": 11,
+   "sent": 21,
    "reached": 11,
    "human": 0,
    "robot": 0,
    "bounced": 0,
-   "completed": 0,
+   "completed": 10,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks E littrell",
+   "sent": 16,
+   "reached": 8,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 8,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks E rodrigo",
+   "sent": 16,
+   "reached": 8,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 8,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks E jegil",
+   "sent": 14,
+   "reached": 7,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 7,
    "reply_rate": 0.0
   },
   {
@@ -211,29 +251,19 @@
    "reply_rate": 0.0
   },
   {
-   "name": "FU-pyekiosks E littrell",
-   "sent": 8,
-   "reached": 8,
+   "name": "FU-pyekiosks UK jegil",
+   "sent": 6,
+   "reached": 3,
    "human": 0,
    "robot": 0,
    "bounced": 0,
-   "completed": 0,
+   "completed": 3,
    "reply_rate": 0.0
   },
   {
-   "name": "FU-pyekiosks E rodrigo",
-   "sent": 8,
-   "reached": 8,
-   "human": 0,
-   "robot": 0,
-   "bounced": 0,
-   "completed": 0,
-   "reply_rate": 0.0
-  },
-  {
-   "name": "FU-pyekiosks E jegil",
-   "sent": 7,
-   "reached": 7,
+   "name": "X-exa multi-unit",
+   "sent": 6,
+   "reached": 6,
    "human": 0,
    "robot": 0,
    "bounced": 0,
@@ -261,27 +291,37 @@
    "reply_rate": 0.0
   },
   {
-   "name": "FU-pyekiosks UK jegil",
-   "sent": 3,
-   "reached": 3,
+   "name": "X-exa drive-thru",
+   "sent": 5,
+   "reached": 5,
    "human": 0,
    "robot": 0,
-   "bounced": 0,
-   "completed": 0,
-   "reply_rate": 0.0
-  },
-  {
-   "name": "FU-pyekiosks CA-A littrell",
-   "sent": 2,
-   "reached": 2,
-   "human": 0,
-   "robot": 0,
-   "bounced": 0,
+   "bounced": 1,
    "completed": 0,
    "reply_rate": 0.0
   },
   {
    "name": "FU-pyekiosks UK rodrigo",
+   "sent": 4,
+   "reached": 2,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 2,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks UK littrell",
+   "sent": 2,
+   "reached": 1,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 1,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks CA-A littrell",
    "sent": 2,
    "reached": 2,
    "human": 0,
@@ -321,13 +361,13 @@
    "reply_rate": 0.0
   },
   {
-   "name": "FU-pyekiosks UK littrell",
+   "name": "FU-pyekiosks D littrell",
    "sent": 1,
    "reached": 1,
    "human": 0,
    "robot": 0,
    "bounced": 0,
-   "completed": 0,
+   "completed": 1,
    "reply_rate": 0.0
   },
   {
@@ -341,6 +381,16 @@
    "reply_rate": 0.0
   },
   {
+   "name": "FU-pyekiosks D jegil",
+   "sent": 1,
+   "reached": 1,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 1,
+   "reply_rate": 0.0
+  },
+  {
    "name": "FU-pyekiosks CA-B rodrigo",
    "sent": 1,
    "reached": 1,
@@ -348,6 +398,16 @@
    "robot": 0,
    "bounced": 0,
    "completed": 0,
+   "reply_rate": 0.0
+  },
+  {
+   "name": "FU-pyekiosks D rodrigo",
+   "sent": 1,
+   "reached": 1,
+   "human": 0,
+   "robot": 0,
+   "bounced": 0,
+   "completed": 1,
    "reply_rate": 0.0
   },
   {
@@ -364,20 +424,20 @@
  "inbox_type": [
   {
    "kind": "A shared inbox",
-   "contacted": 279,
-   "replied": 23,
-   "rate": 8.24
+   "contacted": 534,
+   "replied": 37,
+   "rate": 6.93
   },
   {
    "kind": "A named person",
-   "contacted": 935,
-   "replied": 25,
-   "rate": 2.67
+   "contacted": 1884,
+   "replied": 57,
+   "rate": 3.03
   }
  ],
  "list": {
   "total": 7724,
-  "send_ready": 2473,
+  "send_ready": 2461,
   "blocked": [
    [
     "no signal",
@@ -425,15 +485,15 @@
    ],
    [
     "suppressed: not an operator",
-    37
+    41
    ]
   ]
  },
  "runway": {
-  "owed_emails": 2045,
-  "owed_total": 9892,
+  "owed_emails": 746,
+  "owed_total": 9844,
   "per_day": 270,
-  "sending_days_left": 8,
+  "sending_days_left": 3,
   "dry_on": "2026-12-21",
   "mailboxes": 9,
   "per_mailbox": 30
